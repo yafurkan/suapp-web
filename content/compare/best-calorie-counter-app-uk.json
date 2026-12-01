@@ -35,7 +35,7 @@
           {
             "name": "MyFitnessPal",
             "tag": "biggest database overall",
-            "body": "The best-known tracker, with an enormous crowd-sourced database that includes plenty of UK brands, and a large ecosystem of connected apps. The free tier is usable but busy with ads, and several features, including barcode scanning in some regions, sit behind Premium. Crowd-sourced entries vary in accuracy, so double-check the ones you use often."
+            "body": "The best-known tracker, with an enormous crowd-sourced database that includes plenty of UK brands, and a large ecosystem of connected apps. The free tier is usable but busy with ads, and the barcode scanner, Meal Scan and macro goals in grams are Premium features. Crowd-sourced entries vary in accuracy, so double-check the ones you use often."
           },
           {
             "name": "Suu",
@@ -154,8 +154,8 @@
                 "cls": "yes"
               },
               {
-                "text": "✓",
-                "cls": "yes"
+                "text": "Premium",
+                "cls": "soon"
               },
               {
                 "text": "✓",
@@ -433,6 +433,11 @@
         }
       ],
       "related": [
+        {
+          "href": "/blog/en/myfitnesspal-alternatives.html",
+          "title": "MyFitnessPal alternatives",
+          "desc": "Free barcode scanners and UK picks."
+        },
         {
           "href": "/blog/en/best-calorie-counting-app.html",
           "title": "The best calorie counting app in 2026",
