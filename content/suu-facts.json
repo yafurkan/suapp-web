@@ -543,7 +543,7 @@
       "Siri ile sesli su ekleme (iOS)"
     ],
     "trial_days": 3,
-    "_updated_prices": "Sahibi 2026-10-03'te teyit etti: Türkiye fiyatları aylık ₺149,99, yıllık ₺1.199,99, aile (3 kişiye kadar) yıllık ₺2.399,99. Normal yıllık fiyat (₺2.400) ve %50 lansman indirimi değişmedi.",
+    "_updated_prices": "Sahibi 2026-10-03'te teyit etti: Türkiye fiyatları aylık ₺149,99, yıllık ₺1.199,99, aile (6 kişiye kadar) yıllık ₺2.399,99. Normal yıllık fiyat (₺2.400) ve %50 lansman indirimi değişmedi. Aile planı kişi sayısı 2026-12-01'de sahibi tarafından 6 olarak teyit edildi (uygulama paywall'u da 'Up to 6 people'; eski sitede yanlışlıkla 3 yazıyordu).",
     "_price_scope": "price_try değerleri YALNIZCA Türkiye mağaza fiyatıdır. Diğer ülkelerin fiyatı bilinmiyor: TRY başka para birimine ÇEVRİLMEZ, USD/EUR/SAR/RUB tutarı yazılmaz; TRY fiyatın yanına region_note, genel anlatımda currency_note kullanılır (mağaza fiyatı yerel para biriminde gösterir). Sayı biçimi dile göre: tr/de/it ₺1.199,99 · ru/uk ₺1 199,99 · en/ar/hi ₺1,199.99.",
     "plans": [
       {
@@ -574,10 +574,10 @@
         "id": "family",
         "price_try": 2399.99,
         "period": "P1Y",
-        "seats": 3,
+        "seats": 6,
         "label": {
-          "tr": "Aile (3 kişiye kadar)",
-          "en": "Family (up to 3 people)"
+          "tr": "Aile (6 kişiye kadar)",
+          "en": "Family (up to 6 people)"
         }
       }
     ],
