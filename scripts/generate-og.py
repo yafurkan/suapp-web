@@ -12,6 +12,9 @@ Kullanım:
     # Tüm yazıları yeniden üret (mevcut PNG'leri ezer)
     python3 scripts/generate-og.py --force
 
+    # Site geneli varsayılan görsel (assets/og-image.png)
+    python3 scripts/generate-og.py --default
+
     # PNG üret ve aynı zamanda yazının og:image / twitter:image / Article
     # schema'sını güncelle (yeni yazılar için tavsiye edilir)
     python3 scripts/generate-og.py --update-meta
@@ -109,29 +112,64 @@ def _is_arabic(ch: str) -> bool:
     )
 
 
-def _gradient(c1, c2):
-    img = Image.new("RGB", (W, H), c1)
-    d = ImageDraw.Draw(img)
-    for y in range(H):
-        r = y / H
-        d.line(
-            [(0, y), (W, y)],
-            fill=(
-                int(c1[0] * (1 - r) + c2[0] * r),
-                int(c1[1] * (1 - r) + c2[1] * r),
-                int(c1[2] * (1 - r) + c2[2] * r),
-            ),
-        )
-    return img
+# --- Marka (2026-12-01): yeni logo — koyu zemin + beyaz damla-yaprak amblemi +
+# mavi ışıltı. Kaynak: assets/brand/suu-drop-512.png ve suu-lockup-512.png
+# (Desktop/yenilogo.jpeg'den üretildi). Eski mavi degrade + çizilmiş damla
+# eski logoydu; kullanıcı 2026-12-01'de değiştirilmesini istedi.
+BRAND_DIR = ROOT / "assets" / "brand"
+BG_INNER = (26, 32, 40)      # #1A2028 — rozetle aynı radyal degrade
+BG_OUTER = (4, 6, 9)         # #040609
+GLOW = (94, 170, 255)        # rozet ışıltısı
+PILLARS = ((59, 130, 246), (34, 197, 94), (251, 113, 133))  # su · beslenme · hareket
+_ASSET_CACHE: dict = {}
 
 
-def _draw_drop(d, cx, cy, size, color=(255, 255, 255, 230)):
-    r = size // 2
-    d.ellipse([cx - r, cy - r // 3, cx + r, cy + r + r // 3], fill=color)
-    d.polygon(
-        [(cx, cy - size), (cx - r, cy + r // 3), (cx + r, cy + r // 3)],
-        fill=color,
-    )
+def _asset(name: str) -> "Image.Image":
+    if name not in _ASSET_CACHE:
+        _ASSET_CACHE[name] = Image.open(BRAND_DIR / name).convert("RGBA")
+    return _ASSET_CACHE[name]
+
+
+def _brand_background(cx: float = 0.22, cy: float = 0.18) -> "Image.Image":
+    """Radyal koyu degrade (#1A2028 → #040609) + iki yumuşak mavi ışıltı."""
+    from PIL import ImageFilter
+    grad = Image.radial_gradient("L").resize((int(W * 2.4), int(W * 2.4)))
+    ox, oy = int(W * 2.4 / 2 - W * cx), int(W * 2.4 / 2 - H * cy)
+    mask = grad.crop((ox, oy, ox + W, oy + H))
+    img = Image.composite(Image.new("RGB", (W, H), BG_OUTER),
+                          Image.new("RGB", (W, H), BG_INNER), mask).convert("RGBA")
+    bloom = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    bd = ImageDraw.Draw(bloom)
+    bd.ellipse([int(W * cx) - 260, int(H * cy) - 200, int(W * cx) + 260, int(H * cy) + 200],
+               fill=GLOW + (34,))
+    bd.ellipse([W - 360, H - 220, W + 260, H + 260], fill=GLOW + (16,))
+    bloom = bloom.filter(ImageFilter.GaussianBlur(90))
+    return Image.alpha_composite(img, bloom)
+
+
+def _paste_glowing(img: "Image.Image", logo: "Image.Image", x: int, y: int, h: int,
+                   glow_radius: int = 14, glow_alpha: float = 0.85) -> int:
+    """Beyaz amblemi kendi mavi ışıltısıyla bindirir; çizilen genişliği döner."""
+    from PIL import ImageFilter
+    w = round(logo.width * h / logo.height)
+    lg = logo.resize((w, h), Image.LANCZOS)
+    pad = glow_radius * 3
+    glow = Image.new("RGBA", (w + 2 * pad, h + 2 * pad), GLOW + (0,))
+    alpha = Image.new("L", glow.size, 0)
+    alpha.paste(lg.getchannel("A"), (pad, pad))
+    alpha = alpha.filter(ImageFilter.GaussianBlur(glow_radius)).point(lambda v: int(v * glow_alpha))
+    glow.putalpha(alpha)
+    img.alpha_composite(glow, (x - pad, y - pad))
+    img.alpha_composite(lg, (x, y))
+    return w
+
+
+def _pillar_bar(draw, x: int, y: int, seg: int = 34, gap: int = 8, rtl: bool = False) -> None:
+    """Üç sütun rengini (su · beslenme · hareket) gösteren kısa çubuk."""
+    cols = PILLARS[::-1] if rtl else PILLARS
+    for i, c in enumerate(cols):
+        sx = x + i * (seg + gap)
+        draw.rounded_rectangle([sx, y, sx + seg, y + 6], radius=3, fill=c + (255,))
 
 
 def _measure_mixed(draw, text, ar_font, latin_font):
@@ -210,36 +248,26 @@ def _wrap_latin(text, draw, font, max_w):
 
 
 def make_og_image(title: str, output_path: Path, lang: str = "tr") -> None:
-    """Bir blog yazısı için 1200x630 OG görseli üretir."""
-
-    # Background gradient + overlay highlights
-    img = _gradient((74, 144, 217), (41, 182, 246))
-    overlay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    od = ImageDraw.Draw(overlay)
-    od.ellipse([-200, -200, 600, 600], fill=(255, 255, 255, 25))
-    od.ellipse([800, 300, 1500, 1000], fill=(255, 255, 255, 18))
-    img = Image.alpha_composite(img.convert("RGBA"), overlay)
+    """Bir blog yazısı için 1200x630 OG görseli üretir (yeni marka)."""
+    is_rtl = lang == "ar"
+    img = _brand_background(cx=0.78 if is_rtl else 0.22)
     draw = ImageDraw.Draw(img)
 
-    is_rtl = lang == "ar"
-
-    # Brand bar
+    # Marka: ışıltılı amblem + "Suu" (her zaman Latin font)
+    emblem = _asset("suu-drop-512.png")
+    brand_font = ImageFont.truetype(LATIN_BOLD, 50)
+    eh = 70
+    bb = draw.textbbox((0, 0), "Suu", font=brand_font)
+    tw = bb[2] - bb[0]
     if is_rtl:
-        draw.rectangle([W - 8, 0, W, H], fill=(255, 255, 255, 180))
+        ew = round(emblem.width * eh / emblem.height)
+        _paste_glowing(img, emblem, W - 80 - ew, 52, eh)
+        draw.text((W - 80 - ew - 18 - tw, 62), "Suu", font=brand_font, fill=(255, 255, 255))
     else:
-        draw.rectangle([0, 0, 8, H], fill=(255, 255, 255, 180))
+        ew = _paste_glowing(img, emblem, 80, 52, eh)
+        draw.text((80 + ew + 18, 62), "Suu", font=brand_font, fill=(255, 255, 255))
 
-    # Brand "Suu" + drop (her zaman Latin font)
-    brand_font = ImageFont.truetype(LATIN_BOLD, 48)
-    if is_rtl:
-        _draw_drop(draw, W - 75, 95, 28)
-        bbox = draw.textbbox((0, 0), "Suu", font=brand_font)
-        tw = bbox[2] - bbox[0]
-        draw.text((W - 105 - tw, 70), "Suu", font=brand_font, fill=(255, 255, 255))
-    else:
-        _draw_drop(draw, 75, 95, 28)
-        draw.text((105, 70), "Suu", font=brand_font, fill=(255, 255, 255))
-
+    shadow = (0, 0, 0, 140)
     # Başlık
     if lang == "ar":
         size = 64
@@ -253,12 +281,12 @@ def make_og_image(title: str, output_path: Path, lang: str = "tr") -> None:
             lines = _wrap_ar(title, draw, ar_f, latin_f, W - 160)
         line_h = size + 12
         total_h = len(lines) * line_h
-        start_y = (H - total_h) // 2
+        start_y = (H - total_h) // 2 + 10
         for i, ln in enumerate(lines):
             y = start_y + i * line_h
             tw = _measure_mixed(draw, ln, ar_f, latin_f)
             x = W - 80 - tw
-            _draw_mixed(draw, x + 2, y + 2, ln, ar_f, latin_f, (0, 0, 0, 80))
+            _draw_mixed(draw, x + 2, y + 3, ln, ar_f, latin_f, shadow)
             _draw_mixed(draw, x, y, ln, ar_f, latin_f, (255, 255, 255))
     else:
         size = 64
@@ -270,32 +298,55 @@ def make_og_image(title: str, output_path: Path, lang: str = "tr") -> None:
             lines = _wrap_latin(title, draw, tf, W - 160)
         line_h = size + 12
         total_h = len(lines) * line_h
-        start_y = (H - total_h) // 2
+        start_y = (H - total_h) // 2 + 10
         for i, ln in enumerate(lines):
             y = start_y + i * line_h
-            draw.text((82, y + 2), ln, font=tf, fill=(0, 0, 0, 80))
+            draw.text((82, y + 3), ln, font=tf, fill=shadow)
             draw.text((80, y), ln, font=tf, fill=(255, 255, 255))
 
-    # Footer (tagline + URL)
+    # Alt bilgi: sütun çubuğu + tagline + URL
     tagline = TAGLINES[lang]
+    soft, softer = (214, 222, 233, 255), (150, 164, 182, 255)
     if lang == "ar":
+        _pillar_bar(draw, W - 80 - 118, H - 112, rtl=True)
         tagline = get_display(arabic_reshaper.reshape(tagline))
         ar_tag = ImageFont.truetype(AR_FONT_REG, 28)
         latin_tag = ImageFont.truetype(LATIN_REG, 28)
         tw = _measure_mixed(draw, tagline, ar_tag, latin_tag)
-        _draw_mixed(draw, W - 80 - tw, H - 90, tagline, ar_tag, latin_tag,
-                    (255, 255, 255, 220))
-        url_f = ImageFont.truetype(LATIN_REG, 28)
+        _draw_mixed(draw, W - 80 - tw, H - 92, tagline, ar_tag, latin_tag, soft)
+        url_f = ImageFont.truetype(LATIN_REG, 26)
         bbox = draw.textbbox((0, 0), "suuapp.com", font=url_f)
         tw = bbox[2] - bbox[0]
-        draw.text((W - 80 - tw, H - 50), "suuapp.com", font=url_f,
-                  fill=(255, 255, 255, 200))
+        draw.text((W - 80 - tw, H - 52), "suuapp.com", font=url_f, fill=softer)
     else:
+        _pillar_bar(draw, 80, H - 112)
         tag_f = ImageFont.truetype(LATIN_REG, 28)
-        draw.text((80, H - 90), tagline, font=tag_f, fill=(255, 255, 255, 220))
-        draw.text((80, H - 50), "suuapp.com", font=tag_f, fill=(255, 255, 255, 200))
+        draw.text((80, H - 92), tagline, font=tag_f, fill=soft)
+        draw.text((80, H - 52), "suuapp.com", font=ImageFont.truetype(LATIN_REG, 26), fill=softer)
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
+    img.convert("RGB").save(output_path, "PNG", optimize=True)
+
+
+DEFAULT_OG_PATH = ROOT / "assets" / "og-image.png"
+
+
+def make_default_og(output_path: Path = DEFAULT_OG_PATH) -> None:
+    """Site geneli varsayılan OG görseli (264+ sayfa): kilit logo + üç sütun."""
+    img = _brand_background(cx=0.24, cy=0.5)
+    draw = ImageDraw.Draw(img)
+    lockup = _asset("suu-lockup-512.png")
+    lh = 380
+    lw = _paste_glowing(img, lockup, 120, (H - lh) // 2, lh, glow_radius=18, glow_alpha=0.75)
+    x = 120 + lw + 90
+    big = ImageFont.truetype(LATIN_BOLD, 58)
+    draw.text((x, 170), "Water, calories", font=big, fill=(255, 255, 255))
+    draw.text((x, 240), "& workouts", font=big, fill=(255, 255, 255))
+    draw.text((x, 310), "in one app", font=big, fill=(142, 197, 255))
+    _pillar_bar(draw, x, 410, seg=44, gap=10)
+    reg = ImageFont.truetype(LATIN_REG, 28)
+    draw.text((x, 440), "Free on iOS & Android", font=reg, fill=(214, 222, 233))
+    draw.text((x, 482), "suuapp.com", font=ImageFont.truetype(LATIN_REG, 26), fill=(150, 164, 182))
     img.convert("RGB").save(output_path, "PNG", optimize=True)
 
 
@@ -382,9 +433,16 @@ def main() -> int:
                     help="Belirli bir blog yazısının yolu (opsiyonel)")
     ap.add_argument("--force", action="store_true",
                     help="Mevcut PNG'leri yeniden üret")
+    ap.add_argument("--default", action="store_true",
+                    help="Site geneli assets/og-image.png'yi yeni markayla yeniden üret")
     ap.add_argument("--update-meta", action="store_true",
                     help="Yazının og:image / twitter:image / schema'sını güncelle")
     args = ap.parse_args()
+
+    if args.default:
+        make_default_og()
+        print(f"  ✓ {DEFAULT_OG_PATH.relative_to(ROOT)}")
+        return 0
 
     targets = collect_targets(args)
 
