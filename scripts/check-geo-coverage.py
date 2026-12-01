@@ -166,18 +166,24 @@ def main() -> int:
     # ── Rehber kapsaması: content/guides/ kümeleri her yayın dilinde ────
     # Kümeler JSON'dan otomatik okunur; rehber eklemek için script düzenlenmez.
     guides_dir = ROOT / "content" / "guides"
-    guide_clusters = []
+    # `target_langs` (ör. ["en"]) bilinçli olarak tek pazara yazılmış rehberi işaretler
+    # (2026-12-01 İngiltere sezon rehberleri: NHS/BDA/UK birimleri) — yalnız o diller aranır.
+    guide_clusters, guide_scope = [], {}
     if guides_dir.exists():
         for g in sorted(guides_dir.glob("*.json")):
-            c = json.loads(g.read_text(encoding="utf-8")).get("cluster")
+            gd = json.loads(g.read_text(encoding="utf-8"))
+            c = gd.get("cluster")
             if c and c not in guide_clusters:
                 guide_clusters.append(c)
+                if gd.get("target_langs"):
+                    guide_scope[c] = set(gd["target_langs"])
     if guide_clusters:
         print("\nRehber kapsaması (content/guides/ → yayın dilleri)")
         gaps = 0
         for c in guide_clusters:
             variants = reg["blog"].get(c, {})
             missing = [code for code in live if not (only and code != only)
+                       and (c not in guide_scope or code in guide_scope[c])
                        and not (variants.get(code)
                                 and rel_path(code, variants[code], default).exists())]
             if missing:

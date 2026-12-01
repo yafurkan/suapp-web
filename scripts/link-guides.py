@@ -38,8 +38,8 @@ GENERATED_MARK = "ÜRETİLMİŞ DOSYA"
 # Kaynak küme (elle yazılmış yazı) → bağlanacak rehber kümeleri
 LINKS: dict[str, list[str]] = {
     # zorunlu: yamyamlık sınırları — eski yazı derin cevaba yönlendirir
-    "kalori-acigi": ["neden-kilo-veremiyorum", "spora-baslayinca-kilo-artisi"],
-    "kilo-ve-su": ["neden-kilo-veremiyorum", "gece-atistirmasini-birakmak", "spora-baslayinca-kilo-artisi"],
+    "kalori-acigi": ["neden-kilo-veremiyorum", "spora-baslayinca-kilo-artisi", "new-year-weight-loss-plan", "christmas-calories"],
+    "kilo-ve-su": ["neden-kilo-veremiyorum", "gece-atistirmasini-birakmak", "spora-baslayinca-kilo-artisi", "new-year-weight-loss-plan"],
     "susuzluk-belirtileri": ["neden-hep-yorgunum", "ramazanda-spor"],
     # konu komşuları
     "su-ve-uyku-kalitesi": ["neden-hep-yorgunum", "gece-atistirmasini-birakmak"],
@@ -57,6 +57,8 @@ LINKS: dict[str, list[str]] = {
     "fotografla-kalori-sayma": ["kalori-saymak-sikici"],
     "sesli-kalori-girisi": ["kalori-saymak-sikici"],
     "makro-hesaplama": ["kalori-saymak-sikici"],
+    # 2026-12-01 Ocak sezonu (yalnız EN rehberler; diğer diller kendiliğinden atlanır)
+    "alkol-sonrasi-hidrasyon": ["dry-january"],
 }
 
 TAG = {"tr": "Rehber", "en": "Guide", "ar": "دليل", "ru": "Руководство",
