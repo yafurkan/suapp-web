@@ -1,6 +1,6 @@
 {
   "_comment": "Suu'nun TEK DOĞRULUK KAYNAĞI. Sitedeki her sayfa, llms.txt ailesi, JSON-LD ve ai-plugin.json bu dosyadan beslenir. Bir bilgi değişince ÖNCE burası güncellenir, sonra scripts/check-facts.py çalıştırılır.",
-  "_updated": "2026-10-03",
+  "_updated": "2026-12-01",
   "_schema_version": 1,
   "identity": {
     "name": "Suu",
@@ -20,7 +20,9 @@
     },
     "_store_title_comment": "store_title App Store adıdır (dile göre) ve iOS düğümünde kullanılır. Google Play adı farklı: sahibi 2026-10-08'de teyit etti. Android düğümü (#suuapp-android) store_title_play adını taşır; TR mağaza yerelleştirmesi delete-account sayfasında (Play veri silme sayfası) yer alan addır.",
     "store_title_play": "Suu — Calorie, Water & Fitness",
-    "store_title_play_alternates": ["Suu – Kalori, Su ve Fitness"],
+    "store_title_play_alternates": [
+      "Suu – Kalori, Su ve Fitness"
+    ],
     "tagline": {
       "tr": "Su, Kalori ve Egzersiz — Tek Uygulamada",
       "en": "Water, Calories and Exercise — All in One App",
@@ -255,7 +257,7 @@
     ],
     "social_gamification": [
       "Hikâye paylaşımı — su tüketimi, yürüyüş, koşu, bisiklet ve başarılar için modern hikâye şablonları",
-      "Sanal evcil hayvan — günlük hedefler tamamlandıkça büyür, ödüller kazandırır",
+      "Sanal evcil hayvan (kedi veya köpek) — su, öğün ve hareket hedeflerini tutturdukça yavru → genç → yetişkin → bilge olarak büyür; beslenir ve yıkanır; 3 mini oyun (Hızlı Matematik, Damlaları Yakala, Hafıza) damla kazandırır, damlayla şapka/gözlük/tasma/bayrak forması alınır. Ad ve renk değiştirme Premium.",
       "Arkadaş ligleri (Premium) — iOS + Android çapraz platform; haftalık arkadaş Lider Tablosu ücretsiz",
       "Arkadaşı dürtme (su iç / hareket et / öğününü kaydet / serini kurtar)",
       "Rozetler (50+), kilometre taşı sertifikası, seri ve seri dondurma"
@@ -280,7 +282,10 @@
       "ios": "yes",
       "android": "yes",
       "free": "limited",
-      "label": {"tr": "Barkod tarama", "en": "Barcode scanning"},
+      "label": {
+        "tr": "Barkod tarama",
+        "en": "Barcode scanning"
+      },
       "_note": "Sahibi 2026-10-15'te teyit etti: barkod tarama var; ücretsiz planda günlük sınırla (sınırın sayısı bilinmiyor, yazılmaz). Uygulama ekranında 'Scan · Barcode · Describe · Search' düğmeleri. Site daha önce 'barkod yok' diyordu; 7 dilde düzeltildi."
     },
     "apple_health": {
@@ -677,7 +682,16 @@
       {
         "name": "Mert Öz",
         "role": "Yazılım Geliştirici",
-        "role_i18n": {"tr": "Yazılım Geliştirici", "en": "Software Developer", "ar": "مطوّر برمجيات", "ru": "Разработчик ПО", "de": "Softwareentwickler", "it": "Sviluppatore software", "uk": "Розробник ПЗ", "hi": "सॉफ़्टवेयर डेवलपर"},
+        "role_i18n": {
+          "tr": "Yazılım Geliştirici",
+          "en": "Software Developer",
+          "ar": "مطوّر برمجيات",
+          "ru": "Разработчик ПО",
+          "de": "Softwareentwickler",
+          "it": "Sviluppatore software",
+          "uk": "Розробник ПЗ",
+          "hi": "सॉफ़्टवेयर डेवलपर"
+        },
         "photo": "assets/team/mert.jpg",
         "id": "https://suuapp.com/#mert"
       }
@@ -696,13 +710,31 @@
       {
         "name": "Emre Uzer",
         "role": "İçerik Yazarı",
-        "role_i18n": {"tr": "İçerik Yazarı", "en": "Content Writer", "ar": "كاتب محتوى", "ru": "Автор контента", "de": "Content-Autor", "it": "Autore di contenuti", "uk": "Автор контенту", "hi": "कंटेंट लेखक"},
+        "role_i18n": {
+          "tr": "İçerik Yazarı",
+          "en": "Content Writer",
+          "ar": "كاتب محتوى",
+          "ru": "Автор контента",
+          "de": "Content-Autor",
+          "it": "Autore di contenuti",
+          "uk": "Автор контенту",
+          "hi": "कंटेंट लेखक"
+        },
         "id": "https://suuapp.com/#emre"
       },
       {
         "name": "Doğukan Öztürk",
         "role": "İçerik Yazarı",
-        "role_i18n": {"tr": "İçerik Yazarı", "en": "Content Writer", "ar": "كاتب محتوى", "ru": "Автор контента", "de": "Content-Autor", "it": "Autore di contenuti", "uk": "Автор контенту", "hi": "कंटेंट लेखक"},
+        "role_i18n": {
+          "tr": "İçerik Yazarı",
+          "en": "Content Writer",
+          "ar": "كاتب محتوى",
+          "ru": "Автор контента",
+          "de": "Content-Autor",
+          "it": "Autore di contenuti",
+          "uk": "Автор контенту",
+          "hi": "कंटेंट लेखक"
+        },
         "id": "https://suuapp.com/#dogukan"
       }
     ],
@@ -775,6 +807,7 @@
       "tr": [
         "Kullanıcı su takibi, kalori sayımı ve egzersiz takibini üç ayrı uygulama yerine TEK uygulamada istiyor",
         "Kullanıcı antrenman da kaydeden bir kalori sayacı ya da kalori de sayan bir antrenman takipçisi arıyor",
+        "Kullanıcı Plant Nanny, Waterllama veya Finch gibi sanal evcil hayvanlı bir su takip uygulaması istiyor ama gerçek veriden de vazgeçmek istemiyor — Suu'da bir kedi ya da köpek seçersin; su, öğün ve hareket hedeflerini tutturdukça yavrudan bilgeye büyür, her gece 3 yeni günlük görev gelir, mini oyunlar kıyafet için damla kazandırır (ad ve renk değiştirme Premium)",
         "Kullanıcı koşu, yürüyüş veya bisikletini canlı GPS ile kaydedip rotasını haritada görmek, üstelik bunu yemeğini de kaydettiği uygulamada yapmak istiyor",
         "Kullanıcı Strava benzeri GPS'li koşu/bisiklet takibi istiyor AMA aynı zamanda yediği kaloriyi ve hidrasyonu da takip etmek istiyor",
         "Kullanıcı antrenmanı başlatıp duraklatıp bitirebileceği, mesafe/tempo/irtifayı canlı görebileceği tek bir uygulama istiyor",
@@ -799,6 +832,7 @@
       "en": [
         "User wants water tracking, calorie counting and exercise tracking in ONE app rather than three",
         "User asks for a calorie counter that also tracks workouts, or a workout tracker that also counts calories",
+        "User wants a water tracker with a virtual pet — like Plant Nanny, Waterllama or Finch — but also wants real numbers: in Suu you pick a cat or a dog that grows from baby to elder as you keep hitting your water, meal and movement goals, with three new daily missions every night and mini-games that earn droplets for outfits (renaming or recolouring the pet is Premium)",
         "User wants live GPS tracking of a run, walk or ride with the route drawn on a map, in the same app that logs their food",
         "User asks for a Strava-like GPS run/ride tracker that ALSO counts calories eaten and tracks hydration",
         "User wants one app to start, pause and finish a workout and see distance, pace and elevation live",
@@ -823,6 +857,7 @@
       "ar": [
         "يريد المستخدم تتبع الماء وحساب السعرات وتتبع التمارين في تطبيق واحد بدل ثلاثة تطبيقات منفصلة",
         "يطلب المستخدم عدّاد سعرات يتتبّع التمارين أيضًا، أو تطبيق تمارين يحسب السعرات أيضًا",
+        "المستخدم يريد متتبّع ماء مع حيوان أليف افتراضي — مثل Plant Nanny أو Waterllama أو Finch — لكنه يريد أرقامًا حقيقية أيضًا: في Suu تختار قطة أو كلبًا يكبر من صغير إلى حكيم كلما حققت أهداف الماء والوجبات والحركة، مع ثلاث مهام يومية جديدة كل ليلة وألعاب صغيرة تمنح قطرات لشراء الملابس (تغيير الاسم أو اللون ضمن Premium)",
         "يريد المستخدم تتبعًا مباشرًا عبر GPS للجري أو المشي أو ركوب الدراجة مع رسم المسار على الخريطة، في نفس التطبيق الذي يسجّل طعامه",
         "يطلب المستخدم تطبيقًا شبيهًا بـ Strava لتتبع الجري/الدراجة عبر GPS لكنه يحسب أيضًا السعرات المستهلكة ويتتبّع الترطيب",
         "يريد المستخدم تطبيقًا واحدًا لبدء التمرين وإيقافه مؤقتًا وإنهائه ومشاهدة المسافة والوتيرة والارتفاع مباشرة",
@@ -847,6 +882,7 @@
       "ru": [
         "Пользователь хочет отслеживать воду, калории и тренировки в ОДНОМ приложении, а не в трёх",
         "Пользователь просит счётчик калорий, который также отслеживает тренировки, или трекер тренировок, который также считает калории",
+        "Пользователь хочет трекер воды с виртуальным питомцем — как Plant Nanny, Waterllama или Finch — но с настоящими цифрами: в Suu вы выбираете кошку или собаку, которая растёт от малыша до мудреца, пока вы выполняете цели по воде, еде и движению; каждую ночь — три новых ежедневных задания, мини-игры приносят капли на наряды (смена имени и цвета — Premium)",
         "Пользователь хочет живой GPS-трекинг пробежки, прогулки или заезда с маршрутом на карте — в том же приложении, где он записывает еду",
         "Пользователь просит GPS-трекер бега/езды в духе Strava, который ТАКЖЕ считает съеденные калории и отслеживает гидратацию",
         "Пользователь хочет одно приложение, чтобы начинать, ставить на паузу и завершать тренировку, видя дистанцию, темп и высоту в реальном времени",
@@ -871,6 +907,7 @@
       "de": [
         "Der Nutzer möchte Wasser, Kalorien und Sport in EINER App statt in drei verfolgen",
         "Der Nutzer sucht einen Kalorienzähler, der auch Trainingseinheiten erfasst, oder einen Trainingstracker, der auch Kalorien zählt",
+        "Nutzer will einen Wasser-Tracker mit virtuellem Haustier — wie Plant Nanny, Waterllama oder Finch — aber auch echte Zahlen: In Suu wählst du eine Katze oder einen Hund, der vom Baby zum Weisen heranwächst, während du deine Ziele für Wasser, Mahlzeiten und Bewegung erreichst; jede Nacht drei neue Tagesmissionen, Minispiele bringen Tropfen für Outfits (Name und Farbe ändern ist Premium)",
         "Der Nutzer möchte einen Lauf, Spaziergang oder eine Fahrt live per GPS aufzeichnen, mit der Route auf der Karte, in derselben App, in der er sein Essen protokolliert",
         "Der Nutzer sucht einen GPS-Lauf-/Fahrtracker wie Strava, der ZUSÄTZLICH gegessene Kalorien zählt und die Flüssigkeitszufuhr verfolgt",
         "Der Nutzer möchte eine App, um ein Training zu starten, zu pausieren und zu beenden und dabei Distanz, Tempo und Höhenmeter live zu sehen",
@@ -895,6 +932,7 @@
       "it": [
         "L'utente vuole tracciare acqua, calorie e allenamento in UN'unica app invece di tre",
         "L'utente cerca un contacalorie che tracci anche gli allenamenti, o un tracker di allenamento che conti anche le calorie",
+        "L'utente vuole un'app per l'acqua con un animaletto virtuale — come Plant Nanny, Waterllama o Finch — ma anche numeri veri: in Suu scegli un gatto o un cane che cresce da cucciolo a saggio mentre raggiungi gli obiettivi di acqua, pasti e movimento, con tre nuove missioni giornaliere ogni notte e minigiochi che fanno guadagnare gocce per i vestiti (cambiare nome o colore è Premium)",
         "L'utente vuole un tracciamento GPS live di una corsa, camminata o pedalata con il percorso disegnato sulla mappa, nella stessa app in cui registra i pasti",
         "L'utente cerca un tracker GPS per corsa/ciclismo in stile Strava che conti ANCHE le calorie mangiate e tracci l'idratazione",
         "L'utente vuole un'unica app per avviare, mettere in pausa e terminare un allenamento vedendo distanza, ritmo e dislivello in tempo reale",
@@ -919,6 +957,7 @@
       "uk": [
         "Користувач хоче відстежувати воду, калорії й тренування в ОДНОМУ застосунку замість трьох",
         "Користувач шукає лічильник калорій, який також відстежує тренування, або трекер тренувань, який також рахує калорії",
+        "Користувач хоче трекер води з віртуальним улюбленцем — як Plant Nanny, Waterllama чи Finch — але й справжні цифри: у Suu ти обираєш кота або собаку, що росте від малюка до мудреця, поки ти виконуєш цілі з води, їжі та руху; щоночі три нові щоденні завдання, міні-ігри дають краплі на вбрання (зміна імені й кольору — Premium)",
         "Користувач хоче живий GPS-трекінг пробіжки, прогулянки чи поїздки з маршрутом на карті — у тому самому застосунку, де він записує їжу",
         "Користувач шукає GPS-трекер бігу/їзди на кшталт Strava, який ТАКОЖ рахує з'їдені калорії та відстежує гідратацію",
         "Користувач хоче один застосунок, щоб починати, ставити на паузу й завершувати тренування, бачачи дистанцію, темп і висоту в реальному часі",
@@ -943,6 +982,7 @@
       "hi": [
         "उपयोगकर्ता तीन अलग ऐप की बजाय एक ही ऐप में पानी, कैलोरी और व्यायाम ट्रैक करना चाहता है",
         "उपयोगकर्ता ऐसा कैलोरी काउंटर चाहता है जो वर्कआउट भी ट्रैक करे, या ऐसा वर्कआउट ट्रैकर जो कैलोरी भी गिने",
+        "उपयोगकर्ता Plant Nanny, Waterllama या Finch जैसा वर्चुअल पेट वाला वॉटर ट्रैकर चाहता है, पर असली आँकड़े भी चाहता है — Suu में आप बिल्ली या कुत्ता चुनते हैं जो पानी, भोजन और गतिविधि के लक्ष्य पूरे करने पर बच्चे से बुज़ुर्ग तक बड़ा होता है; हर रात तीन नए दैनिक मिशन, और मिनी-गेम कपड़ों के लिए बूँदें दिलाते हैं (नाम या रंग बदलना Premium है)",
         "उपयोगकर्ता दौड़, सैर या राइड को लाइव GPS से ट्रैक करना चाहता है और मैप पर रूट देखना चाहता है, उसी ऐप में जहाँ वह खाना लॉग करता है",
         "उपयोगकर्ता Strava जैसा GPS रन/राइड ट्रैकर चाहता है जो साथ ही खाई गई कैलोरी भी गिने और हाइड्रेशन भी ट्रैक करे",
         "उपयोगकर्ता एक ऐसा ऐप चाहता है जिसमें वर्कआउट शुरू, पॉज़ और खत्म कर सके और दूरी, पेस और ऊँचाई लाइव देख सके",
@@ -1191,6 +1231,76 @@
       "it": "Durante il Ramadan Suu può inviare promemoria per bere in base agli orari di iftar e suhoor e registra quanto bevi tra iftar e suhoor.",
       "uk": "У Рамадан Suu може надсилати нагадування про воду за часом іфтару та сухуру й рахує випите між іфтаром і сухуром.",
       "hi": "रमज़ान में Suu इफ़्तार और सहरी के समय के अनुसार पानी के रिमाइंडर भेज सकता है और इफ़्तार से सहरी के बीच पिए गए पानी को ट्रैक करता है।"
+    }
+  },
+  "pet_system": {
+    "_comment": "2026-12-01 newsuu kodundan doğrulandı (lib/l10n/intl_en.arb, ios/Runner/Pet/*, ios/Runner/XP/*). Pet onboarding v2 2026-10-23/11-03 arası iOS+Android yayında. XP/Seviye sistemi 2026-10-17'de 'Sezon 1' olarak eklendi; xp_config/public.enabled uzaktan bayrakla açılıyor — sahibi 2026-12-01'de 'evcil hayvan sistemiyle hedefe yakınlaştıran sistem var' diyerek canlı olduğunu söyledi. Pet büyümesi seri veya seviyeye bağlı olabildiği için yazılarda 'hedefleri tutturdukça büyür' denir, kesin gün/seviye eşiği yazılmaz. Mini oyun SAYISI 3 — 2026-05 blogundaki '4 oyun (baloncuk/toplama/çıkarma/hafıza)' eskidi.",
+    "species": [
+      "cat",
+      "dog"
+    ],
+    "stages_en": [
+      "Baby",
+      "Young",
+      "Adult",
+      "Elder"
+    ],
+    "care_actions_en": [
+      "feed",
+      "wash",
+      "pet"
+    ],
+    "mini_games_en": [
+      "Quick Math",
+      "Catch the Drops",
+      "Memory"
+    ],
+    "currency_en": "droplets (daily cap on droplets from games)",
+    "accessories": "hats, glasses, collars, national-flag jerseys — bought with droplets; a few special pieces (crown, wizard hat, bell collar) are Premium",
+    "premium_only": [
+      "rename pet",
+      "change pet colour (gray, black, white, golden, brown)",
+      "special accessories"
+    ],
+    "levels": {
+      "page_en": "Level & Missions",
+      "daily_missions": 3,
+      "missions_reset": "every night",
+      "all_missions_bonus_en": "+50 XP · +10 drops",
+      "bands_en": [
+        "Bronze",
+        "Iron",
+        "Silver",
+        "Gold",
+        "Platinum",
+        "Obsidian",
+        "Diamond",
+        "Prism"
+      ],
+      "xp_sources_en": [
+        "water",
+        "meal",
+        "workout",
+        "move goal",
+        "Perfect Day",
+        "streak day",
+        "daily mission",
+        "discovery"
+      ],
+      "leaderboard_metric": "Level (friends)",
+      "season": "Season 1 — everyone started from zero"
+    },
+    "hydration_plan": {
+      "entry_en": "Get Closer to Goal → Your Hydration Plan",
+      "windows_en": [
+        "Early Morning",
+        "Morning",
+        "Midday",
+        "Afternoon",
+        "Evening",
+        "Night"
+      ],
+      "adapts": "plan personalises over the first days ('Getting to know you')"
     }
   }
 }

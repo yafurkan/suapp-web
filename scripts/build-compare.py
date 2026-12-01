@@ -105,6 +105,7 @@ KNOWN_APPS = (
     "adidas Running", "Lose It!", "Hydro Coach", "Plant Nanny", "Waterllama",
     "WaterMinder", "Samsung Health", "Google Fit", "Apple Fitness", "Cal AI", "Noom",
     "Cronometer", "Lifesum", "Yazio", "MyFitnessPal", "Strava",
+    "NHS Weight Loss Plan", "Nutracheck", "Finch",
 )
 
 
