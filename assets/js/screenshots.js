@@ -213,7 +213,7 @@
     // Android ilk kez gösterildiğinde yüklenir — iOS'ta kalan ziyaretçi turu
     // indirmez. Hareket azaltmada kurulmaz; sabit ana ekran görüntüsü yeterli.
     var ANDROID_TOUR = {
-        js:     '/assets/js/suu-android-tour.js?v=2',
+        js:     '/assets/js/suu-android-tour.js?v=3',
         assets: '/assets/tour/android/',
         font:   'https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap'
     };

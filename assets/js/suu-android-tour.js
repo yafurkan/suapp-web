@@ -24,7 +24,9 @@
     pause: '<path d="M9 5v14M15 5v14"/>',
     stop: '<rect x="6.5" y="6.5" width="11" height="11" rx="2"/>',
     gps: '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/>',
-    chev: '<path d="M6 9l6 6 6-6"/>'
+    chev: '<path d="M6 9l6 6 6-6"/>',
+    camera: '<path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="4"/>',
+    cup: '<path d="M4 9h13v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h2a2 2 0 0 1 0 4h-2M3 21h16"/>'
   };
   function icon(n, s, c, sw, fill) { return '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="' + (fill ? c : 'none') + '" stroke="' + (fill ? 'none' : c) + '" stroke-width="' + (sw || 2) + '" stroke-linecap="round" stroke-linejoin="round" style="display:block;color:' + c + '">' + I[n] + '</svg>'; }
   function el(p, css, html) { var e = document.createElement('div'); if (css) e.style.cssText = css; if (html != null) e.innerHTML = html; if (p) p.appendChild(e); return e; }
@@ -38,12 +40,16 @@
       recent: 'Son öğünler', free: 'Son ücretsiz analizin', camB: ['Tara', 'Barkod', 'Tanımla', 'Arama'], gallery: 'Galeri', cola: 'Kola', pizza: 'Pepperoni pizza', analyzing: 'ANALİZ EDİLİYOR',
       mealA: 'ÖĞÜN ANALİZİ', meal: 'Pepperoni pizza + Kola', mac: ['Karb', 'Protein', 'Yağ'], addMeal: 'Öğüne ekle', gps: 'GPS Alındı', st: ['Süre', 'Ort. tempo', 'Mesafe'], pause: 'Duraklat', finish: 'Bitir',
       great: 'Harikasın, furkan!', done: 'Görev tamam!', quest: '30 dakikalık hareket hedefini tamamla', rows: ['Günlük görev', 'Egzersiz', 'Hareket hedefi'], total: 'Toplam', lv: 'Seviye', tier: 'Demir', next: function (n) { return 'Sonraki seviyeye ' + n + ' XP'; },
-      cont: 'Devam', lvUp: 'Seviye 6!', unlock: 'Açıldı: Sosyal', next230: 'Sonraki seviyeye 230 XP' },
+      cont: 'Devam', lvUp: 'Seviye 6!', unlock: 'Açıldı: Sosyal', next230: 'Sonraki seviyeye 230 XP',
+      addFood: 'Besin ekle', addDrink: 'İçecek ekle', addEx: 'Egzersiz ekle',
+      hints: ['Dokun ekle · Basılı tut daha fazlası', 'Dokun · fotoğrafla ekle', 'Dokun · içecek seç', 'Dokun · antrenman başlat'] },
     en: { loc: 'en-US', dec: '.', ml: ' / 1900 ml', kcalG: ' / 2058 kcal', min: 'min', menu: ['Add Food', 'Add Exercise', 'Boost Goal', 'Pet Buddy', 'Share Story'],
       recent: 'Recent meals', free: 'Last free analysis', camB: ['Scan', 'Barcode', 'Describe', 'Search'], gallery: 'Gallery', cola: 'Cola', pizza: 'Pepperoni pizza', analyzing: 'ANALYZING',
       mealA: 'MEAL ANALYSIS', meal: 'Pepperoni pizza + Cola', mac: ['Carbs', 'Protein', 'Fat'], addMeal: 'Add to meal', gps: 'GPS Ready', st: ['Time', 'Avg. pace', 'Distance'], pause: 'Pause', finish: 'Finish',
       great: "You're amazing, furkan!", done: 'Quest complete!', quest: 'Complete your 30-minute move goal', rows: ['Daily quest', 'Exercise', 'Move goal'], total: 'Total', lv: 'Level', tier: 'Iron', next: function (n) { return n + ' XP to next level'; },
-      cont: 'Continue', lvUp: 'Level 6!', unlock: 'Unlocked: Social', next230: '230 XP to next level' }
+      cont: 'Continue', lvUp: 'Level 6!', unlock: 'Unlocked: Social', next230: '230 XP to next level',
+      addFood: 'Add food', addDrink: 'Add drink', addEx: 'Add exercise',
+      hints: ['Tap to add · Hold for more', 'Tap · add with a photo', 'Tap · pick a drink', 'Tap · start a workout'] }
   };
   var T = TX.tr;
   function fmt(n) { return Math.round(n).toLocaleString(T.loc); }
@@ -74,6 +80,12 @@
     function fadeOut(n, ms, d) { return ani(n, [{ opacity: 1 }, { opacity: 0 }], { duration: ms || 300, delay: d || 0 }); }
     function pop(n, d) { return ani(n, [{ opacity: 0, transform: 'scale(.6)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 480, delay: d || 0, easing: SPRING }); }
     function press(n) { n.animate([{ transform: 'scale(1)' }, { transform: 'scale(.92)', offset: .4 }, { transform: 'scale(1)' }], { duration: 340, easing: OUT }); }
+    /* döngülü halkalar: 4 kart → ofset {-2,-1,0,1}; -2 gizli. Ortadakinin solunda hep bir öncekisi (uygulamadaki gibi) */
+    function offA(i, p) { return ((i - p + 6) % 4) - 2; }
+    function slotA(k) {
+      var q = { '-2': [-240, 34, .7, -12, 1.8, 0], '-1': [-123, 30, .8, -10, 1.4, .5], '0': [0, 0, 1, 0, 0, 1], '1': [123, 30, .8, 10, 1.4, .5], '2': [240, 34, .7, 12, 1.8, 0] }[Math.max(-2, Math.min(2, k))];
+      return { transform: 'translate(' + q[0] + 'px,' + q[1] + 'px) rotate(' + q[3] + 'deg) scale(' + q[2] + ')', filter: 'blur(' + q[4] + 'px)', opacity: q[5] };
+    }
     var cover = el(root, 'position:absolute;inset:0;background:#000;z-index:100;pointer-events:none;opacity:1;');
     var stage, u;
 
@@ -121,17 +133,29 @@
         P(H, 22, 123, 200, 25, C.bg, 'font-size:15px;color:#a8acb3;line-height:25px;', 'How much water today?');
         P(H, 14, 320, 332, 19, C.bg);
         [[87, C.blue, 'Water'], [180, C.green, 'Food'], [277, C.orange, 'Exercise']].forEach(function (l) { el(H, abs(l[0] - 60, 320, 120, 19) + 'display:flex;align-items:center;justify-content:center;gap:6px;font-size:12.5px;color:#e5e7eb;', '<i style="width:7px;height:7px;border-radius:50%;background:' + l[1] + '"></i>' + l[2]); });
-        [[57, '#742b3c', 'run', 'Add exercise', -8], [303, '#155c32', 'fork', 'Add food', 8]].forEach(function (b) {
-          var c = el(H, circ(b[0], 485, 53) + 'background:' + b[1] + ';filter:blur(1.2px);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;color:rgba(255,255,255,.35);font-weight:700;font-size:12px;', icon(b[2], 20, 'rgba(255,255,255,.4)', 2.4) + '<span style="transform:rotate(' + b[4] + 'deg)">' + b[3] + '</span>');
-        });
-        P(H, 50, 585, 260, 24, C.bg, 'font-size:14px;color:#c5c8cc;text-align:center;line-height:24px;', 'Tap to add · Hold for more');
         P(H, 40, 703, 210, 19, C.card);
         [[72.5, 'kcal'], [144, 'Carbs'], [215.5, 'Protein']].forEach(function (l) { txt(H, l[0] - 40, 704, 80, 'font-size:12.5px;color:#e5e7eb;', l[1]); });
         P(H, 268, 703, 24, 19, C.card, 'font-size:12.5px;color:#e5e7eb;text-align:center;', 'Fat');
         P(H, 70, 766, 90, 14, C.card, 'font-size:14px;color:#9aa0a6;line-height:14px;', 'Today : 2');
       }
-      u.water = el(H, circ(180, 455, 66) + 'background:radial-gradient(circle at 40% 30%,#2ad6f7,#2a7ef2 60%,#2a5fe8);box-shadow:0 0 40px rgba(40,140,250,.55);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;',
-        icon('drop', 22, '#fff', 0, true) + '<div style="font-weight:700;font-size:17px">250 ml</div>');
+      /* görüntüdeki sabit sıra (kart + noktalar + ipucu) örtülür, kodlanmış döngülü sıra çizilir */
+      el(H, abs(0, 362, 360, 250) + 'background:' + C.bg + ';');
+      u.page = 0;
+      u.cards = [
+        ['radial-gradient(circle at 40% 30%,#2ad6f7,#2a7ef2 60%,#2a5fe8)', 'rgba(40,140,250,.55)', icon('drop', 22, '#fff', 0, true) + '<div style="font-weight:700;font-size:17px">250 ml</div>'],
+        ['radial-gradient(circle at 40% 30%,#34c172,#1a9150 60%,#136e3c)', 'rgba(34,197,94,.45)', icon('camera', 24, '#fff', 2.2) + '<div style="font-weight:700;font-size:15px">' + T.addFood + '</div>'],
+        ['radial-gradient(circle at 40% 30%,#2bbcd0,#15899f 60%,#0f6577)', 'rgba(20,170,200,.42)', icon('cup', 24, '#fff', 2.2) + '<div style="font-weight:700;font-size:15px">' + T.addDrink + '</div>'],
+        ['radial-gradient(circle at 40% 30%,#ef5f7a,#c43c57 60%,#9c2c43)', 'rgba(236,64,122,.42)', icon('run', 24, '#fff', 2.4) + '<div style="font-weight:700;font-size:15px">' + T.addEx + '</div>']
+      ].map(function (c, i) {
+        var b = el(H, circ(180, 455, 66) + 'background:' + c[0] + ';box-shadow:0 0 40px ' + c[1] + ';display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;line-height:1.1;will-change:transform,opacity,filter;', c[2]);
+        var k = offA(i, 0), sl = slotA(k);
+        b.style.transform = sl.transform; b.style.filter = sl.filter; b.style.opacity = sl.opacity; b.style.zIndex = 4 - Math.abs(k);
+        return b;
+      });
+      u.water = u.cards[0]; u.food = u.cards[1];
+      u.dots = el(H, abs(0, 573, 360, 6) + 'display:flex;justify-content:center;gap:6px;');
+      u.dotEls = [0, 1, 2, 3].map(function (i) { return el(u.dots, 'height:6px;border-radius:3px;transition:width .35s,background .35s;width:' + (i === 0 ? 18 : 6) + 'px;background:' + (i === 0 ? '#93c5fd' : '#4b5563') + ';'); });
+      u.hint = el(H, abs(0, 586, 360, 22) + 'text-align:center;white-space:nowrap;font-size:14px;color:#c5c8cc;line-height:22px;', T.hints[0]);
       u.badge = el(H, circ(165.5, 63.5, 21) + 'background:radial-gradient(circle at 40% 30%,#f1f3f6,#a7adb6 70%,#7d838c);box-shadow:0 0 0 3px #3a2c17, 0 0 0 4px #6b5326;display:grid;place-items:center;font-weight:800;font-size:20px;color:#1d2128;opacity:0;', '6');
       u.badgeHit = el(H, circ(165.5, 63.5, 21));
       u.dim = el(H, 'position:absolute;inset:0;background:rgba(10,12,16,.55);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);opacity:0;z-index:5;');
@@ -316,6 +340,30 @@
     function push(s) { s.style.opacity = 1; ani(s, [{ transform: 'translateY(100%)' }, { transform: 'none' }], { duration: 520, easing: OUT }); ani(u.home, [{ filter: 'brightness(1)' }, { filter: 'brightness(.55)' }], { duration: 520 }); return wait(560); }
     function pop2(s) { var a = ani(s, [{ transform: 'none', opacity: 1 }, { transform: 'translateY(60px)', opacity: 0 }], { duration: 440, easing: IO }); ani(u.home, [{ filter: 'brightness(.55)' }, { filter: 'brightness(1)' }], { duration: 480 }); return a.finished.then(function () { return wait(120); }); }
 
+    async function swipe(to) {
+      var fwd = to === (u.page + 1) % 4, x0 = fwd ? 280 : 80, x1 = fwd ? 80 : 280;
+      await fingerTo(x0, 480, 450);
+      u.fdot.animate([{ transform: 'scale(1)' }, { transform: 'scale(.78)' }], { duration: 160, fill: 'forwards' });
+      await wait(110);
+      ani(u.fg, [{ transform: 'translate(' + x0 + 'px,480px)' }, { transform: 'translate(' + x1 + 'px,472px)' }], { duration: 420, easing: IO });
+      u.fx = x1; u.fy = 472; u.page = to;
+      u.cards.forEach(function (b, i) {
+        /* her kart bir yuva kayar; sağdan dolanan kart görünmez sağ yuvadan (+2) girer, ekranı boydan geçmez */
+        var k1 = offA(i, to), k0 = k1 + (fwd ? 1 : -1);
+        b.style.zIndex = 4 - Math.abs(k1);
+        ani(b, [slotA(k0), slotA(k1)], { duration: 560 });
+      });
+      u.dotEls.forEach(function (d, i) { d.style.width = (i === to ? 18 : 6) + 'px'; d.style.background = i === to ? '#93c5fd' : '#4b5563'; });
+      ani(u.hint, [{ opacity: 1 }, { opacity: 0 }], { duration: 160 }).finished.then(function () {
+        if (dead) return;
+        u.hint.textContent = T.hints[to];
+        ani(u.hint, [{ opacity: 0 }, { opacity: 1 }], { duration: 240 });
+      });
+      await wait(300);
+      u.fdot.animate([{ transform: 'scale(.78)' }, { transform: 'scale(1)' }], { duration: 160, fill: 'forwards' });
+      await wait(300);
+    }
+
     async function run() {
       ani(cover, [{ opacity: 1 }, { opacity: 0 }], { duration: 500 });
       await wait(900);
@@ -325,11 +373,9 @@
       floatText(180, 370, '+250 ml', '#7cc4ff');
       setArc(0, .39); count(u.vWater, 500, 750, 900, function (v) { return fmt(v) + T.ml; });
       await wait(1300);
-      /* + → Besin Ekle */
-      await fingerTo(318, 648, 600); await tap(u.fab);
-      await menu(true); await wait(250);
-      await fingerTo(322, 340, 520); await tap(u.menu[0].dot);
-      menu(false);
+      /* kaydır → Besin ekle (uygulamadaki döngülü halkalar) */
+      await swipe(1); await wait(400);
+      await fingerTo(184, 470, 450); await tap(u.food);
       u.cam.style.opacity = 1; ani(u.cam, [{ transform: 'scale(1.06)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 500 });
       await wait(900);
       /* shutter */
@@ -442,10 +488,18 @@
       showF(false);
       /* back home, badge 6 */
       await (fadeOut(u.lu, 420).finished);
+      ani(u.home, [{ filter: 'brightness(.55)' }, { filter: 'brightness(1)' }], { duration: 480 });
       ani(u.badge, [{ opacity: 0, transform: 'scale(.4)' }, { opacity: 1, transform: 'scale(1)' }], { duration: 520, easing: SPRING });
       u.badge.animate([{ boxShadow: '0 0 0 3px #3a2c17, 0 0 0 4px #6b5326, 0 0 0 rgba(245,196,90,0)' }, { boxShadow: '0 0 0 3px #3a2c17, 0 0 0 4px #6b5326, 0 0 26px rgba(245,196,90,.95)' }, { boxShadow: '0 0 0 3px #3a2c17, 0 0 0 4px #6b5326, 0 0 0 rgba(245,196,90,0)' }], { duration: 1200, delay: 300 });
       floatText(166, 92, '+75 XP', C.gold);
-      await wait(2600);
+      await wait(1400);
+      /* döngü: İçecek → Egzersiz → yeniden Su (tur başa kesintisiz bağlanır) */
+      showF(true);
+      await swipe(2); await wait(300);
+      await swipe(3); await wait(300);
+      await swipe(0); await wait(400);
+      showF(false);
+      await wait(800);
       await (ani(cover, [{ opacity: 0 }, { opacity: 1 }], { duration: 500 }).finished);
     }
 
