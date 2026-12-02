@@ -244,6 +244,8 @@
       u.suVal = L1.v; u.suSub = L1.s; u.kalVal = L2.v; u.kalSub = L2.s; u.egzVal = L3.v; u.egzSub = L3.s;
       /* kaydırmalı halkalar: Su · Besin · İçecek · Egzersiz */
       var SL = { '-2': [-262, 30, .6, 40, 0], '-1': [-133, 26, .78, 32, .82], '0': [0, 0, 1, 0, 1], '1': [133, 26, .78, -32, .82], '2': [262, 30, .6, -40, 0] };
+      /* döngüsel: 4 kart → ofset {-2,-1,0,1}; -2 gizli. Ortadakinin solunda hep sonuncusu görünür */
+      u.off = function (i, page) { var n = 4; return ((i - page + n + 2) % n) - 2; };
       u.slotT = function (k) { var q = SL[Math.max(-2, Math.min(2, k))]; return { transform: 'translate(' + q[0] + 'px,' + q[1] + 'px) perspective(700px) rotateY(' + q[3] + 'deg) scale(' + q[2] + ')', opacity: q[4] }; };
       var car = el(hm, abs(0, 380, 390, 140) + 'z-index:3;');
       u.page = 0;
@@ -254,8 +256,8 @@
         ['radial-gradient(circle at 50% 30%,#f0607a,#c2344c)', 'rgba(240,96,122,.4)', icon('run', 34, '#fff', false, 2.3) + '<span style="font-size:15px;font-weight:800">' + T.addExercise + '</span>']
       ].map(function (c, i) {
         var bt = el(car, abs(135, 6, 120, 120) + 'border-radius:50%;background:' + c[0] + ';box-shadow:0 0 44px ' + c[1] + ',inset 0 -6px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;line-height:1.05;will-change:transform,opacity;', c[2]);
-        var t0 = u.slotT(i - u.page);
-        bt.style.transform = t0.transform; bt.style.opacity = t0.opacity; bt.style.zIndex = 10 - Math.abs(i - u.page);
+        var k0 = u.off(i, u.page), t0 = u.slotT(k0);
+        bt.style.transform = t0.transform; bt.style.opacity = t0.opacity; bt.style.zIndex = 10 - Math.abs(k0);
         return bt;
       });
       u.waterBtn = u.cards[0]; u.foodBtn = u.cards[1];
@@ -420,15 +422,17 @@
       }
 
       async function swipe(to) {
-        var fwd = to > u.page, x0 = fwd ? 300 : 90, x1 = fwd ? 90 : 300, from = u.page;
+        var fwd = to === (u.page + 1) % 4, x0 = fwd ? 300 : 90, x1 = fwd ? 90 : 300;
         await fingerTo(x0, 470, 450);
         u.fdot.animate([{ transform: 'scale(1)' }, { transform: 'scale(.82)' }], { duration: 160, fill: 'forwards' });
         await wait(120);
         u.finger.animate([{ transform: 'translate(' + x0 + 'px,470px)' }, { transform: 'translate(' + x1 + 'px,462px)' }], { duration: 420, easing: IO, fill: 'forwards' });
         u.fx = x1; u.fy = 462; u.page = to;
         u.cards.forEach(function (bt, i) {
-          var p0 = u.slotT(i - from), p1 = u.slotT(i - to);
-          bt.style.zIndex = 10 - Math.abs(i - to);
+          /* her kart bir yuva kayar: sağdan dolanan kart görünmez sağ yuvadan (+2) gelir, ekranı boydan geçmez */
+          var k1 = u.off(i, to), k0 = k1 + (fwd ? 1 : -1);
+          var p0 = u.slotT(k0), p1 = u.slotT(k1);
+          bt.style.zIndex = 10 - Math.abs(k1);
           bt.animate([{ transform: p0.transform, opacity: p0.opacity }, { transform: p1.transform, opacity: p1.opacity }], { duration: 560, easing: OUT, fill: 'forwards' });
         });
         u.dotEls.forEach(function (d, i) { d.style.width = (i === to ? 18 : 6) + 'px'; d.style.background = i === to ? '#e8ecf5' : '#4a5266'; });
@@ -549,7 +553,14 @@
         setRing(u.r.su, 1350 / 3750);
         floatText(80, 296, T.goalFloat, '#6aa8ff');
         u.addItem('🏃', '#3a2232', T.run, T.dist + ' km · 27:14', true);
-        await wait(2600);
+        await wait(1500);
+        /* döngü: İçecek → Egzersiz → yeniden Su (tur başa sorunsuz bağlanır) */
+        showFinger(true);
+        await swipe(2); await wait(350);
+        await swipe(3); await wait(350);
+        await swipe(0); await wait(500);
+        showFinger(false);
+        await wait(700);
       })();
     }
 
