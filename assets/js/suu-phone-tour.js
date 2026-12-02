@@ -25,7 +25,8 @@
     target: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/>',
     paw: '<circle cx="6.5" cy="10" r="2"/><circle cx="10" cy="6" r="2"/><circle cx="14" cy="6" r="2"/><circle cx="17.5" cy="10" r="2"/><path d="M7.5 17c0-3 2.2-5 4.5-5s4.5 2 4.5 5c0 1.6-1.6 2.5-4.5 2.5S7.5 18.6 7.5 17z"/>',
     share: '<path d="M12 3v10M8 7l4-4 4 4"/><path d="M6 11h-.5A1.5 1.5 0 0 0 4 12.5v7A1.5 1.5 0 0 0 5.5 21h13a1.5 1.5 0 0 0 1.5-1.5v-7a1.5 1.5 0 0 0-1.5-1.5H18"/>',
-    wifi: '<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/>'
+    wifi: '<path d="M2 8.5a15 15 0 0 1 20 0M5 12a10 10 0 0 1 14 0M8.5 15.5a5 5 0 0 1 7 0"/>',
+    users: '<circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="16.6" cy="9" r="2.6"/><path d="M15.6 14.2c2.6-.2 4.5 1.4 4.9 4.8"/>'
   };
   function icon(n, s, c, fill, sw) { return '<svg width="' + s + '" height="' + s + '" viewBox="0 0 24 24" fill="' + (fill ? c : 'none') + '" stroke="' + (fill ? 'none' : c) + '" stroke-width="' + (sw || 2) + '" stroke-linecap="round" stroke-linejoin="round" style="display:block;flex:none">' + I[n] + '</svg>'; }
   function el(p, css, html, tag) { var e = document.createElement(tag || 'div'); if (css) e.style.cssText = css; if (html != null) e.innerHTML = html; if (p) p.appendChild(e); return e; }
@@ -43,10 +44,16 @@
   var TXT = {
     tr: { hello: 'Hadi Başlayalım, Furkan! 💪', water: 'Su', nutrition: 'Beslenme', exercise: 'Egzersiz', min: 'dk', tapHint: 'Dokun ekle · Basılı tut daha fazlası', kcalLbl: 'kalori', carbShort: 'Karb', protein: 'Protein', fat: 'Yağ', carbs: 'Karbonhidrat', daily: 'Günlük Özet', cola: 'Kola', home: 'Ana Sayfa', you: 'Sen',
       menu: ['Besin Ekle', 'Egzersiz Ekle', 'Hızlı İçecek', 'Hedefe Yaklaştır', 'Pet Dostum', 'Story Paylaş'], mealAnalysis: 'ÖĞÜN ANALİZİ', mealName: 'Pepperoni pizza + Kola', pizza: 'Pepperoni pizza', addMeal: 'Öğüne ekle', run: 'Koşu', start: 'Başlat', history: 'Geçmiş', gps: 'GPS aktif', stats: ['MESAFE', 'SÜRE', 'TEMPO'], pause: 'Duraklat', finish: 'Bitir', runDone: 'KOŞU TAMAMLANDI', dist: '4,82', time: 'Süre', pace: 'Tempo', goalUp: 'Su hedefin +500 ml arttı', goalFloat: '+500 ml hedef', dec: ',',
-      parks: ['Maçka Parkı', 'Yıldız Parkı', 'Abbasağa Parkı', 'Ihlamur Bahçesi'], sea: 'BOĞAZİÇİ', road: 'Dolmabahçe Cd.' },
+      parks: ['Maçka Parkı', 'Yıldız Parkı', 'Abbasağa Parkı', 'Ihlamur Bahçesi'], sea: 'BOĞAZİÇİ', road: 'Dolmabahçe Cd.',
+      newLbl: 'YENİ', lvl: 'Sv', addFood: 'Besin ekle', addDrink: 'İçecek ekle', addExercise: 'Egzersiz ekle',
+      hints: ['Dokun ekle · Basılı tut daha fazlası', 'Dokun · fotoğrafla ekle', 'Dokun · içecek seç', 'Dokun · antrenman başlat'],
+      behind: '−{n} ml geride', breakfast: 'akşam yemeği vakti', exLeft: 'bugün 30 dk kaldı', exLeftAfter: '3 dk kaldı', chip: 'Su molası · {n} ml geridesin', mealLogged: 'öğün kaydedildi' },
     en: { hello: "Let's get started, Furkan! 💪", water: 'Water', nutrition: 'Nutrition', exercise: 'Exercise', min: 'min', tapHint: 'Tap to add · Hold for more', kcalLbl: 'kcal', carbShort: 'Carbs', protein: 'Protein', fat: 'Fat', carbs: 'Carbs', daily: 'Daily Summary', cola: 'Cola', home: 'Home', you: 'You',
       menu: ['Add Food', 'Add Exercise', 'Quick Drink', 'Boost Goal', 'Pet Buddy', 'Share Story'], mealAnalysis: 'MEAL ANALYSIS', mealName: 'Pepperoni pizza + Cola', pizza: 'Pepperoni pizza', addMeal: 'Add to meal', run: 'Run', start: 'Start', history: 'History', gps: 'GPS active', stats: ['DISTANCE', 'TIME', 'PACE'], pause: 'Pause', finish: 'Finish', runDone: 'RUN COMPLETE', dist: '4.82', time: 'Time', pace: 'Pace', goalUp: 'Water goal +500 ml', goalFloat: '+500 ml goal', dec: '.',
-      parks: ['Maçka Park', 'Yıldız Park', 'Abbasağa Park', 'Ihlamur Garden'], sea: 'BOSPHORUS', road: 'Dolmabahçe Ave.', camFix: true }
+      parks: ['Maçka Park', 'Yıldız Park', 'Abbasağa Park', 'Ihlamur Garden'], sea: 'BOSPHORUS', road: 'Dolmabahçe Ave.', camFix: true,
+      newLbl: 'NEW', lvl: 'Lv', addFood: 'Add food', addDrink: 'Add drink', addExercise: 'Add workout',
+      hints: ['Tap to add · Hold for more', 'Tap · add with a photo', 'Tap · pick a drink', 'Tap · start a workout'],
+      behind: '{n} ml behind', breakfast: 'dinner time', exLeft: '30 min left today', exLeftAfter: '3 min to go', chip: 'Water break · {n} ml behind', mealLogged: 'meal logged' }
   };
   function streetMap(p, T) {
     var layer = el(p, 'position:absolute;inset:0;overflow:hidden;opacity:0;background:#232937;');
@@ -207,44 +214,75 @@
       var hm = el(R, 'position:absolute;inset:0;background:linear-gradient(180deg,#101a2e 0%,#0d1422 60%);');
       u.home = hm;
       statusBar(hm, '22:36');
-      el(hm, abs(18, 58, 44, 44) + 'border-radius:50%;background:linear-gradient(135deg,#40527a,#1a2233);display:grid;place-items:center;font-weight:700;font-size:18px;box-shadow:0 0 0 2px rgba(255,255,255,.08);', 'F');
-      el(hm, abs(222, 64, 66, 32) + 'border-radius:16px;background:#13304f;display:flex;align-items:center;justify-content:center;gap:5px;color:#4ea5ff;font-weight:700;font-size:16px;', icon('cloud', 18, '#4ea5ff', true) + '16°');
-      el(hm, abs(298, 64, 74, 32) + 'border-radius:16px;background:#2a231d;display:flex;align-items:center;justify-content:center;gap:3px;color:#f5a524;font-weight:700;font-size:16px;', '<span style="font-size:14px">🔥</span>24' + icon('chevR', 12, '#f5a524', false, 3));
-      el(hm, abs(18, 114, 360) + 'font-size:25px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;', T.hello);
-      var rw = el(hm, abs(120, 158, 150, 150), ringSvg(150, [
+      function snow(x, y, w) {
+        var p = 'M0 9 Q ' + (w * .1) + ' 1 ' + (w * .22) + ' 4 Q ' + (w * .34) + ' -1 ' + (w * .46) + ' 4 Q ' + (w * .6) + ' 0 ' + (w * .72) + ' 4 Q ' + (w * .86) + ' 1 ' + w + ' 8 L ' + w + ' 12 L 0 12 Z';
+        return el(hm, abs(x, y - 6, w, 12) + 'pointer-events:none;z-index:2;', '<svg width="' + w + '" height="12" viewBox="0 0 ' + w + ' 12" style="display:block;overflow:visible"><path d="' + p + '" fill="#f2f6ff"/></svg>');
+      }
+      el(hm, abs(16, 56, 50, 50) + 'border-radius:50%;background:linear-gradient(135deg,#4a5d88,#1a2233);box-shadow:0 0 0 3px rgba(235,240,255,.85);display:grid;place-items:center;font-weight:800;font-size:19px;', 'F');
+      el(hm, abs(132, 49, 40) + 'text-align:center;font-size:9.5px;font-weight:900;letter-spacing:.04em;color:#f5b041;', T.newLbl);
+      el(hm, abs(132, 64, 40, 32) + 'border-radius:16px;background:#2a2350;display:grid;place-items:center;', icon('users', 19, '#9d8cff', false, 2.2));
+      el(hm, abs(180, 64, 58, 32) + 'border-radius:16px;background:#13304f;display:flex;align-items:center;justify-content:center;gap:4px;color:#4ea5ff;font-weight:800;font-size:15px;', icon('cloud', 17, '#4ea5ff', true) + '4°');
+      el(hm, abs(248, 62, 126, 36) + 'border-radius:18px;background:#3a2c17;display:flex;align-items:center;justify-content:center;gap:7px;font-weight:800;font-size:15px;color:#fff;',
+        '<span style="font-size:13px">🔥</span><span style="color:#f5a524">12</span><i style="width:1px;height:16px;background:rgba(255,255,255,.18)"></i>' + T.lvl + ' 16' +
+        '<span style="width:22px;height:22px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe08a,#e2a91a);box-shadow:inset 0 0 0 2px #f7c948;color:#5a3d00;font-size:10px;font-weight:900;display:grid;place-items:center">16</span>');
+      snow(132, 64, 40); snow(180, 64, 58); snow(256, 62, 110);
+      el(hm, abs(18, 114, 360) + 'font-size:24px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;', T.hello);
+      var rw = el(hm, abs(120, 154, 150, 150), ringSvg(150, [
         { k: 'su', r: 67, track: '#1b2c50', col: C.blue }, { k: 'kal', r: 54, track: '#12342a', col: C.green }, { k: 'egz', r: 41, track: '#3a2232', col: C.pink }], 11));
       el(rw, 'position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:800;font-size:13px;', icon('drop', 22, '#fff', true) + 'Suu');
       u.r = { su: rw.querySelector('[data-k=su]'), kal: rw.querySelector('[data-k=kal]'), egz: rw.querySelector('[data-k=egz]') };
-      function leg(x, col, label, val) {
-        el(hm, abs(x, 331, 9, 9) + 'border-radius:50%;background:' + col + ';');
-        el(hm, abs(x + 15, 318) + 'font-size:12.5px;color:#c6cce0;', label);
-        return el(hm, abs(x + 15, 334) + 'font-size:14px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;', val);
+      function leg(x, col, label, val, sub, subCol) {
+        el(hm, abs(x, 322, 9, 9) + 'border-radius:50%;background:' + col + ';');
+        el(hm, abs(x + 14, 309) + 'font-size:12.5px;font-weight:700;color:#c6cce0;', label);
+        var v = el(hm, abs(x + 14, 325) + 'font-size:13px;font-weight:800;white-space:nowrap;font-variant-numeric:tabular-nums;', val);
+        var sb = el(hm, abs(x + 14, 344) + 'font-size:10px;font-weight:700;white-space:nowrap;color:' + (subCol || '#aab2c6') + ';', sub);
+        return { v: v, s: sb };
       }
-      u.suVal = leg(24, C.blue, T.water, '398 / 3150 ml');
-      u.kalVal = leg(142, C.green, T.nutrition, '140 / 2914 kcal');
-      u.egzVal = leg(290, C.pink, T.exercise, '20 ' + T.min);
-      u.waterBtn = el(hm, abs(135, 370, 120, 120) + 'border-radius:50%;background:radial-gradient(circle at 50% 35%,#3a78f5,#2459e0);box-shadow:0 0 50px rgba(44,104,239,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:22px;font-weight:800;', icon('drop', 30, '#fff', true) + '200 ml');
-      el(hm, abs(0, 499, 390) + 'text-align:center;font-size:12.5px;color:#c9cfdf;', T.tapHint);
-      el(hm, abs(0, 521, 390) + 'display:flex;justify-content:center;gap:6px;', '<i style="width:18px;height:6px;border-radius:3px;background:#2c68ef"></i><i style="width:6px;height:6px;border-radius:3px;background:#3a4256"></i><i style="width:6px;height:6px;border-radius:3px;background:#3a4256"></i><i style="width:6px;height:6px;border-radius:3px;background:#3a4256"></i>');
-      var mc = el(hm, abs(18, 540, 354, 98) + 'border-radius:22px;background:#151d2f;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);');
+      var L1 = leg(10, C.blue, T.water, '1150 / 3250 ml', T.behind.replace('{n}', 650), '#f5b041');
+      var L2 = leg(130, C.green, T.nutrition, '420 / 3131 kcal', '○ ' + T.breakfast);
+      var L3 = leg(250, C.pink, T.exercise, '0 / 30 ' + T.min, '○ ' + T.exLeft);
+      u.suVal = L1.v; u.suSub = L1.s; u.kalVal = L2.v; u.kalSub = L2.s; u.egzVal = L3.v; u.egzSub = L3.s;
+      /* kaydırmalı halkalar: Su · Besin · İçecek · Egzersiz */
+      var SL = { '-2': [-262, 30, .6, 40, 0], '-1': [-133, 26, .78, 32, .82], '0': [0, 0, 1, 0, 1], '1': [133, 26, .78, -32, .82], '2': [262, 30, .6, -40, 0] };
+      u.slotT = function (k) { var q = SL[Math.max(-2, Math.min(2, k))]; return { transform: 'translate(' + q[0] + 'px,' + q[1] + 'px) perspective(700px) rotateY(' + q[3] + 'deg) scale(' + q[2] + ')', opacity: q[4] }; };
+      var car = el(hm, abs(0, 380, 390, 140) + 'z-index:3;');
+      u.page = 0;
+      u.cards = [
+        ['radial-gradient(circle at 50% 30%,#3d7cf7,#2350d6)', 'rgba(44,104,239,.45)', icon('drop', 34, 'rgba(225,230,255,.85)', true) + '<span style="font-size:24px;font-weight:800">200 ml</span>'],
+        ['radial-gradient(circle at 50% 30%,#2ecb68,#169447)', 'rgba(34,197,94,.45)', icon('camera', 38, '#fff', false, 2.3) + '<span style="font-size:17px;font-weight:800">' + T.addFood + '</span>'],
+        ['radial-gradient(circle at 50% 30%,#1e93a8,#126577)', 'rgba(20,140,170,.4)', icon('cup', 34, 'rgba(220,240,245,.9)', false, 2.2) + '<span style="font-size:15px;font-weight:800">' + T.addDrink + '</span><span style="position:absolute;right:15px;top:13px;color:#a3e635;font-size:15px">★</span>'],
+        ['radial-gradient(circle at 50% 30%,#f0607a,#c2344c)', 'rgba(240,96,122,.4)', icon('run', 34, '#fff', false, 2.3) + '<span style="font-size:15px;font-weight:800">' + T.addExercise + '</span>']
+      ].map(function (c, i) {
+        var bt = el(car, abs(135, 6, 120, 120) + 'border-radius:50%;background:' + c[0] + ';box-shadow:0 0 44px ' + c[1] + ',inset 0 -6px 0 rgba(0,0,0,.18);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;line-height:1.05;will-change:transform,opacity;', c[2]);
+        var t0 = u.slotT(i - u.page);
+        bt.style.transform = t0.transform; bt.style.opacity = t0.opacity; bt.style.zIndex = 10 - Math.abs(i - u.page);
+        return bt;
+      });
+      u.waterBtn = u.cards[0]; u.foodBtn = u.cards[1];
+      u.chip = el(hm, abs(0, 526, 390) + 'display:flex;justify-content:center;pointer-events:none;',
+        '<span style="height:26px;padding:0 12px;border-radius:13px;background:#0f2c40;color:#5fd3f3;font-size:12.5px;font-weight:800;display:inline-flex;align-items:center;gap:6px;white-space:nowrap">✦ <b data-chip style="font-weight:800">' + T.chip.replace('{n}', 650) + '</b></span>');
+      u.chipTxt = u.chip.querySelector('[data-chip]');
+      u.dots = el(hm, abs(0, 562, 390) + 'display:flex;justify-content:center;gap:6px;');
+      u.dotEls = [0, 1, 2, 3].map(function (i) { return el(u.dots, 'height:6px;border-radius:3px;background:' + (i === u.page ? '#e8ecf5' : '#4a5266') + ';width:' + (i === u.page ? 18 : 6) + 'px;transition:width .35s,background .35s;'); });
+      u.hint = el(hm, abs(0, 576, 390) + 'text-align:center;font-size:12.5px;color:#c9cfdf;', T.hints[u.page]);
+      var mc = el(hm, abs(18, 604, 354, 98) + 'border-radius:22px;background:#151d2f;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06);');
       u.mac = [];
-      [[T.kcalLbl, '140', '/2.914', C.green, '#1c3a2c'], [T.carbShort, '35', '/364g', C.yellow, '#3a3420'], [T.protein, '0', '/146g', '#e0566b', '#3a1f28'], [T.fat, '0', '/97g', C.purple, '#2a2240']].forEach(function (m, i) {
-        var col = el(mc, abs(12 + i * 78, 8, 64) + 'display:flex;flex-direction:column;align-items:center;');
+      [[T.kcalLbl, '420', '/3131', C.green, '#1c3a2c'], [T.carbShort, '52', '/391g', C.yellow, '#3a3420'], [T.protein, '18', '/157g', '#e0566b', '#3a1f28'], [T.fat, '14', '/104g', C.purple, '#2a2240']].forEach(function (m, i) {
+        var col = el(mc, abs(8 + i * 74, 8, 64) + 'display:flex;flex-direction:column;align-items:center;');
         var rs = el(col, 'position:relative;width:56px;height:56px;', ringSvg(56, [{ k: 'm', r: 24, track: m[4], col: m[3] }], 5));
         var v = el(rs, 'position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;font-size:14px;font-variant-numeric:tabular-nums;', '<span>' + m[1] + '</span><span style="font-size:8.5px;font-weight:500;color:#aab2c6">' + m[2] + '</span>');
         el(col, 'margin-top:6px;font-size:12px;font-weight:600;', m[0]);
         u.mac.push({ ring: rs.querySelector('[data-k=m]'), val: v.firstChild });
       });
-      el(mc, abs(330, 40), icon('chevR', 16, '#8a92a6', false, 2.5));
-      u.fab = el(hm, abs(317, 614, 54, 54) + 'border-radius:50%;background:radial-gradient(circle at 50% 35%,#ff5a4f,#e2382e);box-shadow:0 6px 24px rgba(240,68,58,.5);display:grid;place-items:center;z-index:8;', icon('plus', 26, '#fff', false, 3));
+      u.fab = el(hm, abs(319, 572, 54, 54) + 'border-radius:50%;background:radial-gradient(circle at 50% 35%,#ff5a4f,#e2382e);box-shadow:0 6px 24px rgba(240,68,58,.5);display:grid;place-items:center;z-index:8;', icon('plus', 26, '#fff', false, 3));
       u.fabIcon = u.fab.firstChild;
-      el(hm, abs(317, 683, 54, 54) + 'border-radius:50%;overflow:hidden;box-shadow:0 6px 24px rgba(30,120,240,.45);z-index:8;', '<img src="' + IMG.mascot + '" alt="" style="width:100%;height:100%;display:block">');
-      el(hm, abs(18, 652) + 'font-size:21px;font-weight:800;letter-spacing:-.01em;', T.daily);
-      u.list = el(hm, abs(18, 686, 354) + 'display:flex;flex-direction:column;');
-      u.addItem = function (emo, bg, t, s, animate) {
+      el(hm, abs(319, 646, 54, 54) + 'border-radius:50%;overflow:hidden;box-shadow:0 6px 24px rgba(30,120,240,.45);z-index:8;', '<img src="' + IMG.mascot + '" alt="" style="width:100%;height:100%;display:block">');
+      el(hm, abs(18, 714) + 'font-size:20px;font-weight:800;letter-spacing:-.01em;', T.daily);
+      u.list = el(hm, abs(18, 748, 354) + 'display:flex;flex-direction:column;');
+      u.addItem = function (emo, bg, t, sub, animate) {
         var wrap = el(null, 'overflow:hidden;flex:none;');
         el(wrap, 'height:60px;margin-bottom:8px;border-radius:18px;background:#1b2336;display:flex;align-items:center;gap:12px;padding:0 12px;',
-          '<div style="width:40px;height:40px;border-radius:50%;background:' + bg + ';display:grid;place-items:center;font-size:20px">' + emo + '</div><div><div style="font-size:15px;font-weight:700">' + t + '</div><div style="font-size:13px;color:#aab2c6;margin-top:2px">' + s + '</div></div>');
+          '<div style="width:40px;height:40px;border-radius:50%;background:' + bg + ';display:grid;place-items:center;font-size:20px">' + emo + '</div><div><div style="font-size:15px;font-weight:700">' + t + '</div><div style="font-size:13px;color:#aab2c6;margin-top:2px">' + sub + '</div></div>');
         u.list.insertBefore(wrap, u.list.firstChild);
         if (animate) { wrap.animate([{ height: '0px', opacity: 0 }, { height: '68px', opacity: 1 }], { duration: 520, easing: OUT }); wrap.firstChild.animate([{ transform: 'translateY(-10px) scale(.96)' }, { transform: 'none' }], { duration: 520, easing: OUT }); }
       };
@@ -255,11 +293,11 @@
       el(tb, abs(86, 8, 80) + 'display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10.5px;font-weight:600;', icon('user', 22, '#fff', false, 2) + T.you);
       u.dim = el(hm, 'position:absolute;inset:0;background:rgba(24,28,38,.72);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);opacity:0;z-index:6;');
       u.menu = [['fork', '#66bb6a', T.menu[0]], ['run', '#ff9800', T.menu[1]], ['cup', '#42a5f5', T.menu[2]], ['target', '#7e57c2', T.menu[3]], ['paw', '#ec407a', T.menu[4]], ['share', '#8b5cf6', T.menu[5]]].map(function (m, i) {
-        var y = 287 + i * 58;
+        var y = 232 + i * 56;
         var row = el(hm, abs(0, y - 22, 372, 44) + 'z-index:7;pointer-events:none;');
         var pill = el(row, 'position:absolute;right:62px;top:6px;height:32px;padding:0 13px;border-radius:16px;background:#0e131f;display:flex;align-items:center;font-size:16px;font-weight:800;white-space:nowrap;opacity:0;', m[2]);
         var dot = el(row, abs(328, 0, 44, 44) + 'border-radius:50%;background:' + m[1] + ';box-shadow:0 0 18px ' + m[1] + '88;display:grid;place-items:center;opacity:0;', icon(m[0], 22, '#fff', m[0] === 'paw', 2.4));
-        return { row: row, pill: pill, dot: dot, dy: 641 - y };
+        return { row: row, pill: pill, dot: dot, dy: 599 - y };
       });
       /* CAMERA */
       var cam = el(R, 'position:absolute;inset:0;z-index:10;background:#000;transform:translateY(100%);');
@@ -381,26 +419,54 @@
         f.animate([{ opacity: 0, transform: 'translate(-50%,6px)' }, { opacity: 1, transform: 'translate(-50%,-10px)', offset: .3 }, { opacity: 0, transform: 'translate(-50%,-34px)' }], { duration: 1200, easing: OUT }).onfinish = function () { f.remove(); };
       }
 
+      async function swipe(to) {
+        var fwd = to > u.page, x0 = fwd ? 300 : 90, x1 = fwd ? 90 : 300, from = u.page;
+        await fingerTo(x0, 470, 450);
+        u.fdot.animate([{ transform: 'scale(1)' }, { transform: 'scale(.82)' }], { duration: 160, fill: 'forwards' });
+        await wait(120);
+        u.finger.animate([{ transform: 'translate(' + x0 + 'px,470px)' }, { transform: 'translate(' + x1 + 'px,462px)' }], { duration: 420, easing: IO, fill: 'forwards' });
+        u.fx = x1; u.fy = 462; u.page = to;
+        u.cards.forEach(function (bt, i) {
+          var p0 = u.slotT(i - from), p1 = u.slotT(i - to);
+          bt.style.zIndex = 10 - Math.abs(i - to);
+          bt.animate([{ transform: p0.transform, opacity: p0.opacity }, { transform: p1.transform, opacity: p1.opacity }], { duration: 560, easing: OUT, fill: 'forwards' });
+        });
+        u.dotEls.forEach(function (d, i) { d.style.width = (i === to ? 18 : 6) + 'px'; d.style.background = i === to ? '#e8ecf5' : '#4a5266'; });
+        u.hint.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 160, fill: 'forwards' }).onfinish = function () {
+          u.hint.textContent = T.hints[to];
+          u.hint.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 240, fill: 'forwards' });
+        };
+        await wait(300);
+        u.fdot.animate([{ transform: 'scale(.82)' }, { transform: 'scale(1)' }], { duration: 160, fill: 'forwards' });
+        await wait(300);
+      }
+
       return (async function () {
         await wait(250);
-        setRing(u.r.su, 398 / 3150); setRing(u.r.kal, 140 / 2914); setRing(u.r.egz, 20 / 30);
-        setRing(u.mac[0].ring, 140 / 2914); setRing(u.mac[1].ring, 35 / 364);
+        setRing(u.r.su, 1150 / 3250); setRing(u.r.kal, 420 / 3131); setRing(u.r.egz, .001);
+        setRing(u.mac[0].ring, 420 / 3131); setRing(u.mac[1].ring, 52 / 391); setRing(u.mac[2].ring, 18 / 157); setRing(u.mac[3].ring, 14 / 104);
         await wait(1000);
-        showFinger(true); await fingerTo(200, 440, 800);
+        showFinger(true); await fingerTo(195, 446, 800);
         /* water */
         await tap(u.waterBtn);
-        var rp = el(u.home, abs(135, 370, 120, 120) + 'border-radius:50%;box-shadow:0 0 0 3px #3b82f6;pointer-events:none;');
+        var rp = el(u.home, abs(135, 386, 120, 120) + 'border-radius:50%;box-shadow:0 0 0 3px #3b82f6;pointer-events:none;z-index:4;');
         rp.animate([{ transform: 'scale(1)', opacity: .9 }, { transform: 'scale(1.5)', opacity: 0 }], { duration: 700, easing: OUT }).onfinish = function () { rp.remove(); };
-        floatText(195, 350, '+200 ml', '#6aa8ff');
-        count(u.suVal, 398, 598, 800, function (v) { return Math.round(v) + ' / 3150 ml'; });
-        setRing(u.r.su, 598 / 3150);
+        floatText(195, 362, '+200 ml', '#6aa8ff');
+        count(u.suVal, 1150, 1350, 800, function (v) { return Math.round(v) + ' / 3250 ml'; });
+        setRing(u.r.su, 1350 / 3250);
+        u.suSub.textContent = T.behind.replace('{n}', 450);
+        u.chipTxt.textContent = T.chip.replace('{n}', 450);
+        u.chip.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.06)', offset: .4 }, { transform: 'scale(1)' }], { duration: 500, easing: OUT });
         u.addItem('💧', '#1e3a66', T.water, '200 ml', true);
-        await wait(1100);
+        await wait(1000);
+        /* swipe → Besin ekle */
+        await swipe(1);
+        await wait(450);
         /* meal */
-        await fingerTo(344, 641, 650); await tap(u.fab);
-        await menu(true); await wait(200);
-        await fingerTo(350, 287, 520); await tap(u.menu[0].dot);
-        menu(false); await present(u.cam, true);
+        await fingerTo(195, 446, 450); await tap(u.foodBtn);
+        var rp2 = el(u.home, abs(135, 386, 120, 120) + 'border-radius:50%;box-shadow:0 0 0 3px #22c55e;pointer-events:none;z-index:4;');
+        rp2.animate([{ transform: 'scale(1)', opacity: .9 }, { transform: 'scale(1.4)', opacity: 0 }], { duration: 600, easing: OUT }).onfinish = function () { rp2.remove(); };
+        await present(u.cam, true);
         await fingerTo(195, 759, 600); await tap(null);
         u.shutterFx.animate([{ opacity: .9, transform: 'scale(.85)' }, { opacity: 0, transform: 'scale(1)' }], { duration: 300 });
         await wait(120);
@@ -422,18 +488,19 @@
         await wait(1300);
         showFinger(true); await fingerTo(195, 795, 600); await tap(u.addBtn);
         await closeScreen(u.cam);
-        count(u.kalVal, 140, 1220, 900, function (v) { return Math.round(v) + ' / 2914 kcal'; });
-        count(u.mac[0].val, 140, 1220, 900, function (v) { return String(Math.round(v)); });
-        count(u.mac[1].val, 35, 163, 900, function (v) { return String(Math.round(v)); });
-        count(u.mac[2].val, 0, 38, 900, function (v) { return String(Math.round(v)); });
-        count(u.mac[3].val, 0, 44, 900, function (v) { return String(Math.round(v)); });
-        setRing(u.r.kal, 1220 / 2914); setRing(u.mac[0].ring, 1220 / 2914); setRing(u.mac[1].ring, 163 / 364); setRing(u.mac[2].ring, 38 / 146); setRing(u.mac[3].ring, 44 / 97);
+        count(u.kalVal, 420, 1500, 900, function (v) { return Math.round(v) + ' / 3131 kcal'; });
+        count(u.mac[0].val, 420, 1500, 900, function (v) { return String(Math.round(v)); });
+        count(u.mac[1].val, 52, 180, 900, function (v) { return String(Math.round(v)); });
+        count(u.mac[2].val, 18, 56, 900, function (v) { return String(Math.round(v)); });
+        count(u.mac[3].val, 14, 58, 900, function (v) { return String(Math.round(v)); });
+        setRing(u.r.kal, 1500 / 3131); setRing(u.mac[0].ring, 1500 / 3131); setRing(u.mac[1].ring, 180 / 391); setRing(u.mac[2].ring, 56 / 157); setRing(u.mac[3].ring, 58 / 104);
+        u.kalSub.textContent = '✓ ' + T.mealLogged; u.kalSub.style.color = '#4ade80';
         u.addItem('🍕', '#3a2a1a', T.mealName, '1080 kcal', true);
         await wait(1300);
         /* run */
-        await fingerTo(344, 641, 650); await tap(u.fab);
+        await fingerTo(346, 599, 650); await tap(u.fab);
         await menu(true); await wait(200);
-        await fingerTo(350, 345, 520); await tap(u.menu[1].dot);
+        await fingerTo(350, 288, 520); await tap(u.menu[1].dot);
         menu(false); await present(u.map, true);
         await fingerTo(146, 761, 600); await tap(u.startBtn);
         showFinger(false);
@@ -475,11 +542,12 @@
         showFinger(false);
         await wait(2200);
         await closeScreen(u.map, u.sum);
-        count(u.egzVal, 20, 47, 900, function (v) { return Math.round(v) + ' ' + T.min; });
-        setRing(u.r.egz, 1);
-        count(u.suVal, 3150, 3650, 900, function (v) { return '598 / ' + Math.round(v) + ' ml'; });
-        setRing(u.r.su, 598 / 3650);
-        floatText(80, 300, T.goalFloat, '#6aa8ff');
+        count(u.egzVal, 0, 27, 900, function (v) { return Math.round(v) + ' / 30 ' + T.min; });
+        setRing(u.r.egz, 27 / 30);
+        u.egzSub.textContent = '○ ' + T.exLeftAfter;
+        count(u.suVal, 3250, 3750, 900, function (v) { return '1350 / ' + Math.round(v) + ' ml'; });
+        setRing(u.r.su, 1350 / 3750);
+        floatText(80, 296, T.goalFloat, '#6aa8ff');
         u.addItem('🏃', '#3a2232', T.run, T.dist + ' km · 27:14', true);
         await wait(2600);
       })();
@@ -487,7 +555,7 @@
 
     var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
     (async function loop() {
-      if (reduce) { var s = build(); requestAnimationFrame(function () { setRing(s.r.su, 398 / 3150); setRing(s.r.kal, 140 / 2914); setRing(s.r.egz, 20 / 30); }); return; }
+      if (reduce) { var s = build(); requestAnimationFrame(function () { setRing(s.r.su, 1150 / 3250); setRing(s.r.kal, 420 / 3131); setRing(s.r.egz, .001); setRing(s.mac[0].ring, 420 / 3131); setRing(s.mac[1].ring, 52 / 391); setRing(s.mac[2].ring, 18 / 157); setRing(s.mac[3].ring, 14 / 104); }); return; }
       while (!dead) {
         var u = build();
         u.root.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 400 });
