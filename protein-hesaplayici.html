@@ -13,7 +13,10 @@
     <!-- Hreflang cluster (auto-injected) -->
     <link rel="alternate" hreflang="tr" href="https://suuapp.com/protein-hesaplayici.html">
     <link rel="alternate" hreflang="en" href="https://suuapp.com/protein-calculator.html">
+    <link rel="alternate" hreflang="ar" href="https://suuapp.com/hasibat-al-protein.html">
     <link rel="alternate" hreflang="ru" href="https://suuapp.com/kalkulyator-belka.html">
+    <link rel="alternate" hreflang="de" href="https://suuapp.com/proteinbedarf-rechner.html">
+    <link rel="alternate" hreflang="it" href="https://suuapp.com/calcolatore-proteine.html">
     <link rel="alternate" hreflang="uk" href="https://suuapp.com/kalkulyator-bilka.html">
     <link rel="alternate" hreflang="x-default" href="https://suuapp.com/protein-calculator.html">
 
@@ -328,7 +331,7 @@
             </tbody>
         </table>
         </div>
-        <p class="note">Değerler yaklaşıktır<sup><a href="#ref8">8</a></sup>; paketli ürünlerde etiketi kontrol et. Örnek: 120 g protein; 150 g tavuk göğsü, 2 yumurta, 150 g süzme yoğurt, 200 g mercimek ve bir bardak süt ile toplanabilir.</p>
+        <p class="note">Değerler yaklaşıktır<sup><a href="#ref8">8</a></sup>; paketli ürünlerde etiketi kontrol et. Örnek: yaklaşık 120 g protein; 200 g tavuk göğsü, 3 yumurta, 150 g süzme yoğurt, 200 g mercimek ve bir bardak sütle toplanabilir.</p>
     </section>
 
     <section class="section" style="padding-top:0">
@@ -389,7 +392,7 @@
 </footer>
 
 <script>
-const S = {"err_age": "Geçerli bir yaş gir (18–100). 18 yaş altında ihtiyaç farklıdır; bir uzmana danış.", "err_weight": "Geçerli bir kilo gir (35–250 kg)", "err_goal": "Hedefini seç", "note_weight": "Çok kilon varsa (ör. VKİ 30'un üzerindeyse) hesabı şu anki kilona değil hedef kilona göre yap; yoksa sonuç gereğinden yüksek çıkar.", "note_older": "65 yaş üstünde kas kaybını yavaşlatmak için öneri 1,0–1,2 g/kg'a yükseliyor; sonuç buna göre hesaplandı.", "num": "tr-TR", "ph_kg": "ör. 75", "ph_lb": "", "lb": false, "g": "g", "gkg": "g/kg"};
+const S = {"err_age": "Geçerli bir yaş gir (18–100). 18 yaş altında ihtiyaç farklıdır; bir uzmana danış.", "err_weight": "Geçerli bir kilo gir (35–250 kg)", "err_goal": "Hedefini seç", "note_weight": "Çok kilon varsa (ör. VKİ 30'un üzerindeyse) hesabı şu anki kilona değil hedef kilona göre yap; yoksa sonuç gereğinden yüksek çıkar.", "note_older": "65 yaş üstünde kas kaybını yavaşlatmak için öneri 1,0–1,2 g/kg'a yükseliyor; sonuç buna göre hesaplandı.", "num": "tr-TR", "ph_kg": "ör. 75", "ph_lb": "", "lb": false, "g": "g", "gkg": "g/kg", "dash": "–"};
 const RANGES = {"health": [0.8, 1.0], "loss": [1.2, 1.6], "active": [1.4, 2.0], "muscle": [1.6, 2.2]};
 const OLDER = [1.0, 1.2];
 const LB = 2.20462;
@@ -435,9 +438,9 @@ function calculate() {
     let [lo, hi] = RANGES[goal], older = false;
     if (age >= 65 && goal === 'health') { [lo, hi] = OLDER; older = true; }   // PROT-AGE (Bauer 2013)
     const gLo = Math.round(w * lo), gHi = Math.round(w * hi), mid = (gLo + gHi) / 2;
-    document.getElementById('gRange').textContent = fmt(gLo) + '–' + fmt(gHi);
-    let f = fmtD(lo, 1) + '–' + fmtD(hi, 1) + ' ' + S.gkg;
-    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + '–' + fmtD(hi / LB, 2) + ' g/lb)';
+    document.getElementById('gRange').textContent = fmt(gLo) + S.dash + fmt(gHi);
+    let f = fmtD(lo, 1) + S.dash + fmtD(hi, 1) + ' ' + S.gkg;
+    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + S.dash + fmtD(hi / LB, 2) + ' g/lb)';
     document.getElementById('factor').textContent = f;
     document.getElementById('meal4').textContent = '≈ ' + fmt(mid / 4) + ' ' + S.g;
     document.getElementById('meal3').textContent = '≈ ' + fmt(mid / 3) + ' ' + S.g;

@@ -206,7 +206,8 @@ L["ar"] = dict(
     related=[("مدونة", "/blog/ar/al-ajz-al-harari.html", "ما هو العجز الحراري؟"),
              ("مدونة", "/blog/ar/hisab-al-macro.html", "حساب الماكروز"),
              ("دليل", "/blog/ar/limadha-la-yanqus-wazni.html", "لماذا لا ينقص وزني؟"),
-             ("أداة", "/water-calculator-ar.html", "حاسبة احتياج الماء اليومي")],
+             ("أداة", "/water-calculator-ar.html", "حاسبة احتياج الماء اليومي"),
+             ("أداة", "/hasibat-al-protein.html", "حاسبة البروتين اليومي")],
     disclaimer="تقدم هذه الأداة معلومات عامة وليست نصيحة طبية. استشر مختصًا صحيًا لاحتياجاتك الشخصية.",
     footer_home="الرئيسية", footer_priv="الخصوصية", dev="تطوير", city="إسطنبول، تركيا",
 )
@@ -313,7 +314,8 @@ L["de"] = dict(
     related=[("Blog", "/blog/de/kaloriendefizit.html", "Was ist ein Kaloriendefizit?"),
              ("Blog", "/blog/de/makroberechnung.html", "Makros berechnen"),
              ("Ratgeber", "/blog/de/warum-nehme-ich-nicht-ab.html", "Warum nehme ich nicht ab?"),
-             ("Ratgeber", "/blog/de/gehen-oder-laufen-abnehmen.html", "Gehen oder Laufen zum Abnehmen?")],
+             ("Ratgeber", "/blog/de/gehen-oder-laufen-abnehmen.html", "Gehen oder Laufen zum Abnehmen?"),
+             ("Tool", "/proteinbedarf-rechner.html", "Proteinbedarf berechnen")],
     disclaimer="Dieses Tool bietet allgemeine Informationen und ersetzt keine medizinische Beratung. Für deinen persönlichen Bedarf wende dich an Fachpersonal.",
     footer_home="Start", footer_priv="Datenschutz", dev="Entwickelt von", city="Istanbul, Türkei",
 )
@@ -366,7 +368,8 @@ L["it"] = dict(
     related=[("Blog", "/blog/it/deficit-calorico.html", "Che cos'è il deficit calorico?"),
              ("Blog", "/blog/it/calcolo-macro.html", "Calcolo dei macro"),
              ("Guida", "/blog/it/perche-non-dimagrisco.html", "Perché non dimagrisco?"),
-             ("Guida", "/blog/it/camminare-o-correre-per-dimagrire.html", "Camminare o correre per dimagrire?")],
+             ("Guida", "/blog/it/camminare-o-correre-per-dimagrire.html", "Camminare o correre per dimagrire?"),
+             ("Strumento", "/calcolatore-proteine.html", "Calcolo fabbisogno proteico")],
     disclaimer="Questo strumento fornisce informazioni generali e non è un consiglio medico. Per le tue esigenze personali rivolgiti a un professionista sanitario.",
     footer_home="Home", footer_priv="Privacy", dev="Sviluppato da", city="Istanbul, Turchia",
 )

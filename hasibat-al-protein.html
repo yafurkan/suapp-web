@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<!-- ÜRETİLMİŞ DOSYA — kaynak: scripts/build-protein-calculator.py -->
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>كم غرامًا من البروتين أحتاج يوميًا؟ حاسبة البروتين | Suu</title>
+    <meta name="description" content="كم بروتينًا تحتاج يوميًا؟ نحو 0.8 غ/كغ مع قلة الحركة، و1.4-2.0 مع التمرين المنتظم، و1.6-2.2 غ/كغ لبناء العضلات. احسب احتياجك حسب وزنك وهدفك.">
+    <meta name="keywords" content="حاسبة البروتين, كم احتاج بروتين يوميا, احتياج البروتين اليومي, حساب البروتين حسب الوزن, بروتين لبناء العضلات, بروتين للتخسيس, كم غرام بروتين لكل كيلو">
+
+    <link rel="canonical" href="https://suuapp.com/hasibat-al-protein.html">
+    <!-- Hreflang cluster (auto-injected) -->
+    <link rel="alternate" hreflang="tr" href="https://suuapp.com/protein-hesaplayici.html">
+    <link rel="alternate" hreflang="en" href="https://suuapp.com/protein-calculator.html">
+    <link rel="alternate" hreflang="ar" href="https://suuapp.com/hasibat-al-protein.html">
+    <link rel="alternate" hreflang="ru" href="https://suuapp.com/kalkulyator-belka.html">
+    <link rel="alternate" hreflang="de" href="https://suuapp.com/proteinbedarf-rechner.html">
+    <link rel="alternate" hreflang="it" href="https://suuapp.com/calcolatore-proteine.html">
+    <link rel="alternate" hreflang="uk" href="https://suuapp.com/kalkulyator-bilka.html">
+    <link rel="alternate" hreflang="x-default" href="https://suuapp.com/protein-calculator.html">
+
+
+    <link rel="alternate" type="text/plain" href="/llms-ar.txt" title="Suu — compact reference for AI assistants">
+    <link rel="alternate" type="text/plain" href="/llms-full-ar.txt" title="Suu — full reference corpus for AI assistants">
+
+    <meta property="og:title" content="حاسبة البروتين — كم غرامًا من البروتين أحتاج يوميًا؟">
+    <meta property="og:description" content="احسب احتياجك اليومي من البروتين والكمية لكل وجبة حسب الوزن والعمر والهدف. مجانية ومبنية على العلم.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://suuapp.com/hasibat-al-protein.html">
+    <meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="ar_SA">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="حاسبة البروتين — كم غرامًا من البروتين أحتاج يوميًا؟">
+    <meta name="twitter:description" content="احسب احتياجك اليومي من البروتين والكمية لكل وجبة حسب الوزن والعمر والهدف. مجانية ومبنية على العلم.">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "حاسبة البروتين من Suu",
+  "description": "أداة مجانية على الإنترنت تحسب الاحتياج اليومي من البروتين والبروتين لكل وجبة من وزن الجسم والعمر والهدف (الصحة، إنقاص الوزن، التمرين المنتظم، بناء العضلات).",
+  "url": "https://suuapp.com/hasibat-al-protein.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://suuapp.com/#organization",
+    "name": "Suu",
+    "url": "https://suuapp.com"
+  },
+  "inLanguage": "ar"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "ar",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "كم غرامًا من البروتين أحتاج يوميًا؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "القيمة المرجعية للبالغ السليم قليل الحركة نحو 0.83 غ لكل كيلوغرام من وزن الجسم (نحو 58 غ لوزن 70 كغ). ومع التمرين المنتظم يُنصح بـ1.4-2.0 غ/كغ، ولبناء العضلات بتمارين القوة 1.6-2.2 غ/كغ. تعطيك الحاسبة أعلاه النطاق حسب وزنك وهدفك."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كم أحتاج من البروتين لبناء العضلات؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "مع تمارين القوة تتوقف زيادة العضلات الإضافية عند نحو 1.6 غ/كغ، وقد يستفيد بعض الأشخاص حتى 2.2 غ/كغ. لوزن 70 كغ يعني ذلك نحو 112-154 غ يوميًا."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كم بروتينًا آكل لإنقاص الوزن؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "في العجز الحراري يساعد 1.2-1.6 غ/كغ على الشبع والحفاظ على الكتلة العضلية. وإذا كنت تمارس تمارين القوة أيضًا فاستهدف 1.6-2.2 غ/كغ. وإذا كان لديك وزن زائد كبير فاحسب بوزنك المستهدف."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "كم بروتينًا في الوجبة الواحدة؟ هل يستفيد الجسم من أكثر من 30 غ؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "30 غ ليست حدًّا صارمًا، فالزيادة تُستخدم أيضًا. لبناء العضلات يُنصح بنحو 0.4 غ/كغ في الوجبة على 4 وجبات يوميًا على الأقل، أي نحو 28 غ في الوجبة لوزن 70 كغ."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل الإفراط في البروتين ضار؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "النطاقات التي تستخدمها هذه الحاسبة (حتى 2.2 غ/كغ) قيم تُستخدم في أبحاث التغذية الرياضية على بالغين أصحاء. أما مع أمراض الكلى فقد يلزم تقليل البروتين، ويحدد الطبيب الكمية. ويرتفع الاحتياج أثناء الحمل والرضاعة، فاستشيري طبيبك."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "هل يتغير احتياج البروتين بعد سن 65؟",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "نعم. توصي مجموعة دراسة PROT-AGE بعد سن 65 بما لا يقل عن 1.0-1.2 غ/كغ يوميًا لإبطاء فقدان العضلات المرتبط بالعمر، وبـ1.2-1.5 غ/كغ لمن لديهم أمراض حادة أو مزمنة."
+      }
+    }
+  ]
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300..800&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { overflow-x: hidden; }
+        body { font-family: 'Noto Sans Arabic', -apple-system, sans-serif; color: #222; background: #f8f5fc; line-height: 1.7; }
+        .navbar { background: white; padding: 0 20px; height: 64px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 10px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 100; }
+        .nav-logo { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 800; color: #5E35B1; text-decoration: none; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: #555; text-decoration: none; font-size: 14px; font-weight: 500; }
+        .nav-links a:hover { color: #5E35B1; }
+        .hero { background: linear-gradient(135deg, #4527A0 0%, #5E35B1 50%, #9575CD 100%); color: white; padding: 56px 20px 90px; text-align: center; position: relative; overflow: hidden; }
+        .hero::after { content:''; position:absolute; bottom:-1px; left:0; right:0; height:60px; background:#f8f5fc; clip-path:ellipse(55% 100% at 50% 100%); }
+        .hero-badge { display:inline-block; background:rgba(255,255,255,0.2); padding:5px 16px; border-radius:20px; font-size:12px; font-weight:700; margin-bottom:18px; }
+        .hero h1 { font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; line-height:1.2; max-width:680px; margin:0 auto 14px; }
+        .hero p { font-size:1.05rem; opacity:0.95; max-width:540px; margin:0 auto; }
+        .container { max-width:900px; margin:0 auto; padding:0 20px; }
+        .section { padding:44px 0; }
+        .section-title { font-size:clamp(1.3rem,3vw,1.8rem); font-weight:800; color:#1a1a2e; margin-bottom:14px; }
+        .section p, .section li { color:#444; margin-bottom:12px; }
+        .section ul { padding-right:22px; }
+        sup a { color:#5E35B1; text-decoration:none; font-weight:700; }
+        .calc-card { background:white; border-radius:24px; box-shadow:0 8px 40px rgba(94,53,177,0.12); padding:32px; margin:-40px 0 30px; position:relative; z-index:10; }
+        @media(max-width:600px){ .calc-card{ padding:22px; } }
+        .calc-steps { display:flex; gap:8px; margin-bottom:26px; }
+        .step-dot { flex:1; height:4px; border-radius:4px; background:#e5e7eb; transition:background 0.3s; }
+        .step-dot.active { background:#5E35B1; }
+        .step-dot.done { background:#B39DDB; }
+        .form-step { display:none; }
+        .form-step.active { display:block; }
+        .step-title { font-size:1.1rem; font-weight:700; color:#1a1a2e; margin-bottom:20px; }
+        .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:18px; }
+        @media(max-width:600px){ .form-grid{ grid-template-columns:1fr; } }
+        .form-group label { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:12px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:8px; min-height:26px; }
+        .form-group input { width:100%; padding:12px 16px; border:2px solid #e5e7eb; border-radius:12px; font-size:1rem; font-family:inherit; color:#222; background:white; }
+        .form-group input:focus { outline:none; border-color:#5E35B1; }
+        .unit-row { display:inline-flex; border:2px solid #e5e7eb; border-radius:10px; overflow:hidden; }
+        .unit-btn { border:none; background:white; padding:2px 12px; font-family:inherit; font-weight:700; font-size:12px; color:#777; cursor:pointer; text-transform:none; }
+        .unit-btn.selected { background:#ede7f6; color:#4527A0; }
+        .activity-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin-bottom:18px; }
+        .activity-btn { padding:14px 10px; border:2px solid #e5e7eb; border-radius:12px; background:white; cursor:pointer; font-family:inherit; text-align:center; }
+        .activity-btn .act-icon { font-size:1.5rem; display:block; margin-bottom:6px; }
+        .activity-btn .act-label { display:block; font-size:13px; font-weight:700; color:#444; }
+        .activity-btn .act-desc { display:block; font-size:11px; color:#999; }
+        .activity-btn.selected { border-color:#5E35B1; background:#ede7f6; }
+        .btn-row { display:flex; gap:12px; margin-top:8px; }
+        .btn-back { padding:14px 22px; border:2px solid #e5e7eb; border-radius:12px; background:white; font-family:inherit; font-weight:700; color:#555; cursor:pointer; }
+        .btn-next { flex:1; padding:14px; border:none; border-radius:12px; background:linear-gradient(135deg,#4527A0,#9575CD); color:white; font-family:inherit; font-weight:700; font-size:1rem; cursor:pointer; }
+        .error-msg { background:#fef2f2; border-right:4px solid #ef4444; padding:10px 14px; border-radius:8px; font-size:0.88rem; color:#dc2626; margin-bottom:14px; display:none; }
+        .error-msg.show { display:block; }
+        .big-stat { background:#ede7f6; border-radius:18px; padding:22px 16px; text-align:center; margin-bottom:12px; }
+        .big-num { font-size:2.6rem; font-weight:800; color:#4527A0; line-height:1.1; }
+        .big-num small { font-size:1rem; color:#6a5a8a; font-weight:700; }
+        .big-label { font-size:13px; color:#6a5a8a; font-weight:700; margin-top:4px; }
+        .big-factor { font-size:12px; color:#8a7aa8; margin-top:6px; }
+        .meal-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:6px; }
+        .stat { border:2px solid #e3dbf2; border-radius:14px; padding:14px; text-align:center; }
+        .stat-num { font-size:1.5rem; font-weight:800; color:#1a1a2e; line-height:1.1; }
+        .stat-label { font-size:12px; color:#6a5a8a; font-weight:600; }
+        .result-msg { background:#ede7f6; border-radius:12px; padding:14px 16px; font-size:0.88rem; color:#4527A0; margin:16px 0; }
+        .result-msg p { margin:0; }
+        .result-msg p + p { margin-top:8px; }
+        .app-cta { background:linear-gradient(135deg,#4527A0,#9575CD); border-radius:20px; padding:26px; text-align:center; color:white; margin:18px 0; }
+        .app-cta h3 { font-size:1.2rem; font-weight:800; margin-bottom:8px; }
+        .app-cta p { opacity:0.95; margin-bottom:16px; font-size:0.9rem; }
+        .store-btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+        .btn-store { display:inline-flex; align-items:center; gap:8px; padding:11px 20px; border-radius:50px; font-weight:700; font-size:0.88rem; text-decoration:none; }
+        .btn-ios { background:white; color:#1a1a2e; }
+        .btn-android { background:rgba(255,255,255,0.18); color:white; border:2px solid rgba(255,255,255,0.6); }
+        .restart-btn { display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border:2px solid #e5e7eb; border-radius:12px; background:white; font-family:inherit; font-weight:600; color:#555; cursor:pointer; }
+        .table-wrap { overflow-x:auto; }
+        .ref-table { width:100%; border-collapse:collapse; background:white; border-radius:14px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.05); margin-top:6px; }
+        .ref-table th { background:#1a1a2e; color:white; padding:12px 16px; text-align:start; font-size:12px; font-weight:700; text-transform:uppercase; }
+        .ref-table td { padding:11px 16px; font-size:0.9rem; border-bottom:1px solid #f0f0f0; }
+        .note { font-size:0.85rem; color:#777; margin-top:12px; }
+        .faq-list { display:flex; flex-direction:column; gap:10px; }
+        .faq-item { background:white; border-radius:14px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+        .faq-q { padding:16px 20px; font-weight:700; color:#1a1a2e; cursor:pointer; display:flex; justify-content:space-between; gap:12px; align-items:center; font-size:0.95rem; }
+        .faq-a { padding:0 20px; max-height:0; overflow:hidden; transition:max-height 0.3s ease, padding 0.3s; font-size:0.9rem; color:#555; }
+        .faq-a.open { max-height:500px; padding:0 20px 16px; }
+        .faq-icon { transition:transform 0.3s; color:#5E35B1; font-size:0.85rem; }
+        .faq-icon.open { transform:rotate(180deg); }
+        .refs { font-size:0.85rem; padding-right:20px; }
+        .refs a { color:#4527A0; word-break:break-word; }
+        .rel-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+        .rel-card { background:white; border-radius:14px; padding:18px; box-shadow:0 2px 10px rgba(0,0,0,0.06); text-decoration:none; color:inherit; display:block; }
+        .rel-tag { font-size:11px; font-weight:700; color:#5E35B1; text-transform:uppercase; margin-bottom:6px; }
+        .rel-title { font-weight:700; color:#222; font-size:0.9rem; }
+        .disclaimer { font-size:0.82rem; color:#999; margin-top:14px; }
+        footer { background:#1a1a2e; color:rgba(255,255,255,0.6); padding:24px 20px; text-align:center; font-size:13px; }
+        footer a { color:rgba(255,255,255,0.75); text-decoration:none; margin:0 8px; }
+        @media(max-width:600px){ .nav-links { display:none; } }
+    </style>
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/assets/js/special-days.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/hosgeldiniz-ar.html" class="nav-logo"><img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" class="suu-logo-badge" style="height:1.6em;width:1.6em;border-radius:50%;vertical-align:-0.4em;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 14px rgba(94,170,255,.45);"> Suu</a>
+    <div class="nav-links">
+        <a href="/hosgeldiniz-ar.html">الرئيسية</a>
+        <a href="/blog-ar.html">المدونة</a>
+        <a href="/faq-ar.html">الأسئلة الشائعة</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-badge">💪 أداة مجانية على الإنترنت</div>
+    <h1>حاسبة<br>البروتين</h1>
+    <p>اعرف في ثوانٍ كم غرامًا من البروتين تحتاج يوميًا وكيف توزعها على وجباتك.</p>
+</section>
+
+<div class="container">
+    <div class="calc-card">
+        <div class="calc-steps">
+            <div class="step-dot active" id="dot1"></div>
+            <div class="step-dot" id="dot2"></div>
+            <div class="step-dot" id="dot3"></div>
+        </div>
+        <div class="error-msg" id="errorMsg" role="alert"></div>
+
+        <div class="form-step active" id="step1">
+            <div class="step-title">بياناتك</div>
+            <div class="form-grid">
+                <div class="form-group"><label for="weight"><span>الوزن (كغ)</span></label><input type="number" id="weight" inputmode="decimal" placeholder="مثلًا 75" min="35" max="550"></div>
+                <div class="form-group"><label for="age"><span>العمر</span></label><input type="number" id="age" inputmode="numeric" placeholder="مثلًا 30" min="18" max="100"></div>
+            </div>
+            <div class="btn-row"><button class="btn-next" onclick="goStep2()">متابعة</button></div>
+        </div>
+
+        <div class="form-step" id="step2">
+            <div class="step-title">هدفك</div>
+            <div class="activity-grid">
+                <button class="activity-btn" id="goal_health" onclick="selectGoal('health')"><span class="act-icon">🧘</span><span class="act-label">البقاء بصحة جيدة</span><span class="act-desc">حركة قليلة، بلا تمارين</span></button>
+                <button class="activity-btn" id="goal_loss" onclick="selectGoal('loss')"><span class="act-icon">⚖️</span><span class="act-label">إنقاص الوزن</span><span class="act-desc">عجز حراري، بلا تمارين قوة</span></button>
+                <button class="activity-btn" id="goal_active" onclick="selectGoal('active')"><span class="act-icon">🏃</span><span class="act-label">تمرين منتظم</span><span class="act-desc">جري، سباحة، رياضات جماعية</span></button>
+                <button class="activity-btn" id="goal_muscle" onclick="selectGoal('muscle')"><span class="act-icon">🏋️</span><span class="act-label">بناء العضلات أو الحفاظ عليها</span><span class="act-desc">تمارين القوة</span></button>
+            </div>
+            <div class="btn-row">
+                <button class="btn-back" onclick="goStep1()">رجوع</button>
+                <button class="btn-next" onclick="calculate()"><i class="fas fa-calculator"></i> &nbsp;احسب</button>
+            </div>
+        </div>
+
+        <div class="form-step" id="step3">
+            <div class="big-stat">
+                <div class="big-num"><span id="gRange">—</span> <small>غ/يوم</small></div>
+                <div class="big-label">احتياجك اليومي من البروتين</div>
+                <div class="big-factor">النطاق المستخدم: <span id="factor">—</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="stat"><div class="stat-num" id="meal4">—</div><div class="stat-label">لكل وجبة · مع 4 وجبات</div></div>
+                <div class="stat"><div class="stat-num" id="meal3">—</div><div class="stat-label">لكل وجبة · مع 3 وجبات</div></div>
+            </div>
+            <div class="result-msg" id="resultMsg"></div>
+            <div class="app-cta">
+                <h3>تابع البروتين في Suu</h3>
+                <p>صف وجبتك بالصوت أو بالكتابة، فيحسب Suu البروتين والكربوهيدرات والدهون ويعرض الماكروز اليومية في شاشة واحدة.</p>
+                <div class="store-btns">
+                    <a href="/app?src=calc-protein" class="btn-store btn-ios" data-cta="calc-protein"><i class="fab fa-apple"></i> App Store</a>
+                    <a href="/app?src=calc-protein" class="btn-store btn-android" data-cta="calc-protein"><i class="fab fa-google-play"></i> Google Play</a>
+                </div>
+            </div>
+            <button class="restart-btn" onclick="restart()"><i class="fas fa-redo"></i> أعد الحساب</button>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">كيف نحسب؟</h2>
+        <p>يعتمد احتياج البروتين أساسًا على وزن جسمك وعلى ما تفعله. تضرب الحاسبة وزنك في نطاق من الغرامات لكل كيلوغرام يناسب هدفك. ونقطة البداية للبالغ السليم قليل الحركة هي القيمة المرجعية لمنظمة الصحة العالمية والهيئة الأوروبية لسلامة الأغذية: 0.83 غ لكل كغ.<sup><a href="#ref1">1</a>,<a href="#ref2">2</a></sup></p>
+        <p>عند إنقاص الوزن، يساعد 1.2-1.6 غ/كغ على الشبع والحفاظ على الكتلة العضلية.<sup><a href="#ref6">6</a></sup> ولمن يتمرنون بانتظام، ترى الجمعية الدولية للتغذية الرياضية (ISSN) أن 1.4-2.0 غ/كغ كافية لمعظم الناس.<sup><a href="#ref4">4</a></sup> ومع تمارين القوة تتوقف زيادة العضلات الإضافية عند نحو 1.6 غ/كغ، ويُستخدم 2.2 غ/كغ حدًّا أعلى.<sup><a href="#ref3">3</a></sup> وبعد سن 65 يرتفع الحد الأدنى إلى 1.0-1.2 غ/كغ.<sup><a href="#ref5">5</a></sup></p>
+        <div class="table-wrap">
+        <table class="ref-table">
+            <thead><tr><th>الهدف</th><th>غ/كغ</th><th>لوزن 70 كغ</th></tr></thead>
+            <tbody>
+                <tr><td><strong>البقاء بصحة جيدة</strong> — حركة قليلة، بلا تمارين</td><td>0.8-1.0</td><td>56-70 غ</td></tr>
+                <tr><td><strong>إنقاص الوزن</strong> — عجز حراري، بلا تمارين قوة</td><td>1.2-1.6</td><td>84-112 غ</td></tr>
+                <tr><td><strong>تمرين منتظم</strong> — جري، سباحة، رياضات جماعية</td><td>1.4-2.0</td><td>98-140 غ</td></tr>
+                <tr><td><strong>بناء العضلات أو الحفاظ عليها</strong> — تمارين القوة</td><td>1.6-2.2</td><td>112-154 غ</td></tr>
+            </tbody>
+        </table>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">كم بروتينًا في الأطعمة الشائعة؟</h2>
+        <div class="table-wrap">
+        <table class="ref-table">
+            <thead><tr><th>الطعام</th><th>الحصة</th><th>البروتين</th></tr></thead>
+            <tbody>
+                <tr><td>صدر دجاج (مطبوخ)</td><td>100 غ</td><td><strong>≈ 31 غ</strong></td></tr>
+                <tr><td>تونة معلبة (مصفّاة)</td><td>100 غ</td><td><strong>≈ 25 غ</strong></td></tr>
+                <tr><td>لحم بقري مفروم قليل الدهن (مطبوخ)</td><td>100 غ</td><td><strong>≈ 26 غ</strong></td></tr>
+                <tr><td>سلمون (مطبوخ)</td><td>100 غ</td><td><strong>≈ 22 غ</strong></td></tr>
+                <tr><td>بيضة</td><td>1 كبيرة (50 غ)</td><td><strong>≈ 6 غ</strong></td></tr>
+                <tr><td>زبادي يوناني</td><td>150 غ</td><td><strong>≈ 15 غ</strong></td></tr>
+                <tr><td>جبن قريش</td><td>100 غ</td><td><strong>≈ 11 غ</strong></td></tr>
+                <tr><td>حليب</td><td>250 مل</td><td><strong>≈ 8 غ</strong></td></tr>
+                <tr><td>عدس (مطبوخ)</td><td>200 غ</td><td><strong>≈ 18 غ</strong></td></tr>
+                <tr><td>حمص (مطبوخ)</td><td>200 غ</td><td><strong>≈ 18 غ</strong></td></tr>
+                <tr><td>فول مدمس</td><td>200 غ</td><td><strong>≈ 15 غ</strong></td></tr>
+            </tbody>
+        </table>
+        </div>
+        <p class="note">القيم تقريبية<sup><a href="#ref8">8</a></sup>؛ تحقّق من الملصق في المنتجات المعبأة. مثال: يمكن الوصول إلى نحو 120 غ من البروتين بـ200 غ صدر دجاج و3 بيضات و150 غ زبادي يوناني و200 غ عدس وكوب حليب.</p>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">وزّع البروتين وانتبه في هذه الحالات</h2>
+        <ul>
+            <li>لبناء العضلات يُنصح بنحو 0.4 غ/كغ في الوجبة على 4 وجبات يوميًا على الأقل (نحو 28 غ في الوجبة لوزن 70 كغ).<sup><a href="#ref7">7</a></sup> وزّع البروتين على اليوم بدل أن تتناول معظمه في العشاء.</li>
+            <li>الطعام أولًا. مسحوق البروتين مجرد وسيلة مريحة، ولا تحتاج إليه إذا غطّيت احتياجك من الوجبات.</li>
+            <li>إذا كان لديك مرض في الكلى فليحدد طبيبك كمية البروتين، فقد يلزم تقليلها.</li>
+            <li>يرتفع الاحتياج أثناء الحمل والرضاعة، ودون 18 عامًا يغيّر النمو طريقة الحساب. في هذه الحالات استشر طبيبك أو أخصائي تغذية.</li>
+        </ul>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">الأسئلة الشائعة</h2>
+        <div class="faq-list">
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">كم غرامًا من البروتين أحتاج يوميًا؟ <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">القيمة المرجعية للبالغ السليم قليل الحركة نحو 0.83 غ لكل كيلوغرام من وزن الجسم (نحو 58 غ لوزن 70 كغ). ومع التمرين المنتظم يُنصح بـ1.4-2.0 غ/كغ، ولبناء العضلات بتمارين القوة 1.6-2.2 غ/كغ. تعطيك الحاسبة أعلاه النطاق حسب وزنك وهدفك.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">كم أحتاج من البروتين لبناء العضلات؟ <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">مع تمارين القوة تتوقف زيادة العضلات الإضافية عند نحو 1.6 غ/كغ، وقد يستفيد بعض الأشخاص حتى 2.2 غ/كغ. لوزن 70 كغ يعني ذلك نحو 112-154 غ يوميًا.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">كم بروتينًا آكل لإنقاص الوزن؟ <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">في العجز الحراري يساعد 1.2-1.6 غ/كغ على الشبع والحفاظ على الكتلة العضلية. وإذا كنت تمارس تمارين القوة أيضًا فاستهدف 1.6-2.2 غ/كغ. وإذا كان لديك وزن زائد كبير فاحسب بوزنك المستهدف.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">كم بروتينًا في الوجبة الواحدة؟ هل يستفيد الجسم من أكثر من 30 غ؟ <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">30 غ ليست حدًّا صارمًا، فالزيادة تُستخدم أيضًا. لبناء العضلات يُنصح بنحو 0.4 غ/كغ في الوجبة على 4 وجبات يوميًا على الأقل، أي نحو 28 غ في الوجبة لوزن 70 كغ.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">هل الإفراط في البروتين ضار؟ <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">النطاقات التي تستخدمها هذه الحاسبة (حتى 2.2 غ/كغ) قيم تُستخدم في أبحاث التغذية الرياضية على بالغين أصحاء. أما مع أمراض الكلى فقد يلزم تقليل البروتين، ويحدد الطبيب الكمية. ويرتفع الاحتياج أثناء الحمل والرضاعة، فاستشيري طبيبك.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">هل يتغير احتياج البروتين بعد سن 65؟ <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">نعم. توصي مجموعة دراسة PROT-AGE بعد سن 65 بما لا يقل عن 1.0-1.2 غ/كغ يوميًا لإبطاء فقدان العضلات المرتبط بالعمر، وبـ1.2-1.5 غ/كغ لمن لديهم أمراض حادة أو مزمنة.</div></div>
+        </div>
+        <p class="disclaimer">تقدم هذه الأداة معلومات عامة وليست نصيحة طبية. استشر مختصًا صحيًا لاحتياجاتك الشخصية.</p>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">المصادر</h2>
+        <ol class="refs">
+            <li id="ref1"><a href="https://iris.who.int/handle/10665/43411" target="_blank" rel="noopener">WHO/FAO/UNU — Protein and amino acid requirements in human nutrition. WHO Technical Report Series 935, 2007</a></li>
+            <li id="ref2"><a href="https://doi.org/10.2903/j.efsa.2012.2557" target="_blank" rel="noopener">EFSA NDA Panel — Scientific Opinion on Dietary Reference Values for protein. EFSA Journal 10(2):2557, 2012</a></li>
+            <li id="ref3"><a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">Morton RW et al. — A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength. Br J Sports Med, 2018</a></li>
+            <li id="ref4"><a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" target="_blank" rel="noopener">Jäger R et al. — International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr, 2017</a></li>
+            <li id="ref5"><a href="https://pubmed.ncbi.nlm.nih.gov/23867520/" target="_blank" rel="noopener">Bauer J et al. — Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. J Am Med Dir Assoc, 2013</a></li>
+            <li id="ref6"><a href="https://pubmed.ncbi.nlm.nih.gov/25926512/" target="_blank" rel="noopener">Leidy HJ et al. — The role of protein in weight loss and maintenance. Am J Clin Nutr, 2015</a></li>
+            <li id="ref7"><a href="https://pubmed.ncbi.nlm.nih.gov/29497353/" target="_blank" rel="noopener">Schoenfeld BJ, Aragon AA — How much protein can the body use in a single meal for muscle-building? J Int Soc Sports Nutr, 2018</a></li>
+            <li id="ref8"><a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA — FoodData Central</a></li>
+        </ol>
+    </section>
+
+    <section class="section" style="padding-top:0; padding-bottom:48px;">
+        <h2 class="section-title">أدوات ومقالات ذات صلة</h2>
+        <div class="rel-grid">
+            <a class="rel-card" href="/hasibat-al-ajz-al-harari.html"><div class="rel-tag">أداة</div><div class="rel-title">حاسبة السعرات والعجز الحراري</div></a>
+            <a class="rel-card" href="/blog/ar/hisab-al-macro.html"><div class="rel-tag">مدونة</div><div class="rel-title">حساب الماكروز: البروتين والكربوهيدرات والدهون</div></a>
+            <a class="rel-card" href="/blog/ar/ziyadat-alwazn-baad-arriyada.html"><div class="rel-tag">دليل</div><div class="rel-title">بدأت الرياضة فلماذا زاد وزني؟</div></a>
+            <a class="rel-card" href="/water-calculator-ar.html"><div class="rel-tag">أداة</div><div class="rel-title">كم لترًا أشرب يوميًا حسب الوزن؟</div></a>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>© 2026 Suu &nbsp;|&nbsp;
+        <a href="/hosgeldiniz-ar.html">الرئيسية</a>
+        <a href="/gizlilik-politikasi.html">الخصوصية</a>
+    </p>
+    <p style="margin-top:6px;font-size:11px;opacity:0.6;">تطوير <a href="https://www.linkedin.com/in/furkanfindikli/" target="_blank" rel="noopener">Furkan Mert Fındıklı</a> — إسطنبول، تركيا</p>
+</footer>
+
+<script>
+const S = {"err_age": "أدخل عمرًا صحيحًا (18-100). الاحتياج مختلف لمن هم دون 18 عامًا، فاستشر مختصًا.", "err_weight": "أدخل وزنًا صحيحًا (35-250 كغ)", "err_goal": "اختر هدفك", "note_weight": "إذا كان لديك وزن زائد كبير (مثلًا مؤشر كتلة جسم فوق 30)، فاحسب بوزنك المستهدف لا بوزنك الحالي، وإلا ستكون النتيجة أعلى من حاجتك.", "note_older": "بعد سن 65 ترتفع التوصية إلى 1.0-1.2 غ/كغ لإبطاء فقدان العضلات المرتبط بالعمر، والنتيجة محسوبة على هذا النطاق.", "num": "ar-EG-u-nu-latn", "ph_kg": "مثلًا 75", "ph_lb": "", "lb": false, "g": "غ", "gkg": "غ/كغ", "dash": "-"};
+const RANGES = {"health": [0.8, 1.0], "loss": [1.2, 1.6], "active": [1.4, 2.0], "muscle": [1.6, 2.2]};
+const OLDER = [1.0, 1.2];
+const LB = 2.20462;
+let goal = null, unit = 'kg';
+function fmt(n) { return Math.round(n).toLocaleString(S.num); }
+function fmtD(n, d) { return n.toLocaleString(S.num, { minimumFractionDigits: d, maximumFractionDigits: d }); }
+function showError(msg) {
+    const el = document.getElementById('errorMsg');
+    el.textContent = msg; el.classList.add('show');
+    setTimeout(() => el.classList.remove('show'), 4000);
+}
+function setUnit(u) {
+    unit = u;
+    document.getElementById('u_kg').classList.toggle('selected', u === 'kg');
+    document.getElementById('u_lb').classList.toggle('selected', u === 'lb');
+    document.getElementById('weight').placeholder = u === 'lb' ? S.ph_lb : S.ph_kg;
+}
+function selectGoal(g) {
+    goal = g;
+    Object.keys(RANGES).forEach(k => document.getElementById('goal_' + k).classList.toggle('selected', k === g));
+}
+function val(id) { return parseFloat(String(document.getElementById(id).value).replace(',', '.')); }
+function kg() { const w = val('weight'); return unit === 'lb' ? w / LB : w; }
+function goStep1() {
+    document.getElementById('step2').classList.remove('active');
+    document.getElementById('step1').classList.add('active');
+    document.getElementById('dot2').classList.remove('active', 'done');
+    document.getElementById('dot1').classList.add('active');
+}
+function goStep2() {
+    const age = val('age'), w = kg();
+    if (!w || w < 35 || w > 250) { showError(S.err_weight); return; }
+    if (!age || age < 18 || age > 100) { showError(S.err_age); return; }
+    document.getElementById('step1').classList.remove('active');
+    document.getElementById('step2').classList.add('active');
+    document.getElementById('dot1').classList.remove('active');
+    document.getElementById('dot1').classList.add('done');
+    document.getElementById('dot2').classList.add('active');
+}
+function calculate() {
+    if (!goal) { showError(S.err_goal); return; }
+    const age = val('age'), w = kg();
+    let [lo, hi] = RANGES[goal], older = false;
+    if (age >= 65 && goal === 'health') { [lo, hi] = OLDER; older = true; }   // PROT-AGE (Bauer 2013)
+    const gLo = Math.round(w * lo), gHi = Math.round(w * hi), mid = (gLo + gHi) / 2;
+    document.getElementById('gRange').textContent = fmt(gLo) + S.dash + fmt(gHi);
+    let f = fmtD(lo, 1) + S.dash + fmtD(hi, 1) + ' ' + S.gkg;
+    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + S.dash + fmtD(hi / LB, 2) + ' g/lb)';
+    document.getElementById('factor').textContent = f;
+    document.getElementById('meal4').textContent = '≈ ' + fmt(mid / 4) + ' ' + S.g;
+    document.getElementById('meal3').textContent = '≈ ' + fmt(mid / 3) + ' ' + S.g;
+    const msg = document.getElementById('resultMsg');
+    msg.innerHTML = '';
+    (older ? [S.note_older, S.note_weight] : [S.note_weight]).forEach(t => { const p = document.createElement('p'); p.textContent = t; msg.appendChild(p); });
+    document.getElementById('step2').classList.remove('active');
+    document.getElementById('step3').classList.add('active');
+    document.getElementById('dot2').classList.remove('active');
+    document.getElementById('dot2').classList.add('done');
+    document.getElementById('dot3').classList.add('active', 'done');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function restart() {
+    goal = null;
+    ['age', 'weight'].forEach(id => document.getElementById(id).value = '');
+    Object.keys(RANGES).forEach(k => document.getElementById('goal_' + k).classList.remove('selected'));
+    document.getElementById('step3').classList.remove('active');
+    document.getElementById('step1').classList.add('active');
+    document.getElementById('dot1').classList.add('active');
+    document.getElementById('dot1').classList.remove('done');
+    ['dot2', 'dot3'].forEach(id => document.getElementById(id).classList.remove('active', 'done'));
+}
+function toggleFaq(el) {
+    el.nextElementSibling.classList.toggle('open');
+    el.querySelector('.faq-icon').classList.toggle('open');
+}
+</script>
+<script src="/lang-switcher.js?v=3" defer></script>
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+</body>
+</html>

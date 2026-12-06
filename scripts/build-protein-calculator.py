@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Suu — Protein ihtiyacı hesaplayıcı sayfaları (TR / EN / RU / UK)
+Suu — Protein ihtiyacı hesaplayıcı sayfaları (TR / EN / RU / UK / DE / IT / AR)
 
 Search Console (2026-12-06): hesaplayıcılar sitenin en çok gösterim alan
 sayfaları; RU/UA'da kalori hesaplayıcısı sıralama tutuyor. "сколько белка
@@ -42,7 +42,7 @@ _spec = importlib.util.spec_from_file_location("calorie_calc", ROOT / "scripts" 
 _cal = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(_cal)
 SHARED_KEYS = ["lang", "dir", "locale", "num", "home", "blog", "faq_page", "llms", "llms_full", "nav",
-               "footer_home", "footer_priv", "dev", "city", "refs_h", "faq_h", "rel_h", "back", "recalc", "calc"]
+               "footer_home", "footer_priv", "dev", "city", "refs_h", "faq_h", "rel_h", "back", "recalc", "calc", "disclaimer"]
 
 REFS = [
     ("WHO/FAO/UNU — Protein and amino acid requirements in human nutrition. WHO Technical Report Series 935, 2007", "https://iris.who.int/handle/10665/43411"),
@@ -97,7 +97,7 @@ L["tr"] = dict(
            ("Lor peyniri", "100 g", "≈ 11 g"), ("Süt", "250 ml", "≈ 8 g"),
            ("Mercimek (pişmiş)", "200 g", "≈ 18 g"), ("Nohut (pişmiş)", "200 g", "≈ 18 g"),
            ("Fıstık ezmesi", "2 yemek kaşığı (32 g)", "≈ 7 g")],
-    food_note="Değerler yaklaşıktır{r8}; paketli ürünlerde etiketi kontrol et. Örnek: 120 g protein; 150 g tavuk göğsü, 2 yumurta, 150 g süzme yoğurt, 200 g mercimek ve bir bardak süt ile toplanabilir.",
+    food_note="Değerler yaklaşıktır{r8}; paketli ürünlerde etiketi kontrol et. Örnek: yaklaşık 120 g protein; 200 g tavuk göğsü, 3 yumurta, 150 g süzme yoğurt, 200 g mercimek ve bir bardak sütle toplanabilir.",
     safe_h="Proteini güne yay ve şunlara dikkat et",
     safe_items=["Kas gelişimi için öğün başına yaklaşık 0,4 g/kg, günde en az 4 öğün öneriliyor (70 kg için öğün başına ≈ 28 g).{r7} Proteinin çoğunu akşam yemeğine yığmak yerine güne yay.",
                 "Önce gerçek besinler gelir. Protein tozu yalnızca pratiklik sağlar; ihtiyacını yemekle karşılayabiliyorsan şart değil.",
@@ -152,7 +152,7 @@ L["en"] = dict(
            ("Cottage cheese", "100 g", "≈ 11 g"), ("Milk", "250 ml", "≈ 8 g"),
            ("Lentils (cooked)", "200 g", "≈ 18 g"), ("Chickpeas (cooked)", "200 g", "≈ 18 g"),
            ("Peanut butter", "2 tbsp (32 g)", "≈ 7 g")],
-    food_note="Values are approximate{r8}; check the label on packaged foods. Example: 120 g of protein can come from 150 g chicken breast, 2 eggs, 150 g Greek yogurt, 200 g lentils and a glass of milk.",
+    food_note="Values are approximate{r8}; check the label on packaged foods. Example: about 120 g of protein can come from 200 g chicken breast, 3 eggs, 150 g Greek yogurt, 200 g lentils and a glass of milk.",
     safe_h="Spread it out — and when to be careful",
     safe_items=["For muscle growth, about 0.4 g/kg per meal across at least 4 meals is recommended (≈ 28 g per meal at 70 kg).{r7} Spread your protein through the day instead of loading it all into dinner.",
                 "Food comes first. Protein powder is just convenient — you don't need it if you can meet your needs from meals.",
@@ -207,7 +207,7 @@ L["ru"] = dict(
            ("Греческий йогурт", "150 г", "≈ 15 г"), ("Молоко", "250 мл", "≈ 8 г"),
            ("Чечевица (варёная)", "200 г", "≈ 18 г"), ("Гречка (варёная)", "200 г", "≈ 7 г"),
            ("Арахисовая паста", "2 ст. л. (32 г)", "≈ 7 г")],
-    food_note="Значения приблизительные{r8}; для упакованных продуктов смотрите этикетку. Пример: 120 г белка можно набрать из 150 г куриной грудки, 2 яиц, 150 г творога, 200 г чечевицы и стакана молока.",
+    food_note="Значения приблизительные{r8}; для упакованных продуктов смотрите этикетку. Пример: около 120 г белка можно набрать из 200 г куриной грудки, 2 яиц, 100 г творога, 200 г чечевицы и стакана молока.",
     safe_h="Распределяйте белок и учитывайте ограничения",
     safe_items=["Для роста мышц рекомендуют около 0,4 г/кг на приём пищи и не менее 4 приёмов в день (≈ 28 г на приём при весе 70 кг).{r7} Распределяйте белок в течение дня, а не съедайте почти весь за ужином.",
                 "Сначала — обычная еда. Протеиновый порошок лишь удобен; если вы добираете норму едой, он не обязателен.",
@@ -262,7 +262,7 @@ L["uk"] = dict(
            ("Грецький йогурт", "150 г", "≈ 15 г"), ("Молоко", "250 мл", "≈ 8 г"),
            ("Сочевиця (варена)", "200 г", "≈ 18 г"), ("Гречка (варена)", "200 г", "≈ 7 г"),
            ("Арахісова паста", "2 ст. л. (32 г)", "≈ 7 г")],
-    food_note="Значення приблизні{r8}; для упакованих продуктів дивись етикетку. Приклад: 120 г білка можна набрати зі 150 г курячої грудки, 2 яєць, 150 г кисломолочного сиру, 200 г сочевиці та склянки молока.",
+    food_note="Значення приблизні{r8}; для упакованих продуктів дивись етикетку. Приклад: близько 120 г білка можна набрати з 200 г курячої грудки, 2 яєць, 100 г кисломолочного сиру, 200 г сочевиці та склянки молока.",
     safe_h="Розподіляй білок і зважай на обмеження",
     safe_items=["Для росту м'язів радять близько 0,4 г/кг на прийом їжі й щонайменше 4 прийоми на день (≈ 28 г на прийом при вазі 70 кг).{r7} Розподіляй білок упродовж дня, а не з'їдай майже весь за вечерею.",
                 "Спершу — звичайна їжа. Протеїновий порошок лише зручний; якщо добираєш норму їжею, він не обов'язковий.",
@@ -282,6 +282,169 @@ L["uk"] = dict(
     disclaimer="Інструмент надає загальну інформацію й не є медичною порадою. З індивідуальних питань звернися до фахівця.",
 )
 
+L["de"] = dict(
+    file="proteinbedarf-rechner.html",
+    title="Proteinbedarf berechnen: Wie viel Eiweiß am Tag? Rechner | Suu",
+    desc="Wie viel Eiweiß am Tag? Erwachsene 0,8 g/kg (DGE), mit Training 1,4–2,0, für Muskelaufbau 1,6–2,2 g/kg. Berechne deinen Proteinbedarf nach Gewicht und Ziel.",
+    keywords="proteinbedarf berechnen, proteinbedarf rechner, wie viel eiweiß am tag, eiweißbedarf berechnen, protein muskelaufbau, protein abnehmen, protein pro kg körpergewicht",
+    og_title="Proteinbedarf berechnen: Wie viel Eiweiß brauche ich am Tag?",
+    og_desc="Berechne deinen täglichen Proteinbedarf und die Menge pro Mahlzeit nach Gewicht, Alter und Ziel. Kostenlos und wissenschaftlich fundiert.",
+    app_name="Suu Proteinbedarf-Rechner",
+    app_desc="Kostenloses Online-Tool, das den täglichen Proteinbedarf und die Proteinmenge pro Mahlzeit aus Körpergewicht, Alter und Ziel (Gesundheit, Abnehmen, regelmäßiges Training, Muskelaufbau) berechnet.",
+    badge="💪 Kostenloses Online-Tool", h1="Proteinbedarf-<br>Rechner",
+    sub="Finde in Sekunden heraus, wie viel Gramm Eiweiß du am Tag brauchst und wie du sie auf deine Mahlzeiten verteilst.",
+    s1="Deine Angaben", age="Alter", weight="Gewicht (kg)", ph_age="z. B. 30", ph_weight="z. B. 75",
+    next="Weiter", s2="Dein Ziel",
+    goals={"health": ("Gesund bleiben", "Wenig Bewegung, kein Training"), "loss": ("Abnehmen", "Kaloriendefizit, kein Krafttraining"),
+           "active": ("Regelmäßiges Training", "Laufen, Schwimmen, Mannschaftssport"), "muscle": ("Muskeln aufbauen / erhalten", "Krafttraining")},
+    err_age="Gib ein gültiges Alter ein (18–100). Unter 18 ist der Bedarf anders — frag eine Fachperson.",
+    err_weight="Gib ein gültiges Gewicht ein (35–250 kg)", err_goal="Wähle dein Ziel",
+    daily="Dein täglicher Proteinbedarf", gday="g/Tag", per_meal="Pro Mahlzeit", meals4="bei 4 Mahlzeiten", meals3="bei 3 Mahlzeiten",
+    factor="Verwendete Spanne",
+    note_weight="Bei Übergewicht empfiehlt die DGE, mit dem Normalgewicht zu rechnen. Gib dann dein Zielgewicht statt deines aktuellen Gewichts ein — sonst fällt das Ergebnis zu hoch aus.",
+    note_older="Ab 65 steigt die Empfehlung auf 1,0–1,2 g/kg, um altersbedingtem Muskelabbau entgegenzuwirken; dein Ergebnis nutzt diese Spanne.",
+    cta_h="Behalte dein Protein in Suu im Blick",
+    cta_p="Beschreib deine Mahlzeit per Sprache oder Text — Suu ermittelt Eiweiß, Kohlenhydrate und Fett und zeigt deine Makros des Tages auf einem Bildschirm.",
+    how_h="So rechnen wir",
+    how_p=["Der Proteinbedarf hängt vor allem von deinem Körpergewicht ab und davon, was du tust. Der Rechner multipliziert dein Gewicht mit einer Gramm-pro-Kilo-Spanne, die zu deinem Ziel passt. Ausgangspunkt für gesunde, wenig aktive Erwachsene ist der Referenzwert von WHO und EFSA von 0,83 g pro kg; die DGE empfiehlt Erwachsenen 0,8 g/kg und ab 65 Jahren 1,0 g/kg.{r1}{r2}{r9}",
+           "Beim Abnehmen helfen 1,2–1,6 g/kg, satt zu bleiben und Muskelmasse zu erhalten.{r6} Für Menschen, die regelmäßig trainieren, hält die ISSN 1,4–2,0 g/kg für die meisten für ausreichend.{r4} Beim Krafttraining flacht der zusätzliche Muskelzuwachs bei etwa 1,6 g/kg ab; 2,2 g/kg gilt als obere Grenze.{r3} Ab 65 steigt die Untergrenze auf 1,0–1,2 g/kg.{r5}",
+           "Wichtig: Wer nur moderat Sport treibt (etwa 4- bis 5-mal pro Woche 30 Minuten mit mittlerer Intensität), braucht laut DGE kein zusätzliches Protein. Wähle dann „Gesund bleiben“.{r9}"],
+    goal_table=("Ziel", "g/kg", "Bei 70 kg"),
+    food_h="Wie viel Eiweiß steckt in Lebensmitteln?",
+    food_table=("Lebensmittel", "Portion", "Eiweiß"),
+    foods=[("Hähnchenbrust (gegart)", "100 g", "≈ 31 g"), ("Thunfisch aus der Dose (abgetropft)", "100 g", "≈ 25 g"),
+           ("Mageres Rinderhack (gegart)", "100 g", "≈ 26 g"), ("Lachs (gegart)", "100 g", "≈ 22 g"),
+           ("Ei", "1 großes (50 g)", "≈ 6 g"), ("Magerquark", "150 g", "≈ 18 g"),
+           ("Griechischer Joghurt", "150 g", "≈ 15 g"), ("Milch", "250 ml", "≈ 8 g"),
+           ("Linsen (gekocht)", "200 g", "≈ 18 g"), ("Kichererbsen (gekocht)", "200 g", "≈ 18 g"),
+           ("Erdnussbutter", "2 EL (32 g)", "≈ 7 g")],
+    food_note="Die Werte sind Richtwerte{r8}; bei verpackten Lebensmitteln gilt das Etikett. Beispiel: Rund 120 g Eiweiß ergeben sich aus 200 g Hähnchenbrust, 2 Eiern, 150 g Magerquark, 200 g Linsen und einem Glas Milch.",
+    safe_h="Protein verteilen — und wann Vorsicht gilt",
+    safe_items=["Für den Muskelaufbau werden etwa 0,4 g/kg pro Mahlzeit über mindestens 4 Mahlzeiten empfohlen (≈ 28 g pro Mahlzeit bei 70 kg).{r7} Verteile dein Eiweiß über den Tag, statt fast alles zum Abendessen zu essen.",
+                "Zuerst kommt normales Essen. Proteinpulver ist nur bequem; wenn du deinen Bedarf über Mahlzeiten deckst, brauchst du es nicht.",
+                "Bei einer Nierenerkrankung sollte deine Ärztin oder dein Arzt die Proteinmenge festlegen; eventuell muss sie begrenzt werden.",
+                "In Schwangerschaft und Stillzeit steigt der Bedarf, und unter 18 verändert das Wachstum die Rechnung. Sprich in diesen Fällen mit deiner Ärztin, deinem Arzt oder einer Ernährungsfachkraft."],
+    faq=[("Wie viel Eiweiß brauche ich am Tag?", "Für gesunde, wenig aktive Erwachsene empfiehlt die DGE 0,8 g pro kg Körpergewicht (≈ 56 g bei 70 kg), ab 65 Jahren 1,0 g/kg. Wer regelmäßig trainiert, liegt laut ISSN mit 1,4–2,0 g/kg richtig, für Muskelaufbau mit Krafttraining werden 1,6–2,2 g/kg empfohlen. Der Rechner oben gibt dir die Spanne für dein Gewicht und Ziel."),
+         ("Wie viel Protein brauche ich für den Muskelaufbau?", "Bei Krafttraining flacht der zusätzliche Muskelzuwachs bei etwa 1,6 g/kg ab; manche profitieren bis 2,2 g/kg. Bei 70 kg sind das etwa 112–154 g am Tag."),
+         ("Wie viel Eiweiß sollte ich beim Abnehmen essen?", "Im Kaloriendefizit helfen 1,2–1,6 g/kg, satt zu bleiben und Muskelmasse zu erhalten. Wenn du zusätzlich Krafttraining machst, peile 1,6–2,2 g/kg an. Bei Übergewicht rechne mit deinem Zielgewicht."),
+         ("Wie viel Eiweiß pro Mahlzeit? Kann der Körper mehr als 30 g verwerten?", "30 g sind keine feste Grenze — auch mehr wird verwertet. Für den Muskelaufbau werden etwa 0,4 g/kg pro Mahlzeit über mindestens 4 Mahlzeiten empfohlen. Bei 70 kg sind das rund 28 g pro Mahlzeit."),
+         ("Ist zu viel Eiweiß schädlich?", "Die Spannen dieses Rechners (bis 2,2 g/kg) sind Werte, die in der Sporternährungsforschung bei gesunden Erwachsenen verwendet werden. Bei einer Nierenerkrankung muss Protein eventuell begrenzt werden — die Menge legt deine Ärztin oder dein Arzt fest. In Schwangerschaft und Stillzeit steigt der Bedarf; sprich mit deiner Ärztin oder deinem Arzt."),
+         ("Ändert sich der Proteinbedarf ab 65?", "Ja. Die DGE empfiehlt ab 65 Jahren 1,0 g/kg, die PROT-AGE-Studiengruppe mindestens 1,0–1,2 g/kg pro Tag, um altersbedingtem Muskelabbau entgegenzuwirken; bei akuten oder chronischen Erkrankungen 1,2–1,5 g/kg.")],
+    local_ref=("Deutsche Gesellschaft für Ernährung (DGE) — Referenzwerte: Protein", "https://www.dge.de/wissenschaft/referenzwerte/protein/"),
+    related=[("Tool", "/kaloriendefizit-rechner.html", "Kalorienbedarf & Kaloriendefizit berechnen"),
+             ("Blog", "/blog/de/makroberechnung.html", "Makros berechnen: Protein, Kohlenhydrate und Fett"),
+             ("Ratgeber", "/blog/de/zunehmen-trotz-sport.html", "Seit ich Sport mache, nehme ich zu – warum?"),
+             ("Ratgeber", "/blog/de/warum-nehme-ich-nicht-ab.html", "Warum nehme ich nicht ab?")],
+)
+
+L["it"] = dict(
+    file="calcolatore-proteine.html",
+    title="Calcolo fabbisogno proteico: quante proteine al giorno? | Suu",
+    desc="Quante proteine al giorno? Adulti ~0,9 g/kg (LARN), con allenamento regolare 1,4–2,0, per la massa muscolare 1,6–2,2 g/kg. Calcola il tuo fabbisogno proteico.",
+    keywords="calcolo fabbisogno proteico, calcolatore proteine, quante proteine al giorno, fabbisogno proteico giornaliero, proteine per massa muscolare, proteine per dimagrire, proteine per kg di peso",
+    og_title="Calcolo fabbisogno proteico: quante proteine al giorno?",
+    og_desc="Calcola il fabbisogno giornaliero di proteine e la quantità per pasto in base a peso, età e obiettivo. Gratis e su basi scientifiche.",
+    app_name="Calcolatore del fabbisogno proteico Suu",
+    app_desc="Strumento online gratuito che calcola il fabbisogno giornaliero di proteine e le proteine per pasto in base a peso, età e obiettivo (salute, dimagrimento, allenamento regolare, massa muscolare).",
+    badge="💪 Strumento online gratuito", h1="Calcolatore del<br>fabbisogno proteico",
+    sub="Scopri in pochi secondi quanti grammi di proteine ti servono al giorno e come distribuirli nei pasti.",
+    s1="I tuoi dati", age="Età", weight="Peso (kg)", ph_age="es. 30", ph_weight="es. 75",
+    next="Avanti", s2="Il tuo obiettivo",
+    goals={"health": ("Restare in salute", "Poco movimento, niente allenamento"), "loss": ("Dimagrire", "Deficit calorico, senza pesi"),
+           "active": ("Allenamento regolare", "Corsa, nuoto, sport di squadra"), "muscle": ("Massa muscolare", "Allenamento con i pesi")},
+    err_age="Inserisci un'età valida (18–100). Sotto i 18 anni il fabbisogno è diverso: chiedi a un professionista.",
+    err_weight="Inserisci un peso valido (35–250 kg)", err_goal="Scegli il tuo obiettivo",
+    daily="Il tuo fabbisogno proteico giornaliero", gday="g/giorno", per_meal="Per pasto", meals4="con 4 pasti", meals3="con 3 pasti",
+    factor="Intervallo usato",
+    note_weight="Se hai molto peso da perdere (per esempio un IMC sopra 30), calcola con il peso obiettivo invece di quello attuale: altrimenti il risultato è più alto del necessario.",
+    note_older="Dopo i 65 anni la raccomandazione sale a 1,0–1,2 g/kg per rallentare la perdita muscolare legata all'età; il risultato usa questo intervallo.",
+    cta_h="Tieni traccia delle proteine con Suu",
+    cta_p="Descrivi il pasto a voce o per iscritto: Suu calcola proteine, carboidrati e grassi e mostra i macro della giornata in un'unica schermata.",
+    how_h="Come calcoliamo",
+    how_p=["Il fabbisogno proteico dipende soprattutto dal peso corporeo e da ciò che fai. Il calcolatore moltiplica il tuo peso per un intervallo di grammi per chilo adatto al tuo obiettivo. Per un adulto sano e poco attivo il punto di partenza è il valore di riferimento di OMS ed EFSA, 0,83 g per kg; in Italia i LARN della SINU indicano per gli adulti un'assunzione raccomandata di 0,9 g/kg.{r1}{r2}{r9}",
+           "Quando dimagrisci, 1,2–1,6 g/kg aiutano a restare sazio e a preservare la massa magra.{r6} Per chi si allena regolarmente, l'ISSN considera sufficienti per la maggior parte delle persone 1,4–2,0 g/kg.{r4} Con l'allenamento con i pesi, l'aumento di massa muscolare si appiattisce intorno a 1,6 g/kg, con 2,2 g/kg come limite superiore.{r3} Dopo i 65 anni il limite inferiore sale a 1,0–1,2 g/kg.{r5}"],
+    goal_table=("Obiettivo", "g/kg", "Per 70 kg"),
+    food_h="Quante proteine ci sono negli alimenti?",
+    food_table=("Alimento", "Porzione", "Proteine"),
+    foods=[("Petto di pollo (cotto)", "100 g", "≈ 31 g"), ("Tonno in scatola (sgocciolato)", "100 g", "≈ 25 g"),
+           ("Salmone (cotto)", "100 g", "≈ 22 g"), ("Bresaola", "50 g", "≈ 16 g"),
+           ("Uovo", "1 grande (50 g)", "≈ 6 g"), ("Yogurt greco", "150 g", "≈ 15 g"),
+           ("Ricotta", "100 g", "≈ 9–11 g"), ("Parmigiano Reggiano", "30 g", "≈ 10 g"),
+           ("Latte", "250 ml", "≈ 8 g"), ("Lenticchie (cotte)", "200 g", "≈ 18 g"),
+           ("Ceci (cotti)", "200 g", "≈ 18 g")],
+    food_note="I valori sono indicativi{r8}; per i prodotti confezionati controlla l'etichetta. Esempio: circa 120 g di proteine con 200 g di petto di pollo, 3 uova, 150 g di yogurt greco, 200 g di lenticchie e un bicchiere di latte.",
+    safe_h="Distribuisci le proteine e fai attenzione se…",
+    safe_items=["Per la crescita muscolare si consigliano circa 0,4 g/kg per pasto in almeno 4 pasti (≈ 28 g a pasto con 70 kg).{r7} Distribuisci le proteine nella giornata invece di concentrarle quasi tutte a cena.",
+                "Prima il cibo. Le proteine in polvere sono solo comode; se copri il fabbisogno con i pasti, non servono.",
+                "Se hai una malattia renale, la quantità di proteine deve stabilirla il medico: potrebbe essere necessario limitarla.",
+                "In gravidanza e durante l'allattamento il fabbisogno aumenta, e sotto i 18 anni la crescita cambia il calcolo. In questi casi parlane con il medico o con un dietista."],
+    faq=[("Quante proteine al giorno mi servono?", "Per un adulto sano e poco attivo i LARN indicano circa 0,9 g per kg di peso (≈ 63 g con 70 kg). Se ti alleni regolarmente si consigliano 1,4–2,0 g/kg, e 1,6–2,2 g/kg se fai pesi per aumentare la massa muscolare. Il calcolatore qui sopra ti dà l'intervallo in base a peso e obiettivo."),
+         ("Quante proteine servono per aumentare la massa muscolare?", "Con l'allenamento con i pesi l'aumento di massa muscolare si appiattisce intorno a 1,6 g/kg; alcune persone possono trarre beneficio fino a 2,2 g/kg. Con 70 kg sono circa 112–154 g al giorno."),
+         ("Quante proteine mangiare per dimagrire?", "In deficit calorico 1,2–1,6 g/kg aiutano a restare sazio e a preservare la massa magra. Se fai anche pesi, punta a 1,6–2,2 g/kg. Se hai molto peso da perdere, calcola con il peso obiettivo."),
+         ("Quante proteine per pasto? Il corpo ne usa più di 30 g?", "30 g non sono un limite rigido: anche il resto viene utilizzato. Per la crescita muscolare si consigliano circa 0,4 g/kg per pasto in almeno 4 pasti. Con 70 kg sono circa 28 g a pasto."),
+         ("Troppe proteine fanno male?", "Gli intervalli di questo calcolatore (fino a 2,2 g/kg) sono valori usati nella ricerca sulla nutrizione sportiva in adulti sani, e i LARN non fissano un livello massimo tollerabile perché le evidenze non lo consentono. Se hai una malattia renale le proteine potrebbero andare limitate: la quantità la decide il medico. In gravidanza e allattamento il fabbisogno aumenta; chiedi al medico."),
+         ("Il fabbisogno proteico cambia dopo i 65 anni?", "Sì. Il gruppo di studio PROT-AGE consiglia dopo i 65 anni almeno 1,0–1,2 g/kg al giorno per rallentare la perdita muscolare legata all'età, e 1,2–1,5 g/kg in caso di malattie acute o croniche.")],
+    local_ref=("SINU — LARN, Livelli di Assunzione di Riferimento di Nutrienti ed energia (V revisione)", "https://sinu.it/larn/"),
+    related=[("Strumento", "/calcolatore-deficit-calorico.html", "Calcolo fabbisogno calorico e deficit calorico"),
+             ("Blog", "/blog/it/calcolo-macro.html", "Come calcolare i macro: proteine, carboidrati e grassi"),
+             ("Guida", "/blog/it/peso-aumentato-con-allenamento.html", "Ho iniziato ad allenarmi e il peso è aumentato: perché?"),
+             ("Guida", "/blog/it/perche-non-dimagrisco.html", "Perché non dimagrisco?")],
+)
+
+L["ar"] = dict(
+    file="hasibat-al-protein.html", dash="-",
+    title="كم غرامًا من البروتين أحتاج يوميًا؟ حاسبة البروتين | Suu",
+    desc="كم بروتينًا تحتاج يوميًا؟ نحو 0.8 غ/كغ مع قلة الحركة، و1.4-2.0 مع التمرين المنتظم، و1.6-2.2 غ/كغ لبناء العضلات. احسب احتياجك حسب وزنك وهدفك.",
+    keywords="حاسبة البروتين, كم احتاج بروتين يوميا, احتياج البروتين اليومي, حساب البروتين حسب الوزن, بروتين لبناء العضلات, بروتين للتخسيس, كم غرام بروتين لكل كيلو",
+    og_title="حاسبة البروتين — كم غرامًا من البروتين أحتاج يوميًا؟",
+    og_desc="احسب احتياجك اليومي من البروتين والكمية لكل وجبة حسب الوزن والعمر والهدف. مجانية ومبنية على العلم.",
+    app_name="حاسبة البروتين من Suu",
+    app_desc="أداة مجانية على الإنترنت تحسب الاحتياج اليومي من البروتين والبروتين لكل وجبة من وزن الجسم والعمر والهدف (الصحة، إنقاص الوزن، التمرين المنتظم، بناء العضلات).",
+    badge="💪 أداة مجانية على الإنترنت", h1="حاسبة<br>البروتين",
+    sub="اعرف في ثوانٍ كم غرامًا من البروتين تحتاج يوميًا وكيف توزعها على وجباتك.",
+    s1="بياناتك", age="العمر", weight="الوزن (كغ)", ph_age="مثلًا 30", ph_weight="مثلًا 75",
+    next="متابعة", s2="هدفك",
+    goals={"health": ("البقاء بصحة جيدة", "حركة قليلة، بلا تمارين"), "loss": ("إنقاص الوزن", "عجز حراري، بلا تمارين قوة"),
+           "active": ("تمرين منتظم", "جري، سباحة، رياضات جماعية"), "muscle": ("بناء العضلات أو الحفاظ عليها", "تمارين القوة")},
+    err_age="أدخل عمرًا صحيحًا (18-100). الاحتياج مختلف لمن هم دون 18 عامًا، فاستشر مختصًا.",
+    err_weight="أدخل وزنًا صحيحًا (35-250 كغ)", err_goal="اختر هدفك",
+    daily="احتياجك اليومي من البروتين", gday="غ/يوم", per_meal="لكل وجبة", meals4="مع 4 وجبات", meals3="مع 3 وجبات",
+    factor="النطاق المستخدم",
+    note_weight="إذا كان لديك وزن زائد كبير (مثلًا مؤشر كتلة جسم فوق 30)، فاحسب بوزنك المستهدف لا بوزنك الحالي، وإلا ستكون النتيجة أعلى من حاجتك.",
+    note_older="بعد سن 65 ترتفع التوصية إلى 1.0-1.2 غ/كغ لإبطاء فقدان العضلات المرتبط بالعمر، والنتيجة محسوبة على هذا النطاق.",
+    cta_h="تابع البروتين في Suu",
+    cta_p="صف وجبتك بالصوت أو بالكتابة، فيحسب Suu البروتين والكربوهيدرات والدهون ويعرض الماكروز اليومية في شاشة واحدة.",
+    how_h="كيف نحسب؟",
+    how_p=["يعتمد احتياج البروتين أساسًا على وزن جسمك وعلى ما تفعله. تضرب الحاسبة وزنك في نطاق من الغرامات لكل كيلوغرام يناسب هدفك. ونقطة البداية للبالغ السليم قليل الحركة هي القيمة المرجعية لمنظمة الصحة العالمية والهيئة الأوروبية لسلامة الأغذية: 0.83 غ لكل كغ.{r1}{r2}",
+           "عند إنقاص الوزن، يساعد 1.2-1.6 غ/كغ على الشبع والحفاظ على الكتلة العضلية.{r6} ولمن يتمرنون بانتظام، ترى الجمعية الدولية للتغذية الرياضية (ISSN) أن 1.4-2.0 غ/كغ كافية لمعظم الناس.{r4} ومع تمارين القوة تتوقف زيادة العضلات الإضافية عند نحو 1.6 غ/كغ، ويُستخدم 2.2 غ/كغ حدًّا أعلى.{r3} وبعد سن 65 يرتفع الحد الأدنى إلى 1.0-1.2 غ/كغ.{r5}"],
+    goal_table=("الهدف", "غ/كغ", "لوزن 70 كغ"),
+    food_h="كم بروتينًا في الأطعمة الشائعة؟",
+    food_table=("الطعام", "الحصة", "البروتين"),
+    foods=[("صدر دجاج (مطبوخ)", "100 غ", "≈ 31 غ"), ("تونة معلبة (مصفّاة)", "100 غ", "≈ 25 غ"),
+           ("لحم بقري مفروم قليل الدهن (مطبوخ)", "100 غ", "≈ 26 غ"), ("سلمون (مطبوخ)", "100 غ", "≈ 22 غ"),
+           ("بيضة", "1 كبيرة (50 غ)", "≈ 6 غ"), ("زبادي يوناني", "150 غ", "≈ 15 غ"),
+           ("جبن قريش", "100 غ", "≈ 11 غ"), ("حليب", "250 مل", "≈ 8 غ"),
+           ("عدس (مطبوخ)", "200 غ", "≈ 18 غ"), ("حمص (مطبوخ)", "200 غ", "≈ 18 غ"),
+           ("فول مدمس", "200 غ", "≈ 15 غ")],
+    food_note="القيم تقريبية{r8}؛ تحقّق من الملصق في المنتجات المعبأة. مثال: يمكن الوصول إلى نحو 120 غ من البروتين بـ200 غ صدر دجاج و3 بيضات و150 غ زبادي يوناني و200 غ عدس وكوب حليب.",
+    safe_h="وزّع البروتين وانتبه في هذه الحالات",
+    safe_items=["لبناء العضلات يُنصح بنحو 0.4 غ/كغ في الوجبة على 4 وجبات يوميًا على الأقل (نحو 28 غ في الوجبة لوزن 70 كغ).{r7} وزّع البروتين على اليوم بدل أن تتناول معظمه في العشاء.",
+                "الطعام أولًا. مسحوق البروتين مجرد وسيلة مريحة، ولا تحتاج إليه إذا غطّيت احتياجك من الوجبات.",
+                "إذا كان لديك مرض في الكلى فليحدد طبيبك كمية البروتين، فقد يلزم تقليلها.",
+                "يرتفع الاحتياج أثناء الحمل والرضاعة، ودون 18 عامًا يغيّر النمو طريقة الحساب. في هذه الحالات استشر طبيبك أو أخصائي تغذية."],
+    faq=[("كم غرامًا من البروتين أحتاج يوميًا؟", "القيمة المرجعية للبالغ السليم قليل الحركة نحو 0.83 غ لكل كيلوغرام من وزن الجسم (نحو 58 غ لوزن 70 كغ). ومع التمرين المنتظم يُنصح بـ1.4-2.0 غ/كغ، ولبناء العضلات بتمارين القوة 1.6-2.2 غ/كغ. تعطيك الحاسبة أعلاه النطاق حسب وزنك وهدفك."),
+         ("كم أحتاج من البروتين لبناء العضلات؟", "مع تمارين القوة تتوقف زيادة العضلات الإضافية عند نحو 1.6 غ/كغ، وقد يستفيد بعض الأشخاص حتى 2.2 غ/كغ. لوزن 70 كغ يعني ذلك نحو 112-154 غ يوميًا."),
+         ("كم بروتينًا آكل لإنقاص الوزن؟", "في العجز الحراري يساعد 1.2-1.6 غ/كغ على الشبع والحفاظ على الكتلة العضلية. وإذا كنت تمارس تمارين القوة أيضًا فاستهدف 1.6-2.2 غ/كغ. وإذا كان لديك وزن زائد كبير فاحسب بوزنك المستهدف."),
+         ("كم بروتينًا في الوجبة الواحدة؟ هل يستفيد الجسم من أكثر من 30 غ؟", "30 غ ليست حدًّا صارمًا، فالزيادة تُستخدم أيضًا. لبناء العضلات يُنصح بنحو 0.4 غ/كغ في الوجبة على 4 وجبات يوميًا على الأقل، أي نحو 28 غ في الوجبة لوزن 70 كغ."),
+         ("هل الإفراط في البروتين ضار؟", "النطاقات التي تستخدمها هذه الحاسبة (حتى 2.2 غ/كغ) قيم تُستخدم في أبحاث التغذية الرياضية على بالغين أصحاء. أما مع أمراض الكلى فقد يلزم تقليل البروتين، ويحدد الطبيب الكمية. ويرتفع الاحتياج أثناء الحمل والرضاعة، فاستشيري طبيبك."),
+         ("هل يتغير احتياج البروتين بعد سن 65؟", "نعم. توصي مجموعة دراسة PROT-AGE بعد سن 65 بما لا يقل عن 1.0-1.2 غ/كغ يوميًا لإبطاء فقدان العضلات المرتبط بالعمر، وبـ1.2-1.5 غ/كغ لمن لديهم أمراض حادة أو مزمنة.")],
+    local_ref=None,
+    related=[("أداة", "/hasibat-al-ajz-al-harari.html", "حاسبة السعرات والعجز الحراري"),
+             ("مدونة", "/blog/ar/hisab-al-macro.html", "حساب الماكروز: البروتين والكربوهيدرات والدهون"),
+             ("دليل", "/blog/ar/ziyadat-alwazn-baad-arriyada.html", "بدأت الرياضة فلماذا زاد وزني؟"),
+             ("أداة", "/water-calculator-ar.html", "كم لترًا أشرب يوميًا حسب الوزن؟")],
+)
+
 for _lang, _c in L.items():
     for _k in SHARED_KEYS:
         _c.setdefault(_k, _cal.L[_lang][_k])
@@ -299,12 +462,17 @@ def sup(text: str) -> str:
 
 def dec(x: float, lang: str) -> str:
     s = f"{x:.1f}"
-    return s.replace(".", ",") if lang in ("tr", "ru", "uk") else s
+    return s.replace(".", ",") if lang in ("tr", "ru", "uk", "de", "it") else s
 
 
 def render(lang: str, c: dict) -> str:
     url = f"{BASE}/{c['file']}"
-    side = "left"
+    rtl = c["dir"] == "rtl"
+    side = "right" if rtl else "left"
+    dash = c.get("dash", "–")   # AR: ASCII tire — bidi'de aralık ters dönmesin (en dash ON, '-' ES)
+    font_link = ("https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300..800&display=swap" if rtl
+                 else "https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap")
+    font_family = "'Noto Sans Arabic'" if rtl else "'Inter'"
     refs = REFS + ([c["local_ref"]] if c.get("local_ref") else [])
     nav_hrefs = [c["home"], "/" + c["blog"]] + (["/" + c["faq_page"]] if c.get("faq_page") else [])
     nav = "\n".join(f'        <a href="{h}">{e(t)}</a>' for h, t in zip(nav_hrefs, c["nav"]))
@@ -322,7 +490,7 @@ def render(lang: str, c: dict) -> str:
         for k in GOAL_KEYS)
     g_unit = c["gday"].split("/")[0]
     goal_rows = "\n".join(
-        f'                <tr><td><strong>{e(c["goals"][k][0])}</strong> — {e(c["goals"][k][1])}</td><td>{dec(GOAL_RANGE[k][0], lang)}–{dec(GOAL_RANGE[k][1], lang)}</td><td>{round(70 * GOAL_RANGE[k][0])}–{round(70 * GOAL_RANGE[k][1])} {e(g_unit)}</td></tr>'
+        f'                <tr><td><strong>{e(c["goals"][k][0])}</strong> — {e(c["goals"][k][1])}</td><td>{dec(GOAL_RANGE[k][0], lang)}{dash}{dec(GOAL_RANGE[k][1], lang)}</td><td>{round(70 * GOAL_RANGE[k][0])}{dash}{round(70 * GOAL_RANGE[k][1])} {e(g_unit)}</td></tr>'
         for k in GOAL_KEYS)
     food_rows = "\n".join(f"                <tr><td>{e(f)}</td><td>{e(p)}</td><td><strong>{e(g)}</strong></td></tr>" for f, p, g in c["foods"])
     how = "\n".join(f"        <p>{sup(p)}</p>" for p in c["how_p"])
@@ -341,7 +509,7 @@ def render(lang: str, c: dict) -> str:
         "err_age": c["err_age"], "err_weight": c["err_weight"], "err_goal": c["err_goal"],
         "note_weight": c["note_weight"], "note_older": c["note_older"], "num": c["num"],
         "ph_kg": c["ph_weight"], "ph_lb": c.get("ph_weight_lb", ""), "lb": lb,
-        "g": g_unit, "gkg": c["goal_table"][1],
+        "g": g_unit, "gkg": c["goal_table"][1], "dash": dash,
     }, ensure_ascii=False)
     ranges_js = json.dumps({k: list(v) for k, v in GOAL_RANGE.items()})
     older_js = json.dumps(list(OLDER_HEALTH))
@@ -389,13 +557,13 @@ def render(lang: str, c: dict) -> str:
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="preconnect" href="https://cdnjs.cloudflare.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
+    <link href="{font_link}" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
 
     <style>
         * {{ margin: 0; padding: 0; box-sizing: border-box; }}
         html, body {{ overflow-x: hidden; }}
-        body {{ font-family: 'Inter', -apple-system, sans-serif; color: #222; background: #f8f5fc; line-height: 1.7; }}
+        body {{ font-family: {font_family}, -apple-system, sans-serif; color: #222; background: #f8f5fc; line-height: 1.7; }}
         .navbar {{ background: white; padding: 0 20px; height: 64px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 10px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 100; }}
         .nav-logo {{ display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 800; color: #5E35B1; text-decoration: none; }}
         .nav-links {{ display: flex; gap: 20px; }}
@@ -664,9 +832,9 @@ function calculate() {{
     let [lo, hi] = RANGES[goal], older = false;
     if (age >= 65 && goal === 'health') {{ [lo, hi] = OLDER; older = true; }}   // PROT-AGE (Bauer 2013)
     const gLo = Math.round(w * lo), gHi = Math.round(w * hi), mid = (gLo + gHi) / 2;
-    document.getElementById('gRange').textContent = fmt(gLo) + '–' + fmt(gHi);
-    let f = fmtD(lo, 1) + '–' + fmtD(hi, 1) + ' ' + S.gkg;
-    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + '–' + fmtD(hi / LB, 2) + ' g/lb)';
+    document.getElementById('gRange').textContent = fmt(gLo) + S.dash + fmt(gHi);
+    let f = fmtD(lo, 1) + S.dash + fmtD(hi, 1) + ' ' + S.gkg;
+    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + S.dash + fmtD(hi / LB, 2) + ' g/lb)';
     document.getElementById('factor').textContent = f;
     document.getElementById('meal4').textContent = '≈ ' + fmt(mid / 4) + ' ' + S.g;
     document.getElementById('meal3').textContent = '≈ ' + fmt(mid / 3) + ' ' + S.g;

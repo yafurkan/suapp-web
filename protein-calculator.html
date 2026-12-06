@@ -13,7 +13,10 @@
     <!-- Hreflang cluster (auto-injected) -->
     <link rel="alternate" hreflang="tr" href="https://suuapp.com/protein-hesaplayici.html">
     <link rel="alternate" hreflang="en" href="https://suuapp.com/protein-calculator.html">
+    <link rel="alternate" hreflang="ar" href="https://suuapp.com/hasibat-al-protein.html">
     <link rel="alternate" hreflang="ru" href="https://suuapp.com/kalkulyator-belka.html">
+    <link rel="alternate" hreflang="de" href="https://suuapp.com/proteinbedarf-rechner.html">
+    <link rel="alternate" hreflang="it" href="https://suuapp.com/calcolatore-proteine.html">
     <link rel="alternate" hreflang="uk" href="https://suuapp.com/kalkulyator-bilka.html">
     <link rel="alternate" hreflang="x-default" href="https://suuapp.com/protein-calculator.html">
 
@@ -328,7 +331,7 @@
             </tbody>
         </table>
         </div>
-        <p class="note">Values are approximate<sup><a href="#ref8">8</a></sup>; check the label on packaged foods. Example: 120 g of protein can come from 150 g chicken breast, 2 eggs, 150 g Greek yogurt, 200 g lentils and a glass of milk.</p>
+        <p class="note">Values are approximate<sup><a href="#ref8">8</a></sup>; check the label on packaged foods. Example: about 120 g of protein can come from 200 g chicken breast, 3 eggs, 150 g Greek yogurt, 200 g lentils and a glass of milk.</p>
     </section>
 
     <section class="section" style="padding-top:0">
@@ -389,7 +392,7 @@
 </footer>
 
 <script>
-const S = {"err_age": "Enter a valid age (18–100). Under 18, needs are different — ask a professional.", "err_weight": "Enter a valid weight (35–250 kg / 77–550 lb)", "err_goal": "Select your goal", "note_weight": "If you have a lot of weight to lose (e.g. a BMI over 30), calculate with your goal weight rather than your current weight — otherwise the result comes out higher than you need.", "note_older": "Over 65, the recommendation rises to 1.0–1.2 g/kg to slow age-related muscle loss; your result uses that range.", "num": "en-US", "ph_kg": "e.g. 75", "ph_lb": "e.g. 165", "lb": true, "g": "g", "gkg": "g/kg"};
+const S = {"err_age": "Enter a valid age (18–100). Under 18, needs are different — ask a professional.", "err_weight": "Enter a valid weight (35–250 kg / 77–550 lb)", "err_goal": "Select your goal", "note_weight": "If you have a lot of weight to lose (e.g. a BMI over 30), calculate with your goal weight rather than your current weight — otherwise the result comes out higher than you need.", "note_older": "Over 65, the recommendation rises to 1.0–1.2 g/kg to slow age-related muscle loss; your result uses that range.", "num": "en-US", "ph_kg": "e.g. 75", "ph_lb": "e.g. 165", "lb": true, "g": "g", "gkg": "g/kg", "dash": "–"};
 const RANGES = {"health": [0.8, 1.0], "loss": [1.2, 1.6], "active": [1.4, 2.0], "muscle": [1.6, 2.2]};
 const OLDER = [1.0, 1.2];
 const LB = 2.20462;
@@ -435,9 +438,9 @@ function calculate() {
     let [lo, hi] = RANGES[goal], older = false;
     if (age >= 65 && goal === 'health') { [lo, hi] = OLDER; older = true; }   // PROT-AGE (Bauer 2013)
     const gLo = Math.round(w * lo), gHi = Math.round(w * hi), mid = (gLo + gHi) / 2;
-    document.getElementById('gRange').textContent = fmt(gLo) + '–' + fmt(gHi);
-    let f = fmtD(lo, 1) + '–' + fmtD(hi, 1) + ' ' + S.gkg;
-    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + '–' + fmtD(hi / LB, 2) + ' g/lb)';
+    document.getElementById('gRange').textContent = fmt(gLo) + S.dash + fmt(gHi);
+    let f = fmtD(lo, 1) + S.dash + fmtD(hi, 1) + ' ' + S.gkg;
+    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + S.dash + fmtD(hi / LB, 2) + ' g/lb)';
     document.getElementById('factor').textContent = f;
     document.getElementById('meal4').textContent = '≈ ' + fmt(mid / 4) + ' ' + S.g;
     document.getElementById('meal3').textContent = '≈ ' + fmt(mid / 3) + ' ' + S.g;

@@ -13,7 +13,10 @@
     <!-- Hreflang cluster (auto-injected) -->
     <link rel="alternate" hreflang="tr" href="https://suuapp.com/protein-hesaplayici.html">
     <link rel="alternate" hreflang="en" href="https://suuapp.com/protein-calculator.html">
+    <link rel="alternate" hreflang="ar" href="https://suuapp.com/hasibat-al-protein.html">
     <link rel="alternate" hreflang="ru" href="https://suuapp.com/kalkulyator-belka.html">
+    <link rel="alternate" hreflang="de" href="https://suuapp.com/proteinbedarf-rechner.html">
+    <link rel="alternate" hreflang="it" href="https://suuapp.com/calcolatore-proteine.html">
     <link rel="alternate" hreflang="uk" href="https://suuapp.com/kalkulyator-bilka.html">
     <link rel="alternate" hreflang="x-default" href="https://suuapp.com/protein-calculator.html">
 
@@ -327,7 +330,7 @@
             </tbody>
         </table>
         </div>
-        <p class="note">Значення приблизні<sup><a href="#ref8">8</a></sup>; для упакованих продуктів дивись етикетку. Приклад: 120 г білка можна набрати зі 150 г курячої грудки, 2 яєць, 150 г кисломолочного сиру, 200 г сочевиці та склянки молока.</p>
+        <p class="note">Значення приблизні<sup><a href="#ref8">8</a></sup>; для упакованих продуктів дивись етикетку. Приклад: близько 120 г білка можна набрати з 200 г курячої грудки, 2 яєць, 100 г кисломолочного сиру, 200 г сочевиці та склянки молока.</p>
     </section>
 
     <section class="section" style="padding-top:0">
@@ -387,7 +390,7 @@
 </footer>
 
 <script>
-const S = {"err_age": "Введи коректний вік (18–100). До 18 років потреба інша — звернися до фахівця.", "err_weight": "Введи коректну вагу (35–250 кг)", "err_goal": "Обери ціль", "note_weight": "Якщо в тебе велика зайва вага (наприклад, ІМТ понад 30), рахуй за цільовою вагою, а не поточною — інакше результат буде завищеним.", "note_older": "Після 65 років рекомендація зростає до 1,0–1,2 г/кг, щоб уповільнити вікову втрату м'язів; результат розраховано за цим діапазоном.", "num": "uk-UA", "ph_kg": "напр. 75", "ph_lb": "", "lb": false, "g": "г", "gkg": "г/кг"};
+const S = {"err_age": "Введи коректний вік (18–100). До 18 років потреба інша — звернися до фахівця.", "err_weight": "Введи коректну вагу (35–250 кг)", "err_goal": "Обери ціль", "note_weight": "Якщо в тебе велика зайва вага (наприклад, ІМТ понад 30), рахуй за цільовою вагою, а не поточною — інакше результат буде завищеним.", "note_older": "Після 65 років рекомендація зростає до 1,0–1,2 г/кг, щоб уповільнити вікову втрату м'язів; результат розраховано за цим діапазоном.", "num": "uk-UA", "ph_kg": "напр. 75", "ph_lb": "", "lb": false, "g": "г", "gkg": "г/кг", "dash": "–"};
 const RANGES = {"health": [0.8, 1.0], "loss": [1.2, 1.6], "active": [1.4, 2.0], "muscle": [1.6, 2.2]};
 const OLDER = [1.0, 1.2];
 const LB = 2.20462;
@@ -433,9 +436,9 @@ function calculate() {
     let [lo, hi] = RANGES[goal], older = false;
     if (age >= 65 && goal === 'health') { [lo, hi] = OLDER; older = true; }   // PROT-AGE (Bauer 2013)
     const gLo = Math.round(w * lo), gHi = Math.round(w * hi), mid = (gLo + gHi) / 2;
-    document.getElementById('gRange').textContent = fmt(gLo) + '–' + fmt(gHi);
-    let f = fmtD(lo, 1) + '–' + fmtD(hi, 1) + ' ' + S.gkg;
-    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + '–' + fmtD(hi / LB, 2) + ' g/lb)';
+    document.getElementById('gRange').textContent = fmt(gLo) + S.dash + fmt(gHi);
+    let f = fmtD(lo, 1) + S.dash + fmtD(hi, 1) + ' ' + S.gkg;
+    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + S.dash + fmtD(hi / LB, 2) + ' g/lb)';
     document.getElementById('factor').textContent = f;
     document.getElementById('meal4').textContent = '≈ ' + fmt(mid / 4) + ' ' + S.g;
     document.getElementById('meal3').textContent = '≈ ' + fmt(mid / 3) + ' ' + S.g;
