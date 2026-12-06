@@ -98,7 +98,8 @@ L["tr"] = dict(
     related=[("Blog", "/blog/kalori-acigi.html", "Kalori açığı nedir ve nasıl oluşturulur?"),
              ("Blog", "/blog/makro-hesaplama.html", "Makro hesaplama: protein, karbonhidrat, yağ"),
              ("Rehber", "/blog/neden-kilo-veremiyorum.html", "Neden kilo veremiyorum? 7 neden"),
-             ("Araç", "/su-hesaplayici.html", "Günlük su ihtiyacı hesaplayıcı")],
+             ("Araç", "/su-hesaplayici.html", "Günlük su ihtiyacı hesaplayıcı"),
+             ("Araç", "/protein-hesaplayici.html", "Günlük protein ihtiyacı hesaplayıcı")],
     disclaimer="Bu araç genel bilgi verir, tıbbi tavsiye değildir. Kişisel ihtiyacın için bir sağlık uzmanına danış.",
     footer_home="Ana Sayfa", footer_priv="Gizlilik", dev="Geliştiren", city="İstanbul, Türkiye",
 )
@@ -151,7 +152,8 @@ L["en"] = dict(
     related=[("Blog", "/blog/en/calorie-deficit.html", "What is a calorie deficit?"),
              ("Blog", "/blog/en/macro-calculation.html", "How to calculate your macros"),
              ("Guide", "/blog/en/why-am-i-not-losing-weight.html", "Why am I not losing weight?"),
-             ("Tool", "/water-calculator.html", "Daily water intake calculator")],
+             ("Tool", "/water-calculator.html", "Daily water intake calculator"),
+             ("Tool", "/protein-calculator.html", "Protein calculator: how much protein a day?")],
     disclaimer="This tool provides general information and is not medical advice. Consult a healthcare professional for your individual needs.",
     footer_home="Home", footer_priv="Privacy", dev="Developed by", city="Istanbul, Turkey",
 )
@@ -257,7 +259,8 @@ L["ru"] = dict(
     related=[("Блог", "/blog/ru/deficit-kalorij.html", "Что такое дефицит калорий"),
              ("Блог", "/blog/ru/raschet-makrosov.html", "Расчёт макросов"),
              ("Руководство", "/blog/ru/pochemu-ne-hudeyu.html", "Почему я не худею?"),
-             ("Инструмент", "/water-calculator-ru.html", "Калькулятор нормы воды")],
+             ("Инструмент", "/water-calculator-ru.html", "Калькулятор нормы воды"),
+             ("Инструмент", "/kalkulyator-belka.html", "Калькулятор нормы белка")],
     disclaimer="Инструмент даёт общую информацию и не является медицинской консультацией. По индивидуальным вопросам обратитесь к специалисту.",
     footer_home="Главная", footer_priv="Конфиденциальность", dev="Разработчик", city="Стамбул, Турция",
 )
@@ -416,7 +419,8 @@ L["uk"] = dict(
     related=[("Блог", "/blog/uk/defitsyt-kaloriy.html", "Що таке дефіцит калорій"),
              ("Блог", "/blog/uk/rozrakhunok-makrosiv.html", "Розрахунок макросів"),
              ("Посібник", "/blog/uk/chomu-ya-ne-khudnu.html", "Чому я не худну?"),
-             ("Посібник", "/blog/uk/khodba-chy-bih.html", "Ходьба чи біг для схуднення?")],
+             ("Посібник", "/blog/uk/khodba-chy-bih.html", "Ходьба чи біг для схуднення?"),
+             ("Інструмент", "/kalkulyator-bilka.html", "Калькулятор норми білка")],
     disclaimer="Інструмент надає загальну інформацію й не є медичною порадою. З індивідуальних питань звернися до фахівця.",
     footer_home="Головна", footer_priv="Конфіденційність", dev="Розробник", city="Стамбул, Туреччина",
 )
