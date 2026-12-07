@@ -39,7 +39,8 @@ GENERATED_MARK = "ÜRETİLMİŞ DOSYA"
 LINKS: dict[str, list[str]] = {
     # zorunlu: yamyamlık sınırları — eski yazı derin cevaba yönlendirir
     "kalori-acigi": ["neden-kilo-veremiyorum", "spora-baslayinca-kilo-artisi", "new-year-weight-loss-plan", "christmas-calories",
-                     "kalorien-weihnachten", "abnehmen-nach-weihnachten", "calorie-natale", "dieta-dopo-le-feste"],
+                     "kalorien-weihnachten", "abnehmen-nach-weihnachten", "calorie-natale", "dieta-dopo-le-feste",
+                     "kalorii-novogodnego-stola", "pohudet-posle-prazdnikov", "kaloriyi-svyatkovoho-stolu", "yak-skhudnuty-pislya-svyat"],
     "kilo-ve-su": ["neden-kilo-veremiyorum", "gece-atistirmasini-birakmak", "spora-baslayinca-kilo-artisi", "new-year-weight-loss-plan"],
     "susuzluk-belirtileri": ["neden-hep-yorgunum", "ramazanda-spor"],
     # konu komşuları
