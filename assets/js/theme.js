@@ -28,7 +28,9 @@
         de: ['Zum dunklen Modus wechseln', 'Zum hellen Modus wechseln'],
         it: ['Passa al tema scuro', 'Passa al tema chiaro'],
         uk: ['Увімкнути темну тему', 'Увімкнути світлу тему'],
-        hi: ['डार्क मोड चालू करें', 'लाइट मोड चालू करें']
+        hi: ['डार्क मोड चालू करें', 'लाइट मोड चालू करें'],
+        es: ['Cambiar al modo oscuro', 'Cambiar al modo claro'],
+        fr: ['Passer au mode sombre', 'Passer au mode clair']
     };
 
     var MOON = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>';

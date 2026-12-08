@@ -1,7 +1,7 @@
 /**
  * Suu — Yasal sayfalar (gizlilik politikası, kullanım şartları)
  *
- * Yedi dil tek URL'de durur; her dil bir .legal-doc bloğu:
+ * On dil tek URL'de durur; her dil bir .legal-doc bloğu:
  *   <div class="legal-doc" data-lang="en" data-title="…" data-updated="…">
  * Bu dosya seçili dili gösterir, içindekiler listesini o dilin
  * başlıklarından kurar ve sayfa kabuğundaki metinleri (menü düğmesi,
@@ -16,7 +16,7 @@
 (function () {
     'use strict';
 
-    var SUPPORTED = ['tr', 'en', 'ar', 'ru', 'de', 'it', 'uk'];
+    var SUPPORTED = ['tr', 'en', 'ar', 'ru', 'de', 'it', 'uk', 'es', 'fr', 'hi'];
 
     var UI = {
         tr: { toc: 'İçindekiler', top: 'Başa dön', cta: 'Ücretsiz İndir', skip: 'İçeriğe geç', langs: 'Dil seçimi', docs: 'Yasal belgeler' },
@@ -25,28 +25,32 @@
         ru: { toc: 'Содержание', top: 'Наверх', cta: 'Скачать бесплатно', skip: 'Перейти к содержимому', langs: 'Язык', docs: 'Юридические документы' },
         de: { toc: 'Inhalt', top: 'Nach oben', cta: 'Gratis laden', skip: 'Zum Inhalt springen', langs: 'Sprache', docs: 'Rechtliche Dokumente' },
         it: { toc: 'Indice', top: 'Torna su', cta: 'Scarica gratis', skip: 'Vai al contenuto', langs: 'Lingua', docs: 'Documenti legali' },
-        uk: { toc: 'Зміст', top: 'Нагору', cta: 'Завантажити безкоштовно', skip: 'Перейти до вмісту', langs: 'Мова', docs: 'Юридичні документи' }
+        uk: { toc: 'Зміст', top: 'Нагору', cta: 'Завантажити безкоштовно', skip: 'Перейти до вмісту', langs: 'Мова', docs: 'Юридичні документи' },
+        es: { toc: 'Contenido', top: 'Volver arriba', cta: 'Descargar gratis', skip: 'Saltar al contenido', langs: 'Idioma', docs: 'Documentos legales' },
+        fr: { toc: 'Sommaire', top: 'Retour en haut', cta: 'Télécharger gratuitement', skip: 'Aller au contenu', langs: 'Langue', docs: 'Documents juridiques' },
+        hi: { toc: 'विषय-सूची', top: 'ऊपर जाएँ', cta: 'मुफ़्त डाउनलोड करें', skip: 'सामग्री पर जाएँ', langs: 'भाषा', docs: 'कानूनी दस्तावेज़' }
     };
 
     // Alt bilgideki belge bağlantıları — adlar her sayfanın kendi başlığından
     var DOCS = {
         privacy: {
             href: '/gizlilik-politikasi.html',
-            name: { tr: 'Gizlilik Politikası', en: 'Privacy Policy', ar: 'سياسة الخصوصية', ru: 'Политика конфиденциальности', de: 'Datenschutzerklärung', it: 'Informativa sulla privacy', uk: 'Політика конфіденційності' }
+            name: { tr: 'Gizlilik Politikası', en: 'Privacy Policy', ar: 'سياسة الخصوصية', ru: 'Политика конфиденциальности', de: 'Datenschutzerklärung', it: 'Informativa sulla privacy', uk: 'Політика конфіденційності', es: 'Política de privacidad', fr: 'Politique de confidentialité', hi: 'गोपनीयता नीति' }
         },
         terms: {
             href: '/kullanim-sartlari.html',
-            name: { tr: 'Kullanım Şartları', en: 'Terms of Use', ar: 'شروط الاستخدام', ru: 'Условия использования', de: 'Nutzungsbedingungen', it: 'Termini di utilizzo', uk: 'Умови використання' }
+            name: { tr: 'Kullanım Şartları', en: 'Terms of Use', ar: 'شروط الاستخدام', ru: 'Условия использования', de: 'Nutzungsbedingungen', it: 'Termini di utilizzo', uk: 'Умови використання', es: 'Términos de uso', fr: "Conditions d'utilisation", hi: 'उपयोग की शर्तें' }
         },
         deletion: {
             href: '/delete-account.html',
-            name: { tr: 'Hesap Silme', en: 'Delete Account', ar: 'حذف الحساب', ru: 'Удаление аккаунта', de: 'Konto löschen', it: "Eliminazione dell'account", uk: 'Видалення облікового запису' }
+            name: { tr: 'Hesap Silme', en: 'Delete Account', ar: 'حذف الحساب', ru: 'Удаление аккаунта', de: 'Konto löschen', it: "Eliminazione dell'account", uk: 'Видалення облікового запису', es: 'Eliminar cuenta', fr: 'Supprimer le compte', hi: 'खाता हटाएँ' }
         }
     };
 
     var HOME = {
         tr: '/', en: '/hosgeldiniz-en.html', ar: '/hosgeldiniz-ar.html', ru: '/hosgeldiniz-ru.html',
-        de: '/hosgeldiniz-de.html', it: '/hosgeldiniz-it.html', uk: '/hosgeldiniz-uk.html'
+        de: '/hosgeldiniz-de.html', it: '/hosgeldiniz-it.html', uk: '/hosgeldiniz-uk.html',
+        es: '/hosgeldiniz-en.html', fr: '/hosgeldiniz-en.html', hi: '/hosgeldiniz-hi.html'
     };
 
     var NUM_RE = /^\s*(\d+)\.\s+/;        // "1. Veri Sorumlusu"
