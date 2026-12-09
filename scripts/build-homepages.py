@@ -63,7 +63,10 @@ def shot(platform: str, lang: str, slug: str) -> str:
     varsa onu basıyoruz; JS zinciri emniyet ağı olarak kalıyor.
     """
     base = ROOT / "assets" / "screenshots" / platform
-    for code in (lang, "tr"):
+    # Kendi görüntüsü olmayan dil (fr/es, 2026-12) Türkçe arayüz yerine
+    # İngilizce arayüzü göstersin; Türkçe yalnızca son çare.
+    chain = (lang, "tr") if lang == "tr" else (lang, "en", "tr")
+    for code in chain:
         if (base / code / f"{slug}.webp").exists():
             return f"/assets/screenshots/{platform}/{code}/{slug}.webp"
     return "/assets/screenshots/_placeholder.svg"

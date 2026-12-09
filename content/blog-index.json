@@ -3,7 +3,7 @@
   "categories": [
     {
       "key": "calories", "emoji": "🔥", "color": "#E65100", "bg": "#FFF3E0",
-      "label": {"tr": "Kalori ve Beslenme", "en": "Calories & Nutrition", "ar": "السعرات والتغذية", "ru": "Калории и питание", "de": "Kalorien & Ernährung", "it": "Calorie e alimentazione", "uk": "Калорії та харчування"},
+      "label": {"tr": "Kalori ve Beslenme", "en": "Calories & Nutrition", "ar": "السعرات والتغذية", "ru": "Калории и питание", "de": "Kalorien & Ernährung", "it": "Calorie e alimentazione", "uk": "Калорії та харчування", "fr": "Calories et nutrition", "es": "Calorías y nutrición"},
       "desc": {
         "tr": "Kalori açığı, makrolar, fotoğrafla kalori sayma ve kilo vermenin takıldığı yerler.",
         "en": "Calorie deficits, macros, photo calorie counting and why weight loss stalls.",
@@ -11,12 +11,14 @@
         "ru": "Дефицит калорий, макросы, подсчёт калорий по фото и почему вес стоит на месте.",
         "de": "Kaloriendefizit, Makros, Kalorien per Foto zählen und warum das Abnehmen stockt.",
         "it": "Deficit calorico, macro, conteggio delle calorie con foto e perché il peso si blocca.",
-        "uk": "Дефіцит калорій, макроси, підрахунок калорій за фото і чому вага стоїть на місці."
+        "uk": "Дефіцит калорій, макроси, підрахунок калорій за фото і чому вага стоїть на місці.",
+        "fr": "Déficit calorique, macros, comptage des calories par photo et pourquoi la perte de poids stagne.",
+        "es": "Déficit calórico, macros, contar calorías con foto y por qué se estanca la pérdida de peso."
       }
     },
     {
       "key": "exercise", "emoji": "🏃", "color": "#2E7D32", "bg": "#E8F5E9",
-      "label": {"tr": "Egzersiz ve Spor", "en": "Exercise & Fitness", "ar": "الرياضة واللياقة", "ru": "Спорт и тренировки", "de": "Sport & Training", "it": "Sport e allenamento", "uk": "Спорт і тренування"},
+      "label": {"tr": "Egzersiz ve Spor", "en": "Exercise & Fitness", "ar": "الرياضة واللياقة", "ru": "Спорт и тренировки", "de": "Sport & Training", "it": "Sport e allenamento", "uk": "Спорт і тренування", "fr": "Sport et entraînement", "es": "Deporte y entrenamiento"},
       "desc": {
         "tr": "Egzersizde yakılan kalori, motivasyon, oruçluyken spor ve doğru antrenman seçimi.",
         "en": "Calories burned in exercise, motivation, training while fasting and choosing the right workout.",
@@ -24,12 +26,14 @@
         "ru": "Сколько калорий сжигают тренировки, мотивация, спорт во время поста и выбор нагрузки.",
         "de": "Kalorienverbrauch beim Sport, Motivation, Training beim Fasten und die richtige Belastung.",
         "it": "Calorie bruciate con l'esercizio, motivazione, sport durante il digiuno e scelta dell'allenamento.",
-        "uk": "Скільки калорій спалюють тренування, мотивація, спорт під час посту і вибір навантаження."
+        "uk": "Скільки калорій спалюють тренування, мотивація, спорт під час посту і вибір навантаження.",
+        "fr": "Calories brûlées à l'entraînement, motivation, sport pendant le jeûne et choix de l'effort.",
+        "es": "Calorías quemadas al entrenar, motivación, deporte durante el ayuno y cómo elegir el entrenamiento."
       }
     },
     {
       "key": "water", "emoji": "💧", "color": "#0277BD", "bg": "#E1F5FE",
-      "label": {"tr": "Su ve Hidrasyon", "en": "Water & Hydration", "ar": "الماء والترطيب", "ru": "Вода и гидратация", "de": "Wasser & Trinken", "it": "Acqua e idratazione", "uk": "Вода та гідратація"},
+      "label": {"tr": "Su ve Hidrasyon", "en": "Water & Hydration", "ar": "الماء والترطيب", "ru": "Вода и гидратация", "de": "Wasser & Trinken", "it": "Acqua e idratazione", "uk": "Вода та гідратація", "fr": "Eau et hydratation", "es": "Agua e hidratación"},
       "desc": {
         "tr": "Günde ne kadar su gerekir, susuzluk belirtileri, su içme alışkanlığı ve su takibi.",
         "en": "How much water you need, signs of dehydration, building the habit and tracking it.",
@@ -37,12 +41,14 @@
         "ru": "Сколько воды нужно, признаки обезвоживания, привычка пить воду и её отслеживание.",
         "de": "Wie viel Wasser du brauchst, Anzeichen von Dehydrierung, Trinkgewohnheit und Tracking.",
         "it": "Quanta acqua serve, segnali di disidratazione, l'abitudine di bere e come monitorarla.",
-        "uk": "Скільки води потрібно, ознаки зневоднення, звичка пити воду та її відстеження."
+        "uk": "Скільки води потрібно, ознаки зневоднення, звичка пити воду та її відстеження.",
+        "fr": "Combien d'eau boire, signes de déshydratation, l'habitude de boire et son suivi.",
+        "es": "Cuánta agua necesitas, señales de deshidratación, el hábito de beber y cómo registrarlo."
       }
     },
     {
       "key": "drinks", "emoji": "☕", "color": "#6D4C41", "bg": "#EFEBE9",
-      "label": {"tr": "Kahve, Çay ve İçecekler", "en": "Coffee, Tea & Drinks", "ar": "القهوة والشاي والمشروبات", "ru": "Кофе, чай и напитки", "de": "Kaffee, Tee & Getränke", "it": "Caffè, tè e bevande", "uk": "Кава, чай і напої"},
+      "label": {"tr": "Kahve, Çay ve İçecekler", "en": "Coffee, Tea & Drinks", "ar": "القهوة والشاي والمشروبات", "ru": "Кофе, чай и напитки", "de": "Kaffee, Tee & Getränke", "it": "Caffè, tè e bevande", "uk": "Кава, чай і напої", "fr": "Café, thé et boissons", "es": "Café, té y bebidas"},
       "desc": {
         "tr": "Kafein sınırları, çay ve kahvenin su yerine geçip geçmediği, şekerli ve alkollü içecekler.",
         "en": "Caffeine limits, whether tea and coffee count as water, sugary and alcoholic drinks.",
@@ -50,12 +56,14 @@
         "ru": "Нормы кофеина, считаются ли чай и кофе водой, сладкие и алкогольные напитки.",
         "de": "Koffeingrenzen, ob Tee und Kaffee als Wasser zählen, süße und alkoholische Getränke.",
         "it": "Limiti di caffeina, se tè e caffè contano come acqua, bevande zuccherate e alcoliche.",
-        "uk": "Норми кофеїну, чи рахуються чай і кава як вода, солодкі та алкогольні напої."
+        "uk": "Норми кофеїну, чи рахуються чай і кава як вода, солодкі та алкогольні напої.",
+        "fr": "Limites de caféine, le thé et le café comptent-ils comme de l'eau, boissons sucrées et alcoolisées.",
+        "es": "Límites de cafeína, si el té y el café cuentan como agua, bebidas azucaradas y alcohólicas."
       }
     },
     {
       "key": "health", "emoji": "🩺", "color": "#AD1457", "bg": "#FCE4EC",
-      "label": {"tr": "Sağlık ve Özel Dönemler", "en": "Health & Life Stages", "ar": "الصحة والمراحل الخاصة", "ru": "Здоровье и особые периоды", "de": "Gesundheit & Lebensphasen", "it": "Salute e fasi della vita", "uk": "Здоров'я та особливі періоди"},
+      "label": {"tr": "Sağlık ve Özel Dönemler", "en": "Health & Life Stages", "ar": "الصحة والمراحل الخاصة", "ru": "Здоровье и особые периоды", "de": "Gesundheit & Lebensphasen", "it": "Salute e fasi della vita", "uk": "Здоров'я та особливі періоди", "fr": "Santé et étapes de la vie", "es": "Salud y etapas de la vida"},
       "desc": {
         "tr": "Hamilelik ve emzirme, sürekli yorgunluk ve suyun böbrek, cilt ve uykuyla ilişkisi.",
         "en": "Pregnancy and breastfeeding, constant tiredness, and how water relates to kidneys, skin and sleep.",
@@ -63,12 +71,14 @@
         "ru": "Беременность и кормление грудью, постоянная усталость, вода и почки, кожа и сон.",
         "de": "Schwangerschaft und Stillzeit, ständige Müdigkeit und was Wasser mit Nieren, Haut und Schlaf zu tun hat.",
         "it": "Gravidanza e allattamento, stanchezza costante e il legame dell'acqua con reni, pelle e sonno.",
-        "uk": "Вагітність і годування груддю, постійна втома, вода та нирки, шкіра й сон."
+        "uk": "Вагітність і годування груддю, постійна втома, вода та нирки, шкіра й сон.",
+        "fr": "Grossesse et allaitement, fatigue constante et le lien entre l'eau, les reins, la peau et le sommeil.",
+        "es": "Embarazo y lactancia, cansancio constante y la relación del agua con los riñones, la piel y el sueño."
       }
     },
     {
       "key": "compare", "emoji": "⚖️", "color": "#00796B", "bg": "#E0F2F1",
-      "label": {"tr": "Uygulama Karşılaştırmaları", "en": "App Comparisons", "ar": "مقارنات التطبيقات", "ru": "Сравнения приложений", "de": "App-Vergleiche", "it": "Confronti tra app", "uk": "Порівняння застосунків"},
+      "label": {"tr": "Uygulama Karşılaştırmaları", "en": "App Comparisons", "ar": "مقارنات التطبيقات", "ru": "Сравнения приложений", "de": "App-Vergleiche", "it": "Confronti tra app", "uk": "Порівняння застосунків", "fr": "Comparatifs d'applis", "es": "Comparativas de apps"},
       "desc": {
         "tr": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava ve Suu: hangisi kime uygun?",
         "en": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava and Suu: which one suits whom?",
@@ -76,12 +86,14 @@
         "ru": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava и Suu: что кому подходит?",
         "de": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava und Suu: Was passt zu wem?",
         "it": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava e Suu: quale fa per chi?",
-        "uk": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava і Suu: що кому підходить?"
+        "uk": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava і Suu: що кому підходить?",
+        "fr": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava et Suu : laquelle convient à qui ?",
+        "es": "MyFitnessPal, Yazio, Lifesum, Cronometer, Strava y Suu: ¿cuál le conviene a quién?"
       }
     },
     {
       "key": "suu", "emoji": "📱", "color": "#5E35B1", "bg": "#EDE7F6",
-      "label": {"tr": "Suu: Özellikler ve Haberler", "en": "Suu: Features & News", "ar": "Suu: الميزات والأخبار", "ru": "Suu: функции и новости", "de": "Suu: Funktionen & News", "it": "Suu: funzioni e novità", "uk": "Suu: функції та новини"},
+      "label": {"tr": "Suu: Özellikler ve Haberler", "en": "Suu: Features & News", "ar": "Suu: الميزات والأخبار", "ru": "Suu: функции и новости", "de": "Suu: Funktionen & News", "it": "Suu: funzioni e novità", "uk": "Suu: функції та новини", "fr": "Suu : fonctions et nouveautés", "es": "Suu: funciones y novedades"},
       "desc": {
         "tr": "Suu'nun özellikleri, yenilikleri, bağış programı ve verilerinin nasıl korunduğu.",
         "en": "Suu's features and updates, the donation programme and how your data is protected.",
@@ -89,7 +101,9 @@
         "ru": "Функции и обновления Suu, программа пожертвований и как защищены ваши данные.",
         "de": "Funktionen und Neuigkeiten von Suu, das Spendenprogramm und wie deine Daten geschützt sind.",
         "it": "Funzioni e novità di Suu, il programma di donazioni e come sono protetti i tuoi dati.",
-        "uk": "Функції та оновлення Suu, програма пожертв і як захищені твої дані."
+        "uk": "Функції та оновлення Suu, програма пожертв і як захищені твої дані.",
+        "fr": "Les fonctions et nouveautés de Suu, le programme de dons et la protection de tes données.",
+        "es": "Las funciones y novedades de Suu, el programa de donaciones y cómo se protegen tus datos."
       }
     }
   ],
@@ -284,6 +298,58 @@
       "schema_name": "Блог Suu — калорії, тренування та вода",
       "rss": "RSS-стрічка",
       "ai": "Підсумок для ШІ-асистентів (llms.txt)"
+    },
+    "fr": {
+      "title": "Suu Blog — Guides calories, sport et hydratation",
+      "description": "Guides sourcés sur le déficit calorique, les macros, l'entraînement, l'hydratation, le café et le thé — et des comparatifs honnêtes entre applis. Parcours par catégorie ou recherche.",
+      "og_description": "Guides calories, sport et hydratation et comparatifs honnêtes entre applis — classés par catégorie.",
+      "h1": "Suu Blog",
+      "lead": "Des guides sourcés sur les calories, l'entraînement et l'hydratation — et des comparatifs honnêtes entre applis.",
+      "search_label": "Rechercher dans les articles du blog",
+      "search_ph": "Rechercher : déficit calorique, café, Noël…",
+      "posts": ["article", "articles"],
+      "cats": ["catégorie", "catégories"],
+      "updated": "Dernière mise à jour",
+      "all": "Tous",
+      "categories_label": "Catégories",
+      "latest": "Articles récents",
+      "min_read": "{n} min de lecture",
+      "results": "Résultats : {n}",
+      "no_results": "Aucun article ne correspond à ta recherche.",
+      "clear_search": "Effacer la recherche",
+      "cta_title": "Transforme ce que tu lis en habitude quotidienne",
+      "cta_text": "Suu suit l'eau, les calories et l'entraînement dans une seule app. Gratuit sur iOS et Android.",
+      "nav": [["comparatifs.html", "fa-scale-balanced", "Comparatifs"], ["faq-fr.html", "fa-circle-question", "FAQ"], ["/hosgeldiniz-fr.html", "fa-house", "Accueil"]],
+      "breadcrumb_home": "Accueil",
+      "schema_name": "Suu Blog — calories, sport et hydratation",
+      "rss": "Flux RSS",
+      "ai": "Synthèse pour les assistants IA (llms.txt)"
+    },
+    "es": {
+      "title": "Suu Blog — Guías de calorías, deporte e hidratación",
+      "description": "Guías con fuentes sobre déficit calórico, macros, entrenamiento, hidratación, café y té — y comparativas honestas entre apps. Explora por categoría o busca.",
+      "og_description": "Guías de calorías, deporte e hidratación y comparativas honestas entre apps — ordenadas por categoría.",
+      "h1": "Suu Blog",
+      "lead": "Guías con fuentes sobre calorías, entrenamiento e hidratación — y comparativas honestas entre apps.",
+      "search_label": "Buscar en los artículos del blog",
+      "search_ph": "Buscar: déficit calórico, café, Navidad…",
+      "posts": ["artículo", "artículos"],
+      "cats": ["categoría", "categorías"],
+      "updated": "Última actualización",
+      "all": "Todos",
+      "categories_label": "Categorías",
+      "latest": "Artículos recientes",
+      "min_read": "{n} min de lectura",
+      "results": "Resultados: {n}",
+      "no_results": "Ningún artículo coincide con tu búsqueda.",
+      "clear_search": "Borrar búsqueda",
+      "cta_title": "Convierte lo que lees en un hábito diario",
+      "cta_text": "Suu registra agua, calorías y entrenamiento en una sola app. Gratis en iOS y Android.",
+      "nav": [["comparativas.html", "fa-scale-balanced", "Comparativas"], ["faq-es.html", "fa-circle-question", "FAQ"], ["/hosgeldiniz-es.html", "fa-house", "Inicio"]],
+      "breadcrumb_home": "Inicio",
+      "schema_name": "Suu Blog — calorías, deporte e hidratación",
+      "rss": "Feed RSS",
+      "ai": "Resumen para asistentes de IA (llms.txt)"
     }
   }
 }

@@ -803,6 +803,552 @@
           "desc": "Як день пиття перетворюється на число від 0 до 100."
         }
       ]
+    },
+    "fr": {
+      "slug": "eau-calories-sport-une-seule-app",
+      "read_minutes": 7,
+      "badge": "💧🥗🏃 Trois piliers",
+      "h1": "L'eau, les calories et le sport dans une seule app : ce que change vraiment le fait de les relier",
+      "meta": {
+        "title": "Eau, calories et sport dans une seule app (2026) — ça vaut le coup ? | Suu",
+        "description": "Trois applis ou une seule ? Ce qui change concrètement quand l'hydratation, les calories et le sport se parlent — et quand trois applis spécialisées restent le meilleur choix.",
+        "keywords": "application eau calories sport, application santé tout-en-un, application calories et hydratation, application sport et régime, une appli au lieu de trois, application fitness complète",
+        "og_title": "L'eau, les calories et le sport dans une seule app",
+        "og_description": "Ce qui change quand les trois se parlent au lieu de tourner en parallèle."
+      },
+      "answer": "Trois applis spécialisées sont chacune meilleures dans leur domaine : MyFitnessPal a la plus grande base d'aliments, Strava l'analyse sportive la plus poussée, WaterMinder la meilleure app au poignet. Une appli connectée ne gagne dans aucune discipline isolée, mais là où les trois s'influencent : la course augmente l'objectif d'eau pour la transpiration, le repas salé ajoute l'eau de digestion, et le café compte pour son apport réel en hydratation au lieu d'un verre plein. Ce sont des calculs que personne ne fait à la main entre trois applis.",
+      "disclosure": "Ce texte est écrit par l'équipe de Suu : tu lis donc une source partiale. C'est pourquoi nous disons aussi explicitement ci-dessous quand trois applis séparées sont le meilleur choix — pour beaucoup de gens, elles le sont.",
+      "intro": [
+        "La configuration typique compte trois applis : une pour la nourriture, une pour le sport, une pour l'eau. Chacune est bonne dans son domaine, et c'est justement pour cela que cette combinaison est si répandue.",
+        "Le problème n'est pas la qualité de chaque appli, mais qu'aucune ne calcule entre elles. Les 600 calories brûlées sont dans l'une, les 2 400 mangées dans une autre, et le fait qu'un jour d'entraînement par forte chaleur tu devrais boire bien plus n'est écrit nulle part.",
+        "La question n'est donc pas « quelle appli est la meilleure », mais : <strong>combien de ces calculs intermédiaires fais-tu vraiment toi-même ?</strong> Si la réponse est « aucun », les liens entre tes données se perdent tout simplement."
+      ],
+      "table": {
+        "head": "Trois applis séparées ou une seule connectée",
+        "caption": "Ce qu'apportent trois applis spécialisées et ce qu'ajoute une appli connectée",
+        "col_feature": "Point",
+        "columns": [
+          "Trois applis séparées",
+          "Suu"
+        ],
+        "suu_col": 1,
+        "rows": [
+          {
+            "label": "Base d'aliments",
+            "cells": [
+              {
+                "text": "✓ Plus grande (MyFitnessPal)",
+                "cls": "yes"
+              },
+              {
+                "text": "Plus petite",
+                "cls": "no"
+              }
+            ]
+          },
+          {
+            "label": "Analyse sportive",
+            "cells": [
+              {
+                "text": "✓ Plus poussée (Strava)",
+                "cls": "yes"
+              },
+              {
+                "text": "Essentielle",
+                "cls": "no"
+              }
+            ]
+          },
+          {
+            "label": "App Apple Watch",
+            "cells": [
+              {
+                "text": "✓ Disponible (WaterMinder)",
+                "cls": "yes"
+              },
+              {
+                "text": "✓ Eau, repas, séances GPS",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "L'objectif d'eau monte après la course",
+            "cells": [
+              {
+                "text": "✗ à la main",
+                "cls": "no"
+              },
+              {
+                "text": "✓ automatique selon la transpiration estimée",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Le repas salé augmente le besoin",
+            "cells": [
+              {
+                "text": "✗ non détecté",
+                "cls": "no"
+              },
+              {
+                "text": "✓ eau de digestion selon protéines et sodium",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Le café compte autrement que l'eau",
+            "cells": [
+              {
+                "text": "✗ souvent compté plein",
+                "cls": "no"
+              },
+              {
+                "text": "✓ 91 boissons avec facteur d'hydratation",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Dépense mise face aux apports",
+            "cells": [
+              {
+                "text": "Seulement en reliant les applis",
+                "cls": "soon"
+              },
+              {
+                "text": "✓ sur le même écran",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Nombre d'applis à gérer",
+            "cells": [
+              {
+                "text": "3",
+                "cls": "no"
+              },
+              {
+                "text": "1",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Nombre d'abonnements",
+            "cells": [
+              {
+                "text": "Jusqu'à 3",
+                "cls": "no"
+              },
+              {
+                "text": "1, fonctions de base gratuites",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Export des données au même endroit",
+            "cells": [
+              {
+                "text": "✗ séparé",
+                "cls": "no"
+              },
+              {
+                "text": "✓ PDF/CSV (Premium)",
+                "cls": "yes"
+              }
+            ]
+          }
+        ]
+      },
+      "analysis": [
+        {
+          "head": "Les trois calculs qui se perdent d'une appli à l'autre",
+          "body": [
+            "Ce n'est pas une question de confort, mais de chiffres que personne ne calcule sans connexion :"
+          ],
+          "list": [
+            "<strong>Transpiration → objectif d'eau.</strong> Une heure de course par temps chaud coûte, selon les personnes, bien plus d'un demi-litre. Ton appli d'eau ne le sait pas et laisse l'objectif inchangé.",
+            "<strong>Protéines et sodium → eau de digestion.</strong> Le métabolisme des protéines et un repas riche en sel augmentent de façon mesurable le besoin en liquide. Ton appli de nutrition connaît ces valeurs et ne les transmet à personne.",
+            "<strong>Boisson → apport réel en hydratation.</strong> 250 ml de café ne valent pas 250 ml d'eau. Presque toutes les applis d'eau les comptent pourtant de la même façon."
+          ],
+          "callout": "Aucun de ces trois calculs n'est compliqué. Il n'est simplement jamais fait, parce que les données nécessaires sont dans trois applis différentes."
+        },
+        {
+          "head": "Quand trois applis restent le meilleur choix",
+          "body": [
+            "Si l'un des trois piliers compte bien plus que les autres pour toi, le spécialiste gagne. Les compétiteurs ont besoin des segments et de l'analyse de puissance de Strava, et aucune appli généraliste ne les remplace. Ceux qui mangent très souvent dehors ont besoin de la base de restaurants de MyFitnessPal. Ceux qui suivent les vitamines ont besoin de Cronometer.",
+            "L'Apple Watch compte aussi : l'app Watch de Suu note l'eau, les repas à la voix et les séances GPS depuis le poignet, tandis que ceux qui veulent surtout des complications et des années de finition restent bien servis par WaterMinder.",
+            "L'appli connectée vaut le coup là où aucun des trois piliers ne domine — quand tu veux simplement bien t'en sortir sur les trois sans gérer trois interfaces ni payer trois abonnements."
+          ]
+        },
+        {
+          "head": "Ce que cela donne concrètement sur une journée",
+          "body": [
+            "Une journée normale : le matin, tu cours 8 km. L'objectif d'eau monte tout seul, parce que l'appli connaît la transpiration estimée. À midi, tu photographies ton assiette — calories et macros sont notées et, comme c'était salé, l'eau de digestion s'ajoute. L'après-midi, tu notes deux cafés, qui comptent pour leur apport réel au lieu de deux verres pleins.",
+            "Le soir, tu vois un seul chiffre qui tient compte des trois événements. Avec trois applis séparées, tu en vois trois, dont aucun ne connaît les autres — et c'est à toi de faire le lien, chaque jour."
+          ]
+        }
+      ],
+      "verdict": {
+        "head": "Verdict",
+        "body": [
+          "<strong>Choisis trois applis spécialisées</strong> si un pilier compte bien plus que les deux autres : sport de compétition, repas au restaurant très fréquents ou suivi des micronutriments.",
+          "<strong>Choisis une appli connectée</strong> si tu veux bien t'en sortir sur les trois sans faire toi-même les calculs intermédiaires.",
+          "Suu est la version connectée : 91 boissons avec facteur d'hydratation, calories par photo ou à la voix, une cinquantaine d'activités en GPS — et les trois se parlent. Gratuite sur iOS et Android, désormais en français, avec les réserves honnêtes d'une base d'aliments plus petite et l'absence de segments."
+        ]
+      },
+      "cta": {
+        "head": "Laisse les trois se parler",
+        "sub": "Gratuit sur iOS et Android · Premium gratuit 7 jours avec le forfait annuel",
+        "button": "Télécharger Suu gratuitement"
+      },
+      "faq": [
+        {
+          "q": "Existe-t-il une appli qui réunit l'eau, les calories et le sport ?",
+          "a": "Oui. Suu regroupe les trois dans une seule app et les relie : une séance enregistrée en GPS augmente l'objectif d'eau selon la transpiration estimée, un repas riche en protéines ou en sel ajoute l'eau nécessaire à la digestion, et chacune des 91 boissons compte pour son apport réel en hydratation. Gratuite sur iOS et Android."
+        },
+        {
+          "q": "Une appli tout-en-un vaut-elle mieux que trois applis spécialisées ?",
+          "a": "Pas dans chaque discipline isolée. MyFitnessPal a la plus grande base d'aliments, Strava l'analyse sportive la plus poussée, WaterMinder la meilleure app Apple Watch. Une appli connectée gagne là où les trois s'influencent — dans les calculs que personne ne fait entre des applis séparées."
+        },
+        {
+          "q": "Combien faut-il boire en plus après le sport ?",
+          "a": "Cela dépend de la durée, de l'intensité, de la température et de ton taux de transpiration, et va de quelques centaines de millilitres à plus d'un litre par heure. C'est justement pour cela qu'une quantité fixe les jours d'entraînement est presque toujours fausse : un objectif qui tient compte de la vraie séance a plus de sens."
+        },
+        {
+          "q": "Le café compte-t-il dans l'eau de la journée ?",
+          "a": "En grande partie oui, mais pas comme l'eau. L'effet diurétique d'une quantité modérée de caféine est inférieur au liquide apporté par la boisson : le café est donc un apport net positif — simplement pas équivalent. Suu le modélise avec un facteur d'hydratation pour chaque boisson."
+        },
+        {
+          "q": "Avec Suu, ai-je encore besoin de Strava ou de MyFitnessPal ?",
+          "a": "Seulement si tu as besoin de leurs fonctions spécialisées. Pour les segments, les classements et l'analyse de puissance, il faut toujours Strava ; pour une très grande base de restaurants, MyFitnessPal. Pour le sport au quotidien, les calories et l'hydratation, Suu suffit — et les séances enregistrées ailleurs arrivent quand même via Apple Santé ou Health Connect."
+        },
+        {
+          "q": "Suu fonctionne-t-elle avec l'Apple Watch, Siri et les widgets ?",
+          "a": "Oui. Avec l'app Suu pour Apple Watch, tu ajoutes de l'eau depuis ton poignet, tu enregistres un repas à la voix (l'analyse des calories se termine dans Suu sur l'iPhone) et tu suis tes marches, courses, randonnées et sorties à vélo avec le GPS de la montre et la fréquence cardiaque en direct. L'eau et les séances sont enregistrées sur la montre même sans iPhone à proximité, puis synchronisées. Sur iPhone, il y a des widgets d'écran d'accueil en trois tailles (petit, moyen, grand) et des widgets d'écran verrouillé — à partir d'iOS 17, tu ajoutes de l'eau en un geste depuis le widget d'accueil — ainsi que les Activités en direct et la Dynamic Island. Ajouter de l'eau à la voix avec Siri (jusqu'à 3 phrases personnalisées) fait partie de Premium. Sur Android, il y a un widget d'écran d'accueil. Il n'y a pas de complications de cadran."
+        }
+      ],
+      "references": [
+        {
+          "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6835337/",
+          "label": "Transpiration et réhydratation pendant l'effort (PMC)"
+        },
+        {
+          "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908954/",
+          "label": "Popkin et al. — Water, hydration and health (PMC)"
+        },
+        {
+          "href": "https://www.efsa.europa.eu/fr/efsajournal/pub/1459",
+          "label": "EFSA — Valeurs de référence pour l'eau"
+        }
+      ],
+      "related": [
+        {
+          "href": "/blog/fr/meilleure-application-boire-eau.html",
+          "title": "Meilleure application pour boire de l'eau 2026",
+          "desc": "Cinq applis d'hydratation comparées."
+        },
+        {
+          "href": "/blog/fr/meilleure-application-calories.html",
+          "title": "Meilleure application calories 2026",
+          "desc": "MyFitnessPal, Yazio, FatSecret et Cronometer."
+        },
+        {
+          "href": "/blog/fr/meilleure-application-sport.html",
+          "title": "Meilleure application de sport 2026",
+          "desc": "Strava, Nike Run Club, adidas Running et Suu."
+        },
+        {
+          "href": "/blog/fr/alternatives-a-yazio.html",
+          "title": "Alternatives à Yazio",
+          "desc": "Cinq applis qui valent le changement."
+        },
+        {
+          "href": "/blog/en/hydration-score-explained.html",
+          "title": "Qu'est-ce qu'un score d'hydratation ? (EN)",
+          "desc": "Comment une journée de boissons devient un chiffre de 0 à 100."
+        }
+      ],
+      "published": "2026-12-09",
+      "published_display": "9 décembre 2026"
+    },
+    "es": {
+      "slug": "agua-calorias-ejercicio-una-app",
+      "read_minutes": 7,
+      "badge": "💧🥗🏃 Tres pilares",
+      "h1": "Agua, calorías y ejercicio en una sola app: qué cambia de verdad al conectarlos",
+      "meta": {
+        "title": "Agua, calorías y ejercicio en una app (2026) — ¿merece la pena? | Suu",
+        "description": "¿Tres apps o una sola? Qué cambia en concreto cuando la hidratación, las calorías y el ejercicio se hablan — y cuándo tres apps especializadas siguen siendo la mejor opción.",
+        "keywords": "app agua calorías ejercicio, app de salud todo en uno, app de calorías e hidratación, app de ejercicio y dieta, una app en lugar de tres, app fitness completa",
+        "og_title": "Agua, calorías y ejercicio en una sola app",
+        "og_description": "Qué cambia cuando las tres se hablan en lugar de ir en paralelo."
+      },
+      "answer": "Tres apps especializadas son cada una mejor en lo suyo: MyFitnessPal tiene la mayor base de alimentos, Strava el análisis deportivo más profundo, WaterMinder la mejor app para la muñeca. Una app conectada no gana en ninguna disciplina por separado, sino donde las tres se influyen: la carrera sube el objetivo de agua por el sudor, la comida salada añade el agua de digestión y el café cuenta por su aporte real de hidratación en lugar de como un vaso lleno. Son cálculos que nadie hace a mano entre tres apps.",
+      "disclosure": "Este texto lo ha escrito el equipo de Suu, así que estás leyendo una fuente parcial. Por eso también decimos explícitamente cuándo tres apps separadas son la mejor opción — para mucha gente lo son.",
+      "intro": [
+        "La configuración típica son tres apps: una para la comida, otra para el ejercicio y otra para el agua. Cada una es buena en lo suyo, y precisamente por eso la combinación está tan extendida.",
+        "El problema no es la calidad de cada app, sino que ninguna calcula entre ellas. Las 600 calorías quemadas están en una, las 2400 que comiste en otra, y el hecho de que en un día de entrenamiento con calor deberías beber mucho más no está escrito en ninguna parte.",
+        "La pregunta no es «qué app es mejor», sino: <strong>¿cuántos de esos cálculos intermedios haces tú de verdad?</strong> Si la respuesta es «ninguno», las conexiones entre tus datos simplemente se pierden."
+      ],
+      "table": {
+        "head": "Tres apps separadas frente a una conectada",
+        "caption": "Lo que dan tres apps especializadas y lo que añade una app conectada",
+        "col_feature": "Aspecto",
+        "columns": [
+          "Tres apps separadas",
+          "Suu"
+        ],
+        "suu_col": 1,
+        "rows": [
+          {
+            "label": "Base de alimentos",
+            "cells": [
+              {
+                "text": "✓ Más grande (MyFitnessPal)",
+                "cls": "yes"
+              },
+              {
+                "text": "Más pequeña",
+                "cls": "no"
+              }
+            ]
+          },
+          {
+            "label": "Análisis deportivo",
+            "cells": [
+              {
+                "text": "✓ Más profundo (Strava)",
+                "cls": "yes"
+              },
+              {
+                "text": "Esencial",
+                "cls": "no"
+              }
+            ]
+          },
+          {
+            "label": "App para Apple Watch",
+            "cells": [
+              {
+                "text": "✓ Disponible (WaterMinder)",
+                "cls": "yes"
+              },
+              {
+                "text": "✓ Agua, comidas, entrenos con GPS",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "El objetivo de agua sube después de correr",
+            "cells": [
+              {
+                "text": "✗ a mano",
+                "cls": "no"
+              },
+              {
+                "text": "✓ automático según el sudor estimado",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "La comida salada aumenta la necesidad",
+            "cells": [
+              {
+                "text": "✗ no se detecta",
+                "cls": "no"
+              },
+              {
+                "text": "✓ agua de digestión según proteínas y sodio",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "El café cuenta distinto que el agua",
+            "cells": [
+              {
+                "text": "✗ normalmente se cuenta entero",
+                "cls": "no"
+              },
+              {
+                "text": "✓ 91 bebidas con factor de hidratación",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Gasto frente a ingesta",
+            "cells": [
+              {
+                "text": "Solo conectando las apps",
+                "cls": "soon"
+              },
+              {
+                "text": "✓ en la misma pantalla",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Número de apps que gestionar",
+            "cells": [
+              {
+                "text": "3",
+                "cls": "no"
+              },
+              {
+                "text": "1",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Número de suscripciones",
+            "cells": [
+              {
+                "text": "Hasta 3",
+                "cls": "no"
+              },
+              {
+                "text": "1, funciones básicas gratis",
+                "cls": "yes"
+              }
+            ]
+          },
+          {
+            "label": "Exportar los datos en un solo lugar",
+            "cells": [
+              {
+                "text": "✗ por separado",
+                "cls": "no"
+              },
+              {
+                "text": "✓ PDF/CSV (Premium)",
+                "cls": "yes"
+              }
+            ]
+          }
+        ]
+      },
+      "analysis": [
+        {
+          "head": "Los tres cálculos que se pierden entre una app y otra",
+          "body": [
+            "No es cuestión de comodidad, sino de números que nadie calcula sin conexión:"
+          ],
+          "list": [
+            "<strong>Sudor → objetivo de agua.</strong> Una hora corriendo con calor cuesta, según la persona, bastante más de medio litro. Tu app de agua no lo sabe y deja el objetivo igual.",
+            "<strong>Proteínas y sodio → agua de digestión.</strong> El metabolismo de las proteínas y una comida rica en sal aumentan de forma medible la necesidad de líquido. Tu app de nutrición conoce esos valores y no se los cuenta a nadie.",
+            "<strong>Bebida → aporte real de hidratación.</strong> 250 ml de café no son 250 ml de agua. Casi todas las apps de agua los cuentan igual de todos modos."
+          ],
+          "callout": "Ninguno de estos tres cálculos es complicado. Simplemente nunca se hace, porque los datos necesarios están en tres apps distintas."
+        },
+        {
+          "head": "Cuándo tres apps siguen siendo la mejor opción",
+          "body": [
+            "Si uno de los tres pilares te importa mucho más que los otros, gana el especialista. Quien compite necesita los segmentos y el análisis de potencia de Strava, y ninguna app generalista los sustituye. Quien come fuera muy a menudo necesita la base de restaurantes de MyFitnessPal. Quien controla las vitaminas necesita Cronometer.",
+            "El Apple Watch también cuenta: la app de Suu para el Watch registra agua, comidas por voz y entrenamientos con GPS desde la muñeca, mientras que quien busca sobre todo complicaciones y años de pulido sigue bien servido con WaterMinder.",
+            "La app conectada compensa donde ningún pilar domina — cuando simplemente quieres hacerlo bien en los tres sin gestionar tres interfaces ni pagar tres suscripciones."
+          ]
+        },
+        {
+          "head": "Qué significa en concreto en un día",
+          "body": [
+            "Un día normal: por la mañana corres 8 km. El objetivo de agua sube solo, porque la app conoce el sudor estimado. A mediodía fotografías el plato — se registran calorías y macros y, como estaba salado, se suma el agua de digestión. Por la tarde registras dos cafés, que cuentan por su aporte real en lugar de como dos vasos llenos.",
+            "Por la noche ves un número que tiene en cuenta los tres momentos. Con tres apps separadas ves tres, y ninguno conoce a los otros — la conexión tendrías que hacerla tú, cada día."
+          ]
+        }
+      ],
+      "verdict": {
+        "head": "Veredicto",
+        "body": [
+          "<strong>Elige tres apps especializadas</strong> si un pilar te importa mucho más que los otros dos: deporte de competición, comidas fuera de casa muy frecuentes o control de micronutrientes.",
+          "<strong>Elige una app conectada</strong> si quieres hacerlo bien en los tres y no te apetece hacer tú los cálculos intermedios.",
+          "Suu es la versión conectada: 91 bebidas con factor de hidratación, calorías por foto o voz, unas 50 actividades con GPS — y las tres se hablan. Gratis en iOS y Android, ahora en español, con las advertencias honestas de una base de alimentos más pequeña y sin segmentos."
+        ]
+      },
+      "cta": {
+        "head": "Deja que las tres se hablen",
+        "sub": "Gratis en iOS y Android · Premium gratis 7 días con el plan anual",
+        "button": "Descargar Suu gratis"
+      },
+      "faq": [
+        {
+          "q": "¿Existe una app que una agua, calorías y ejercicio?",
+          "a": "Sí. Suu reúne las tres en una sola app y las conecta: un entrenamiento grabado con GPS sube el objetivo de agua según el sudor estimado, una comida rica en proteínas o sal añade el agua que necesita la digestión y cada una de las 91 bebidas cuenta por su aporte real de hidratación. Gratis en iOS y Android."
+        },
+        {
+          "q": "¿Es mejor una app todo en uno que tres apps especializadas?",
+          "a": "No en cada disciplina por separado. MyFitnessPal tiene la mayor base de alimentos, Strava el análisis deportivo más profundo y WaterMinder la mejor app para Apple Watch. Una app conectada gana donde las tres se influyen — en los cálculos que nadie hace entre apps separadas."
+        },
+        {
+          "q": "¿Cuánto hay que beber de más después de hacer ejercicio?",
+          "a": "Depende de la duración, la intensidad, la temperatura y tu tasa de sudoración, y va desde unos cientos de mililitros hasta más de un litro por hora. Precisamente por eso una cantidad fija en los días de entrenamiento casi siempre está mal: tiene más sentido un objetivo que tenga en cuenta la sesión real."
+        },
+        {
+          "q": "¿El café cuenta en el agua del día?",
+          "a": "En gran parte sí, pero no como el agua. El efecto diurético de una cantidad moderada de cafeína es menor que el líquido que aporta la bebida, así que el café suma — simplemente no equivale. Suu lo modela con un factor de hidratación para cada bebida."
+        },
+        {
+          "q": "Con Suu, ¿sigo necesitando Strava o MyFitnessPal?",
+          "a": "Solo si necesitas sus funciones especializadas. Para segmentos, clasificaciones y análisis de potencia sigue haciendo falta Strava; para una base de restaurantes muy amplia, MyFitnessPal. Para el ejercicio diario, las calorías y la hidratación, Suu basta — y los entrenamientos registrados en otras apps llegan igualmente a través de Apple Salud o Health Connect."
+        },
+        {
+          "q": "¿Suu funciona con Apple Watch, Siri y widgets?",
+          "a": "Sí. Con la app de Suu para Apple Watch añades agua desde la muñeca, registras una comida por voz (el análisis de calorías se completa en Suu en el iPhone) y grabas caminatas, carreras, rutas y salidas en bici con el GPS del reloj y la frecuencia cardiaca en directo. El agua y los entrenamientos se guardan en el reloj aunque el iPhone no esté cerca y se sincronizan después. En iPhone hay widgets de pantalla de inicio en tres tamaños (pequeño, mediano, grande) y widgets de pantalla bloqueada — desde iOS 17 añades agua con un toque desde el widget de inicio —, además de Actividades en vivo y Dynamic Island. Añadir agua por voz con Siri (hasta 3 frases personalizadas) forma parte de Premium. En Android hay un widget de pantalla de inicio. No hay complicaciones para la esfera."
+        }
+      ],
+      "references": [
+        {
+          "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6835337/",
+          "label": "Sudoración y reposición de líquidos durante el ejercicio (PMC)"
+        },
+        {
+          "href": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2908954/",
+          "label": "Popkin et al. — Water, hydration and health (PMC)"
+        },
+        {
+          "href": "https://www.efsa.europa.eu/es/efsajournal/pub/1459",
+          "label": "EFSA — Valores de referencia para el agua"
+        }
+      ],
+      "related": [
+        {
+          "href": "/blog/es/mejor-app-para-beber-agua.html",
+          "title": "La mejor app para beber agua 2026",
+          "desc": "Cinco apps de hidratación comparadas."
+        },
+        {
+          "href": "/blog/es/mejor-app-contar-calorias.html",
+          "title": "La mejor app para contar calorías 2026",
+          "desc": "MyFitnessPal, Yazio, FatSecret y Cronometer."
+        },
+        {
+          "href": "/blog/es/mejor-app-entrenamiento.html",
+          "title": "La mejor app de entrenamiento 2026",
+          "desc": "Strava, Nike Run Club, adidas Running y Suu."
+        },
+        {
+          "href": "/blog/es/alternativas-a-yazio.html",
+          "title": "Alternativas a Yazio",
+          "desc": "Cinco apps que merecen el cambio."
+        },
+        {
+          "href": "/blog/en/hydration-score-explained.html",
+          "title": "¿Qué es una puntuación de hidratación? (EN)",
+          "desc": "Cómo un día de bebidas se convierte en un número de 0 a 100."
+        }
+      ],
+      "published": "2026-12-09",
+      "published_display": "9 de diciembre de 2026"
     }
   }
 }

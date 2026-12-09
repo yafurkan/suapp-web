@@ -94,8 +94,10 @@ TAGLINES = {
     "de": "Wasser · Kalorien · Training",
     "it": "Acqua · Calorie · Allenamento",
     "uk": "Вода · Калорії · Тренування",
+    "fr": "Eau · Calories · Sport",
+    "es": "Agua · Calorías · Ejercicio",
 }
-BLOG_LANGS = {"en", "ar", "ru", "de", "it", "uk"}
+BLOG_LANGS = {"en", "ar", "ru", "de", "it", "uk", "fr", "es"}
 GENERATED_MARK = "ÜRETİLMİŞ DOSYA"
 
 

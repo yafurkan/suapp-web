@@ -24,6 +24,8 @@
         it: { code: 'IT', name: 'Italiano' },
         // Görünen kısa kod 'UA': 'UK' İngiltere/İngilizce sanılıyor; dil kodu yine 'uk'.
         uk: { code: 'UA', name: 'Українська' },
+        fr: { code: 'FR', name: 'Français' },
+        es: { code: 'ES', name: 'Español' },
         hi: { code: 'HI', name: 'हिन्दी' }
     };
 

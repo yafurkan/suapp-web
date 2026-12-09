@@ -12,8 +12,8 @@ Suu'nun pazarlama ve SEO web sitesi. [suuapp.com](https://suuapp.com) adresinde 
 Suu artık sadece bir su takip uygulaması değil — **su takibi, kalori sayımı ve egzersiz takibini yapay zekâ ile birleştiren** bir sağlık ve fitness uygulaması. İstanbul'da iki kişilik bağımsız bir ekip (Furkan Mert Fındıklı, Mert Öz) tarafından geliştirilir; Android ve iOS'ta ücretsiz.
 
 - **Google Play:** 4.9★ · 2.847 değerlendirme · **App Store:** puan/sayım teyit bekliyor (bkz. `suu-facts.json` → `_needs_confirmation`)
-- **Uygulama dil desteği:** Türkçe, English, العربية, Deutsch, Italiano, Русский, हिन्दी (7 dil, RTL dahil)
-- **Site dil desteği:** TR / EN / AR / RU / DE / IT / UK canlı — HI park'ta
+- **Uygulama dil desteği:** Türkçe, English, العربية, Deutsch, Italiano, Русский, हिन्दी, Français, Español (9 dil, RTL dahil; fr + es 2026-12-08'de eklendi)
+- **Site dil desteği:** TR / EN / AR / RU / DE / IT / UK / FR / ES canlı — HI park'ta
 - **Hedef pazar:** Türkiye, MENA, BDT, DACH, İtalya, Ukrayna, Hindistan
 - **Not:** site 8 dilde, uygulama 7 dilde. Ukraynaca yalnızca sitede — bu ayrım
   `.well-known/ai-plugin.json`'da `languages_supported` (uygulama) ile
@@ -136,9 +136,9 @@ python3 scripts/check-geo-coverage.py       # dil başına: ana sayfa/blog/besle
 python3 scripts/fix-stale-facts.py --apply  # mekanik düzeltmeler (sayı, dil listesi)
 
 # Üretim
-python3 scripts/build-homepages.py --apply          # 7 dilde ana sayfa
+python3 scripts/build-homepages.py --apply --lang xx  # ana sayfa (tüm diller için ÇALIŞTIRMA — enjekte şemayı siler)
 python3 scripts/build-i18n-map.py --apply           # i18n-map.json + lang-switcher.js
-python3 scripts/build-llms.py --apply               # llms.txt ailesi (7 dil × 2)
+python3 scripts/build-llms.py --apply               # llms.txt ailesi (10 dil × 2)
 python3 scripts/build-compare.py --apply            # karşılaştırma/kategori cevap sayfaları
 python3 scripts/build-feeds.py --apply              # RSS beslemeleri (dil başına, son 40)
 python3 scripts/build-gift-pages.py --apply          # hediye kod sayfaları (7 dil) + panel

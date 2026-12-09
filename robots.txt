@@ -124,9 +124,11 @@ Sitemap: https://suuapp.com/sitemap.xml
 # https://suuapp.com/feed-de.xml (de)
 # https://suuapp.com/feed-it.xml (it)
 # https://suuapp.com/feed-uk.xml (uk)
+# https://suuapp.com/feed-fr.xml (fr)
+# https://suuapp.com/feed-es.xml (es)
 
 # ─────────────────────────────────────────────
-# AI referans dosyaları (8 dil × 2)
+# AI referans dosyaları (10 dil × 2)
 # Üretim: python3 scripts/build-llms.py --apply
 # Kaynak: content/suu-facts.json + content/home/<lang>.json
 #
@@ -140,6 +142,8 @@ Sitemap: https://suuapp.com/sitemap.xml
 # Italiano : https://suuapp.com/llms-it.txt   · https://suuapp.com/llms-full-it.txt
 # Русский  : https://suuapp.com/llms-ru.txt   · https://suuapp.com/llms-full-ru.txt
 # Українська: https://suuapp.com/llms-uk.txt   · https://suuapp.com/llms-full-uk.txt
+# Français : https://suuapp.com/llms-fr.txt   · https://suuapp.com/llms-full-fr.txt
+# Español  : https://suuapp.com/llms-es.txt   · https://suuapp.com/llms-full-es.txt
 # हिन्दी    : https://suuapp.com/llms-hi.txt   · https://suuapp.com/llms-full-hi.txt
 #
 # Yapılandırılmış manifest: https://suuapp.com/.well-known/ai-plugin.json

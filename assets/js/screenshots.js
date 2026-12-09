@@ -52,7 +52,9 @@
         ru: { zoom: 'Увеличить',  aria: 'Увеличить скриншот',        close: 'Закрыть' },
         uk: { zoom: 'Збільшити',  aria: 'Збільшити знімок екрана',   close: 'Закрити' },
         ar: { zoom: 'تكبير',      aria: 'تكبير لقطة الشاشة',          close: 'إغلاق' },
-        hi: { zoom: 'बड़ा करें',    aria: 'स्क्रीनशॉट बड़ा करें',          close: 'बंद करें' }
+        hi: { zoom: 'बड़ा करें',    aria: 'स्क्रीनशॉट बड़ा करें',          close: 'बंद करें' },
+        fr: { zoom: 'Agrandir',   aria: "Agrandir la capture d'écran", close: 'Fermer' },
+        es: { zoom: 'Ampliar',    aria: 'Ampliar la captura de pantalla', close: 'Cerrar' }
     };
 
     function strings() {

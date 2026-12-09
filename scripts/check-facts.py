@@ -123,7 +123,7 @@ def build_rules(facts: dict) -> list[dict]:
             "fix": "küçük bağımsız ekip (Furkan Mert Fındıklı + Mert Öz)",
         },
         {
-            # Uygulama arayüzü 7 dil: tr en ar de it ru hi. Ukraynaca YALNIZCA sitede.
+            # Uygulama arayüzü 9 dil: tr en ar de it ru hi fr es. Ukraynaca YALNIZCA sitede.
             # Dürüst "henüz yok / planlanıyor / İngilizce arayüz" cümleleri serbest.
             "id": "ukrainian-ui-claim",
             "severity": ERROR,
@@ -195,6 +195,19 @@ def build_rules(facts: dict) -> list[dict]:
             ),
             "message": "Doğrulanmamış 'binlerce kullanıcı' iddiası",
             "fix": "nötr anlatım (kullanıcı sayısı olmadan): 'su, kalori ve egzersiz takip uygulaması Suu'",
+        },
+        {
+            # 2026-12-09: uygulama 9 dilde (fr + es eklendi). "Uygulama 7 dilde" eski.
+            # Site dillerini anlatan cümleler (sitede / website / pazar) serbest.
+            "id": "stale-7-language-count",
+            "severity": ERROR,
+            "pattern": re.compile(
+                r"(?i)\b7\s+(?:dil(?:de|i|e|li)?\b|languages?\b|Sprachen\b|lingue\b|язык\w*|мов\w*)"
+                r"|7\s*لغات|سبع\s+لغات|7\s+भाषा"
+            ),
+            "unless": re.compile(r"(?i)\bsite\b|sitede|website|webseite|sito web|сайт|pazar|market|موقع|hediye|gift"),
+            "message": "Uygulama 7 dilde deniyor — 2026-12-09'dan beri 9 dil (Fransızca + İspanyolca eklendi)",
+            "fix": f"{lang_count} dil: Türkçe, English, العربية, Deutsch, Italiano, Русский, हिन्दी, Français, Español",
         },
         {
             # 2026-10-03: uygulama 7 dilde; "TR / EN / RU / AR", "русский/турецкий/арабский/английский",

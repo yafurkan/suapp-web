@@ -41,6 +41,8 @@ PAGES = {
     "hosgeldiniz-ru.html": "ru",
     "hosgeldiniz-uk.html": "uk",
     "hosgeldiniz-hi.html": "hi",
+    "hosgeldiniz-fr.html": "fr",
+    "hosgeldiniz-es.html": "es",
     "suu-for-claude.html": "en",
 }
 
@@ -92,6 +94,16 @@ TEXT = {
         "org_desc": "Suu — незалежний розробник мобільних застосунків. Його застосунок поєднує облік води, підрахунок калорій за фото та GPS-трекінг тренувань зі штучним інтелектом в одному застосунку.",
         "org_disamb": "Suu — мобільний застосунок для здоров'я на iOS та Android; назва означає «вода» турецькою. Це не університет і не навчальний заклад, і він не пов'язаний із Southern Utah University (SUU).",
         "app_disamb": "Мобільний застосунок для обліку води, калорій і тренувань. Це самостійний застосунок, відмінний від студентського застосунку SUU від Southern Utah University.",
+    },
+    "fr": {
+        "org_desc": "Suu est un développeur indépendant d'applications mobiles. Son app réunit le suivi de l'eau, le comptage des calories par photo et le suivi sportif GPS avec l'IA dans une seule application.",
+        "org_disamb": "Suu est une application mobile de santé sur iOS et Android ; son nom signifie « eau » en turc. Ce n'est ni une université ni un établissement d'enseignement, et elle n'a aucun lien avec la Southern Utah University (SUU).",
+        "app_disamb": "Une application mobile de suivi de l'eau, des calories et du sport. C'est une app indépendante, distincte de l'app étudiante SUU publiée par la Southern Utah University.",
+    },
+    "es": {
+        "org_desc": "Suu es un desarrollador independiente de apps móviles. Su app combina el registro de agua, el conteo de calorías por foto y el seguimiento de ejercicio con GPS e IA en una sola aplicación.",
+        "org_disamb": "Suu es una app móvil de salud para iOS y Android; su nombre significa \"agua\" en turco. No es una universidad ni un centro educativo y no tiene ninguna relación con la Southern Utah University (SUU).",
+        "app_disamb": "Una app móvil para registrar agua, calorías y ejercicio. Es una app independiente, distinta de la app para estudiantes SUU publicada por la Southern Utah University.",
     },
     "hi": {
         "org_desc": "Suu एक स्वतंत्र मोबाइल ऐप डेवलपर है। इसका ऐप पानी ट्रैकिंग, फ़ोटो से कैलोरी गिनती और GPS एक्सरसाइज़ ट्रैकिंग को AI के साथ एक ही ऐप में जोड़ता है।",

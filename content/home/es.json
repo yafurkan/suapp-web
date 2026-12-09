@@ -1,0 +1,802 @@
+{
+  "meta": {
+    "title": "Suu — Registro de agua, calorías y ejercicio en una sola app",
+    "description": "Fotografía tu comida para ver calorías y macros, registra tus carreras con GPS y tu agua con 91 bebidas. Gratis en iOS y Android.",
+    "keywords": "app para contar calorías, contador de calorías, contar calorías con foto, app para beber agua, recordatorio para beber agua, control de hidratación, calcular macros, app para correr con gps, app de ejercicio y calorías, alternativa a yazio, alternativa a myfitnesspal, mejor app de calorías, agua calorías ejercicio una app, suu, suu app, suuapp",
+    "og_title": "Suu — Registro de agua, calorías y ejercicio en una sola app",
+    "og_description": "Registra tu carrera con GPS en directo y mira la ruta en el mapa. Fotografía tu comida para ver calorías y macros. 91 bebidas, ~50 actividades deportivas. Prueba gratis de 7 días en el plan anual.",
+    "og_image_alt": "Suu — Registro de agua, calorías y ejercicio",
+    "tw_title": "Suu — Registro de agua, calorías y ejercicio en una sola app",
+    "tw_description": "Seguimiento de entrenamientos con GPS en directo y mapa de la ruta, análisis de calorías por foto e hidratación con 91 bebidas. Tu entrenamiento actualiza tu objetivo de agua. 4,9★"
+  },
+  "links": {
+    "home": "hosgeldiniz-es.html"
+  },
+  "nav": {
+    "skip": "Ir al contenido",
+    "home_aria": "Inicio de Suu",
+    "cta": "Descargar gratis",
+    "menu_open": "Abrir menú",
+    "menu_close": "Cerrar menú",
+    "links": [
+      {
+        "href": "#pillars",
+        "label": "Funciones"
+      },
+      {
+        "href": "#ekranlar",
+        "label": "Pantallas"
+      },
+      {
+        "href": "#karsilastirma",
+        "label": "Comparativa"
+      },
+      {
+        "href": "#fiyat",
+        "label": "Precios"
+      },
+      {
+        "href": "blog-es.html",
+        "label": "Blog"
+      },
+      {
+        "href": "#sss",
+        "label": "Preguntas"
+      }
+    ]
+  },
+  "hero": {
+    "title_lead": "Ejercicio, calorías y agua —",
+    "title_accent": "un solo sistema fitness conectado",
+    "lead": "Suu reúne tus entrenamientos, tus comidas y tu agua en un solo lugar: cada entrenamiento que registras con GPS sube tu objetivo de agua, y cada comida que fotografías suma sus calorías y el agua que necesita la digestión. Unas 50 actividades, 91 bebidas, una sola app.",
+    "store_small": "Descárgala en",
+    "aria_app_store": "Descargar en el App Store",
+    "aria_google_play": "Disponible en Google Play",
+    "trial_note": "Descarga gratis · Premium <strong>gratis 7 días</strong> con el plan anual",
+    "trust_rating": "4,9★ en Google Play",
+    "trust_reviews": "2847 valoraciones",
+    "trust_health": "Apple Salud y Health Connect",
+    "trust_langs": "9 idiomas",
+    "trust_track": "En las tiendas desde 2024",
+    "shot_alt": "Pantalla de inicio de Suu: resumen diario de agua, calorías y ejercicio"
+  },
+  "pillars": {
+    "head": "No son tres apps separadas — es un solo sistema donde cada parte alimenta a las demás",
+    "sub": "La mayoría de las apps guardan el agua, las calorías y el ejercicio en pestañas separadas. En Suu se actualizan entre sí.",
+    "answer_label": "Respuesta corta:",
+    "answer": "Suu es una app de salud que combina el registro de agua, el análisis de calorías por foto y el seguimiento de ejercicio con GPS en directo en una sola app. Lo que la diferencia es que las tres partes están conectadas: la carrera que registras con GPS y ves en el mapa sube tu objetivo diario de agua, las proteínas y el sodio de tu comida determinan el agua extra que necesita la digestión, y se tiene en cuenta el aporte real de hidratación del café que tomas. Gratis en iOS y Android, disponible en 9 idiomas, entre ellos español y francés.",
+    "items": [
+      {
+        "id": "water",
+        "icon": "water",
+        "title": "Registro de agua",
+        "body": "<strong>91 bebidas</strong> — café, té, refrescos, zumos, leche, bebidas energéticas. Se calcula el aporte real de cada una a tu equilibrio de líquidos.",
+        "link_href": "#su-hedefi",
+        "link_label": "Cómo funciona el objetivo de agua inteligente"
+      },
+      {
+        "id": "calories",
+        "icon": "flame",
+        "title": "Calorías y nutrición",
+        "body": "<strong>Fotografía tu comida</strong> — Suu AI extrae las calorías, las proteínas, los carbohidratos y las grasas, y calcula tus macros automáticamente."
+      },
+      {
+        "id": "exercise",
+        "icon": "run",
+        "title": "Seguimiento de ejercicio",
+        "body": "<strong>GPS en directo</strong> — correr, caminar, bici. Tu ruta se dibuja en el mapa y cada entrenamiento sube automáticamente tu objetivo de agua."
+      }
+    ],
+    "scroll": {
+      "chips": [
+        [
+          "+200 ml de agua",
+          "Objetivo diario 2800 ml"
+        ],
+        [
+          "📸 Una foto",
+          "709 kcal · macros listos"
+        ],
+        [
+          "Carrera de 5,2 km",
+          "Objetivo de agua +350 ml"
+        ]
+      ],
+      "cam": {
+        "pill": "Suu AI · Escáner de calorías",
+        "pizza": "Pizza de pepperoni",
+        "cola": "Cola · 330 ml",
+        "pizza_row": "Pizza de pepperoni · 2 porciones",
+        "detected": "Comida detectada",
+        "add": "Añadir a la comida",
+        "macro": [
+          "Proteínas 24 g",
+          "Carbohidratos 86 g",
+          "Grasas 26 g"
+        ]
+      },
+      "alts": [
+        "Pantalla de inicio de Suu: objetivo diario de agua de 2800 ml con anillos de nutrición y ejercicio",
+        "Resumen de calorías y macros de Suu: objetivos de calorías, carbohidratos, proteínas y grasas",
+        "Pantalla de ejercicio de Suu: inicio de una caminata con GPS en el mapa"
+      ],
+      "shots_lang": "en"
+    }
+  },
+  "suu_ai": {
+    "head": "Maneja la app hablándole",
+    "sub": "En lugar de navegar por menús, di lo que quieres.",
+    "items": [
+      {
+        "icon": "chat",
+        "title": "“Añade dos vasos de agua”",
+        "body": "Registrar agua y bebidas, crear comidas, añadir entrenamientos — todo desde el chat."
+      },
+      {
+        "emoji": "🧠",
+        "title": "“Analiza mi nutrición de hoy”",
+        "body": "Interpreta el equilibrio de macros del día y te señala lo que falta."
+      },
+      {
+        "emoji": "⚙️",
+        "title": "“Actualiza mi objetivo de agua”",
+        "body": "Los objetivos y los recordatorios inteligentes también se ajustan desde el chat."
+      }
+    ]
+  },
+  "water": {
+    "eyebrow": "Registro de agua",
+    "head": "No es una cifra fija — es un objetivo que cambia a lo largo del día",
+    "sub": "“Dos litros al día” no sirve para todo el mundo. Suu calcula tu objetivo a partir de cinco señales distintas.",
+    "items": [
+      {
+        "title": "Edad, peso, actividad",
+        "body": "El objetivo base se calcula a partir de tu perfil personal."
+      },
+      {
+        "title": "Temperatura",
+        "body": "Los días de calor el objetivo sube automáticamente."
+      },
+      {
+        "title": "Ejercicio",
+        "body": "Cada entrenamiento que registras añade necesidad extra de líquido."
+      },
+      {
+        "title": "Lo que comes",
+        "body": "Las proteínas y el sodio de tu comida determinan el agua extra que necesita la digestión."
+      },
+      {
+        "title": "91 bebidas",
+        "body": "El aporte real del café, el té o un zumo a tu equilibrio de líquidos se calcula por separado."
+      },
+      {
+        "title": "Suu Index",
+        "body": "Tu puntuación de hidratación de 0 a 100 se actualiza en directo durante el día. <a href=\"suu-index.html\">Cómo se calcula →</a>"
+      }
+    ],
+    "calc": {
+      "head": "Calcula cuánta agua necesitas al día",
+      "note": "Una estimación inicial. En la app, el objetivo se ajusta además según el tiempo, el ejercicio y lo que comes.",
+      "age": "Edad",
+      "weight": "Peso (kg)",
+      "gender": "Sexo",
+      "activity": "Actividad",
+      "female": "Mujer",
+      "male": "Hombre",
+      "act_sedentary": "Sedentario",
+      "act_light": "Poco activo",
+      "act_moderate": "Moderadamente activo",
+      "act_active": "Activo",
+      "act_extra": "Muy activo",
+      "submit": "Calcular",
+      "liters": "litros",
+      "cups_prefix": "Unos",
+      "cups_suffix": "vasos (250 ml)",
+      "cta": "Empieza a registrar con Suu"
+    }
+  },
+  "shots": {
+    "head": "Descubre la app",
+    "sub": "Las interfaces de iOS y Android son distintas — puedes ver las dos.",
+    "tablist_label": "Elección de plataforma",
+    "items": [
+      {
+        "slug": "ana-ekran",
+        "caption": "Pantalla de inicio"
+      },
+      {
+        "slug": "kalori-foto-analiz",
+        "caption": "Calorías por foto"
+      },
+      {
+        "slug": "makro-detay",
+        "caption": "Detalle de macros"
+      },
+      {
+        "slug": "suu-ai-sohbet",
+        "caption": "Suu AI"
+      },
+      {
+        "slug": "kosu-detay",
+        "caption": "Detalle de la carrera"
+      },
+      {
+        "slug": "istatistik",
+        "caption": "Estadísticas"
+      }
+    ]
+  },
+  "social": {
+    "head": "Crear un hábito en solitario es difícil",
+    "items": [
+      {
+        "emoji": "🐾",
+        "title": "Mascota virtual",
+        "body": "Elige un gato o un perro. Crece de cachorro a anciano a medida que cumples tus objetivos de agua, comidas y movimiento — con tres misiones nuevas cada noche."
+      },
+      {
+        "emoji": "🏆",
+        "title": "Ligas con amigos",
+        "body": "Semanales, hasta 4 personas. Funcionan entre iOS y Android."
+      },
+      {
+        "emoji": "📱",
+        "title": "Compartir en stories",
+        "body": "Comparte tu hidratación, tus caminatas, tus carreras y tus logros con plantillas de stories modernas."
+      },
+      {
+        "emoji": "💙",
+        "title": "Programa de donaciones del 2 %",
+        "body": "El 2 % de los ingresos de Premium se destina a pozos de agua potable en África. <a href=\"blog/en/africa-water-well-donation-program.html\">Informe transparente (EN) →</a>"
+      }
+    ]
+  },
+  "platform": {
+    "head": "Plataformas compatibles",
+    "sub": "Te mostramos exactamente qué función funciona dónde.",
+    "caption": "Compatibilidad de las funciones de Suu en iOS y Android",
+    "col_feature": "Función",
+    "yes": "✓",
+    "soon": "Próximamente",
+    "watch_note": "La app de Suu para Apple Watch ya está disponible: añade agua y comidas con la voz desde la muñeca y registra entrenamientos con GPS en el reloj — <a href=\"blog/en/apple-watch-water-tracking.html\">mira cómo funciona (EN)</a>.",
+    "rows": [
+      {
+        "label": "Análisis de calorías por foto",
+        "ios": "yes",
+        "android": "yes"
+      },
+      {
+        "label": "Registro por voz",
+        "ios": "yes",
+        "android": "yes"
+      },
+      {
+        "label": "Seguimiento de ejercicio (~50 actividades)",
+        "ios": "yes",
+        "android": "yes"
+      },
+      {
+        "label": "Chat de Suu AI",
+        "ios": "yes",
+        "android": "yes"
+      },
+      {
+        "label": "Ligas con amigos · stories · mascota virtual",
+        "ios": "yes",
+        "android": "yes"
+      },
+      {
+        "label": "Widgets",
+        "ios": "yes",
+        "android": "yes"
+      },
+      {
+        "label": "Sincronización con Apple Salud",
+        "ios": "yes",
+        "android": "no"
+      },
+      {
+        "label": "Sincronización con Health Connect de Google",
+        "ios": "no",
+        "android": "yes"
+      },
+      {
+        "label": "Atajos de Siri",
+        "ios": "yes",
+        "android": "no"
+      },
+      {
+        "label": "Dynamic Island",
+        "ios": "yes",
+        "android": "no"
+      },
+      {
+        "label": "Actividades en vivo",
+        "ios": "yes",
+        "android": "no"
+      },
+      {
+        "label": "App para Apple Watch",
+        "ios": "yes",
+        "android": "no"
+      }
+    ]
+  },
+  "compare": {
+    "eyebrow": "Comparativa",
+    "head": "¿En qué se diferencia Suu de otras apps?",
+    "caption": "Comparativa de Suu con apps populares de calorías y de agua",
+    "col_feature": "Función",
+    "competitors": [
+      "MyFitnessPal",
+      "Yazio",
+      "WaterMinder"
+    ],
+    "disclosure": "Esta tabla la ha preparado el equipo de Suu. Las funciones de la competencia reflejan la información pública disponible en 2026 y pueden cambiar. Cada app tiene sus puntos fuertes — también los indicamos abajo.",
+    "verdict_head": "Veredicto",
+    "rivals_label": "Donde la competencia es más fuerte:",
+    "rivals": "MyFitnessPal tiene la base de datos de alimentos más amplia de la categoría; es más probable que encuentres un producto de marca por código de barras. La biblioteca de recetas y planes de Yazio es sólida. La experiencia de WaterMinder en el Apple Watch ha tenido años para madurar; la app de Suu para el Watch reúne agua, registro de comidas por voz y entrenamientos con GPS en la misma muñeca.",
+    "suu_label": "Donde Suu se adelanta:",
+    "suu_edge": "Ninguna de estas tres gestiona el agua, las calorías y el ejercicio como un sistema <em>conectado</em>. En Suu, la carrera que registras sube tu objetivo de agua, la comida activa un cálculo del agua de digestión y se tiene en cuenta el aporte real de tu café. Si prefieres usar una app en lugar de tres — y la hidratación te importa de verdad — Suu es la elección clara.",
+    "links": "<a href=\"blog/es/mejor-app-contar-calorias.html\">Comparativa detallada de 5 apps →</a> · <a href=\"blog/es/yazio-vs-myfitnesspal.html\">Yazio vs MyFitnessPal →</a> · <a href=\"blog/es/agua-calorias-ejercicio-una-app.html\">Agua + calorías + ejercicio en una app →</a>",
+    "rows": [
+      {
+        "label": "Análisis de calorías por foto",
+        "suu": "✓",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "✓",
+            "cls": "yes"
+          },
+          {
+            "text": "✓",
+            "cls": "yes"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "Cálculo real de hidratación (por bebida)",
+        "suu": "✓ 91 bebidas",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "Contador simple",
+            "cls": "no"
+          },
+          {
+            "text": "Contador simple",
+            "cls": "no"
+          },
+          {
+            "text": "✓",
+            "cls": "yes"
+          }
+        ]
+      },
+      {
+        "label": "Seguimiento de ejercicio (en la app)",
+        "suu": "✓ ~50 actividades",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "✓",
+            "cls": "yes"
+          },
+          {
+            "text": "✓",
+            "cls": "yes"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "El ejercicio actualiza el objetivo de agua",
+        "suu": "✓",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "Agua de digestión según la comida",
+        "suu": "✓",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "Objetivo ajustado al tiempo",
+        "suu": "✓",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "Manejar la app por chat",
+        "suu": "✓ Suu AI",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "Amplitud de la base de alimentos",
+        "suu": "Buena",
+        "suu_class": "",
+        "others": [
+          {
+            "text": "✓ La más amplia",
+            "cls": "yes"
+          },
+          {
+            "text": "✓ Amplia",
+            "cls": "yes"
+          },
+          {
+            "text": "—",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "Biblioteca de recetas",
+        "suu": "✗",
+        "suu_class": "no",
+        "others": [
+          {
+            "text": "✓",
+            "cls": "yes"
+          },
+          {
+            "text": "✓ Sólida",
+            "cls": "yes"
+          },
+          {
+            "text": "—",
+            "cls": "no"
+          }
+        ]
+      },
+      {
+        "label": "App para Apple Watch",
+        "suu": "✓ Agua · comidas · entrenos con GPS",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "✓",
+            "cls": "yes"
+          },
+          {
+            "text": "✓",
+            "cls": "yes"
+          },
+          {
+            "text": "✓",
+            "cls": "yes"
+          }
+        ]
+      },
+      {
+        "label": "Árabe con soporte RTL",
+        "suu": "✓",
+        "suu_class": "yes",
+        "others": [
+          {
+            "text": "Limitado",
+            "cls": "no"
+          },
+          {
+            "text": "Limitado",
+            "cls": "no"
+          },
+          {
+            "text": "✗",
+            "cls": "no"
+          }
+        ]
+      }
+    ]
+  },
+  "reviews": {
+    "head": "Valoraciones",
+    "sub": "4,9★ con 2847 valoraciones en Google Play. No copiamos reseñas aquí — léelas tú mismo en la ficha de la tienda.",
+    "stars_aria": "{n} de 5 estrellas",
+    "items": [],
+    "cta_play": "Leer reseñas en Google Play",
+    "cta_appstore": "Ver en el App Store"
+  },
+  "pricing": {
+    "eyebrow": "Precios",
+    "head": "Las funciones básicas son siempre gratis",
+    "sub": "El plan anual empieza con 7 días de prueba gratis. Los precios mostrados son los de Turquía; en otros países, el App Store y Google Play muestran el precio en tu moneda local.",
+    "plans": [
+      {
+        "name": "Gratis",
+        "price": "0 ₺",
+        "note": "Gratis para siempre",
+        "features": [
+          "Registro básico de agua e hidratación",
+          "Clasificación semanal con amigos",
+          "Seguimiento de ejercicio",
+          "3 análisis con IA al día (voz/texto)",
+          "Sincronización con Apple Salud / Health Connect"
+        ],
+        "href": "/app?src=fiyat-ucretsiz",
+        "cta": "Descargar gratis"
+      },
+      {
+        "name": "Premium anual",
+        "price": "1.199,99 ₺",
+        "was": "2.400 ₺",
+        "badge": "50 % de descuento de lanzamiento",
+        "featured": true,
+        "note": "Anual · 7 días de prueba gratis",
+        "features": [
+          "Análisis de comidas con IA ilimitado",
+          "Conteo de calorías por foto",
+          "Análisis nutricional avanzado",
+          "Estadísticas premium",
+          "Recordatorios dinámicos de agua de digestión",
+          "Exportación de informes en PDF y CSV",
+          "Sin anuncios"
+        ],
+        "href": "/app?src=fiyat-yillik",
+        "cta": "Probar 7 días gratis"
+      },
+      {
+        "name": "Mensual y Familiar",
+        "price": "149,99 ₺",
+        "period": "/ mes",
+        "note": "Plan familiar: 2.399,99 ₺ / año — hasta 6 personas",
+        "features": [
+          "Todas las funciones Premium",
+          "Plan mensual, cancela cuando quieras",
+          "Hasta 6 cuentas separadas en el plan familiar"
+        ],
+        "href": "premium-en.html",
+        "cta": "Comparar planes"
+      }
+    ]
+  },
+  "faq": {
+    "head": "Preguntas frecuentes",
+    "items": [
+      {
+        "q": "¿Suu de verdad registra agua, calorías y ejercicio en una sola app?",
+        "a": "Sí. Suu no los trata como pestañas separadas, sino como un solo sistema donde cada parte alimenta a las demás: el ejercicio que registras sube tu objetivo diario de agua, las proteínas y el sodio de tu comida determinan el agua extra que necesita la digestión, y cada bebida se cuenta con su aporte real de hidratación gracias a una base de 91 bebidas."
+      },
+      {
+        "q": "¿Cómo funciona el conteo de calorías por foto?",
+        "a": "Fotografías tu comida; Suu AI la analiza, extrae las calorías, las proteínas, los carbohidratos y las grasas, y calcula tus macros automáticamente. Tu foto no se guarda de forma permanente. El análisis por foto es una función Premium; con el plan gratuito tienes 3 análisis con IA al día por voz o texto."
+      },
+      {
+        "q": "¿Cuántas actividades deportivas admite Suu?",
+        "a": "Unas 50 actividades: correr, caminar, bici, fitness, natación, senderismo, cardio y más. Al correr y caminar ves la distancia, la duración, el ritmo, la velocidad media y las calorías quemadas; en bici también la velocidad y el desnivel. Después de cada entrenamiento, tu objetivo de agua se actualiza automáticamente."
+      },
+      {
+        "q": "¿Suu es gratis?",
+        "a": "El registro básico de agua e hidratación, 3 análisis con IA al día y la sincronización con Apple Salud / Health Connect de Google son siempre gratis. El análisis de comidas con IA ilimitado, el conteo de calorías por foto, el análisis nutricional avanzado y las estadísticas premium requieren Premium. El plan anual empieza con 7 días de prueba gratis (los planes mensual y familiar no tienen prueba). En Turquía, el anual cuesta 1.199,99 ₺ con un 50 % de descuento de lanzamiento (normalmente 2.400 ₺), el mensual 149,99 ₺ y el plan familiar, para hasta 6 personas, 2.399,99 ₺ al año. En otros países, la tienda muestra el precio en tu moneda local."
+      },
+      {
+        "q": "¿En qué idiomas está Suu?",
+        "a": "La app está disponible en 9 idiomas: español, français, English, Deutsch, Italiano, Türkçe, Русский, العربية (con soporte completo de derecha a izquierda) y हिन्दी."
+      },
+      {
+        "q": "¿Suu tiene app para Apple Watch?",
+        "a": "Sí. La app de Suu para Apple Watch ya está disponible: añade agua desde la muñeca, registra una comida por voz (el análisis se completa en Suu en el iPhone), registra caminatas, carreras, rutas de senderismo y salidas en bici con el GPS del reloj y la frecuencia cardiaca en directo, y consulta tus anillos de Actividad y Nutrición. El agua y los entrenamientos se registran en el reloj aunque el iPhone no esté cerca, y todo se sincroniza con Suu.",
+        "link": {
+          "href": "blog/en/apple-watch-water-tracking.html",
+          "label": "Guía de configuración (EN)"
+        }
+      },
+      {
+        "q": "¿Están seguros mis datos?",
+        "a": "Tus datos son completamente tuyos. No hay rastreo publicitario y los datos no se comparten con terceros. Con el registro por voz, tu voz la convierte en texto el sistema operativo de tu teléfono — el audio nunca se envía a los servidores de Suu. Las fotos de comidas no se guardan de forma permanente después del análisis.",
+        "link": {
+          "href": "gizlilik-politikasi.html?lang=es",
+          "label": "Política de privacidad"
+        }
+      },
+      {
+        "q": "¿Por qué usar Suu en lugar de MyFitnessPal o Yazio?",
+        "a": "MyFitnessPal tiene una base de alimentos más amplia y Yazio una biblioteca de recetas más completa. Lo que distingue a Suu es que lo reúne todo: el registro de agua, el análisis de calorías por foto y el seguimiento de ejercicio viven en una sola app y están conectados — tu entrenamiento actualiza tu objetivo de agua y tu comida tu necesidad de agua de digestión. Además ofrece un cálculo real de hidratación con 91 bebidas y 9 idiomas.",
+        "link": {
+          "href": "blog/es/yazio-vs-myfitnesspal.html",
+          "label": "Comparativa detallada"
+        }
+      }
+    ]
+  },
+  "disclaimer": "Suu no está pensada para el diagnóstico ni el tratamiento médico. Consulta a un profesional sanitario para cualquier decisión sobre tu salud.",
+  "cta": {
+    "head": "Agua, calorías y ejercicio — en una sola app, desde hoy",
+    "sub": "Descarga gratis; el plan anual empieza con 7 días de prueba gratis."
+  },
+  "footer": {
+    "blurb": "Registro de agua, contador de calorías y seguimiento de ejercicio en una sola app. Desarrollada en Estambul por un pequeño equipo independiente.",
+    "columns": [
+      {
+        "title": "Producto",
+        "links": [
+          {
+            "href": "premium-en.html",
+            "label": "Premium"
+          },
+          {
+            "href": "download.html",
+            "label": "Descargar"
+          },
+          {
+            "href": "/calculadora-deficit-calorico.html",
+            "label": "Calculadora de déficit calórico"
+          },
+          {
+            "href": "/calculadora-proteinas.html",
+            "label": "Calculadora de proteínas"
+          },
+          {
+            "href": "water-calculator.html",
+            "label": "Calculadora de agua (EN)"
+          }
+        ]
+      },
+      {
+        "title": "Explorar",
+        "links": [
+          {
+            "href": "blog-es.html",
+            "label": "Blog"
+          },
+          {
+            "label": "Comparativas",
+            "href": "/comparativas.html"
+          },
+          {
+            "label": "Fuentes independientes",
+            "href": "/fuentes-independientes.html"
+          },
+          {
+            "href": "suu-index.html",
+            "label": "Suu Index"
+          },
+          {
+            "href": "faq-es.html",
+            "label": "Preguntas frecuentes"
+          },
+          {
+            "label": "Suu para Claude",
+            "href": "/suu-for-claude.html"
+          }
+        ]
+      },
+      {
+        "title": "Empresa",
+        "links": [
+          {
+            "href": "about.html",
+            "label": "Sobre nosotros"
+          },
+          {
+            "href": "ekip.html",
+            "label": "Equipo"
+          },
+          {
+            "href": "gizlilik-politikasi.html?lang=es",
+            "label": "Política de privacidad"
+          },
+          {
+            "href": "kullanim-sartlari.html?lang=es",
+            "label": "Términos de uso"
+          },
+          {
+            "href": "delete-account.html?lang=es",
+            "label": "Eliminar cuenta"
+          }
+        ]
+      }
+    ],
+    "langs_label": "Elegir idioma"
+  },
+  "schema": {
+    "features_ios": [
+      "Análisis de calorías por foto — calorías, proteínas, carbohidratos y grasas a partir de una foto de la comida",
+      "Registro de comidas por voz y por texto",
+      "Cálculo automático de macros y análisis nutricional",
+      "Puntuación nutricional de 1 a 100",
+      "91 bebidas con su aporte real de hidratación",
+      "Objetivo de agua inteligente según edad, peso y actividad",
+      "Ajuste automático del objetivo según la temperatura",
+      "Cálculo del agua de digestión según lo que comes",
+      "Suu Index — puntuación de hidratación de 0 a 100",
+      "Adaptive Hydration Brain — motor de objetivos adaptativo",
+      "Seguimiento de entrenamientos con GPS en directo — iniciar, pausar, terminar",
+      "Ruta dibujada en el mapa",
+      "Unas 50 actividades deportivas",
+      "Distancia, duración, ritmo, velocidad media y calorías al correr y caminar",
+      "Velocidad, velocidad media, distancia, desnivel y duración en bici",
+      "El ejercicio actualiza automáticamente el objetivo de agua",
+      "Asistente de chat Suu AI",
+      "Gráficos diarios, semanales y mensuales",
+      "Exportación de informes en PDF y CSV",
+      "Compartir en stories",
+      "Mascota virtual e insignias",
+      "Ligas con amigos — semanales, hasta 4 personas",
+      "Sincronización bidireccional con Apple Salud",
+      "Atajos de Siri — añadir agua con la voz",
+      "Dynamic Island",
+      "Actividades en vivo",
+      "Widgets de pantalla de inicio (pequeño, mediano, grande) y de pantalla bloqueada — añadir agua con un toque",
+      "App para Apple Watch — agua, registro de comidas por voz y entrenamientos con GPS y frecuencia cardiaca en directo",
+      "Accesibilidad con VoiceOver"
+    ],
+    "features_android": [
+      "Análisis de calorías por foto",
+      "Registro de comidas por voz y por texto",
+      "Cálculo automático de macros",
+      "91 bebidas",
+      "Seguimiento de entrenamientos con GPS en directo",
+      "Ruta dibujada en el mapa",
+      "Unas 50 actividades deportivas",
+      "Asistente de chat Suu AI",
+      "Sincronización bidireccional con Health Connect de Google",
+      "Widgets de pantalla de inicio",
+      "Compartir en stories",
+      "Mascota virtual y ligas con amigos",
+      "Accesibilidad con TalkBack"
+    ]
+  }
+}

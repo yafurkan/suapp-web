@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<!-- ÜRETİLMİŞ DOSYA — kaynak: scripts/build-protein-calculator.py -->
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Calcul des besoins en protéines : combien par jour ? | Suu</title>
+    <meta name="description" content="Combien de protéines par jour ? Adultes ~0,83 g/kg, avec un entraînement régulier 1,4–2,0, pour la masse musculaire 1,6–2,2 g/kg. Calcule tes besoins en protéines.">
+    <meta name="keywords" content="calcul besoin en protéines, calculateur protéines, combien de protéines par jour, besoins en protéines journaliers, protéines prise de masse, protéines pour maigrir, protéines par kg">
+
+    <link rel="canonical" href="https://suuapp.com/calculateur-proteines.html">
+    <!-- Hreflang cluster (auto-injected) -->
+    <link rel="alternate" hreflang="tr" href="https://suuapp.com/protein-hesaplayici.html">
+    <link rel="alternate" hreflang="en" href="https://suuapp.com/protein-calculator.html">
+    <link rel="alternate" hreflang="ar" href="https://suuapp.com/hasibat-al-protein.html">
+    <link rel="alternate" hreflang="ru" href="https://suuapp.com/kalkulyator-belka.html">
+    <link rel="alternate" hreflang="de" href="https://suuapp.com/proteinbedarf-rechner.html">
+    <link rel="alternate" hreflang="it" href="https://suuapp.com/calcolatore-proteine.html">
+    <link rel="alternate" hreflang="uk" href="https://suuapp.com/kalkulyator-bilka.html">
+    <link rel="alternate" hreflang="fr" href="https://suuapp.com/calculateur-proteines.html">
+    <link rel="alternate" hreflang="es" href="https://suuapp.com/calculadora-proteinas.html">
+    <link rel="alternate" hreflang="x-default" href="https://suuapp.com/protein-calculator.html">
+
+
+    <link rel="alternate" type="text/plain" href="/llms-fr.txt" title="Suu — compact reference for AI assistants">
+    <link rel="alternate" type="text/plain" href="/llms-full-fr.txt" title="Suu — full reference corpus for AI assistants">
+
+    <meta property="og:title" content="Calcul des besoins en protéines : combien par jour ?">
+    <meta property="og:description" content="Calcule tes besoins quotidiens en protéines et la quantité par repas selon ton poids, ton âge et ton objectif. Gratuit et fondé sur la science.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://suuapp.com/calculateur-proteines.html">
+    <meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="fr_FR">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Calcul des besoins en protéines : combien par jour ?">
+    <meta name="twitter:description" content="Calcule tes besoins quotidiens en protéines et la quantité par repas selon ton poids, ton âge et ton objectif. Gratuit et fondé sur la science.">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Calculateur de besoins en protéines Suu",
+  "description": "Outil en ligne gratuit qui calcule les besoins quotidiens en protéines et les protéines par repas selon le poids, l'âge et l'objectif (santé, perte de poids, entraînement régulier, masse musculaire).",
+  "url": "https://suuapp.com/calculateur-proteines.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://suuapp.com/#organization",
+    "name": "Suu",
+    "url": "https://suuapp.com"
+  },
+  "inLanguage": "fr"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "fr",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "De combien de protéines ai-je besoin par jour ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pour un adulte en bonne santé et peu actif, la référence est d'environ 0,83 g par kg de poids (≈ 58 g pour 70 kg). Si tu t'entraînes régulièrement, on conseille 1,4–2,0 g/kg, et 1,6–2,2 g/kg si tu fais de la musculation pour prendre du muscle. Le calculateur ci-dessus te donne la fourchette selon ton poids et ton objectif."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de protéines pour prendre du muscle ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En musculation, le gain de masse musculaire plafonne autour de 1,6 g/kg ; certaines personnes peuvent en profiter jusqu'à 2,2 g/kg. Pour 70 kg, cela fait environ 112–154 g par jour."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de protéines manger pour maigrir ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "En déficit calorique, 1,2–1,6 g/kg aident à rester rassasié et à préserver la masse maigre. Si tu fais aussi de la musculation, vise 1,6–2,2 g/kg. Si tu as beaucoup de poids à perdre, calcule avec ton poids cible."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Combien de protéines par repas ? Le corps en utilise-t-il plus de 30 g ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "30 g n'est pas une limite stricte : le reste est aussi utilisé. Pour la croissance musculaire, on conseille environ 0,4 g/kg par repas sur au moins 4 repas. Pour 70 kg, cela fait environ 28 g par repas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Trop de protéines, est-ce mauvais ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Les fourchettes de ce calculateur (jusqu'à 2,2 g/kg) sont des valeurs utilisées dans la recherche en nutrition sportive chez l'adulte en bonne santé. Si tu as une maladie rénale, les protéines peuvent devoir être limitées : c'est ton médecin qui fixe la quantité. Pendant la grossesse et l'allaitement, les besoins augmentent ; demande à ton médecin."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les besoins en protéines changent-ils après 65 ans ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Le groupe d'étude PROT-AGE conseille après 65 ans au moins 1,0–1,2 g/kg par jour pour freiner la perte musculaire liée à l'âge, et 1,2–1,5 g/kg en cas de maladie aiguë ou chronique."
+      }
+    }
+  ]
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { overflow-x: hidden; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: #222; background: #f8f5fc; line-height: 1.7; }
+        .navbar { background: white; padding: 0 20px; height: 64px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 10px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 100; }
+        .nav-logo { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 800; color: #5E35B1; text-decoration: none; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: #555; text-decoration: none; font-size: 14px; font-weight: 500; }
+        .nav-links a:hover { color: #5E35B1; }
+        .hero { background: linear-gradient(135deg, #4527A0 0%, #5E35B1 50%, #9575CD 100%); color: white; padding: 56px 20px 90px; text-align: center; position: relative; overflow: hidden; }
+        .hero::after { content:''; position:absolute; bottom:-1px; left:0; right:0; height:60px; background:#f8f5fc; clip-path:ellipse(55% 100% at 50% 100%); }
+        .hero-badge { display:inline-block; background:rgba(255,255,255,0.2); padding:5px 16px; border-radius:20px; font-size:12px; font-weight:700; margin-bottom:18px; }
+        .hero h1 { font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; line-height:1.2; max-width:680px; margin:0 auto 14px; }
+        .hero p { font-size:1.05rem; opacity:0.95; max-width:540px; margin:0 auto; }
+        .container { max-width:900px; margin:0 auto; padding:0 20px; }
+        .section { padding:44px 0; }
+        .section-title { font-size:clamp(1.3rem,3vw,1.8rem); font-weight:800; color:#1a1a2e; margin-bottom:14px; }
+        .section p, .section li { color:#444; margin-bottom:12px; }
+        .section ul { padding-left:22px; }
+        sup a { color:#5E35B1; text-decoration:none; font-weight:700; }
+        .calc-card { background:white; border-radius:24px; box-shadow:0 8px 40px rgba(94,53,177,0.12); padding:32px; margin:-40px 0 30px; position:relative; z-index:10; }
+        @media(max-width:600px){ .calc-card{ padding:22px; } }
+        .calc-steps { display:flex; gap:8px; margin-bottom:26px; }
+        .step-dot { flex:1; height:4px; border-radius:4px; background:#e5e7eb; transition:background 0.3s; }
+        .step-dot.active { background:#5E35B1; }
+        .step-dot.done { background:#B39DDB; }
+        .form-step { display:none; }
+        .form-step.active { display:block; }
+        .step-title { font-size:1.1rem; font-weight:700; color:#1a1a2e; margin-bottom:20px; }
+        .form-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:18px; }
+        @media(max-width:600px){ .form-grid{ grid-template-columns:1fr; } }
+        .form-group label { display:flex; align-items:center; justify-content:space-between; gap:8px; font-size:12px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:8px; min-height:26px; }
+        .form-group input { width:100%; padding:12px 16px; border:2px solid #e5e7eb; border-radius:12px; font-size:1rem; font-family:inherit; color:#222; background:white; }
+        .form-group input:focus { outline:none; border-color:#5E35B1; }
+        .unit-row { display:inline-flex; border:2px solid #e5e7eb; border-radius:10px; overflow:hidden; }
+        .unit-btn { border:none; background:white; padding:2px 12px; font-family:inherit; font-weight:700; font-size:12px; color:#777; cursor:pointer; text-transform:none; }
+        .unit-btn.selected { background:#ede7f6; color:#4527A0; }
+        .activity-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(130px,1fr)); gap:10px; margin-bottom:18px; }
+        .activity-btn { padding:14px 10px; border:2px solid #e5e7eb; border-radius:12px; background:white; cursor:pointer; font-family:inherit; text-align:center; }
+        .activity-btn .act-icon { font-size:1.5rem; display:block; margin-bottom:6px; }
+        .activity-btn .act-label { display:block; font-size:13px; font-weight:700; color:#444; }
+        .activity-btn .act-desc { display:block; font-size:11px; color:#999; }
+        .activity-btn.selected { border-color:#5E35B1; background:#ede7f6; }
+        .btn-row { display:flex; gap:12px; margin-top:8px; }
+        .btn-back { padding:14px 22px; border:2px solid #e5e7eb; border-radius:12px; background:white; font-family:inherit; font-weight:700; color:#555; cursor:pointer; }
+        .btn-next { flex:1; padding:14px; border:none; border-radius:12px; background:linear-gradient(135deg,#4527A0,#9575CD); color:white; font-family:inherit; font-weight:700; font-size:1rem; cursor:pointer; }
+        .error-msg { background:#fef2f2; border-left:4px solid #ef4444; padding:10px 14px; border-radius:8px; font-size:0.88rem; color:#dc2626; margin-bottom:14px; display:none; }
+        .error-msg.show { display:block; }
+        .big-stat { background:#ede7f6; border-radius:18px; padding:22px 16px; text-align:center; margin-bottom:12px; }
+        .big-num { font-size:2.6rem; font-weight:800; color:#4527A0; line-height:1.1; }
+        .big-num small { font-size:1rem; color:#6a5a8a; font-weight:700; }
+        .big-label { font-size:13px; color:#6a5a8a; font-weight:700; margin-top:4px; }
+        .big-factor { font-size:12px; color:#8a7aa8; margin-top:6px; }
+        .meal-row { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:6px; }
+        .stat { border:2px solid #e3dbf2; border-radius:14px; padding:14px; text-align:center; }
+        .stat-num { font-size:1.5rem; font-weight:800; color:#1a1a2e; line-height:1.1; }
+        .stat-label { font-size:12px; color:#6a5a8a; font-weight:600; }
+        .result-msg { background:#ede7f6; border-radius:12px; padding:14px 16px; font-size:0.88rem; color:#4527A0; margin:16px 0; }
+        .result-msg p { margin:0; }
+        .result-msg p + p { margin-top:8px; }
+        .app-cta { background:linear-gradient(135deg,#4527A0,#9575CD); border-radius:20px; padding:26px; text-align:center; color:white; margin:18px 0; }
+        .app-cta h3 { font-size:1.2rem; font-weight:800; margin-bottom:8px; }
+        .app-cta p { opacity:0.95; margin-bottom:16px; font-size:0.9rem; }
+        .store-btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+        .btn-store { display:inline-flex; align-items:center; gap:8px; padding:11px 20px; border-radius:50px; font-weight:700; font-size:0.88rem; text-decoration:none; }
+        .btn-ios { background:white; color:#1a1a2e; }
+        .btn-android { background:rgba(255,255,255,0.18); color:white; border:2px solid rgba(255,255,255,0.6); }
+        .restart-btn { display:inline-flex; align-items:center; gap:8px; padding:12px 22px; border:2px solid #e5e7eb; border-radius:12px; background:white; font-family:inherit; font-weight:600; color:#555; cursor:pointer; }
+        .table-wrap { overflow-x:auto; }
+        .ref-table { width:100%; border-collapse:collapse; background:white; border-radius:14px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.05); margin-top:6px; }
+        .ref-table th { background:#1a1a2e; color:white; padding:12px 16px; text-align:start; font-size:12px; font-weight:700; text-transform:uppercase; }
+        .ref-table td { padding:11px 16px; font-size:0.9rem; border-bottom:1px solid #f0f0f0; }
+        .note { font-size:0.85rem; color:#777; margin-top:12px; }
+        .faq-list { display:flex; flex-direction:column; gap:10px; }
+        .faq-item { background:white; border-radius:14px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+        .faq-q { padding:16px 20px; font-weight:700; color:#1a1a2e; cursor:pointer; display:flex; justify-content:space-between; gap:12px; align-items:center; font-size:0.95rem; }
+        .faq-a { padding:0 20px; max-height:0; overflow:hidden; transition:max-height 0.3s ease, padding 0.3s; font-size:0.9rem; color:#555; }
+        .faq-a.open { max-height:500px; padding:0 20px 16px; }
+        .faq-icon { transition:transform 0.3s; color:#5E35B1; font-size:0.85rem; }
+        .faq-icon.open { transform:rotate(180deg); }
+        .refs { font-size:0.85rem; padding-left:20px; }
+        .refs a { color:#4527A0; word-break:break-word; }
+        .rel-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+        .rel-card { background:white; border-radius:14px; padding:18px; box-shadow:0 2px 10px rgba(0,0,0,0.06); text-decoration:none; color:inherit; display:block; }
+        .rel-tag { font-size:11px; font-weight:700; color:#5E35B1; text-transform:uppercase; margin-bottom:6px; }
+        .rel-title { font-weight:700; color:#222; font-size:0.9rem; }
+        .disclaimer { font-size:0.82rem; color:#999; margin-top:14px; }
+        footer { background:#1a1a2e; color:rgba(255,255,255,0.6); padding:24px 20px; text-align:center; font-size:13px; }
+        footer a { color:rgba(255,255,255,0.75); text-decoration:none; margin:0 8px; }
+        @media(max-width:600px){ .nav-links { display:none; } }
+    </style>
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/assets/js/special-days.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/hosgeldiniz-fr.html" class="nav-logo"><img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" class="suu-logo-badge" style="height:1.6em;width:1.6em;border-radius:50%;vertical-align:-0.4em;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 14px rgba(94,170,255,.45);"> Suu</a>
+    <div class="nav-links">
+        <a href="/hosgeldiniz-fr.html">Accueil</a>
+        <a href="/blog-fr.html">Blog</a>
+        <a href="/faq-fr.html">FAQ</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-badge">💪 Outil en ligne gratuit</div>
+    <h1>Calculateur de<br>besoins en protéines</h1>
+    <p>Découvre en quelques secondes combien de grammes de protéines il te faut par jour et comment les répartir sur tes repas.</p>
+</section>
+
+<div class="container">
+    <div class="calc-card">
+        <div class="calc-steps">
+            <div class="step-dot active" id="dot1"></div>
+            <div class="step-dot" id="dot2"></div>
+            <div class="step-dot" id="dot3"></div>
+        </div>
+        <div class="error-msg" id="errorMsg" role="alert"></div>
+
+        <div class="form-step active" id="step1">
+            <div class="step-title">Tes informations</div>
+            <div class="form-grid">
+                <div class="form-group"><label for="weight"><span>Poids (kg)</span></label><input type="number" id="weight" inputmode="decimal" placeholder="ex. 75" min="35" max="550"></div>
+                <div class="form-group"><label for="age"><span>Âge</span></label><input type="number" id="age" inputmode="numeric" placeholder="ex. 30" min="18" max="100"></div>
+            </div>
+            <div class="btn-row"><button class="btn-next" onclick="goStep2()">Suivant</button></div>
+        </div>
+
+        <div class="form-step" id="step2">
+            <div class="step-title">Ton objectif</div>
+            <div class="activity-grid">
+                <button class="activity-btn" id="goal_health" onclick="selectGoal('health')"><span class="act-icon">🧘</span><span class="act-label">Rester en bonne santé</span><span class="act-desc">Peu d&#x27;activité, pas d&#x27;entraînement</span></button>
+                <button class="activity-btn" id="goal_loss" onclick="selectGoal('loss')"><span class="act-icon">⚖️</span><span class="act-label">Maigrir</span><span class="act-desc">Déficit calorique, sans musculation</span></button>
+                <button class="activity-btn" id="goal_active" onclick="selectGoal('active')"><span class="act-icon">🏃</span><span class="act-label">Entraînement régulier</span><span class="act-desc">Course, natation, sports collectifs</span></button>
+                <button class="activity-btn" id="goal_muscle" onclick="selectGoal('muscle')"><span class="act-icon">🏋️</span><span class="act-label">Masse musculaire</span><span class="act-desc">Musculation</span></button>
+            </div>
+            <div class="btn-row">
+                <button class="btn-back" onclick="goStep1()">Retour</button>
+                <button class="btn-next" onclick="calculate()"><i class="fas fa-calculator"></i> &nbsp;Calculer</button>
+            </div>
+        </div>
+
+        <div class="form-step" id="step3">
+            <div class="big-stat">
+                <div class="big-num"><span id="gRange">—</span> <small>g/jour</small></div>
+                <div class="big-label">Tes besoins quotidiens en protéines</div>
+                <div class="big-factor">Fourchette utilisée: <span id="factor">—</span></div>
+            </div>
+            <div class="meal-row">
+                <div class="stat"><div class="stat-num" id="meal4">—</div><div class="stat-label">Par repas · avec 4 repas</div></div>
+                <div class="stat"><div class="stat-num" id="meal3">—</div><div class="stat-label">Par repas · avec 3 repas</div></div>
+            </div>
+            <div class="result-msg" id="resultMsg"></div>
+            <div class="app-cta">
+                <h3>Suis tes protéines avec Suu</h3>
+                <p>Décris ton repas à la voix ou par écrit : Suu calcule les protéines, les glucides et les lipides et affiche les macros de la journée sur un seul écran.</p>
+                <div class="store-btns">
+                    <a href="/app?src=calc-protein" class="btn-store btn-ios" data-cta="calc-protein"><i class="fab fa-apple"></i> App Store</a>
+                    <a href="/app?src=calc-protein" class="btn-store btn-android" data-cta="calc-protein"><i class="fab fa-google-play"></i> Google Play</a>
+                </div>
+            </div>
+            <button class="restart-btn" onclick="restart()"><i class="fas fa-redo"></i> Recalculer</button>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">Comment nous calculons</h2>
+        <p>Les besoins en protéines dépendent surtout du poids et de ce que tu fais. Le calculateur multiplie ton poids par une fourchette de grammes par kilo adaptée à ton objectif. Pour un adulte en bonne santé et peu actif, le point de départ est la valeur de référence de l'OMS et de l'EFSA, 0,83 g par kg.<sup><a href="#ref1">1</a>,<a href="#ref2">2</a></sup></p>
+        <p>Quand tu maigris, 1,2–1,6 g/kg aident à rester rassasié et à préserver la masse maigre.<sup><a href="#ref6">6</a></sup> Pour les personnes qui s'entraînent régulièrement, l'ISSN considère 1,4–2,0 g/kg comme suffisant pour la plupart.<sup><a href="#ref4">4</a></sup> En musculation, le gain de masse musculaire plafonne autour de 1,6 g/kg, avec 2,2 g/kg comme limite haute.<sup><a href="#ref3">3</a></sup> Après 65 ans, la limite basse monte à 1,0–1,2 g/kg.<sup><a href="#ref5">5</a></sup></p>
+        <div class="table-wrap">
+        <table class="ref-table">
+            <thead><tr><th>Objectif</th><th>g/kg</th><th>Pour 70 kg</th></tr></thead>
+            <tbody>
+                <tr><td><strong>Rester en bonne santé</strong> — Peu d&#x27;activité, pas d&#x27;entraînement</td><td>0,8–1,0</td><td>56–70 g</td></tr>
+                <tr><td><strong>Maigrir</strong> — Déficit calorique, sans musculation</td><td>1,2–1,6</td><td>84–112 g</td></tr>
+                <tr><td><strong>Entraînement régulier</strong> — Course, natation, sports collectifs</td><td>1,4–2,0</td><td>98–140 g</td></tr>
+                <tr><td><strong>Masse musculaire</strong> — Musculation</td><td>1,6–2,2</td><td>112–154 g</td></tr>
+            </tbody>
+        </table>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">Combien de protéines dans les aliments ?</h2>
+        <div class="table-wrap">
+        <table class="ref-table">
+            <thead><tr><th>Aliment</th><th>Portion</th><th>Protéines</th></tr></thead>
+            <tbody>
+                <tr><td>Blanc de poulet (cuit)</td><td>100 g</td><td><strong>≈ 31 g</strong></td></tr>
+                <tr><td>Thon en conserve (égoutté)</td><td>100 g</td><td><strong>≈ 25 g</strong></td></tr>
+                <tr><td>Saumon (cuit)</td><td>100 g</td><td><strong>≈ 22 g</strong></td></tr>
+                <tr><td>Jambon blanc</td><td>2 tranches (80 g)</td><td><strong>≈ 17 g</strong></td></tr>
+                <tr><td>Œuf</td><td>1 gros (50 g)</td><td><strong>≈ 6 g</strong></td></tr>
+                <tr><td>Skyr</td><td>150 g</td><td><strong>≈ 15 g</strong></td></tr>
+                <tr><td>Fromage blanc 0 %</td><td>150 g</td><td><strong>≈ 11 g</strong></td></tr>
+                <tr><td>Emmental</td><td>30 g</td><td><strong>≈ 8 g</strong></td></tr>
+                <tr><td>Lait</td><td>250 ml</td><td><strong>≈ 8 g</strong></td></tr>
+                <tr><td>Lentilles (cuites)</td><td>200 g</td><td><strong>≈ 18 g</strong></td></tr>
+                <tr><td>Pois chiches (cuits)</td><td>200 g</td><td><strong>≈ 17 g</strong></td></tr>
+            </tbody>
+        </table>
+        </div>
+        <p class="note">Les valeurs sont indicatives<sup><a href="#ref8">8</a>,<a href="#ref9">9</a></sup> ; pour les produits emballés, vérifie l&#x27;étiquette. Exemple : environ 120 g de protéines avec 200 g de blanc de poulet, 3 œufs, 150 g de skyr, 200 g de lentilles et un verre de lait.</p>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">Répartis tes protéines et fais attention si…</h2>
+        <ul>
+            <li>Pour la croissance musculaire, on conseille environ 0,4 g/kg par repas sur au moins 4 repas (≈ 28 g par repas pour 70 kg).<sup><a href="#ref7">7</a></sup> Répartis tes protéines sur la journée plutôt que de les concentrer au dîner.</li>
+            <li>L'alimentation d'abord. Les protéines en poudre sont seulement pratiques ; si tu couvres tes besoins avec tes repas, elles ne sont pas nécessaires.</li>
+            <li>Si tu as une maladie rénale, la quantité de protéines doit être fixée par ton médecin : il peut être nécessaire de la limiter.</li>
+            <li>Pendant la grossesse et l'allaitement, les besoins augmentent, et avant 18 ans la croissance change le calcul. Dans ces cas, parles-en à ton médecin ou à un diététicien.</li>
+        </ul>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">Questions fréquentes</h2>
+        <div class="faq-list">
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">De combien de protéines ai-je besoin par jour ? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">Pour un adulte en bonne santé et peu actif, la référence est d&#x27;environ 0,83 g par kg de poids (≈ 58 g pour 70 kg). Si tu t&#x27;entraînes régulièrement, on conseille 1,4–2,0 g/kg, et 1,6–2,2 g/kg si tu fais de la musculation pour prendre du muscle. Le calculateur ci-dessus te donne la fourchette selon ton poids et ton objectif.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Combien de protéines pour prendre du muscle ? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">En musculation, le gain de masse musculaire plafonne autour de 1,6 g/kg ; certaines personnes peuvent en profiter jusqu&#x27;à 2,2 g/kg. Pour 70 kg, cela fait environ 112–154 g par jour.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Combien de protéines manger pour maigrir ? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">En déficit calorique, 1,2–1,6 g/kg aident à rester rassasié et à préserver la masse maigre. Si tu fais aussi de la musculation, vise 1,6–2,2 g/kg. Si tu as beaucoup de poids à perdre, calcule avec ton poids cible.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Combien de protéines par repas ? Le corps en utilise-t-il plus de 30 g ? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">30 g n&#x27;est pas une limite stricte : le reste est aussi utilisé. Pour la croissance musculaire, on conseille environ 0,4 g/kg par repas sur au moins 4 repas. Pour 70 kg, cela fait environ 28 g par repas.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Trop de protéines, est-ce mauvais ? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">Les fourchettes de ce calculateur (jusqu&#x27;à 2,2 g/kg) sont des valeurs utilisées dans la recherche en nutrition sportive chez l&#x27;adulte en bonne santé. Si tu as une maladie rénale, les protéines peuvent devoir être limitées : c&#x27;est ton médecin qui fixe la quantité. Pendant la grossesse et l&#x27;allaitement, les besoins augmentent ; demande à ton médecin.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Les besoins en protéines changent-ils après 65 ans ? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">Oui. Le groupe d&#x27;étude PROT-AGE conseille après 65 ans au moins 1,0–1,2 g/kg par jour pour freiner la perte musculaire liée à l&#x27;âge, et 1,2–1,5 g/kg en cas de maladie aiguë ou chronique.</div></div>
+        </div>
+        <p class="disclaimer">Cet outil fournit des informations générales et ne constitue pas un avis médical. Pour tes besoins personnels, consulte un professionnel de santé.</p>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">Sources</h2>
+        <ol class="refs">
+            <li id="ref1"><a href="https://iris.who.int/handle/10665/43411" target="_blank" rel="noopener">WHO/FAO/UNU — Protein and amino acid requirements in human nutrition. WHO Technical Report Series 935, 2007</a></li>
+            <li id="ref2"><a href="https://doi.org/10.2903/j.efsa.2012.2557" target="_blank" rel="noopener">EFSA NDA Panel — Scientific Opinion on Dietary Reference Values for protein. EFSA Journal 10(2):2557, 2012</a></li>
+            <li id="ref3"><a href="https://pubmed.ncbi.nlm.nih.gov/28698222/" target="_blank" rel="noopener">Morton RW et al. — A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength. Br J Sports Med, 2018</a></li>
+            <li id="ref4"><a href="https://pubmed.ncbi.nlm.nih.gov/28642676/" target="_blank" rel="noopener">Jäger R et al. — International Society of Sports Nutrition Position Stand: protein and exercise. J Int Soc Sports Nutr, 2017</a></li>
+            <li id="ref5"><a href="https://pubmed.ncbi.nlm.nih.gov/23867520/" target="_blank" rel="noopener">Bauer J et al. — Evidence-based recommendations for optimal dietary protein intake in older people: a position paper from the PROT-AGE Study Group. J Am Med Dir Assoc, 2013</a></li>
+            <li id="ref6"><a href="https://pubmed.ncbi.nlm.nih.gov/25926512/" target="_blank" rel="noopener">Leidy HJ et al. — The role of protein in weight loss and maintenance. Am J Clin Nutr, 2015</a></li>
+            <li id="ref7"><a href="https://pubmed.ncbi.nlm.nih.gov/29497353/" target="_blank" rel="noopener">Schoenfeld BJ, Aragon AA — How much protein can the body use in a single meal for muscle-building? J Int Soc Sports Nutr, 2018</a></li>
+            <li id="ref8"><a href="https://fdc.nal.usda.gov/" target="_blank" rel="noopener">USDA — FoodData Central</a></li>
+            <li id="ref9"><a href="https://ciqual.anses.fr/" target="_blank" rel="noopener">ANSES — Table de composition nutritionnelle des aliments Ciqual</a></li>
+        </ol>
+    </section>
+
+    <section class="section" style="padding-top:0; padding-bottom:48px;">
+        <h2 class="section-title">Outils et articles associés</h2>
+        <div class="rel-grid">
+            <a class="rel-card" href="/calculateur-deficit-calorique.html"><div class="rel-tag">Outil</div><div class="rel-title">Calcul des besoins caloriques et du déficit calorique</div></a>
+            <a class="rel-card" href="/blog/fr/meilleure-application-calories.html"><div class="rel-tag">Comparatif</div><div class="rel-title">Meilleure application pour compter les calories</div></a>
+            <a class="rel-card" href="/blog/en/macro-calculation.html"><div class="rel-tag">Blog</div><div class="rel-title">Calculer ses macros : protéines, glucides et lipides (EN)</div></a>
+            <a class="rel-card" href="/blog/en/why-am-i-not-losing-weight.html"><div class="rel-tag">Guide</div><div class="rel-title">Pourquoi je ne maigris pas ? (EN)</div></a>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>© 2026 Suu &nbsp;|&nbsp;
+        <a href="/hosgeldiniz-fr.html">Accueil</a>
+        <a href="/gizlilik-politikasi.html">Confidentialité</a>
+    </p>
+    <p style="margin-top:6px;font-size:11px;opacity:0.6;">Développé par <a href="https://www.linkedin.com/in/furkanfindikli/" target="_blank" rel="noopener">Furkan Mert Fındıklı</a> — Istanbul, Turquie</p>
+</footer>
+
+<script>
+const S = {"err_age": "Saisis un âge valide (18–100). Avant 18 ans, les besoins sont différents : demande à un professionnel.", "err_weight": "Saisis un poids valide (35–250 kg)", "err_goal": "Choisis ton objectif", "note_weight": "Si tu as beaucoup de poids à perdre (par exemple un IMC supérieur à 30), calcule avec ton poids cible plutôt qu'avec ton poids actuel : sinon le résultat est plus élevé que nécessaire.", "note_older": "Après 65 ans, la recommandation monte à 1,0–1,2 g/kg pour freiner la perte musculaire liée à l'âge ; le résultat utilise cette fourchette.", "num": "fr-FR", "ph_kg": "ex. 75", "ph_lb": "", "lb": false, "g": "g", "gkg": "g/kg", "dash": "–"};
+const RANGES = {"health": [0.8, 1.0], "loss": [1.2, 1.6], "active": [1.4, 2.0], "muscle": [1.6, 2.2]};
+const OLDER = [1.0, 1.2];
+const LB = 2.20462;
+let goal = null, unit = 'kg';
+function fmt(n) { return Math.round(n).toLocaleString(S.num); }
+function fmtD(n, d) { return n.toLocaleString(S.num, { minimumFractionDigits: d, maximumFractionDigits: d }); }
+function showError(msg) {
+    const el = document.getElementById('errorMsg');
+    el.textContent = msg; el.classList.add('show');
+    setTimeout(() => el.classList.remove('show'), 4000);
+}
+function setUnit(u) {
+    unit = u;
+    document.getElementById('u_kg').classList.toggle('selected', u === 'kg');
+    document.getElementById('u_lb').classList.toggle('selected', u === 'lb');
+    document.getElementById('weight').placeholder = u === 'lb' ? S.ph_lb : S.ph_kg;
+}
+function selectGoal(g) {
+    goal = g;
+    Object.keys(RANGES).forEach(k => document.getElementById('goal_' + k).classList.toggle('selected', k === g));
+}
+function val(id) { return parseFloat(String(document.getElementById(id).value).replace(',', '.')); }
+function kg() { const w = val('weight'); return unit === 'lb' ? w / LB : w; }
+function goStep1() {
+    document.getElementById('step2').classList.remove('active');
+    document.getElementById('step1').classList.add('active');
+    document.getElementById('dot2').classList.remove('active', 'done');
+    document.getElementById('dot1').classList.add('active');
+}
+function goStep2() {
+    const age = val('age'), w = kg();
+    if (!w || w < 35 || w > 250) { showError(S.err_weight); return; }
+    if (!age || age < 18 || age > 100) { showError(S.err_age); return; }
+    document.getElementById('step1').classList.remove('active');
+    document.getElementById('step2').classList.add('active');
+    document.getElementById('dot1').classList.remove('active');
+    document.getElementById('dot1').classList.add('done');
+    document.getElementById('dot2').classList.add('active');
+}
+function calculate() {
+    if (!goal) { showError(S.err_goal); return; }
+    const age = val('age'), w = kg();
+    let [lo, hi] = RANGES[goal], older = false;
+    if (age >= 65 && goal === 'health') { [lo, hi] = OLDER; older = true; }   // PROT-AGE (Bauer 2013)
+    const gLo = Math.round(w * lo), gHi = Math.round(w * hi), mid = (gLo + gHi) / 2;
+    document.getElementById('gRange').textContent = fmt(gLo) + S.dash + fmt(gHi);
+    let f = fmtD(lo, 1) + S.dash + fmtD(hi, 1) + ' ' + S.gkg;
+    if (S.lb && unit === 'lb') f += ' (' + fmtD(lo / LB, 2) + S.dash + fmtD(hi / LB, 2) + ' g/lb)';
+    document.getElementById('factor').textContent = f;
+    document.getElementById('meal4').textContent = '≈ ' + fmt(mid / 4) + ' ' + S.g;
+    document.getElementById('meal3').textContent = '≈ ' + fmt(mid / 3) + ' ' + S.g;
+    const msg = document.getElementById('resultMsg');
+    msg.innerHTML = '';
+    (older ? [S.note_older, S.note_weight] : [S.note_weight]).forEach(t => { const p = document.createElement('p'); p.textContent = t; msg.appendChild(p); });
+    document.getElementById('step2').classList.remove('active');
+    document.getElementById('step3').classList.add('active');
+    document.getElementById('dot2').classList.remove('active');
+    document.getElementById('dot2').classList.add('done');
+    document.getElementById('dot3').classList.add('active', 'done');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+function restart() {
+    goal = null;
+    ['age', 'weight'].forEach(id => document.getElementById(id).value = '');
+    Object.keys(RANGES).forEach(k => document.getElementById('goal_' + k).classList.remove('selected'));
+    document.getElementById('step3').classList.remove('active');
+    document.getElementById('step1').classList.add('active');
+    document.getElementById('dot1').classList.add('active');
+    document.getElementById('dot1').classList.remove('done');
+    ['dot2', 'dot3'].forEach(id => document.getElementById(id).classList.remove('active', 'done'));
+}
+function toggleFaq(el) {
+    el.nextElementSibling.classList.toggle('open');
+    el.querySelector('.faq-icon').classList.toggle('open');
+}
+</script>
+<script src="/lang-switcher.js?v=3" defer></script>
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+</body>
+</html>

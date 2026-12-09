@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Hero intro (assets/js/suu-intro.js): başlık, animasyon oynayana kadar gizli kalır — flash önlenir.
+         Animasyon katmanı sabit #fff çiziyor; açık temada etiket/sayaç/yollar görünsün diye metin rengine bağlanır. -->
+    <style>.suu-pending #hero-title{opacity:0}.hero__copy{position:relative}.hero__copy>div[aria-hidden="true"]{color:var(--text)!important}.hero__copy>div[aria-hidden="true"]>svg>path[stroke-opacity=".16"]{stroke:currentColor}</style>
+    <script>
+      try{ if(!sessionStorage.getItem('suu-hero-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('suu-pending'); }catch(e){}
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+
+    <!-- ÜRETİLMİŞ DOSYA — elle düzenlemeyin.
+         Kaynak: content/home/es.json + content/home/_template.html.j2
+         Yeniden üret: python3 scripts/build-homepages.py --apply -->
+
+    <!-- Google Search Console: VERIFIED via Domain property (DNS TXT record). -->
+    <!-- Yandex Webmaster: VERIFIED via HTML file (yandex_d8f56999642a8d54.html). -->
+
+    <title>Suu — Registro de agua, calorías y ejercicio en una sola app</title>
+    <meta name="description" content="Fotografía tu comida para ver calorías y macros, registra tus carreras con GPS y tu agua con 91 bebidas. Gratis en iOS y Android.">
+    <meta name="keywords" content="app para contar calorías, contador de calorías, contar calorías con foto, app para beber agua, recordatorio para beber agua, control de hidratación, calcular macros, app para correr con gps, app de ejercicio y calorías, alternativa a yazio, alternativa a myfitnesspal, mejor app de calorías, agua calorías ejercicio una app, suu, suu app, suuapp">
+
+    <link rel="canonical" href="https://suuapp.com/hosgeldiniz-es.html">
+    <!-- Hreflang cluster (auto-injected) -->
+    <link rel="alternate" hreflang="tr" href="https://suuapp.com/">
+    <link rel="alternate" hreflang="en" href="https://suuapp.com/hosgeldiniz-en.html">
+    <link rel="alternate" hreflang="ar" href="https://suuapp.com/hosgeldiniz-ar.html">
+    <link rel="alternate" hreflang="ru" href="https://suuapp.com/hosgeldiniz-ru.html">
+    <link rel="alternate" hreflang="de" href="https://suuapp.com/hosgeldiniz-de.html">
+    <link rel="alternate" hreflang="it" href="https://suuapp.com/hosgeldiniz-it.html">
+    <link rel="alternate" hreflang="uk" href="https://suuapp.com/hosgeldiniz-uk.html">
+    <link rel="alternate" hreflang="fr" href="https://suuapp.com/hosgeldiniz-fr.html">
+    <link rel="alternate" hreflang="es" href="https://suuapp.com/hosgeldiniz-es.html">
+    <link rel="alternate" hreflang="x-default" href="https://suuapp.com/hosgeldiniz-en.html">
+
+
+    <meta name="apple-itunes-app" content="app-id=6757619920">
+
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self' 'unsafe-inline' 'unsafe-eval' https: data:; img-src 'self' https: data:; font-src 'self' https: data:;">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-Frame-Options" content="DENY">
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Suu — Registro de agua, calorías y ejercicio en una sola app">
+    <meta property="og:description" content="Registra tu carrera con GPS en directo y mira la ruta en el mapa. Fotografía tu comida para ver calorías y macros. 91 bebidas, ~50 actividades deportivas. Prueba gratis de 7 días en el plan anual.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://suuapp.com/hosgeldiniz-es.html">
+    <meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Suu — Registro de agua, calorías y ejercicio">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="es_ES">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale:alternate" content="ar_SA">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="it_IT">
+    <meta property="og:locale:alternate" content="hi_IN">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="fr_FR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@SuuTakip">
+    <meta name="twitter:creator" content="@SuuTakip">
+    <meta name="twitter:title" content="Suu — Registro de agua, calorías y ejercicio en una sola app">
+    <meta name="twitter:description" content="Seguimiento de entrenamientos con GPS en directo y mapa de la ruta, análisis de calorías por foto e hidratación con 91 bebidas. Tu entrenamiento actualiza tu objetivo de agua. 4,9★">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+    <meta name="twitter:image:alt" content="Suu — Registro de agua, calorías y ejercicio">
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="/assets/favicon-512.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/donation-widget.css?v=6">
+    <link rel="stylesheet" href="/assets/css/suu.css?v=5">
+    <link rel="stylesheet" href="/assets/css/suu-scroll.css?v=6">
+
+    <!-- Yapılandırılmış veri — kaynak: content/suu-facts.json -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://suuapp.com/#organization",
+      "name": "Suu",
+      "alternateName": ["Suu App", "Suu Takip", "suuapp.com"],
+      "description": "Suu es un desarrollador independiente de apps móviles. Su app combina el registro de agua, el conteo de calorías por foto y el seguimiento de ejercicio con GPS e IA en una sola aplicación.",
+      "disambiguatingDescription": "Suu es una app móvil de salud para iOS y Android; su nombre significa \"agua\" en turco. No es una universidad ni un centro educativo y no tiene ninguna relación con la Southern Utah University (SUU).",
+      "url": "https://suuapp.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://suuapp.com/assets/favicon-512.png",
+        "width": 512,
+        "height": 512
+      },
+      "email": "info@suuapp.com",
+      "founder": {
+        "@id": "https://suuapp.com/#furkan"
+      },
+      "foundingLocation": {
+        "@type": "Place",
+        "name": "İstanbul, Türkiye"
+      },
+      "areaServed": [
+        "TR",
+        "SA",
+        "AE",
+        "KW",
+        "QA",
+        "RU",
+        "DE",
+        "IT",
+        "IN",
+        "US",
+        "GB"
+      ],
+      "foundingDate": "2024",
+      "sameAs": [
+        "https://apps.apple.com/us/app/suu-su-takip/id6757619920",
+        "https://play.google.com/store/apps/details?id=com.sutakip.suutakippro",
+        "https://x.com/SuuTakip",
+        "https://www.linkedin.com/company/suuapp/",
+        "https://www.crunchbase.com/organization/suu-1c8b",
+        "https://www.producthunt.com/products/suu-water-tracker",
+        "https://www.instagram.com/suu.turkey/",
+        "https://www.facebook.com/profile.php?id=61580176610557"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://suuapp.com/#furkan",
+      "name": "Furkan Mert Fındıklı",
+      "birthDate": "1999-02-09",
+      "jobTitle": "Kurucu \u0026 Geliştirici",
+      "url": "https://suuapp.com/yazarlar/furkan-mert.html",
+      "homeLocation": {
+        "@type": "Place",
+        "name": "İstanbul, Türkiye"
+      },
+      "knowsAbout": [
+        "Flutter",
+        "Apple HealthKit",
+        "Google Health Connect",
+        "UI/UX",
+        "dijital pazarlama"
+      ],
+      "sameAs": [
+        "https://www.linkedin.com/in/furkanfindikli/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://suuapp.com/#website",
+      "url": "https://suuapp.com",
+      "name": "Suu",
+      "alternateName": "Suu – Water Tracker, Calorie Counter \u0026 Exercise Tracking",
+      "description": "Fotografía tu comida para ver calorías y macros, registra tus carreras con GPS y tu agua con 91 bebidas. Gratis en iOS y Android.",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://suuapp.com/#organization"
+      }
+    },
+    {
+      "@type": [
+        "MobileApplication",
+        "HealthAndFitnessApplication"
+      ],
+      "@id": "https://suuapp.com/#suuapp-ios",
+      "name": "Suu – Water Tracker, Calorie Counter \u0026 Exercise Tracking",
+      "disambiguatingDescription": "Una app móvil para registrar agua, calorías y ejercicio. Es una app independiente, distinta de la app para estudiantes SUU publicada por la Southern Utah University.",
+      "alternateName": "Suu",
+      "operatingSystem": "iOS 15.0+",
+      "applicationCategory": "HealthApplication",
+      "url": "https://suuapp.com/hosgeldiniz-es.html",
+      "downloadUrl": "https://apps.apple.com/us/app/suu-su-takip/id6757619920",
+      "installUrl": "https://apps.apple.com/us/app/suu-su-takip/id6757619920",
+      "inLanguage": [
+        "tr",
+        "en",
+        "ar",
+        "de",
+        "it",
+        "ru",
+        "hi",
+        "fr",
+        "es"
+      ],
+      "author": {
+        "@id": "https://suuapp.com/#furkan"
+      },
+      "publisher": {
+        "@id": "https://suuapp.com/#organization"
+      },
+      "screenshot": "https://suuapp.com/assets/screenshots/ios/es/ana-ekran.webp",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Gratis",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium anual",
+          "price": "1199.99",
+          "priceCurrency": "TRY"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium",
+          "price": "149.99",
+          "priceCurrency": "TRY"
+        },
+        {
+          "@type": "Offer",
+          "name": "Family",
+          "price": "2399.99",
+          "priceCurrency": "TRY"
+        }
+      ],
+      "featureList": [
+        "Análisis de calorías por foto — calorías, proteínas, carbohidratos y grasas a partir de una foto de la comida",
+        "Registro de comidas por voz y por texto",
+        "Cálculo automático de macros y análisis nutricional",
+        "Puntuación nutricional de 1 a 100",
+        "91 bebidas con su aporte real de hidratación",
+        "Objetivo de agua inteligente según edad, peso y actividad",
+        "Ajuste automático del objetivo según la temperatura",
+        "Cálculo del agua de digestión según lo que comes",
+        "Suu Index — puntuación de hidratación de 0 a 100",
+        "Adaptive Hydration Brain — motor de objetivos adaptativo",
+        "Seguimiento de entrenamientos con GPS en directo — iniciar, pausar, terminar",
+        "Ruta dibujada en el mapa",
+        "Unas 50 actividades deportivas",
+        "Distancia, duración, ritmo, velocidad media y calorías al correr y caminar",
+        "Velocidad, velocidad media, distancia, desnivel y duración en bici",
+        "El ejercicio actualiza automáticamente el objetivo de agua",
+        "Asistente de chat Suu AI",
+        "Gráficos diarios, semanales y mensuales",
+        "Exportación de informes en PDF y CSV",
+        "Compartir en stories",
+        "Mascota virtual e insignias",
+        "Ligas con amigos — semanales, hasta 4 personas",
+        "Sincronización bidireccional con Apple Salud",
+        "Atajos de Siri — añadir agua con la voz",
+        "Dynamic Island",
+        "Actividades en vivo",
+        "Widgets de pantalla de inicio (pequeño, mediano, grande) y de pantalla bloqueada — añadir agua con un toque",
+        "App para Apple Watch — agua, registro de comidas por voz y entrenamientos con GPS y frecuencia cardiaca en directo",
+        "Accesibilidad con VoiceOver"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "beverages",
+          "value": "91"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "sportActivities",
+          "value": "50"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "languages",
+          "value": "9"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "freeAiAnalysesPerDay",
+          "value": "3"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "freeTrialDays",
+          "value": "7"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "appleWatch",
+          "value": "available"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "MobileApplication",
+        "HealthAndFitnessApplication"
+      ],
+      "@id": "https://suuapp.com/#suuapp-android",
+      "name": "Suu — Calorie, Water \u0026 Fitness",
+      "disambiguatingDescription": "Una app móvil para registrar agua, calorías y ejercicio. Es una app independiente, distinta de la app para estudiantes SUU publicada por la Southern Utah University.",
+      "alternateName": [
+        "Suu – Kalori, Su ve Fitness",
+        "Suu"
+      ],
+      "operatingSystem": "Android 8.0+",
+      "applicationCategory": "HealthApplication",
+      "url": "https://suuapp.com/hosgeldiniz-es.html",
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.sutakip.suutakippro",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.sutakip.suutakippro",
+      "inLanguage": [
+        "tr",
+        "en",
+        "ar",
+        "de",
+        "it",
+        "ru",
+        "hi",
+        "fr",
+        "es"
+      ],
+      "author": {
+        "@id": "https://suuapp.com/#furkan"
+      },
+      "publisher": {
+        "@id": "https://suuapp.com/#organization"
+      },
+      "screenshot": "https://suuapp.com/assets/screenshots/android/es/ana-ekran.webp",
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Gratis",
+          "price": "0",
+          "priceCurrency": "TRY"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium anual",
+          "price": "1199.99",
+          "priceCurrency": "TRY"
+        },
+        {
+          "@type": "Offer",
+          "name": "Premium",
+          "price": "149.99",
+          "priceCurrency": "TRY"
+        },
+        {
+          "@type": "Offer",
+          "name": "Family",
+          "price": "2399.99",
+          "priceCurrency": "TRY"
+        }
+      ],
+      "featureList": [
+        "Análisis de calorías por foto",
+        "Registro de comidas por voz y por texto",
+        "Cálculo automático de macros",
+        "91 bebidas",
+        "Seguimiento de entrenamientos con GPS en directo",
+        "Ruta dibujada en el mapa",
+        "Unas 50 actividades deportivas",
+        "Asistente de chat Suu AI",
+        "Sincronización bidireccional con Health Connect de Google",
+        "Widgets de pantalla de inicio",
+        "Compartir en stories",
+        "Mascota virtual y ligas con amigos",
+        "Accesibilidad con TalkBack"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "beverages",
+          "value": "91"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "sportActivities",
+          "value": "50"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "languages",
+          "value": "9"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "freeAiAnalysesPerDay",
+          "value": "3"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "freeTrialDays",
+          "value": "7"
+        }
+      ],
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "bestRating": "5",
+        "ratingCount": "2847"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://suuapp.com/hosgeldiniz-es.html#webpage",
+      "url": "https://suuapp.com/hosgeldiniz-es.html",
+      "name": "Suu — Registro de agua, calorías y ejercicio en una sola app",
+      "isPartOf": {
+        "@id": "https://suuapp.com/#website"
+      },
+      "about": [
+        {
+          "@id": "https://suuapp.com/#suuapp-ios"
+        },
+        {
+          "@id": "https://suuapp.com/#suuapp-android"
+        }
+      ],
+      "inLanguage": "es",
+      "dateModified": "2026-12-01",
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://suuapp.com/assets/og-image.png"
+      },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".hero__title",
+          ".hero__lead",
+          ".answer-box"
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://suuapp.com/hosgeldiniz-es.html#faq",
+      "about": [
+        {
+          "@id": "https://suuapp.com/#suuapp-ios"
+        },
+        {
+          "@id": "https://suuapp.com/#suuapp-android"
+        }
+      ],
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Suu de verdad registra agua, calorías y ejercicio en una sola app?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Suu no los trata como pestañas separadas, sino como un solo sistema donde cada parte alimenta a las demás: el ejercicio que registras sube tu objetivo diario de agua, las proteínas y el sodio de tu comida determinan el agua extra que necesita la digestión, y cada bebida se cuenta con su aporte real de hidratación gracias a una base de 91 bebidas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo funciona el conteo de calorías por foto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Fotografías tu comida; Suu AI la analiza, extrae las calorías, las proteínas, los carbohidratos y las grasas, y calcula tus macros automáticamente. Tu foto no se guarda de forma permanente. El análisis por foto es una función Premium; con el plan gratuito tienes 3 análisis con IA al día por voz o texto."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuántas actividades deportivas admite Suu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unas 50 actividades: correr, caminar, bici, fitness, natación, senderismo, cardio y más. Al correr y caminar ves la distancia, la duración, el ritmo, la velocidad media y las calorías quemadas; en bici también la velocidad y el desnivel. Después de cada entrenamiento, tu objetivo de agua se actualiza automáticamente."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Suu es gratis?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El registro básico de agua e hidratación, 3 análisis con IA al día y la sincronización con Apple Salud / Health Connect de Google son siempre gratis. El análisis de comidas con IA ilimitado, el conteo de calorías por foto, el análisis nutricional avanzado y las estadísticas premium requieren Premium. El plan anual empieza con 7 días de prueba gratis (los planes mensual y familiar no tienen prueba). En Turquía, el anual cuesta 1.199,99 ₺ con un 50 % de descuento de lanzamiento (normalmente 2.400 ₺), el mensual 149,99 ₺ y el plan familiar, para hasta 6 personas, 2.399,99 ₺ al año. En otros países, la tienda muestra el precio en tu moneda local."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿En qué idiomas está Suu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La app está disponible en 9 idiomas: español, français, English, Deutsch, Italiano, Türkçe, Русский, العربية (con soporte completo de derecha a izquierda) y हिन्दी."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Suu tiene app para Apple Watch?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La app de Suu para Apple Watch ya está disponible: añade agua desde la muñeca, registra una comida por voz (el análisis se completa en Suu en el iPhone), registra caminatas, carreras, rutas de senderismo y salidas en bici con el GPS del reloj y la frecuencia cardiaca en directo, y consulta tus anillos de Actividad y Nutrición. El agua y los entrenamientos se registran en el reloj aunque el iPhone no esté cerca, y todo se sincroniza con Suu."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Están seguros mis datos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tus datos son completamente tuyos. No hay rastreo publicitario y los datos no se comparten con terceros. Con el registro por voz, tu voz la convierte en texto el sistema operativo de tu teléfono — el audio nunca se envía a los servidores de Suu. Las fotos de comidas no se guardan de forma permanente después del análisis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Por qué usar Suu en lugar de MyFitnessPal o Yazio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "MyFitnessPal tiene una base de alimentos más amplia y Yazio una biblioteca de recetas más completa. Lo que distingue a Suu es que lo reúne todo: el registro de agua, el análisis de calorías por foto y el seguimiento de ejercicio viven en una sola app y están conectados — tu entrenamiento actualiza tu objetivo de agua y tu comida tu necesidad de agua de digestión. Además ofrece un cálculo real de hidratación con 91 bebidas y 9 idiomas."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/assets/js/special-days.js" defer></script>
+    <script src="/assets/js/screenshots.js?v=7" defer></script>
+    <script src="/assets/js/water-calc.js" defer></script>
+    <script src="/lang-switcher.js?v=3" defer></script>
+    <script src="/assets/js/theme.js?v=1" defer></script>
+    <script src="/donation-widget.js?v=6" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-water" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5s6.5 7 6.5 11.2A6.5 6.5 0 0 1 12 20.2a6.5 6.5 0 0 1-6.5-6.5C5.5 9.5 12 2.5 12 2.5z"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24" fill="currentColor"><path d="M13.4 1.7c.4 3-1.3 4.4-2.6 5.7-1.3 1.3-2.5 2.6-2.5 5A5.7 5.7 0 0 0 12 18a3.1 3.1 0 0 1-.9-2.2c0-1.3.8-2.2 1.7-3.2.7-.8 1.5-1.6 1.9-2.8.9 1 1.5 2.2 1.8 3.2a8 8 0 0 1 .3 2.1c0 1-.4 2-1 2.8a5.9 5.9 0 0 0 3.4-5.3c0-4.6-3.6-8.3-5.8-10.9z"/></symbol>
+    <symbol id="i-run" viewBox="0 0 24 24" fill="currentColor"><path d="M15.5 5.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM12.9 7.2 9.4 9l-1.6 4-2.6-.7L4.6 15l4.6 1.3 1.2-3 2 1.6-1.1 6.1h2.4l1.3-7-2.3-2 .8-3.4 1.6 2.2 3.5.9.5-2.3-2.4-.6-1.9-2.6a2.5 2.5 0 0 0-2-1z"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24" fill="currentColor"><path d="M9.5 3.5 8.2 5.5H4.5A2.5 2.5 0 0 0 2 8v10a2.5 2.5 0 0 0 2.5 2.5h15A2.5 2.5 0 0 0 22 18V8a2.5 2.5 0 0 0-2.5-2.5h-3.7l-1.3-2h-5zM12 17.5a5 5 0 1 1 0-10 5 5 0 0 1 0 10zm0-2.2a2.8 2.8 0 1 0 0-5.6 2.8 2.8 0 0 0 0 5.6z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c-5.5 0-10 3.6-10 8 0 2.5 1.4 4.7 3.6 6.2L4.4 21l4.5-2.2c1 .2 2 .4 3.1.4 5.5 0 10-3.6 10-8s-4.5-8.7-10-8.7z"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M17.56 12.3c-.03-3.06 2.5-4.53 2.61-4.6-1.42-2.08-3.63-2.37-4.42-2.4-1.88-.19-3.67 1.11-4.63 1.11-.95 0-2.42-1.08-3.98-1.05-2.05.03-3.94 1.19-4.99 3.03-2.13 3.69-.54 9.15 1.53 12.14 1.01 1.46 2.21 3.1 3.79 3.04 1.52-.06 2.09-.98 3.93-.98 1.83 0 2.36.98 3.97.95 1.64-.03 2.68-1.49 3.68-2.96 1.16-1.7 1.64-3.35 1.67-3.43-.04-.02-3.2-1.23-3.23-4.87M14.5 3.7c.84-1.02 1.4-2.43 1.25-3.84-1.21.05-2.67.81-3.53 1.82-.77.9-1.45 2.34-1.27 3.72 1.35.1 2.72-.69 3.55-1.7"/></symbol>
+    <symbol id="i-gplay" viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#34A853" d="M3.6 1.8c.4-.2.8-.2 1.2 0l12.1 7L13.8 12z"/><path fill="#EA4335" d="M3.6 22.2 13.8 12l3.1 3.2-12.1 7c-.4.2-.8.2-1.2 0z"/><path fill="#FBBC04" d="m16.9 8.8 3.5 2c.9.5.9 1.9 0 2.4l-3.5 2-3.1-3.2z"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+</svg>
+
+<nav class="nav" id="nav">
+    <div class="container nav__inner">
+        <a href="hosgeldiniz-es.html" class="nav__logo" aria-label="Inicio de Suu">
+            <img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" class="suu-logo-badge" style="height:1.6em;width:1.6em;border-radius:50%;vertical-align:-0.4em;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 14px rgba(94,170,255,.45);">
+            Suu
+        </a>
+        <ul class="nav__links" id="navLinks">
+            <li><a href="#pillars">Funciones</a></li>
+            <li><a href="#ekranlar">Pantallas</a></li>
+            <li><a href="#karsilastirma">Comparativa</a></li>
+            <li><a href="#fiyat">Precios</a></li>
+            <li><a href="blog-es.html">Blog</a></li>
+            <li><a href="#sss">Preguntas</a></li>
+        </ul>
+        <div class="nav__actions">
+            <a href="/app?src=nav" class="btn btn--primary" data-cta="nav" style="min-height:40px;padding:var(--sp-2) var(--sp-5);font-size:var(--fs-sm)">Descargar gratis</a>
+        </div>
+        <button class="nav__toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks">
+            <svg width="24" height="24" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+    </div>
+</nav>
+
+<main id="main">
+
+<!-- HERO -->
+<section class="hero" data-cta="hero">
+    <div class="container hero__grid">
+        <div class="hero__copy">
+            <h1 class="hero__title" id="hero-title">Ejercicio, calorías y agua — <span class="accent" data-text="un solo sistema fitness conectado">un solo sistema fitness conectado</span></h1>
+            <p class="hero__lead">Suu reúne tus entrenamientos, tus comidas y tu agua en un solo lugar: cada entrenamiento que registras con GPS sube tu objetivo de agua, y cada comida que fotografías suma sus calorías y el agua que necesita la digestión. Unas 50 actividades, 91 bebidas, una sola app.</p>
+            
+<div class="btn-row">
+    <a href="/app?src=hero" class="btn-store" aria-label="Descargar en el App Store">
+        <span class="btn-store__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-apple"></use></svg></span>
+        <span class="btn-store__label">
+            <span class="btn-store__small">Descárgala en</span>
+            <span class="btn-store__big">App Store</span>
+        </span>
+    </a>
+    <a href="/app?src=hero" class="btn-store" aria-label="Disponible en Google Play">
+        <span class="btn-store__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24">
+                <path fill="#00D2FF" d="M3.6 1.8A1.5 1.5 0 0 0 3 3v18c0 .5.2.9.6 1.2l.1.1 10.1-10.1v-.3L3.7 1.7l-.1.1z"/>
+                <path fill="#FFCE00" d="M17.2 15.6l-3.4-3.4v-.3l3.4-3.4.1.1 4 2.3c1.2.6 1.2 1.7 0 2.4l-4 2.3z"/>
+                <path fill="#FF3A44" d="M17.3 15.5 13.8 12 3.6 22.2c.4.4 1 .5 1.8.1l11.9-6.8"/>
+                <path fill="#00E676" d="M17.3 8.5 5.4 1.7c-.8-.4-1.4-.4-1.8.1L13.8 12l3.5-3.5z"/>
+            </svg>
+        </span>
+        <span class="btn-store__label">
+            <span class="btn-store__small">Descárgala en</span>
+            <span class="btn-store__big">Google Play</span>
+        </span>
+    </a>
+</div>
+            <p class="small text-subtle" style="margin-block-start:var(--sp-4)">Descarga gratis · Premium <strong>gratis 7 días</strong> con el plan anual</p>
+            <div class="trust-row">
+                <span class="trust-row__item">
+                    <span class="trust-row__stars" aria-hidden="true">★★★★★</span>
+                    <span>4,9★ en Google Play</span>
+                </span>
+                <span class="trust-row__item">2847 valoraciones</span>
+                <span class="trust-row__item">Apple Salud y Health Connect</span>
+                <span class="trust-row__item">9 idiomas</span>
+                <span class="trust-row__item">En las tiendas desde 2024</span>
+            </div>
+        </div>
+        <div class="hero__media">
+            <div class="devsw" data-device data-face="ios">
+                <div class="devsw__stage">
+                    <div class="devsw__face">
+                        <div class="phone phone--lg">
+                            <img src="/assets/screenshots/ios/tr/ana-ekran.webp"
+                                 data-screen="ana-ekran" data-platform="ios"
+                                 width="585" height="1266" fetchpriority="high"
+                                 alt="iOS — Pantalla de inicio de Suu: resumen diario de agua, calorías y ejercicio">
+                            <div class="phone__tour" data-tour aria-hidden="true"></div>
+                        </div>
+                    </div>
+                    <div class="devsw__face devsw__face--back"><div class="phone phone--lg phone--punch">
+                            <img src="/assets/screenshots/android/en/ana-ekran.webp"
+                                 data-screen="ana-ekran" data-platform="android"
+                                 width="720" height="1640" fetchpriority="low" decoding="async"
+                                 alt="Android — Pantalla de inicio de Suu: resumen diario de agua, calorías y ejercicio">
+                        </div>
+                    </div>
+                </div>
+                <div class="devsw__tabs" role="group" aria-label="Elección de plataforma">
+                    <button type="button" class="devsw__tab is-on" data-platform="ios" aria-pressed="true">
+                        <svg width="15" height="15" aria-hidden="true"><use href="#i-apple"></use></svg>iOS
+                    </button>
+                    <button type="button" class="devsw__tab" data-platform="android" aria-pressed="false">Android</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ÜÇ SÜTUN -->
+<section class="section section--subtle" id="pillars">
+    <div class="container">
+        <div class="section-head">
+            <h2>No son tres apps separadas — es un solo sistema donde cada parte alimenta a las demás</h2>
+            <p>La mayoría de las apps guardan el agua, las calorías y el ejercicio en pestañas separadas. En Suu se actualizan entre sí.</p>
+        </div>
+    </div>
+
+        <div class="suu-features">
+        <div class="suu-scroller">
+            <div class="suu-sticky">
+                <div class="suu-row">
+                    <div class="suu-steps">
+                        <article class="suu-step is-active" style="--c:var(--pillar-water);--ib:var(--pillar-water-soft)">
+                            <div class="suu-bar"></div>
+                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-water"></use></svg></span><h3>Registro de agua</h3></div>
+                            <div class="suu-body"><p><strong>91 bebidas</strong> — café, té, refrescos, zumos, leche, bebidas energéticas. Se calcula el aporte real de cada una a tu equilibrio de líquidos.</p><a href="#su-hedefi">Cómo funciona el objetivo de agua inteligente <span class="arrow" aria-hidden="true">→</span></a></div>
+                        </article>
+                        <article class="suu-step" style="--c:var(--pillar-calories);--ib:var(--pillar-calories-soft)">
+                            <div class="suu-bar"></div>
+                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-flame"></use></svg></span><h3>Calorías y nutrición</h3></div>
+                            <div class="suu-body"><p><strong>Fotografía tu comida</strong> — Suu AI extrae las calorías, las proteínas, los carbohidratos y las grasas, y calcula tus macros automáticamente.</p></div>
+                        </article>
+                        <article class="suu-step" style="--c:var(--pillar-exercise);--ib:var(--pillar-exercise-soft)">
+                            <div class="suu-bar"></div>
+                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-run"></use></svg></span><h3>Seguimiento de ejercicio</h3></div>
+                            <div class="suu-body"><p><strong>GPS en directo</strong> — correr, caminar, bici. Tu ruta se dibuja en el mapa y cada entrenamiento sube automáticamente tu objetivo de agua.</p></div>
+                        </article>
+                        <div class="suu-dots" aria-hidden="true"><i class="is-active" style="--c:var(--pillar-water)"></i><i style="--c:var(--pillar-calories)"></i><i style="--c:var(--pillar-exercise)"></i></div>
+                    </div>
+                    <div class="suu-phone-wrap">
+                        <div class="suu-glow"></div>
+                        <div class="suu-chip" data-step="0" data-j="0" data-x="-38%" data-y="30%" style="--c:var(--pillar-water)" aria-hidden="true"><b></b>+200 ml de agua</div>
+                        <div class="suu-chip" data-step="0" data-j="1" data-x="62%" data-y="62%" style="--c:var(--pillar-water)" aria-hidden="true"><b></b>Objetivo diario 2800 ml</div>
+                        <div class="suu-chip" data-step="1" data-j="0" data-x="-40%" data-y="14%" style="--c:var(--pillar-calories)" aria-hidden="true"><b></b>📸 Una foto</div>
+                        <div class="suu-chip" data-step="1" data-j="1" data-x="62%" data-y="40%" style="--c:var(--pillar-calories)" aria-hidden="true"><b></b>709 kcal · macros listos</div>
+                        <div class="suu-chip" data-step="2" data-j="0" data-x="-34%" data-y="40%" style="--c:var(--pillar-exercise)" aria-hidden="true"><b></b>Carrera de 5,2 km</div>
+                        <div class="suu-chip" data-step="2" data-j="1" data-x="60%" data-y="70%" style="--c:var(--pillar-exercise)" aria-hidden="true"><b></b>Objetivo de agua +350 ml</div>
+                        <div class="suu-phone">
+                            <div class="suu-screen">
+                                <img class="suu-shot is-active" src="/assets/scroll/en/suu-su.webp" width="800" height="1734" alt="Pantalla de inicio de Suu: objetivo diario de agua de 2800 ml con anillos de nutrición y ejercicio" data-scroll="0" decoding="async">
+                                <img class="suu-shot" src="/assets/scroll/en/suu-kalori.webp" width="800" height="1734" alt="Resumen de calorías y macros de Suu: objetivos de calorías, carbohidratos, proteínas y grasas" data-scroll="14" loading="lazy" decoding="async">
+                                <img class="suu-shot" src="/assets/scroll/en/suu-egzersiz.webp" width="800" height="1734" alt="Pantalla de ejercicio de Suu: inicio de una caminata con GPS en el mapa" data-scroll="0" loading="lazy" decoding="async">
+                                <div class="suu-cam" aria-hidden="true">
+                                    <img class="suu-cam-img" src="/assets/scroll/suu-kamera-menu.webp" width="800" height="1640" alt="" loading="lazy" decoding="async">
+                                    <div class="suu-cam-top"></div>
+                                    <div class="suu-cam-bar"><div class="suu-cam-btn">✕</div><div class="suu-cam-pill"><i></i>Suu AI · Escáner de calorías</div><div class="suu-cam-btn">⚡</div></div>
+                                    <div class="suu-frame"><span></span><span></span><span></span><span></span><div class="suu-scan"></div></div>
+                                    <div class="suu-tag" data-tag="1" style="left:92px;top:190px">🍕 Pizza de pepperoni <em>%97</em></div>
+                                    <div class="suu-tag" data-tag="2" style="left:62px">🥤 Cola · 330 ml <em>%94</em></div>
+                                    <div class="suu-shutter"><div></div></div>
+                                    <div class="suu-sheet">
+                                        <div class="suu-sheet-h"><span>Comida detectada</span><strong>709 kcal</strong></div>
+                                        <div class="suu-rows"><div><span>🍕 Pizza de pepperoni · 2 porciones</span><b>570</b></div><div><span>🥤 Cola · 330 ml</span><b>139</b></div></div>
+                                        <div class="suu-macro"><div style="flex:24;background:#fb7185"></div><div style="flex:86;background:#fbbf24"></div><div style="flex:26;background:#a78bfa"></div></div>
+                                        <div class="suu-macro-l"><span>Proteínas 24 g</span><span>Carbohidratos 86 g</span><span>Grasas 26 g</span></div>
+                                        <div class="suu-add">Añadir a la comida</div>
+                                    </div>
+                                </div>
+                                <div class="suu-island"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+    <div class="container">
+        <div class="answer-box" style="margin-block-start:var(--sp-10)">
+            <p><strong>Respuesta corta:</strong> Suu es una app de salud que combina el registro de agua, el análisis de calorías por foto y el seguimiento de ejercicio con GPS en directo en una sola app. Lo que la diferencia es que las tres partes están conectadas: la carrera que registras con GPS y ves en el mapa sube tu objetivo diario de agua, las proteínas y el sodio de tu comida determinan el agua extra que necesita la digestión, y se tiene en cuenta el aporte real de hidratación del café que tomas. Gratis en iOS y Android, disponible en 9 idiomas, entre ellos español y francés.</p>
+        </div>
+    </div>
+</section>
+
+<!-- SUU AI -->
+<section class="section section--subtle" id="suu-ai">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Suu AI</span>
+            <h2>Maneja la app hablándole</h2>
+            <p>En lugar de navegar por menús, di lo que quieres.</p>
+        </div>
+        <div class="cards">
+            <article class="card">
+                <div class="card__icon" style="color:var(--pillar-water)"><svg width="30" height="30" aria-hidden="true"><use href="#i-chat"></use></svg></div>
+                <h3>“Añade dos vasos de agua”</h3>
+                <p>Registrar agua y bebidas, crear comidas, añadir entrenamientos — todo desde el chat.</p>
+            </article>
+            <article class="card">
+                <div class="card__icon" style="color:var(--pillar-water)">🧠</div>
+                <h3>“Analiza mi nutrición de hoy”</h3>
+                <p>Interpreta el equilibrio de macros del día y te señala lo que falta.</p>
+            </article>
+            <article class="card">
+                <div class="card__icon" style="color:var(--pillar-water)">⚙️</div>
+                <h3>“Actualiza mi objetivo de agua”</h3>
+                <p>Los objetivos y los recordatorios inteligentes también se ajustan desde el chat.</p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- SU HEDEFİ + HESAPLAYICI -->
+<section class="section section--subtle" id="su-hedefi">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Registro de agua</span>
+            <h2>No es una cifra fija — es un objetivo que cambia a lo largo del día</h2>
+            <p>“Dos litros al día” no sirve para todo el mundo. Suu calcula tu objetivo a partir de cinco señales distintas.</p>
+        </div>
+        <div class="cards" style="margin-block-end:var(--sp-10)">
+            <article class="card">
+                <h3>Edad, peso, actividad</h3>
+                <p>El objetivo base se calcula a partir de tu perfil personal.</p>
+            </article>
+            <article class="card">
+                <h3>Temperatura</h3>
+                <p>Los días de calor el objetivo sube automáticamente.</p>
+            </article>
+            <article class="card">
+                <h3>Ejercicio</h3>
+                <p>Cada entrenamiento que registras añade necesidad extra de líquido.</p>
+            </article>
+            <article class="card">
+                <h3>Lo que comes</h3>
+                <p>Las proteínas y el sodio de tu comida determinan el agua extra que necesita la digestión.</p>
+            </article>
+            <article class="card">
+                <h3>91 bebidas</h3>
+                <p>El aporte real del café, el té o un zumo a tu equilibrio de líquidos se calcula por separado.</p>
+            </article>
+            <article class="card">
+                <h3>Suu Index</h3>
+                <p>Tu puntuación de hidratación de 0 a 100 se actualiza en directo durante el día. <a href="suu-index.html">Cómo se calcula →</a></p>
+            </article>
+        </div>
+
+        <div class="card" style="max-width:44rem;margin-inline:auto">
+            <h3>Calcula cuánta agua necesitas al día</h3>
+            <p class="small">Una estimación inicial. En la app, el objetivo se ajusta además según el tiempo, el ejercicio y lo que comes.</p>
+            <form data-water-calc style="margin-block-start:var(--sp-5)">
+                <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(9rem,1fr));gap:var(--sp-4)">
+                    <label style="display:block">
+                        <span class="small" style="display:block;margin-block-end:var(--sp-2);font-weight:600">Edad</span>
+                        <input type="number" name="age" min="10" max="110" required placeholder="28"
+                               style="width:100%;min-height:46px;padding:0 var(--sp-3);border:1px solid var(--border);border-radius:var(--r-md);background:var(--bg);color:var(--text);font:inherit">
+                    </label>
+                    <label style="display:block">
+                        <span class="small" style="display:block;margin-block-end:var(--sp-2);font-weight:600">Peso (kg)</span>
+                        <input type="number" name="weight" min="25" max="300" required placeholder="72"
+                               style="width:100%;min-height:46px;padding:0 var(--sp-3);border:1px solid var(--border);border-radius:var(--r-md);background:var(--bg);color:var(--text);font:inherit">
+                    </label>
+                    <label style="display:block">
+                        <span class="small" style="display:block;margin-block-end:var(--sp-2);font-weight:600">Sexo</span>
+                        <select name="gender" style="width:100%;min-height:46px;padding:0 var(--sp-3);border:1px solid var(--border);border-radius:var(--r-md);background:var(--bg);color:var(--text);font:inherit">
+                            <option value="female">Mujer</option>
+                            <option value="male">Hombre</option>
+                        </select>
+                    </label>
+                    <label style="display:block">
+                        <span class="small" style="display:block;margin-block-end:var(--sp-2);font-weight:600">Actividad</span>
+                        <select name="activity" style="width:100%;min-height:46px;padding:0 var(--sp-3);border:1px solid var(--border);border-radius:var(--r-md);background:var(--bg);color:var(--text);font:inherit">
+                            <option value="sedentary">Sedentario</option>
+                            <option value="light">Poco activo</option>
+                            <option value="moderate" selected>Moderadamente activo</option>
+                            <option value="active">Activo</option>
+                            <option value="extra">Muy activo</option>
+                        </select>
+                    </label>
+                </div>
+                <button type="submit" class="btn btn--primary btn--block" style="margin-block-start:var(--sp-5)">Calcular</button>
+                <div data-calc-result hidden style="margin-block-start:var(--sp-6);padding:var(--sp-5);border-radius:var(--r-md);background:var(--pillar-water-soft);text-align:center">
+                    <p style="margin:0;font-size:var(--fs-2xl);font-weight:800;color:var(--text)"><span data-calc-liters>—</span> litros</p>
+                    <p class="small" style="margin-block-start:var(--sp-2)">Unos <span data-calc-cups>—</span> vasos (250 ml)</p>
+                    <a href="/app?src=calculator" class="btn btn--primary" style="margin-block-start:var(--sp-4)">Empieza a registrar con Suu</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- EKRAN GÖRÜNTÜLERİ -->
+<section class="section" id="ekranlar">
+    <div class="container">
+        <div class="section-head">
+            <h2>Descubre la app</h2>
+            <p>Las interfaces de iOS y Android son distintas — puedes ver las dos.</p>
+        </div>
+        <div class="shots" data-shots>
+            <div style="display:flex;justify-content:center">
+                <div class="shots__tabs" role="tablist" aria-label="Elección de plataforma">
+                    <button class="shots__tab" role="tab" id="tab-ios" aria-controls="shots-ios" aria-selected="true" data-platform="ios">
+                        <svg width="16" height="16" aria-hidden="true"><use href="#i-apple"></use></svg> iOS
+                    </button>
+                    <button class="shots__tab" role="tab" id="tab-android" aria-controls="shots-android" aria-selected="false" data-platform="android">Android</button>
+                </div>
+            </div>
+            <div class="shots__panel" id="shots-ios" role="tabpanel" aria-labelledby="tab-ios">
+                <div class="shots__strip">
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/ios/tr/ana-ekran.webp" data-screen="ana-ekran" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Pantalla de inicio"></div>
+                        <figcaption>Pantalla de inicio</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/ios/tr/kalori-foto-analiz.webp" data-screen="kalori-foto-analiz" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Calorías por foto"></div>
+                        <figcaption>Calorías por foto</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/ios/tr/makro-detay.webp" data-screen="makro-detay" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Detalle de macros"></div>
+                        <figcaption>Detalle de macros</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/ios/tr/suu-ai-sohbet.webp" data-screen="suu-ai-sohbet" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Suu AI"></div>
+                        <figcaption>Suu AI</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/ios/tr/kosu-detay.webp" data-screen="kosu-detay" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Detalle de la carrera"></div>
+                        <figcaption>Detalle de la carrera</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/ios/tr/istatistik.webp" data-screen="istatistik" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Estadísticas"></div>
+                        <figcaption>Estadísticas</figcaption>
+                    </figure>
+                </div>
+            </div>
+            <div class="shots__panel" id="shots-android" role="tabpanel" aria-labelledby="tab-android" hidden>
+                <div class="shots__strip">
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/android/en/ana-ekran.webp" data-screen="ana-ekran" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Pantalla de inicio"></div>
+                        <figcaption>Pantalla de inicio</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/android/en/kalori-foto-analiz.webp" data-screen="kalori-foto-analiz" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Calorías por foto"></div>
+                        <figcaption>Calorías por foto</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/android/en/makro-detay.webp" data-screen="makro-detay" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Detalle de macros"></div>
+                        <figcaption>Detalle de macros</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/android/en/suu-ai-sohbet.webp" data-screen="suu-ai-sohbet" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Suu AI"></div>
+                        <figcaption>Suu AI</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/android/en/kosu-detay.webp" data-screen="kosu-detay" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Detalle de la carrera"></div>
+                        <figcaption>Detalle de la carrera</figcaption>
+                    </figure>
+                    <figure class="shots__item">
+                        <div class="phone"><img src="/assets/screenshots/android/en/istatistik.webp" data-screen="istatistik" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Estadísticas"></div>
+                        <figcaption>Estadísticas</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- OYUNLAŞTIRMA -->
+<section class="section section--subtle" id="sosyal">
+    <div class="container">
+        <div class="section-head"><h2>Crear un hábito en solitario es difícil</h2></div>
+        <div class="cards">
+            <article class="card">
+                <div class="card__icon">🐾</div>
+                <h3>Mascota virtual</h3>
+                <p>Elige un gato o un perro. Crece de cachorro a anciano a medida que cumples tus objetivos de agua, comidas y movimiento — con tres misiones nuevas cada noche.</p>
+            </article>
+            <article class="card">
+                <div class="card__icon">🏆</div>
+                <h3>Ligas con amigos</h3>
+                <p>Semanales, hasta 4 personas. Funcionan entre iOS y Android.</p>
+            </article>
+            <article class="card">
+                <div class="card__icon">📱</div>
+                <h3>Compartir en stories</h3>
+                <p>Comparte tu hidratación, tus caminatas, tus carreras y tus logros con plantillas de stories modernas.</p>
+            </article>
+            <article class="card">
+                <div class="card__icon">💙</div>
+                <h3>Programa de donaciones del 2 %</h3>
+                <p>El 2 % de los ingresos de Premium se destina a pozos de agua potable en África. <a href="blog/en/africa-water-well-donation-program.html">Informe transparente (EN) →</a></p>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- PLATFORM MATRİSİ -->
+<section class="section" id="platform">
+    <div class="container">
+        <div class="section-head">
+            <h2>Plataformas compatibles</h2>
+            <p>Te mostramos exactamente qué función funciona dónde.</p>
+        </div>
+        <div class="table-scroll">
+            <table class="table">
+                <caption class="sr-only">Compatibilidad de las funciones de Suu en iOS y Android</caption>
+                <thead><tr><th scope="col">Función</th><th scope="col">iOS</th><th scope="col">Android</th></tr></thead>
+                <tbody>
+                    <tr><td>Análisis de calorías por foto</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                    <tr><td>Registro por voz</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                    <tr><td>Seguimiento de ejercicio (~50 actividades)</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                    <tr><td>Chat de Suu AI</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                    <tr><td>Ligas con amigos · stories · mascota virtual</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                    <tr><td>Widgets</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                    <tr><td>Sincronización con Apple Salud</td><td class="yes">✓</td><td class="no">—</td></tr>
+                    <tr><td>Sincronización con Health Connect de Google</td><td class="no">—</td><td class="yes">✓</td></tr>
+                    <tr><td>Atajos de Siri</td><td class="yes">✓</td><td class="no">—</td></tr>
+                    <tr><td>Dynamic Island</td><td class="yes">✓</td><td class="no">—</td></tr>
+                    <tr><td>Actividades en vivo</td><td class="yes">✓</td><td class="no">—</td></tr>
+                    <tr><td>App para Apple Watch</td><td class="yes">✓</td><td class="no">—</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="small text-subtle" style="margin-block-start:var(--sp-4)">La app de Suu para Apple Watch ya está disponible: añade agua y comidas con la voz desde la muñeca y registra entrenamientos con GPS en el reloj — <a href="blog/en/apple-watch-water-tracking.html">mira cómo funciona (EN)</a>.</p>
+    </div>
+</section>
+
+<!-- KARŞILAŞTIRMA -->
+<section class="section section--subtle" id="karsilastirma">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Comparativa</span>
+            <h2>¿En qué se diferencia Suu de otras apps?</h2>
+        </div>
+        <div class="disclosure" style="margin-block-end:var(--sp-6)">Esta tabla la ha preparado el equipo de Suu. Las funciones de la competencia reflejan la información pública disponible en 2026 y pueden cambiar. Cada app tiene sus puntos fuertes — también los indicamos abajo.</div>
+        <div class="table-scroll">
+            <table class="table">
+                <caption class="sr-only">Comparativa de Suu con apps populares de calorías y de agua</caption>
+                <thead><tr>
+                    <th scope="col">Función</th>
+                    <th scope="col" class="col-suu">Suu</th>
+                    <th scope="col">MyFitnessPal</th>
+                    <th scope="col">Yazio</th>
+                    <th scope="col">WaterMinder</th>
+                </tr></thead>
+                <tbody>
+                    <tr><td>Análisis de calorías por foto</td><td class="col-suu yes">✓</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">✗</td></tr>
+                    <tr><td>Cálculo real de hidratación (por bebida)</td><td class="col-suu yes">✓ 91 bebidas</td><td class="no">Contador simple</td><td class="no">Contador simple</td><td class="yes">✓</td></tr>
+                    <tr><td>Seguimiento de ejercicio (en la app)</td><td class="col-suu yes">✓ ~50 actividades</td><td class="yes">✓</td><td class="yes">✓</td><td class="no">✗</td></tr>
+                    <tr><td>El ejercicio actualiza el objetivo de agua</td><td class="col-suu yes">✓</td><td class="no">✗</td><td class="no">✗</td><td class="no">✗</td></tr>
+                    <tr><td>Agua de digestión según la comida</td><td class="col-suu yes">✓</td><td class="no">✗</td><td class="no">✗</td><td class="no">✗</td></tr>
+                    <tr><td>Objetivo ajustado al tiempo</td><td class="col-suu yes">✓</td><td class="no">✗</td><td class="no">✗</td><td class="no">✗</td></tr>
+                    <tr><td>Manejar la app por chat</td><td class="col-suu yes">✓ Suu AI</td><td class="no">✗</td><td class="no">✗</td><td class="no">✗</td></tr>
+                    <tr><td>Amplitud de la base de alimentos</td><td class="col-suu ">Buena</td><td class="yes">✓ La más amplia</td><td class="yes">✓ Amplia</td><td class="no">—</td></tr>
+                    <tr><td>Biblioteca de recetas</td><td class="col-suu no">✗</td><td class="yes">✓</td><td class="yes">✓ Sólida</td><td class="no">—</td></tr>
+                    <tr><td>App para Apple Watch</td><td class="col-suu yes">✓ Agua · comidas · entrenos con GPS</td><td class="yes">✓</td><td class="yes">✓</td><td class="yes">✓</td></tr>
+                    <tr><td>Árabe con soporte RTL</td><td class="col-suu yes">✓</td><td class="no">Limitado</td><td class="no">Limitado</td><td class="no">✗</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <div class="verdict" style="margin-block-start:var(--sp-8)">
+            <h3>Veredicto</h3>
+            <p><strong>Donde la competencia es más fuerte:</strong> MyFitnessPal tiene la base de datos de alimentos más amplia de la categoría; es más probable que encuentres un producto de marca por código de barras. La biblioteca de recetas y planes de Yazio es sólida. La experiencia de WaterMinder en el Apple Watch ha tenido años para madurar; la app de Suu para el Watch reúne agua, registro de comidas por voz y entrenamientos con GPS en la misma muñeca.</p>
+            <p><strong>Donde Suu se adelanta:</strong> Ninguna de estas tres gestiona el agua, las calorías y el ejercicio como un sistema <em>conectado</em>. En Suu, la carrera que registras sube tu objetivo de agua, la comida activa un cálculo del agua de digestión y se tiene en cuenta el aporte real de tu café. Si prefieres usar una app en lugar de tres — y la hidratación te importa de verdad — Suu es la elección clara.</p>
+            <p style="margin-block-start:var(--sp-4)"><a href="blog/es/mejor-app-contar-calorias.html">Comparativa detallada de 5 apps →</a> · <a href="blog/es/yazio-vs-myfitnesspal.html">Yazio vs MyFitnessPal →</a> · <a href="blog/es/agua-calorias-ejercicio-una-app.html">Agua + calorías + ejercicio en una app →</a></p>
+        </div>
+    </div>
+</section>
+
+<!-- PUANLAR -->
+<section class="section" id="yorumlar">
+    <div class="container">
+        <div class="section-head">
+            <h2>Valoraciones</h2>
+            <p>4,9★ con 2847 valoraciones en Google Play. No copiamos reseñas aquí — léelas tú mismo en la ficha de la tienda.</p>
+        </div>
+        <div class="btn-row btn-row--center">
+            <a class="btn btn--secondary" href="https://play.google.com/store/apps/details?id=com.sutakip.suutakippro" rel="nofollow noopener" target="_blank">Leer reseñas en Google Play</a>
+            <a class="btn btn--secondary" href="https://apps.apple.com/us/app/suu-su-takip/id6757619920" rel="nofollow noopener" target="_blank">Ver en el App Store</a>
+        </div>
+    </div>
+</section>
+
+<!-- FİYATLANDIRMA -->
+<section class="section section--subtle" id="fiyat" data-cta="fiyat">
+    <div class="container">
+        <div class="section-head">
+            <span class="eyebrow">Precios</span>
+            <h2>Las funciones básicas son siempre gratis</h2>
+            <p>El plan anual empieza con 7 días de prueba gratis. Los precios mostrados son los de Turquía; en otros países, el App Store y Google Play muestran el precio en tu moneda local.</p>
+        </div>
+        <div class="plans">
+            <article class="plan">
+                <h3>Gratis</h3>
+                <div class="plan__price">0 ₺</div>
+                <p class="small text-subtle">Gratis para siempre</p>
+                <ul class="plan__list">
+                    <li>Registro básico de agua e hidratación</li>
+                    <li>Clasificación semanal con amigos</li>
+                    <li>Seguimiento de ejercicio</li>
+                    <li>3 análisis con IA al día (voz/texto)</li>
+                    <li>Sincronización con Apple Salud / Health Connect</li>
+                </ul>
+                <a href="/app?src=fiyat-ucretsiz" class="btn btn--ghost btn--block">Descargar gratis</a>
+            </article>
+            <article class="plan plan--featured">
+                <span class="plan__badge">50 % de descuento de lanzamiento</span>
+                <h3>Premium anual</h3>
+                <div class="plan__price">1.199,99 ₺ <span class="plan__was">2.400 ₺</span></div>
+                <p class="small text-subtle">Anual · 7 días de prueba gratis</p>
+                <ul class="plan__list">
+                    <li>Análisis de comidas con IA ilimitado</li>
+                    <li>Conteo de calorías por foto</li>
+                    <li>Análisis nutricional avanzado</li>
+                    <li>Estadísticas premium</li>
+                    <li>Recordatorios dinámicos de agua de digestión</li>
+                    <li>Exportación de informes en PDF y CSV</li>
+                    <li>Sin anuncios</li>
+                </ul>
+                <a href="/app?src=fiyat-yillik" class="btn btn--primary btn--block">Probar 7 días gratis</a>
+            </article>
+            <article class="plan">
+                <h3>Mensual y Familiar</h3>
+                <div class="plan__price">149,99 ₺ <span class="plan__period">/ mes</span></div>
+                <p class="small text-subtle">Plan familiar: 2.399,99 ₺ / año — hasta 6 personas</p>
+                <ul class="plan__list">
+                    <li>Todas las funciones Premium</li>
+                    <li>Plan mensual, cancela cuando quieras</li>
+                    <li>Hasta 6 cuentas separadas en el plan familiar</li>
+                </ul>
+                <a href="premium-en.html" class="btn btn--ghost btn--block">Comparar planes</a>
+            </article>
+        </div>
+    </div>
+</section>
+
+<!-- SSS -->
+<section class="section" id="sss">
+    <div class="container">
+        <div class="section-head"><h2>Preguntas frecuentes</h2></div>
+        <div class="faq">
+            <details class="faq__item" open>
+                <summary>¿Suu de verdad registra agua, calorías y ejercicio en una sola app?</summary>
+                <div><p>Sí. Suu no los trata como pestañas separadas, sino como un solo sistema donde cada parte alimenta a las demás: el ejercicio que registras sube tu objetivo diario de agua, las proteínas y el sodio de tu comida determinan el agua extra que necesita la digestión, y cada bebida se cuenta con su aporte real de hidratación gracias a una base de 91 bebidas.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Cómo funciona el conteo de calorías por foto?</summary>
+                <div><p>Fotografías tu comida; Suu AI la analiza, extrae las calorías, las proteínas, los carbohidratos y las grasas, y calcula tus macros automáticamente. Tu foto no se guarda de forma permanente. El análisis por foto es una función Premium; con el plan gratuito tienes 3 análisis con IA al día por voz o texto.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Cuántas actividades deportivas admite Suu?</summary>
+                <div><p>Unas 50 actividades: correr, caminar, bici, fitness, natación, senderismo, cardio y más. Al correr y caminar ves la distancia, la duración, el ritmo, la velocidad media y las calorías quemadas; en bici también la velocidad y el desnivel. Después de cada entrenamiento, tu objetivo de agua se actualiza automáticamente.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Suu es gratis?</summary>
+                <div><p>El registro básico de agua e hidratación, 3 análisis con IA al día y la sincronización con Apple Salud / Health Connect de Google son siempre gratis. El análisis de comidas con IA ilimitado, el conteo de calorías por foto, el análisis nutricional avanzado y las estadísticas premium requieren Premium. El plan anual empieza con 7 días de prueba gratis (los planes mensual y familiar no tienen prueba). En Turquía, el anual cuesta 1.199,99 ₺ con un 50 % de descuento de lanzamiento (normalmente 2.400 ₺), el mensual 149,99 ₺ y el plan familiar, para hasta 6 personas, 2.399,99 ₺ al año. En otros países, la tienda muestra el precio en tu moneda local.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿En qué idiomas está Suu?</summary>
+                <div><p>La app está disponible en 9 idiomas: español, français, English, Deutsch, Italiano, Türkçe, Русский, العربية (con soporte completo de derecha a izquierda) y हिन्दी.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Suu tiene app para Apple Watch?</summary>
+                <div><p>Sí. La app de Suu para Apple Watch ya está disponible: añade agua desde la muñeca, registra una comida por voz (el análisis se completa en Suu en el iPhone), registra caminatas, carreras, rutas de senderismo y salidas en bici con el GPS del reloj y la frecuencia cardiaca en directo, y consulta tus anillos de Actividad y Nutrición. El agua y los entrenamientos se registran en el reloj aunque el iPhone no esté cerca, y todo se sincroniza con Suu. <a href="blog/en/apple-watch-water-tracking.html">Guía de configuración (EN) <span class="arrow" aria-hidden="true">→</span></a></p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Están seguros mis datos?</summary>
+                <div><p>Tus datos son completamente tuyos. No hay rastreo publicitario y los datos no se comparten con terceros. Con el registro por voz, tu voz la convierte en texto el sistema operativo de tu teléfono — el audio nunca se envía a los servidores de Suu. Las fotos de comidas no se guardan de forma permanente después del análisis. <a href="gizlilik-politikasi.html?lang=es">Política de privacidad <span class="arrow" aria-hidden="true">→</span></a></p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Por qué usar Suu en lugar de MyFitnessPal o Yazio?</summary>
+                <div><p>MyFitnessPal tiene una base de alimentos más amplia y Yazio una biblioteca de recetas más completa. Lo que distingue a Suu es que lo reúne todo: el registro de agua, el análisis de calorías por foto y el seguimiento de ejercicio viven en una sola app y están conectados — tu entrenamiento actualiza tu objetivo de agua y tu comida tu necesidad de agua de digestión. Además ofrece un cálculo real de hidratación con 91 bebidas y 9 idiomas. <a href="blog/es/yazio-vs-myfitnesspal.html">Comparativa detallada <span class="arrow" aria-hidden="true">→</span></a></p></div>
+            </details>
+        </div>
+        <p class="small text-subtle text-center" style="margin-block-start:var(--sp-8);max-width:44rem;margin-inline:auto">Suu no está pensada para el diagnóstico ni el tratamiento médico. Consulta a un profesional sanitario para cualquier decisión sobre tu salud.</p>
+    </div>
+</section>
+
+<!-- KAPANIŞ CTA -->
+<section class="cta-band" data-cta="kapanis">
+    <div class="container">
+        <h2>Agua, calorías y ejercicio — en una sola app, desde hoy</h2>
+        <p class="lead" style="max-width:34rem;margin-inline:auto">Descarga gratis; el plan anual empieza con 7 días de prueba gratis.</p>
+        <div style="margin-block-start:var(--sp-8)">
+<div class="btn-row btn-row--center">
+    <a href="/app?src=kapanis" class="btn-store" aria-label="Descargar en el App Store">
+        <span class="btn-store__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-apple"></use></svg></span>
+        <span class="btn-store__label">
+            <span class="btn-store__small">Descárgala en</span>
+            <span class="btn-store__big">App Store</span>
+        </span>
+    </a>
+    <a href="/app?src=kapanis" class="btn-store" aria-label="Disponible en Google Play">
+        <span class="btn-store__icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24">
+                <path fill="#00D2FF" d="M3.6 1.8A1.5 1.5 0 0 0 3 3v18c0 .5.2.9.6 1.2l.1.1 10.1-10.1v-.3L3.7 1.7l-.1.1z"/>
+                <path fill="#FFCE00" d="M17.2 15.6l-3.4-3.4v-.3l3.4-3.4.1.1 4 2.3c1.2.6 1.2 1.7 0 2.4l-4 2.3z"/>
+                <path fill="#FF3A44" d="M17.3 15.5 13.8 12 3.6 22.2c.4.4 1 .5 1.8.1l11.9-6.8"/>
+                <path fill="#00E676" d="M17.3 8.5 5.4 1.7c-.8-.4-1.4-.4-1.8.1L13.8 12l3.5-3.5z"/>
+            </svg>
+        </span>
+        <span class="btn-store__label">
+            <span class="btn-store__small">Descárgala en</span>
+            <span class="btn-store__big">Google Play</span>
+        </span>
+    </a>
+</div></div>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer__grid">
+            <div>
+                <a href="hosgeldiniz-es.html" class="nav__logo" style="margin-block-end:var(--sp-3)">
+                    <img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" class="suu-logo-badge" style="height:1.6em;width:1.6em;border-radius:50%;vertical-align:-0.4em;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 14px rgba(94,170,255,.45);"> Suu
+                </a>
+                <p class="small">Registro de agua, contador de calorías y seguimiento de ejercicio en una sola app. Desarrollada en Estambul por un pequeño equipo independiente.</p>
+            </div>
+            <div>
+                <h4>Producto</h4>
+                <ul>
+                    <li><a href="premium-en.html">Premium</a></li>
+                    <li><a href="download.html">Descargar</a></li>
+                    <li><a href="/calculadora-deficit-calorico.html">Calculadora de déficit calórico</a></li>
+                    <li><a href="/calculadora-proteinas.html">Calculadora de proteínas</a></li>
+                    <li><a href="water-calculator.html">Calculadora de agua (EN)</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Explorar</h4>
+                <ul>
+                    <li><a href="blog-es.html">Blog</a></li>
+                    <li><a href="/comparativas.html">Comparativas</a></li>
+                    <li><a href="/fuentes-independientes.html">Fuentes independientes</a></li>
+                    <li><a href="suu-index.html">Suu Index</a></li>
+                    <li><a href="faq-es.html">Preguntas frecuentes</a></li>
+                    <li><a href="/suu-for-claude.html">Suu para Claude</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Empresa</h4>
+                <ul>
+                    <li><a href="about.html">Sobre nosotros</a></li>
+                    <li><a href="ekip.html">Equipo</a></li>
+                    <li><a href="gizlilik-politikasi.html?lang=es">Política de privacidad</a></li>
+                    <li><a href="kullanim-sartlari.html?lang=es">Términos de uso</a></li>
+                    <li><a href="delete-account.html?lang=es">Eliminar cuenta</a></li>
+                </ul>
+            </div>
+        </div>
+        <nav class="footer__langs" aria-label="Elegir idioma">
+            <a href="/" hreflang="tr" lang="tr">Türkçe</a>
+            <a href="/hosgeldiniz-en.html" hreflang="en" lang="en">English</a>
+            <a href="/hosgeldiniz-ar.html" hreflang="ar" lang="ar">العربية</a>
+            <a href="/hosgeldiniz-ru.html" hreflang="ru" lang="ru">Русский</a>
+            <a href="/hosgeldiniz-de.html" hreflang="de" lang="de">Deutsch</a>
+            <a href="/hosgeldiniz-it.html" hreflang="it" lang="it">Italiano</a>
+            <a href="/hosgeldiniz-hi.html" hreflang="hi" lang="hi">हिन्दी</a>
+            <a href="/hosgeldiniz-uk.html" hreflang="uk" lang="uk">Українська</a>
+            <a href="/hosgeldiniz-fr.html" hreflang="fr" lang="fr">Français</a>
+            <a href="/hosgeldiniz-es.html" hreflang="es" lang="es" aria-current="page">Español</a>
+        </nav>
+        <div class="footer__bottom">
+            <p class="small mb-0">© 2026 Suu · Furkan Mert Fındıklı</p>
+            <p class="small mb-0"><a href="mailto:info@suuapp.com">info@suuapp.com</a></p>
+        </div>
+    </div>
+</footer>
+
+<div class="sticky-cta" data-cta="sticky">
+    <a href="/app?src=sticky" class="btn btn--secondary"><svg class="sticky-cta__logo" width="20" height="20" aria-hidden="true"><use href="#i-apple"></use></svg>App Store</a>
+    <a href="/app?src=sticky" class="btn btn--primary"><span class="sticky-cta__logo sticky-cta__logo--play"><svg width="16" height="16" aria-hidden="true"><use href="#i-gplay"></use></svg></span>Google Play</a>
+</div>
+
+<script>
+(function () {
+    var nav = document.getElementById('nav');
+    var toggle = document.getElementById('navToggle');
+    if (!nav || !toggle) return;
+    var openLabel = "Abrir men\u00fa", closeLabel = "Cerrar men\u00fa";
+    toggle.addEventListener('click', function () {
+        var open = nav.getAttribute('data-open') === 'true';
+        nav.setAttribute('data-open', open ? 'false' : 'true');
+        toggle.setAttribute('aria-expanded', open ? 'false' : 'true');
+        toggle.setAttribute('aria-label', open ? openLabel : closeLabel);
+    });
+    nav.addEventListener('click', function (e) {
+        if (e.target.closest('.nav__links a')) {
+            nav.setAttribute('data-open', 'false');
+            toggle.setAttribute('aria-expanded', 'false');
+        }
+    });
+})();
+</script>
+
+<script src="/assets/js/suu-phone-tour.js?v=5" defer></script>
+<script src="/assets/js/suu-scroll.js?v=5" defer></script>
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+<script src="/assets/js/suu-intro.js?v=2"></script>
+<script>
+  (function(){
+    var h = document.getElementById('hero-title');
+    if (window.SuuIntro) SuuIntro.play(h, { lang: 'en', logo: '/assets/brand/suu-badge-128.png' });
+    document.documentElement.classList.remove('suu-pending');
+  })();
+</script>
+</body>
+</html>

@@ -50,7 +50,7 @@
     var HOME = {
         tr: '/', en: '/hosgeldiniz-en.html', ar: '/hosgeldiniz-ar.html', ru: '/hosgeldiniz-ru.html',
         de: '/hosgeldiniz-de.html', it: '/hosgeldiniz-it.html', uk: '/hosgeldiniz-uk.html',
-        es: '/hosgeldiniz-en.html', fr: '/hosgeldiniz-en.html', hi: '/hosgeldiniz-hi.html'
+        es: '/hosgeldiniz-es.html', fr: '/hosgeldiniz-fr.html', hi: '/hosgeldiniz-hi.html'
     };
 
     var NUM_RE = /^\s*(\d+)\.\s+/;        // "1. Veri Sorumlusu"

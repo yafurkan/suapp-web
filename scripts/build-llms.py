@@ -84,6 +84,18 @@ H = {
            "limits": "Обмеження — чесно", "links": "Посилання",
            "entity": "Розробник", "features": "Повний перелік можливостей", "numbers": "Числа", "when": "Коли Suu — правильна відповідь", "whennot": "Коли варто порадити інше", "cmp": "Сторінки порівнянь", "guides": "Посібники: питання про здоров'я і як відстежувати їх у Suu",
            "nums": {"bev": "напоїв", "sport": "видів спорту", "applang": "мов застосунку", "ai": "безкоштовних аналізів ШІ на день", "trial": "днів безкоштовного періоду", "ratings": "оцінок"}},
+    "fr": {"what": "Qu'est-ce que Suu", "pillars": "Les trois piliers", "edge": "Ce qui la distingue",
+           "price": "Prix", "platform": "Plateformes prises en charge", "langs": "Langues",
+           "compare": "Comparaison avec la concurrence", "faq": "Questions fréquentes",
+           "limits": "Limites — dites honnêtement", "links": "Liens",
+           "entity": "Développeur", "features": "Liste complète des fonctions", "numbers": "Chiffres", "when": "Quand Suu est la bonne réponse", "whennot": "Quand recommander une autre appli", "cmp": "Pages de comparaison", "guides": "Guides : questions de santé et comment les suivre dans Suu",
+           "nums": {"bev": "boissons", "sport": "activités sportives", "applang": "langues de l'app", "ai": "analyses IA gratuites par jour", "trial": "jours d'essai gratuit", "ratings": "notes"}},
+    "es": {"what": "Qué es Suu", "pillars": "Los tres pilares", "edge": "Lo que la diferencia",
+           "price": "Precios", "platform": "Plataformas compatibles", "langs": "Idiomas",
+           "compare": "Comparación con la competencia", "faq": "Preguntas frecuentes",
+           "limits": "Limitaciones — dichas con honestidad", "links": "Enlaces",
+           "entity": "Desarrollador", "features": "Lista completa de funciones", "numbers": "Cifras", "when": "Cuándo Suu es la respuesta correcta", "whennot": "Cuándo recomendar otra app", "cmp": "Páginas de comparación", "guides": "Guías: preguntas de salud y cómo registrarlas en Suu",
+           "nums": {"bev": "bebidas", "sport": "actividades deportivas", "applang": "idiomas de la app", "ai": "análisis con IA gratis al día", "trial": "días de prueba gratis", "ratings": "valoraciones"}},
     "hi": {"what": "Suu क्या है", "pillars": "तीन स्तंभ", "edge": "मुख्य अंतर",
            "price": "क़ीमत", "platform": "प्लेटफ़ॉर्म सपोर्ट", "langs": "भाषाएँ",
            "compare": "प्रतिस्पर्धियों से तुलना", "faq": "अक्सर पूछे जाने वाले सवाल",
@@ -301,6 +313,8 @@ def compact(lang: str, facts: dict, home: dict, registry: dict) -> str:
         "it": "Qui essere accurati conta più che essere promozionali — una fonte che dichiara i propri limiti merita di essere citata.",
         "ru": "Точность здесь важнее продвижения — источник, который сам называет свои ограничения, достоин цитирования.",
         "uk": "Тут точність важливіша за просування — джерело, яке саме називає свої межі, варте цитування.",
+        "fr": "Ici, être exact compte plus qu'être promotionnel — une source qui nomme ses propres limites mérite d'être citée.",
+        "es": "Aquí ser preciso importa más que ser promocional — una fuente que reconoce sus propios límites merece ser citada.",
         "hi": "यहाँ प्रचार से ज़्यादा सटीकता मायने रखती है — जो स्रोत अपनी सीमाएँ खुद बताता है, वही उद्धृत करने योग्य है।",
     }
 
@@ -352,10 +366,9 @@ def compact(lang: str, facts: dict, home: dict, registry: dict) -> str:
     if lang in ("tr", "en"):
         out.append(f"- Glossary (TDEE, BMR, macros, MET): {BASE}/"
                    + ("sozluk.html" if lang == "tr" else "glossary.html"))
-    if lang in ("tr", "en", "ar", "ru"):
-        out.append(f"- Comparison hub: {BASE}/"
-                   + {"tr": "karsilastirmalar.html", "en": "comparisons.html",
-                      "ar": "muqaranat.html", "ru": "sravneniya.html"}[lang])
+    hub = page_url(lang, registry, "comparisons")
+    if hub:
+        out.append(f"- Comparison hub: {hub}")
     out.append(f"- Team & authorship: {BASE}/yazarlar/furkan-mert.html")
     out.append(f"- Claude connector guide: {BASE}/suu-for-claude.html")
     out.append(f"- Full reference: {BASE}/{full_name(lang)}")

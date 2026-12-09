@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+
+    <!-- ÜRETİLMİŞ DOSYA — elle düzenlemeyin.
+         Kaynak: content/guides/is-suu-safe.json + content/compare/_template.html.j2
+         Yeniden üret: python3 scripts/build-compare.py --apply -->
+
+    <title>¿Es segura Suu? Empresa, seguridad de los datos y privacidad | Suu</title>
+    <meta name="description" content="¿Quién desarrolla Suu y cómo se protegen tus datos? La app de una empresa registrada que creció en la incubadora BTM de Estambul: RGPD, AES-256 y sin venta de datos.">
+    <meta name="keywords" content="es segura suu, app suu fiable, quién está detrás de suu, empresa app suu, privacidad app suu, suu rgpd, eliminar cuenta suu, suuapp segura">
+    <meta name="apple-itunes-app" content="app-id=6757619920">
+
+    <link rel="canonical" href="https://suuapp.com/blog/es/es-segura-suu.html">
+    <!-- Hreflang cluster (auto-injected) -->
+    <link rel="alternate" hreflang="tr" href="https://suuapp.com/blog/suu-guvenli-mi.html">
+    <link rel="alternate" hreflang="en" href="https://suuapp.com/blog/en/is-suu-safe.html">
+    <link rel="alternate" hreflang="ar" href="https://suuapp.com/blog/ar/hal-tatbiq-suu-amin.html">
+    <link rel="alternate" hreflang="ru" href="https://suuapp.com/blog/ru/bezopasno-li-suu.html">
+    <link rel="alternate" hreflang="de" href="https://suuapp.com/blog/de/ist-suu-sicher.html">
+    <link rel="alternate" hreflang="it" href="https://suuapp.com/blog/it/suu-e-sicura.html">
+    <link rel="alternate" hreflang="uk" href="https://suuapp.com/blog/uk/chy-bezpechnyi-suu.html">
+    <link rel="alternate" hreflang="fr" href="https://suuapp.com/blog/fr/suu-est-elle-sure.html">
+    <link rel="alternate" hreflang="es" href="https://suuapp.com/blog/es/es-segura-suu.html">
+    <link rel="alternate" hreflang="x-default" href="https://suuapp.com/blog/en/is-suu-safe.html">
+
+
+    <meta property="og:title" content="¿Es segura Suu? Quién está detrás y cómo se protegen tus datos">
+    <meta property="og:description" content="Un pequeño equipo independiente, una empresa registrada, el programa BTM de la Cámara de Comercio de Estambul y un tratamiento de datos conforme al RGPD — y cómo comprobarlo todo.">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://suuapp.com/blog/es/es-segura-suu.html">
+    <meta property="og:image" content="https://suuapp.com/assets/og/blog/es-es-segura-suu.png">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="es_ES">
+    <meta property="article:published_time" content="2026-12-09">
+    <meta property="article:modified_time" content="2026-12-09">
+    <meta property="article:author" content="Furkan Mert Fındıklı">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@SuuTakip">
+    <meta name="twitter:title" content="¿Es segura Suu? Quién está detrás y cómo se protegen tus datos">
+    <meta name="twitter:description" content="Un pequeño equipo independiente, una empresa registrada, el programa BTM de la Cámara de Comercio de Estambul y un tratamiento de datos conforme al RGPD — y cómo comprobarlo todo.">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og/blog/es-es-segura-suu.png">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/donation-widget.css?v=6">
+    <link rel="stylesheet" href="/assets/css/suu.css">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://suuapp.com/#organization",
+      "name": "Suu",
+      "url": "https://suuapp.com",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://suuapp.com/assets/favicon-512.png"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://suuapp.com/#furkan",
+      "name": "Furkan Mert Fındıklı",
+      "url": "https://suuapp.com/yazarlar/furkan-mert.html",
+      "jobTitle": "Kurucu \u0026 Geliştirici",
+      "worksFor": {
+        "@id": "https://suuapp.com/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/furkanfindikli/"
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "https://suuapp.com/blog/es/es-segura-suu.html#article",
+      "headline": "¿Es segura Suu? Quién está detrás, cómo se protegen tus datos (y cómo comprobarlo tú mismo)",
+      "description": "¿Quién desarrolla Suu y cómo se protegen tus datos? La app de una empresa registrada que creció en la incubadora BTM de Estambul: RGPD, AES-256 y sin venta de datos.",
+      "image": "https://suuapp.com/assets/og/blog/es-es-segura-suu.png",
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "inLanguage": "es",
+      "mainEntityOfPage": "https://suuapp.com/blog/es/es-segura-suu.html",
+      "author": {
+        "@id": "https://suuapp.com/#furkan"
+      },
+      "publisher": {
+        "@id": "https://suuapp.com/#organization"
+      },
+      "about": [
+        {
+          "@type": "Thing",
+          "name": "Seguridad de las aplicaciones"
+        },
+        {
+          "@type": "Thing",
+          "name": "Protección de datos personales"
+        },
+        {
+          "@type": "Thing",
+          "name": "Suu"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://suuapp.com/#suuapp-ios"
+        },
+        {
+          "@id": "https://suuapp.com/#suuapp-android"
+        }
+      ],
+      "citation": [
+        {
+          "@type": "CreativeWork",
+          "name": "Suu — Política de privacidad (RGPD y KVKK)",
+          "url": "https://suuapp.com/gizlilik-politikasi.html?lang=es"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Suu — Eliminación de la cuenta y los datos",
+          "url": "https://suuapp.com/delete-account.html"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "BTM de la Cámara de Comercio de Estambul — web oficial",
+          "url": "https://btm.istanbul/"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Reglamento (UE) 2016/679 — Reglamento General de Protección de Datos (RGPD)",
+          "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Ayuda de Google Play — la sección «Seguridad de los datos»",
+          "url": "https://support.google.com/googleplay/answer/11416267?hl=es"
+        },
+        {
+          "@type": "CreativeWork",
+          "name": "Apple — etiquetas de privacidad en el App Store",
+          "url": "https://www.apple.com/privacy/labels/"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          ".answer-box",
+          "h1",
+          ".in-app",
+          ".verdict p"
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://suuapp.com/blog/es/es-segura-suu.html#faq",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Es segura Suu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. La desarrolla un pequeño equipo independiente de dos personas en Estambul, la gestiona una empresa unipersonal registrada fiscalmente en Turquía y creció en la incubadora BTM de la Cámara de Comercio de Estambul. Tus datos se tratan según el RGPD y la KVKK, se cifran con AES-256 y nunca se venden."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿De quién es la app Suu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El fundador y responsable del tratamiento es Furkan Mert Fındıklı. La app la gestiona una empresa unipersonal registrada fiscalmente en Turquía, con un permiso oficial de su ayuntamiento. El otro miembro del equipo es el desarrollador Mert Öz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Suu vende mis datos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Según la política de privacidad, tus datos no se venden, alquilan ni comparten con anunciantes, redes publicitarias o intermediarios de datos, y no se usan para publicidad dirigida ni para crear perfiles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Suu guarda las fotos de mis comidas o mis grabaciones de voz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. La voz se convierte en texto en el teléfono y no va a los servidores de Suu. En el análisis por foto, la imagen solo se procesa durante el análisis y no se guarda; en la cuenta solo queda el resultado de calorías y macros."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo elimino mi cuenta de Suu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En la app, ve a Ajustes → Ajustes de la cuenta → Eliminar cuenta; los datos se borran definitivamente en 30 días. Si no puedes entrar en la app, escribe a info@suuapp.com desde tu dirección registrada; las solicitudes se atienden en 7 días hábiles."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puede Suu cobrarme sin preguntar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Suu se descarga gratis y las funciones básicas son gratuitas. Premium solo se compra con tu confirmación a través del App Store o Google Play y se cancela desde tu cuenta de la tienda."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://suuapp.com/blog/es/es-segura-suu.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Suu",
+          "item": "https://suuapp.com/hosgeldiniz-es.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://suuapp.com/blog-es.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "¿Es segura Suu? Quién está detrás, cómo se protegen tus datos (y cómo comprobarlo tú mismo)",
+          "item": "https://suuapp.com/blog/es/es-segura-suu.html"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/lang-switcher.js?v=3" defer></script>
+    <script src="/assets/js/theme.js?v=1" defer></script>
+    <script src="/donation-widget.js?v=6" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Ir al contenido</a>
+
+<nav class="nav">
+    <div class="container nav__inner">
+        <a href="/hosgeldiniz-es.html" class="nav__logo"><img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" class="suu-logo-badge" style="height:1.6em;width:1.6em;border-radius:50%;vertical-align:-0.4em;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 14px rgba(94,170,255,.45);"> Suu</a>
+        <ul class="nav__links">
+            <li><a href="/blog-es.html">Blog</a></li>
+            
+            <li><a href="/hosgeldiniz-es.html#fiyat">Precios</a></li>
+        </ul>
+        <div class="nav__actions">
+            <a href="/app?src=guide-nav" class="btn btn--primary" data-cta="nav"
+               style="min-height:40px;padding:var(--sp-2) var(--sp-5);font-size:var(--fs-sm)">Descargar gratis</a>
+        </div>
+    </div>
+</nav>
+
+<main id="main">
+
+<header class="section" style="padding-block-end:var(--sp-8)">
+    <div class="container container--narrow">
+        <nav class="breadcrumb small text-subtle" aria-label="Breadcrumb"
+             style="margin-block-end:var(--sp-4)">
+            <a href="/hosgeldiniz-es.html">Suu</a>
+            <span aria-hidden="true"> › </span>
+            <a href="/blog-es.html">Blog</a>
+            <span aria-hidden="true"> › </span>
+            <span aria-current="page">¿Es segura Suu? Quién está detrás, cómo se protegen tus datos (y cómo comprobarlo tú mismo)</span>
+        </nav>
+        <span class="badge badge--new">🔒 Guía · Seguridad y privacidad</span>
+        <h1 style="margin-block-start:var(--sp-4)">¿Es segura Suu? Quién está detrás, cómo se protegen tus datos (y cómo comprobarlo tú mismo)</h1>
+        <p class="small text-subtle">Publicado: <time datetime="2026-12-09">9 de diciembre de 2026</time> · Furkan Mert Fındıklı · 6 min de lectura</p>
+    </div>
+</header>
+
+<div class="container container--narrow stack--lg" style="padding-block-end:var(--sp-24)">
+
+    <!-- CEVAP-ÖNCE: alıntılanan blok burasıdır -->
+    <div class="answer-box">
+        <p><strong>Respuesta corta:</strong> Sí. Suu la desarrolla un pequeño equipo independiente de dos personas en Estambul y la gestiona una empresa unipersonal registrada fiscalmente en Turquía; creció en el BTM, la incubadora de startups de la Cámara de Comercio de Estambul, y completó su programa. Tus datos se tratan según el RGPD y la ley turca KVKK, se cifran con AES-256 y nunca se venden, y puedes eliminar tu cuenta cuando quieras.</p>
+    </div>
+    <aside class="callout health-note" role="note">
+        <p><strong>Este artículo no es un consejo médico.</strong></p>
+        <p>Suu es una app para registrar agua, calorías y ejercicio; no es un producto sanitario y no diagnostica ni trata nada. Toma tus decisiones de salud junto a un profesional sanitario.</p>
+    </aside>
+
+    <div class="disclosure">Esta página la ha escrito el equipo de Suu: describimos nuestra propia app. Por eso cada afirmación remite a una fuente que puedes comprobar tú mismo: la política de privacidad, la página de eliminación de la cuenta, las fichas de las tiendas y la web oficial del BTM.</div>
+    <p>«¿Es seguro darle a esta app mi peso, mis comidas y mis datos de salud?» Es exactamente la pregunta correcta. Las apps de calorías y agua recogen datos sensibles, y de algunas no está claro quién hay detrás.</p>
+    <p>Aquí explicamos quién está detrás de Suu, qué registros oficiales tiene, cómo se protegen tus datos — y cómo puedes comprobar cada punto tú mismo.</p>
+
+    
+    <section>
+        <h2>¿Quién desarrolla y gestiona Suu?</h2>
+        <p>Suu la desarrolla un pequeño equipo independiente de dos personas en Estambul: el fundador y desarrollador Furkan Mert Fındıklı y el desarrollador de software Mert Öz. No es el producto de una agencia ni de una empresa extranjera anónima; el nombre del desarrollador en las tiendas es el del propio fundador.</p>
+        <p>La app la gestiona una empresa unipersonal registrada fiscalmente en Turquía, que cuenta con un permiso oficial de su ayuntamiento. En la política de privacidad, esa misma persona figura expresamente como responsable del tratamiento.<sup><a href="#ref1">1</a></sup></p>
+        <div class="callout"><p>Datos de las tiendas: desarrollador Furkan Mert Findikli · <bdi>com.sutakip.suutakippro</bdi> · App Store ID 6757619920. La página de eliminación de la cuenta recoge los mismos datos.<sup><a href="#ref2">2</a></sup></p></div>
+    </section>
+    <section>
+        <h2>Una startup que creció en el BTM</h2>
+        <p>Suu creció en el BTM (Bilgiyi Ticarileştirme Merkezi), la incubadora de startups de la Cámara de Comercio de Estambul, y completó el programa BTM.<sup><a href="#ref3">3</a></sup> El BTM ofrece a las startups formación, mentoría y encuentros con inversores.</p>
+        <p>Así que Suu no es un proyecto anónimo surgido de la noche a la mañana, sino una startup identificable que se desarrolló dentro de un programa oficial.</p>
+    </section>
+    <section>
+        <h2>¿Cómo se protegen tus datos?</h2>
+        <p>Todo lo que sigue está en la política de privacidad pública de Suu.<sup><a href="#ref1">1</a></sup></p>
+        <ul>
+            <li><strong>Marco legal:</strong> tus datos se tratan según el Reglamento General de Protección de Datos de la UE (RGPD) y la ley turca de protección de datos personales (KVKK).<sup><a href="#ref4">4</a></sup></li>
+            <li><strong>Cifrado:</strong> los datos sensibles se cifran con AES-256, todas las transferencias van por SSL/TLS y la infraestructura es Google Firebase.</li>
+            <li><strong>Sin venta de datos:</strong> tus datos no se venden a anunciantes, redes publicitarias ni intermediarios de datos, y no se usan para publicidad dirigida ni para crear perfiles.</li>
+            <li><strong>La voz se queda en el teléfono:</strong> la entrada por voz se convierte en texto en el dispositivo; la grabación de audio nunca se envía a los servidores de Suu.</li>
+            <li><strong>Las fotos no se guardan:</strong> en el análisis por foto (Premium), la imagen va al servicio de IA (Google Gemini) solo durante el análisis; Suu no la guarda — en la cuenta solo se escribe el resultado de calorías y macros.</li>
+            <li><strong>Datos de salud solo con tu permiso:</strong> el acceso a Apple Salud y a Health Connect se limita a los tipos de datos que autorizas.</li>
+            <li><strong>Ubicación opcional:</strong> solo se usa la ubicación aproximada, para adaptar el objetivo de agua al tiempo.</li>
+            <li><strong>Edad:</strong> la app está pensada para usuarios a partir de 13 años.</li>
+        </ul>
+    </section>
+    <section>
+        <h2>El control de tus datos es tuyo</h2>
+        <p>El RGPD y la KVKK te dan derecho a acceder a tus datos, rectificarlos, suprimirlos, llevarlos a otro servicio y oponerte a su tratamiento.<sup><a href="#ref1">1</a>,<a href="#ref4">4</a></sup></p>
+        <p>Puedes eliminar tu cuenta directamente en la app; los datos de una cuenta eliminada se borran definitivamente de nuestros sistemas en un plazo de 30 días. Si no puedes entrar en la app, basta con un correo desde tu dirección registrada a info@suuapp.com con el asunto «Solicitud de eliminación de cuenta»; las solicitudes se atienden en 7 días hábiles.<sup><a href="#ref1">1</a>,<a href="#ref2">2</a></sup></p>
+        <div class="callout"><p><strong>Compruébalo tú mismo:</strong> la sección «Seguridad de los datos» de Google Play y la etiqueta «Privacidad de la app» del App Store muestran, en el formato de la tienda, qué datos recoge una app.<sup><a href="#ref5">5</a>,<a href="#ref6">6</a></sup></p></div>
+    </section>
+
+    <section class="in-app" id="in-app">
+        <h2>Dónde gestionarlo en Suu</h2>
+        <p>Los nombres de los menús son los de la app:</p>
+        <ol class="ranked stack">
+            <li>
+                <strong>Eliminar la cuenta y los datos</strong>
+                <p class="small text-subtle"><strong>Ajustes</strong> → Ajustes de la cuenta → <strong>Eliminar cuenta</strong></p>
+                <p>Tras confirmar, se cierra la sesión, la cuenta se desactiva y tus datos se borran definitivamente en 30 días. Las instrucciones paso a paso están en suuapp.com/delete-account.html.</p>
+            </li>
+            <li>
+                <strong>Gestionar el acceso a los datos de salud</strong>
+                <p class="small text-subtle"><bdi>iPhone</bdi>: Permisos de apps en la app <strong>Salud</strong> del iPhone → Suu<br><bdi>Android</bdi>: <strong>Health Connect</strong> → permisos de apps → Suu</p>
+                <p>Tú eliges qué datos de salud puede leer y escribir Suu, y puedes retirar el acceso cuando quieras.</p>
+            </li>
+            <li>
+                <strong>Gestionar el acceso a la ubicación</strong>
+                <p class="small text-subtle"><bdi>iPhone</bdi>: <strong>Ajustes</strong> del iPhone → Suu → Ubicación<br><bdi>Android</bdi>: <strong>Ajustes</strong> del teléfono → Aplicaciones → Suu → Permisos</p>
+                <p>La ubicación es opcional y solo sirve para adaptar el objetivo de agua al tiempo.</p>
+            </li>
+        </ol>
+        <div class="btn-row" style="margin-block-start:var(--sp-4)">
+            <a href="/app?src=guide-inapp-is-suu-safe" class="btn btn--primary" data-cta="guide-inapp">Descargar Suu gratis</a>
+        </div>
+    </section>
+
+    <section class="verdict">
+        <h2 style="margin-block-end:var(--sp-4)">En resumen</h2>
+        <p>Suu la gestionan un equipo identificable y una empresa unipersonal registrada fiscalmente en Turquía, y creció en la incubadora BTM de la Cámara de Comercio de Estambul. Tus datos se tratan según el RGPD y la KVKK, se cifran y nunca se venden.</p>
+        <p>Pero no te fíes solo de nosotros: lee la política de privacidad, la sección de seguridad de los datos de la tienda y la página de eliminación de la cuenta. Todo es público.</p>
+    </section>
+
+    <section class="cta-band" style="border-radius:var(--r-lg);padding-block:var(--sp-12)" data-cta="guide-body">
+        <div class="container">
+            <h2 style="font-size:var(--fs-2xl)">Prueba Suu con tranquilidad</h2>
+            <p>Gratis · iOS y Android · eliminas tu cuenta cuando quieras</p>
+            <div class="btn-row btn-row--center" style="margin-block-start:var(--sp-6)">
+                <a href="/app?src=guide-is-suu-safe" class="btn btn--secondary btn--lg">Descargar Suu gratis</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Preguntas frecuentes</h2>
+        <div class="faq">
+            <details class="faq__item" open>
+                <summary>¿Es segura Suu?</summary>
+                <div><p>Sí. La desarrolla un pequeño equipo independiente de dos personas en Estambul, la gestiona una empresa unipersonal registrada fiscalmente en Turquía y creció en la incubadora BTM de la Cámara de Comercio de Estambul. Tus datos se tratan según el RGPD y la KVKK, se cifran con AES-256 y nunca se venden.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿De quién es la app Suu?</summary>
+                <div><p>El fundador y responsable del tratamiento es Furkan Mert Fındıklı. La app la gestiona una empresa unipersonal registrada fiscalmente en Turquía, con un permiso oficial de su ayuntamiento. El otro miembro del equipo es el desarrollador Mert Öz.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Suu vende mis datos?</summary>
+                <div><p>No. Según la política de privacidad, tus datos no se venden, alquilan ni comparten con anunciantes, redes publicitarias o intermediarios de datos, y no se usan para publicidad dirigida ni para crear perfiles.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Suu guarda las fotos de mis comidas o mis grabaciones de voz?</summary>
+                <div><p>No. La voz se convierte en texto en el teléfono y no va a los servidores de Suu. En el análisis por foto, la imagen solo se procesa durante el análisis y no se guarda; en la cuenta solo queda el resultado de calorías y macros.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Cómo elimino mi cuenta de Suu?</summary>
+                <div><p>En la app, ve a Ajustes → Ajustes de la cuenta → Eliminar cuenta; los datos se borran definitivamente en 30 días. Si no puedes entrar en la app, escribe a info@suuapp.com desde tu dirección registrada; las solicitudes se atienden en 7 días hábiles.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>¿Puede Suu cobrarme sin preguntar?</summary>
+                <div><p>No. Suu se descarga gratis y las funciones básicas son gratuitas. Premium solo se compra con tu confirmación a través del App Store o Google Play y se cancela desde tu cuenta de la tienda.</p></div>
+            </details>
+        </div>
+    </section>
+    <section>
+        <h2>Fuentes</h2>
+        <ol class="small">
+            <li id="ref1"><a href="https://suuapp.com/gizlilik-politikasi.html?lang=es" rel="nofollow noopener" target="_blank">Suu — Política de privacidad (RGPD y KVKK)</a></li>
+            <li id="ref2"><a href="https://suuapp.com/delete-account.html" rel="nofollow noopener" target="_blank">Suu — Eliminación de la cuenta y los datos</a></li>
+            <li id="ref3"><a href="https://btm.istanbul/" rel="nofollow noopener" target="_blank">BTM de la Cámara de Comercio de Estambul — web oficial</a></li>
+            <li id="ref4"><a href="https://eur-lex.europa.eu/eli/reg/2016/679/oj" rel="nofollow noopener" target="_blank">Reglamento (UE) 2016/679 — Reglamento General de Protección de Datos (RGPD)</a></li>
+            <li id="ref5"><a href="https://support.google.com/googleplay/answer/11416267?hl=es" rel="nofollow noopener" target="_blank">Ayuda de Google Play — la sección «Seguridad de los datos»</a></li>
+            <li id="ref6"><a href="https://www.apple.com/privacy/labels/" rel="nofollow noopener" target="_blank">Apple — etiquetas de privacidad en el App Store</a></li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Artículos relacionados</h2>
+        <div class="cards">
+            <a class="card" href="/gizlilik-politikasi.html?lang=es">
+                <h3 style="font-size:var(--fs-md)">Política de privacidad</h3>
+                <p>Qué datos se tratan, por qué y cómo.</p>
+            </a>
+            <a class="card" href="/fuentes-independientes.html">
+                <h3 style="font-size:var(--fs-md)">Fuentes independientes</h3>
+                <p>Perfiles y fichas de tiendas donde comprobar Suu fuera de su web.</p>
+            </a>
+            <a class="card" href="/delete-account.html">
+                <h3 style="font-size:var(--fs-md)">Eliminación de la cuenta y los datos</h3>
+                <p>Instrucciones paso a paso.</p>
+            </a>
+            <a class="card" href="/blog/en/ai-calorie-accuracy.html">
+                <h3 style="font-size:var(--fs-md)">¿Es preciso contar calorías con una foto? (EN)</h3>
+                <p>Los límites del análisis de alimentos con IA.</p>
+            </a>
+            <a class="card" href="/blog/es/alternativas-a-yazio.html">
+                <h3 style="font-size:var(--fs-md)">Alternativas a Yazio 2026</h3>
+                <p>Las 5 mejores apps comparadas.</p>
+            </a>
+        </div>
+    </section>
+
+    <p class="small text-subtle">Suu no está pensada para el diagnóstico ni el tratamiento médico. Para las decisiones sobre tu salud, acude a un médico o a un profesional sanitario.</p>
+
+    <p>
+        <a href="/blog-es.html">← Volver al blog</a>
+    </p>
+</div>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer__bottom" style="border:0">
+            <p class="small mb-0">© 2026 Suu · Furkan Mert Fındıklı</p>
+            <p class="small mb-0"><a href="/hosgeldiniz-es.html">suuapp.com</a></p>
+        </div>
+    </div>
+</footer>
+
+<div class="sticky-cta" data-cta="sticky">
+    <a href="/app?src=sticky" class="btn btn--secondary">App Store</a>
+    <a href="/app?src=sticky" class="btn btn--primary">Google Play</a>
+</div>
+
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+</body>
+</html>
