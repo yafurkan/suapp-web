@@ -64,7 +64,7 @@ LINKS: dict[str, list[str]] = {
 }
 
 TAG = {"tr": "Rehber", "en": "Guide", "ar": "دليل", "ru": "Руководство",
-       "de": "Ratgeber", "it": "Guida", "uk": "Посібник"}
+       "de": "Ratgeber", "it": "Guida", "uk": "Посібник", "fr": "Guide", "es": "Guía"}
 
 RE_DIV = re.compile(r"<div\b|</div>", re.IGNORECASE)
 GRID_OPEN = '<div class="related-grid">'

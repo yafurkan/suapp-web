@@ -1,0 +1,248 @@
+{
+  "_note": "2026-12-09 lote de fiestas ES (solo ES, sin pareja hreflang). Valores BEDCA (bedca.net, procquery.php, 2026-12-09; energía en kJ ÷ 4,184) por 100 g de porción comestible (f_id, origen): turrón tipo Alicante 785 BEDCA 2023,74 kJ = 484 kcal (grasa 28,07, azúcares 44,1, proteína 13,05); cava 2436 BEDCA2 292,8 kJ = 70 kcal (alcohol 9,1 g); vino tinto 2465 BEDCA2 293,79 kJ = 70 kcal (alcohol 9,82 g); vino blanco 2462 BEDCA2 252,22 kJ = 60 kcal; sidra 2460 BEDCA2 209,3 kJ = 50 kcal (alcohol 3,7 g); cordero lechal costillar asado 2712 BEDCA2 977,84 kJ = 234 kcal; cordero lechal costillar crudo 2688 BEDCA2 800 kJ = 191 kcal; cordero pierna con grasa asada 974 BEDCA 927,78 kJ = 222 kcal; jamón ibérico de bellota 1781 BEDCA 1394,3 kJ = 333 kcal; langostino 2340 BEDCA2 468,2 kJ = 112 kcal (porción comestible 0,47); gamba hervida 2337 BEDCA2 399,53 kJ = 95 kcal; besugo 2312 BEDCA2 374,64 kJ = 90 kcal; uva blanca 2249 BEDCA2 283,9 kJ = 68 kcal; mandarina 2229 BEDCA2 166,6 kJ = 40 kcal; almendra tostada 2182 BEDCA2 2459,91 kJ = 588 kcal; chocolate con leche 2651 BEDCA2 2241,43 kJ = 536 kcal. NO están en BEDCA: polvorón, mantecado, mazapán, roscón, turrón de Jijona → Open Food Facts API v2 (países: España): en:mantecados-and-polvorones 78 etiquetas, mediana ~497 kcal (cuartiles 484–511), grasa mediana 25 g; en:marzipan 97 etiquetas, mediana 466 (442–478); en:creamy-almond-turron (Jijona/blando) 99 etiquetas, mediana 550 (525–564), grasa 37; en:crunchy-almond-turron (duro) 100 etiquetas, mediana 545 (518–558) — más que BEDCA 484, se dice en el texto; en:brioche-king-cakes (roscones) 22 etiquetas, mediana ~336 (326–358), grasa 15,8. ¡OJO! 'Lenteja, hervida' 2200 BEDCA2 da 331 kcal (valor de lenteja seca) → no usar. Alcohol 7 kcal/g coherente con la fila del cava (9,1×7 + 1,5×4 + 0,2×4 ≈ 70). Alcohol puro: 9,1 g ÷ 0,789 ≈ 11,5 ml → +~290 ml en Suu (10 ml alcohol puro → +250 ml; coeficiente de hidratación del alcohol NO publicado). OMS ES nota descriptiva Alcohol: «incluso en niveles bajos, puede conllevar riesgos para la salud» (verificado).",
+  "kind": "guide",
+  "cluster": "calorias-navidad",
+  "target_langs": [
+    "es"
+  ],
+  "published": "2026-12-09",
+  "modified": "2026-12-09",
+  "pages": {
+    "es": {
+      "slug": "calorias-navidad",
+      "read_minutes": 8,
+      "badge": "🎄 Guía · Fiestas",
+      "h1": "Calorías de Navidad: turrón, polvorones, mazapán, cordero y cava en números",
+      "about": [
+        {
+          "name": "Navidad"
+        },
+        {
+          "name": "Energía de los alimentos"
+        },
+        {
+          "name": "Control del peso"
+        }
+      ],
+      "meta": {
+        "title": "Calorías de Navidad: turrón, polvorones y cava | Suu",
+        "description": "Turrón de Alicante 484 kcal/100 g, polvorones unas 500, cava 70: las calorías de Nochebuena con datos de BEDCA y cambios para comer de todo sin pasarte.",
+        "keywords": "calorías turrón, calorías polvorones, calorías mazapán, calorías roscón de reyes, calorías cena de nochebuena, calorías cava, calorías cordero asado, cuánto se engorda en navidad",
+        "og_title": "Calorías de Navidad: turrón, polvorones, cordero y cava",
+        "og_description": "30 g de turrón de Alicante son unas 145 kcal y una copa de cava unas 70. Los números de las fiestas con datos de BEDCA y dónde ahorrar sin renunciar a nada."
+      },
+      "answer": "Según la Base de Datos Española de Composición de Alimentos (BEDCA), el turrón tipo Alicante tiene 484 kcal por 100 g, el cordero lechal asado 234 y el cava 70. Polvorones, mantecados y mazapán no están en BEDCA: sus etiquetas indican de mediana unas 465–500 kcal por 100 g. Una cena de Nochebuena completa pasa con facilidad de 1 300 kcal, pero los estudios muestran que en las fiestas se gana de media alrededor de medio kilo, que suele quedarse. Unos pocos cambios y pesarse con regularidad suelen bastar; Suu suma comidas, copas y paseos en un único balance.",
+      "health_note": {
+        "head": "Este artículo no es un consejo médico.",
+        "body": [
+          "Es solo informativo y no sustituye un diagnóstico ni un tratamiento. Si tienes diabetes, una enfermedad cardiaca o renal, estás embarazada o tomas medicación a diario, habla con tu médico o con un dietista-nutricionista sobre las comidas de las fiestas, el alcohol y una posible dieta.",
+          "Acude pronto al médico si notas:"
+        ],
+        "red_flags": [
+          "Sientes que pierdes el control con la comida, o vomitas, te saltas comidas o haces ejercicio en exceso para «compensar»",
+          "Tienes diabetes y tus valores están varias veces mucho más altos o más bajos de lo habitual"
+        ]
+      },
+      "disclosure": "Hemos escrito esta guía como el equipo de dos personas que desarrolla Suu. Recomendamos nuestra app, pero las cifras vienen de la Base de Datos Española de Composición de Alimentos (BEDCA) y de estudios revisados por pares: puedes seguir los mismos consejos sin Suu.",
+      "intro": [
+        "De Nochebuena a Reyes pasan dos semanas, y lo que pesa no es una cena sino la cadena: Nochebuena, comida de Navidad, sobras, Nochevieja, Año Nuevo, roscón. Y la bandeja de turrones y polvorones siempre a mano.",
+        "Para esta guía hemos tomado los valores de BEDCA, la base de datos española de composición de alimentos.<sup><a href=\"#ref1\">1</a></sup> Las raciones las hemos elegido nosotros y siempre aparecen junto a cada número."
+      ],
+      "analysis": [
+        {
+          "head": "Turrón, polvorones y mazapán: los dulces en números",
+          "body": [
+            "El turrón tipo Alicante (el duro) tiene en BEDCA 484 kcal por 100 g, con 28 g de grasa —sobre todo de la almendra— y 44 g de azúcares.<sup><a href=\"#ref1\">1</a></sup> En las etiquetas actuales suele aparecer algo más: la mediana de 100 turrones duros vendidos en España en la base Open Food Facts ronda las 545 kcal.<sup><a href=\"#ref2\">2</a></sup>",
+            "Polvorones, mantecados, mazapán y turrón de Jijona no aparecen en BEDCA. En Open Food Facts, 78 polvorones y mantecados tienen una mediana de unas 500 kcal y 25 g de grasa por 100 g; 97 mazapanes, unas 465 kcal; y 99 turrones de Jijona o blandos, unas 550 kcal.<sup><a href=\"#ref2\">2</a></sup>"
+          ],
+          "list": [
+            "<strong>Turrón de Alicante</strong>, 30 g ≈ 145 kcal (BEDCA)",
+            "<strong>Turrón de Jijona</strong>, 30 g ≈ 165 kcal (mediana de etiquetas)",
+            "<strong>Polvorones y mantecados</strong>, 30 g ≈ 150 kcal (mediana de etiquetas)",
+            "<strong>Mazapán</strong>, 30 g ≈ 140 kcal (mediana de etiquetas)",
+            "<strong>Chocolate con leche</strong>, 30 g ≈ 160 kcal (BEDCA)"
+          ],
+          "callout": "Lo que más suma es la bandeja: 30 g de turrón y 30 g de polvorones al día durante las dos semanas de Nochebuena a Reyes son unas 4 100 kcal."
+        },
+        {
+          "head": "Jamón, marisco, cordero y besugo: la cena",
+          "body": [
+            "Los platos de Nochebuena y Navidad, calculados con los valores de BEDCA por 100 g de parte comestible:<sup><a href=\"#ref1\">1</a></sup>"
+          ],
+          "list": [
+            "<strong>Jamón ibérico de bellota</strong>: 333 kcal por 100 g, así que 50 g ≈ <strong>165 kcal</strong>",
+            "<strong>Langostinos</strong>: 112 kcal por 100 g de parte comestible, así que 150 g pelados ≈ <strong>170 kcal</strong>; la gamba cocida, 95 kcal por 100 g",
+            "<strong>Cordero lechal</strong>, costillar asado: 234 kcal por 100 g, así que 150 g ≈ <strong>350 kcal</strong>; la pierna de cordero asada, 222",
+            "<strong>Besugo</strong>: 90 kcal por 100 g en crudo, así que 150 g ≈ <strong>135 kcal</strong> antes de cocinarlo"
+          ],
+          "callout": "Una cena de Nochebuena típica —50 g de jamón ibérico, 150 g de langostinos, 150 g de cordero lechal asado, dos copas de cava, dos de vino tinto, 30 g de turrón y 30 g de polvorones— suma unas 1 300 kcal, sin contar el pan ni los aperitivos."
+        },
+        {
+          "head": "Cava, vino y sidra: las calorías que se beben",
+          "body": [
+            "El alcohol aporta 7 kcal por gramo: en BEDCA, casi toda la energía del cava viene de sus 9,1 g de alcohol por 100 g.<sup><a href=\"#ref1\">1</a></sup> La OMS recuerda que beber alcohol conlleva riesgos para la salud incluso en cantidades bajas.<sup><a href=\"#ref3\">3</a></sup> Valores BEDCA (100 ml ≈ 100 g):"
+          ],
+          "list": [
+            "<strong>Cava</strong>, copa de 100 ml ≈ 70 kcal",
+            "<strong>Vino tinto</strong>, copa de 125 ml ≈ 88 kcal",
+            "<strong>Vino blanco</strong>, copa de 125 ml ≈ 75 kcal",
+            "<strong>Sidra</strong>, vaso de 200 ml ≈ 100 kcal"
+          ],
+          "callout": "En Suu, 10 ml de alcohol puro suman 250 ml al objetivo de agua del día. Una copa de cava de 100 ml lleva unos 9 g de alcohol, es decir, unos 11,5 ml: el objetivo sube casi 300 ml."
+        },
+        {
+          "head": "Las doce uvas y el roscón de Reyes",
+          "body": [
+            "Las doce uvas de Nochevieja apenas cuentan: la uva blanca tiene 68 kcal por 100 g en BEDCA, así que incluso si las doce pesaran 100 g serían unas 70 kcal.<sup><a href=\"#ref1\">1</a></sup>",
+            "El roscón de Reyes no está en BEDCA. En las etiquetas de 22 roscones envasados vendidos en España en Open Food Facts, la mediana es de unas 335 kcal por 100 g, y la mitad están entre 325 y 360; los rellenos de nata o crema no siempre suman más.<sup><a href=\"#ref2\">2</a></sup>"
+          ],
+          "callout": "Una porción de roscón de 100 g vale unas 335 kcal, casi lo mismo que el plato de cordero lechal (150 g ≈ 350 kcal). El 6 de enero, una porción —y no tres— basta para mantener la tradición."
+        },
+        {
+          "head": "Cambios con números reales",
+          "body": [
+            "Tres copas de cava entre la cena y las campanadas y dos copas de vino en la mesa ya suman unas 385 kcal, más que el plato de cordero. No hace falta renunciar a todo: elige dos o tres cambios que encajen con tus fiestas (valores BEDCA y medianas de etiquetas):<sup><a href=\"#ref1\">1</a></sup><sup><a href=\"#ref2\">2</a></sup>"
+          ],
+          "list": [
+            "<strong>60 g de turrón de Alicante</strong> → <strong>30 g</strong>: ahorras ≈ 145 kcal",
+            "<strong>150 g de cordero lechal</strong> → <strong>150 g de besugo</strong>: ≈ 150 kcal (valores en crudo)",
+            "<strong>Tercera copa de cava</strong> → <strong>agua con gas</strong>: ≈ 70 kcal",
+            "<strong>30 g de polvorones</strong> → <strong>dos mandarinas</strong> (150 g de parte comestible ≈ 60 kcal): ≈ 90 kcal",
+            "<strong>30 g de almendras tostadas</strong> (≈ 175 kcal) → <strong>150 g de uvas</strong> (≈ 100 kcal): ≈ 75 kcal"
+          ],
+          "callout": "Tres cambios en un día de fiesta —la mitad de turrón, besugo en lugar de cordero y agua en lugar de la tercera copa— suman unas 365 kcal."
+        },
+        {
+          "head": "¿Cuánto se engorda de verdad en Navidad?",
+          "body": [
+            "Los estudios realizados en varios países occidentales miden entre mediados de noviembre y mediados de enero un aumento medio de unos 0,5 kg; una revisión llega en adultos a 0,4–0,9 kg.<sup><a href=\"#ref4\">4</a></sup><sup><a href=\"#ref5\">5</a></sup> Parece poco. El problema es que, en un estudio publicado en el New England Journal of Medicine, el kilo de las fiestas seguía ahí el otoño siguiente.<sup><a href=\"#ref6\">6</a></sup> Año tras año, se acumula.",
+            "El salto en la báscula justo después de las fiestas suele ser mayor, y en buena parte es agua. El cuerpo almacena los hidratos de carbono como glucógeno junto con agua —en el músculo, unos 3 g de agua por gramo de glucógeno—;<sup><a href=\"#ref7\">7</a></sup> a eso se suman la sal y la comida que aún se está digiriendo. Esta parte desaparece tras unos días normales."
+          ],
+          "callout": "En un estudio británico publicado en el BMJ, 272 adultos que se pesaban con regularidad y recibían consejos sencillos terminaron las fiestas prácticamente con el mismo peso (−0,13 kg), mientras que el grupo de comparación ganó 0,37 kg.<sup><a href=\"#ref8\">8</a></sup>"
+        }
+      ],
+      "in_app": {
+        "head": "Dónde seguirlo en Suu",
+        "lead": "Los nombres de los menús son los de la app:",
+        "steps": [
+          {
+            "feature": "Registra la comida con una frase",
+            "where": "Pantalla principal → Añadir rápido → <strong>Añadir comida</strong> → micrófono o campo de texto",
+            "solves": "Basta con decir «un trozo de turrón y dos polvorones»: se calculan las calorías y los macros. El plan gratuito incluye 3 análisis con IA al día; el registro con foto es Premium."
+          },
+          {
+            "feature": "Registra también las bebidas",
+            "where": "El asistente <strong>Suui</strong> en la pantalla principal",
+            "solves": "Escribe «dos copas de cava»: se registran, y 10 ml de alcohol puro suman 250 ml al objetivo de agua del día. Usa los mismos 3 mensajes de IA gratuitos al día; el registro con un toque desde la lista de bebidas es Premium."
+          },
+          {
+            "feature": "Mira la semana, no el día",
+            "where": "Pantalla <strong>Nutrición</strong> → <strong>Últimos 7 días (calorías)</strong>",
+            "solves": "Los días de fiesta aparecen junto a los normales: ves si la semana en conjunto sigue bajo control, y eso es lo que decide el peso después de las fiestas."
+          },
+          {
+            "feature": "Registra los paseos con GPS",
+            "where": "Pantalla principal → Añadir rápido → <strong>Añadir ejercicio</strong> → Caminar → iniciar",
+            "solves": "El paseo del día de Navidad se registra con tiempo, distancia y recorrido; las calorías quemadas se estiman."
+          }
+        ],
+        "note": "Caminar con GPS es gratis.",
+        "button": "Descargar Suu gratis"
+      },
+      "verdict": {
+        "head": "En resumen",
+        "body": [
+          "Turrón de Alicante 484 kcal por 100 g, polvorones unas 500, cordero lechal asado 234, copa de cava unas 70. Un solo día de fiesta cambia poco; las dos semanas de Nochebuena a Reyes, mucho más.",
+          "Pésate con regularidad, elige dos o tres cambios que de verdad vayas a mantener y no te asustes con el número del 26 de diciembre: en buena parte es agua."
+        ]
+      },
+      "cta": {
+        "head": "Mira tus fiestas en números",
+        "sub": "Comidas, bebidas y paseos en una sola app · gratis en iOS y Android",
+        "button": "Descargar Suu gratis"
+      },
+      "faq": [
+        {
+          "q": "¿Cuántas calorías tiene el turrón?",
+          "a": "Según BEDCA, el turrón tipo Alicante tiene 484 kcal por 100 g, así que 30 g son unas 145 kcal. El turrón de Jijona no está en BEDCA: sus etiquetas indican de mediana unas 550 kcal por 100 g, unas 165 por cada 30 g."
+        },
+        {
+          "q": "¿Cuántas calorías tiene un polvorón?",
+          "a": "Los polvorones y mantecados no están en BEDCA; en sus etiquetas la mediana ronda las 500 kcal por 100 g, con unos 25 g de grasa. Cada 30 g son unas 150 kcal; mira el peso por unidad en el envase."
+        },
+        {
+          "q": "¿Engorda más el turrón o el mazapán?",
+          "a": "Por peso, algo más el turrón: el de Alicante tiene 484 kcal por 100 g en BEDCA y el de Jijona unas 550 en etiqueta, frente a unas 465 del mazapán. Lo que más pesa es la cantidad, no el tipo."
+        },
+        {
+          "q": "¿Cuántas calorías tiene una copa de cava?",
+          "a": "El cava tiene 70 kcal por 100 g según BEDCA, casi todas procedentes del alcohol (9,1 g por 100 g). Una copa de 100 ml son unas 70 kcal; tres copas, unas 210."
+        },
+        {
+          "q": "¿Cuánto se engorda en Navidad?",
+          "a": "De media, menos de lo que se teme: los estudios miden entre mediados de noviembre y mediados de enero unos 0,4–0,9 kg. El salto mayor justo después de las fiestas es en buena parte agua. El problema es que el pequeño aumento suele quedarse."
+        },
+        {
+          "q": "¿Cómo no engordar en Navidad?",
+          "a": "Pésate con regularidad, elige dos o tres cambios fijos y planifica las copas. En un estudio publicado en el BMJ, los adultos que se pesaban a menudo y recibían consejos sencillos terminaron las fiestas prácticamente con el mismo peso."
+        }
+      ],
+      "references": [
+        {
+          "label": "BEDCA — Base de Datos Española de Composición de Alimentos (AESAN y Ministerio de Ciencia e Innovación)",
+          "href": "https://www.bedca.net/bdpub/index.php"
+        },
+        {
+          "label": "Open Food Facts — base abierta de etiquetas de alimentos (p. ej. Roscón de Reyes, Carrefour: 336 kcal por 100 g)",
+          "href": "https://world.openfoodfacts.org/product/8431876300048"
+        },
+        {
+          "label": "OMS — Alcohol (nota descriptiva)",
+          "href": "https://www.who.int/es/news-room/fact-sheets/detail/alcohol"
+        },
+        {
+          "label": "Schoeller DA — The effect of holiday weight gain on body weight. Physiol Behav, 2014",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/24662697/"
+        },
+        {
+          "label": "Díaz-Zavala RG et al. — Effect of the Holiday Season on Weight Gain: A Narrative Review. J Obes, 2017",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/28744374/"
+        },
+        {
+          "label": "Yanovski JA et al. — A prospective study of holiday weight gain. N Engl J Med, 2000",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/10727591/"
+        },
+        {
+          "label": "Fernández-Elías VE et al. — Relationship between muscle water and glycogen recovery after prolonged exercise in the heat in humans. Eur J Appl Physiol, 2015",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/25911631/"
+        },
+        {
+          "label": "Mason F et al. — Effectiveness of a brief behavioural intervention to prevent weight gain over the Christmas holiday period: randomised controlled trial. BMJ, 2018",
+          "href": "https://doi.org/10.1136/bmj.k4867"
+        }
+      ],
+      "related": [
+        {
+          "href": "/blog/es/adelgazar-despues-de-navidad.html",
+          "title": "Adelgazar después de Navidad",
+          "desc": "Agua o grasa, y un plan tranquilo para la cuesta de enero."
+        },
+        {
+          "href": "/calculadora-deficit-calorico.html",
+          "title": "Calculadora de déficit calórico",
+          "desc": "Tus necesidades diarias en un minuto."
+        },
+        {
+          "href": "/blog/es/mejor-app-contar-calorias.html",
+          "title": "La mejor app para contar calorías",
+          "desc": "Suu, MyFitnessPal, Yazio, FatSecret y Cronometer comparadas."
+        },
+        {
+          "href": "/blog/es/agua-calorias-ejercicio-una-app.html",
+          "title": "Agua, calorías y ejercicio en una app",
+          "desc": "Qué cambia al conectar las tres."
+        }
+      ]
+    }
+  }
+}

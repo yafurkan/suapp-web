@@ -89,6 +89,9 @@ LOCAL_AUTHORITIES = {
     "it": ("crea.gov.it", "salute.gov.it", "iss.it", "issalute.it", "sinu.it",   # issalute.it = ISS halk portalı
            "efsa.europa.eu"),                                                   # EFSA: AB gıda otoritesi, merkezi Parma
     "uk": ("moz.gov.ua", "phc.org.ua", "who.int"),
+    "fr": ("anses.fr", "santepubliquefrance.fr", "mangerbouger.fr", "sante.gouv.fr", "has-sante.fr",
+           "who.int"),                                                        # ciqual.anses.fr dahil
+    "es": ("aesan.gob.es", "sanidad.gob.es", "bedca.net", "who.int"),         # BEDCA: AESAN + MICINN
 }
 
 # Tablodan üretilen ItemList'e yalnızca GERÇEK uygulamalar girer. Bazı
