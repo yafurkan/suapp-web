@@ -62,27 +62,10 @@ TARGETS: dict[str, tuple[str, str, str, str]] = {
 }
 
 
-# Suu'nun kendi hero degradesi (yalnızca skin "light" iken görünür).
-# skin: "dark" siyah zemin + beyaz ışık ve platform sorusunda dönen telefon
-# mockup'ı — dahacommunity sayfasının biçimi, 2026-09'dan beri hepsinde ortak.
-# "light" eski mavi degradeyi geri getirir; sponsor dosyası kendi derisini yazabilir.
-DEFAULT_THEME = {"from": "#01A5F7", "mid": "#0B6FD0", "to": "#111418", "skin": "dark"}
-
-# Mockup'ın içine konan gerçek uygulama ekranı. Dilinde yoksa İngilizce,
-# o da yoksa Türkçe: ekranlardaki arayüz metni zaten İngilizce.
-SHOT_FALLBACK = ("en", "tr")
-
-
-def device_shots(lang: str) -> dict[str, str] | None:
-    """Mockup için iki platformun da ekranı varsa yollarını döndürür."""
-    found = {}
-    for plat in ("ios", "android"):
-        for code in (lang, *SHOT_FALLBACK):
-            rel = f"assets/screenshots/{plat}/{code}/ana-ekran.webp"
-            if (ROOT / rel).exists():
-                found[plat] = "/" + rel
-                break
-    return found if len(found) == 2 else None
+# 2026-12-14'ten beri tek görünüm: uygulamanın dili (açık/koyu tema token'ları,
+# hediye kutusu, kutudan çıkan pet). Eski "sinema" derisi ve telefon maketi
+# kalktı; sponsor dosyalarındaki "theme" alanı artık görünümü değiştirmiyor.
+DEFAULT_THEME = {"from": "#01A5F7", "mid": "#0B6FD0", "to": "#111418"}
 
 
 def deep_merge(base: dict, over: dict) -> dict:
@@ -123,8 +106,8 @@ def main() -> int:
     template = env.get_template("_template.html.j2")
 
     def render(*, lang, c, out_path, page_url, alternates, lang_links, partner, theme):
-        runtime = {"stock": c["stock"], "form": c["form"], "result": c["result"], "errors": c["errors"]}
-        dark = theme.get("skin") == "dark"
+        runtime = {"stock": c["stock"], "form": c["form"], "result": c["result"], "errors": c["errors"],
+                   "ui": c["ui"], "pet": c["pet"]}
         html = template.render(
             lang=lang,
             dir=TARGETS[lang][2],
@@ -132,8 +115,6 @@ def main() -> int:
             c=c,
             partner=partner,
             theme=theme,
-            dark=dark,
-            device=device_shots(lang) if dark else None,
             page_url=page_url,
             xdefault_url=alternates[0][1] if len(alternates) == 1 else f"{BASE}/{TARGETS[XDEFAULT][0]}",
             alternates=alternates,

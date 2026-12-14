@@ -7,7 +7,13 @@
   },
   "splash": {
     "tagline": "Wasser · Ernährung · Training",
-    "skip": "Überspringen"
+    "skip": "Überspringen",
+    "gift": "Du hast ein Geschenk!"
+  },
+  "ui": {
+    "themeDark": "Zum dunklen Modus wechseln",
+    "themeLight": "Zum hellen Modus wechseln",
+    "petTap": "Streicheln"
   },
   "hero": {
     "badge": "Limitiert · 1 Monat gratis",
@@ -62,6 +68,32 @@
       "Suu öffnen — Premium ist aktiv."
     ],
     "download": "Zuerst die App laden"
+  },
+  "pet": {
+    "kicker": "Auch dein Haustier wird Premium",
+    "title": "Dein Haustier freut sich mit",
+    "text": "In Suu ziehst du eine Katze oder einen Hund groß, die mitwachsen, wenn du deine Trink-, Essens- und Bewegungsziele erreichst. Mit Premium gibst du ihm einen neuen Namen, wählst die Farbe und ziehst ihm besondere Accessoires wie die Krone an.",
+    "cat": "Katze",
+    "dog": "Hund",
+    "colorLabel": "Farbe",
+    "colors": {
+      "classic": "Klassisch",
+      "gray": "Grau",
+      "black": "Schwarz",
+      "white": "Weiß",
+      "golden": "Golden",
+      "brown": "Braun"
+    },
+    "names": {
+      "cat": "Mia",
+      "dog": "Bruno"
+    },
+    "nameHint": "Umbenennen",
+    "perks": [
+      "Neuer Name",
+      "Farbe wählen",
+      "Besondere Accessoires wie die Krone"
+    ]
   },
   "errors": {
     "already_claimed_email": "Diese E-Mail hat bereits einen Code erhalten. Falls du ihn nicht findest, haben wir ihn erneut geschickt.",

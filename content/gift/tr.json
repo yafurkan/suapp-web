@@ -7,7 +7,13 @@
   },
   "splash": {
     "tagline": "Su · Beslenme · Egzersiz",
-    "skip": "Geç"
+    "skip": "Geç",
+    "gift": "Bir hediyen var!"
+  },
+  "ui": {
+    "themeDark": "Koyu temaya geç",
+    "themeLight": "Açık temaya geç",
+    "petTap": "Petini sev"
   },
   "hero": {
     "badge": "Sınırlı sayıda · 1 ay ücretsiz",
@@ -62,6 +68,32 @@
       "Suu'yu aç — Premium aktif."
     ],
     "download": "Önce uygulamayı indir"
+  },
+  "pet": {
+    "kicker": "Evcil dostun da Premium",
+    "title": "Petin de bu hediyeye sevinecek",
+    "text": "Suu'da su, öğün ve hareket hedeflerini tutturdukça büyüyen bir kedin ya da köpeğin var. Premium'la adını değiştirir, rengini seçer, taç gibi özel aksesuarları takarsın.",
+    "cat": "Kedi",
+    "dog": "Köpek",
+    "colorLabel": "Renk",
+    "colors": {
+      "classic": "Klasik",
+      "gray": "Gri",
+      "black": "Siyah",
+      "white": "Beyaz",
+      "golden": "Altın",
+      "brown": "Kahve"
+    },
+    "names": {
+      "cat": "Tarçın",
+      "dog": "Karamel"
+    },
+    "nameHint": "Adını değiştir",
+    "perks": [
+      "Adını değiştir",
+      "Rengini seç",
+      "Taç gibi özel aksesuarlar"
+    ]
   },
   "errors": {
     "already_claimed_email": "Bu e-posta zaten bir kod almış. Kodu bulamıyorsan posta kutuna tekrar gönderdik.",

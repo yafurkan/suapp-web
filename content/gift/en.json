@@ -7,7 +7,13 @@
   },
   "splash": {
     "tagline": "Water · Nutrition · Exercise",
-    "skip": "Skip"
+    "skip": "Skip",
+    "gift": "You've got a gift!"
+  },
+  "ui": {
+    "themeDark": "Switch to dark mode",
+    "themeLight": "Switch to light mode",
+    "petTap": "Pet your pet"
   },
   "hero": {
     "badge": "Limited batch · 1 month free",
@@ -62,6 +68,32 @@
       "Open Suu — Premium is active."
     ],
     "download": "Get the app first"
+  },
+  "pet": {
+    "kicker": "Your pet goes Premium too",
+    "title": "Your pet will love this gift too",
+    "text": "In Suu you raise a cat or a dog that grows as you hit your water, meal and movement goals. With Premium you can rename it, pick its colour and dress it in special accessories like the crown.",
+    "cat": "Cat",
+    "dog": "Dog",
+    "colorLabel": "Colour",
+    "colors": {
+      "classic": "Classic",
+      "gray": "Gray",
+      "black": "Black",
+      "white": "White",
+      "golden": "Golden",
+      "brown": "Brown"
+    },
+    "names": {
+      "cat": "Ginger",
+      "dog": "Biscuit"
+    },
+    "nameHint": "Rename it",
+    "perks": [
+      "Rename your pet",
+      "Pick its colour",
+      "Special accessories like the crown"
+    ]
   },
   "errors": {
     "already_claimed_email": "This email already claimed a code. If you can't find it, we've re-sent it to your inbox.",

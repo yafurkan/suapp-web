@@ -239,14 +239,21 @@ tek kullanımlık posta reddi → **DB katmanında UNIQUE indeks** (tek IP / tek
 e-posta = tek kod, platformdan bağımsız). Uygulama kontrolü eşzamanlı iki
 isteği kaçırabilir; UNIQUE indeks kaçırmaz.
 
-**Biçim ortak (2026-09-19'dan beri).** 7 dilin tamamı ve sponsorluk sayfaları
-aynı "sinema" derisini kullanır: siyah zemin, tek ışık kaynağı, platform
-sorusunda dönen telefon maketi (`DEFAULT_THEME.skin = "dark"`; `"light"` eski
-mavi degradeyi geri getirir, sponsor dosyası kendi derisini yazabilir). Form üç
-adıma bölünmüştür — telefon → e-posta → kod. "Kodumu al"dan sonra bir adım
-biter bitmez sıradaki alan kendiliğinden ekrana gelir, vurgulanır ve üstteki
-yapışkan şeritte işaretlenir; ziyaretçi alan aramak zorunda kalmaz. Adım zaten
-tümüyle ekrandaysa kaydırma yapılmaz — mobilde parmağın altındaki buton kaçar.
+**Biçim ortak (2026-12-14'ten beri).** 7 dilin tamamı ve sponsorluk sayfaları
+uygulamanın tasarım dilini kullanır: açık/koyu tema token'ları (sistem tercihine
+uyar; sağ üstteki düğme ve sitenin geri kalanında seçilen `suu-theme` onu ezer),
+Suu mavisi bir hediye kutusu ve kutudan çıkan pet. Açılışta kutu düşer, sallanır,
+kapağı açılır, pet zıplayarak çıkar; aynı kutu hero'da durur ve sonuç ekranında
+kod gelince bir kez daha açılır. Oturum başına bir pet seçilir (kedi/köpek); form
+kartının üstüne oturan pet adımlara tepki verir (seçimde sevinir, hatada üzülür).
+Altta "pet vitrini" yalnızca doğrulanmış Premium pet ayrıcalıklarını gösterir
+(yeniden adlandırma, renk, taç gibi özel aksesuarlar — `content/suu-facts.json` →
+`pet_system`). Pet görselleri `assets/pet/*.webp` (kaynak: newsuu
+`docs/xp-system/pet-referans`). Form üç adıma bölünmüştür — telefon → e-posta →
+kod. "Kodumu al"dan sonra bir adım biter bitmez sıradaki alan kendiliğinden ekrana
+gelir, vurgulanır ve üstteki yapışkan şeritte işaretlenir; ziyaretçi alan aramak
+zorunda kalmaz. Adım zaten tümüyle ekrandaysa kaydırma yapılmaz — mobilde
+parmağın altındaki buton kaçar.
 
 **Sponsorluk sayfaları.** Bir iş birliği için ayrı şablon yazılmaz — aynı
 şablonun partner modu kullanılır, yoksa formda veya güvenlik akışında bir
@@ -260,7 +267,6 @@ DEĞİŞEN metinleri yazar, gerisi `content/gift/<lang>.json`'dan gelir:
   "name": "DAHA Community",
   "logo": "/assets/brand/daha-badge-512.png",
   "langs": ["tr"],
-  "theme": { "to": "#111418" },     // hero degradesinin bitiş rengi
   "copy": { "tr": { /* yalnızca değişen anahtarlar */ } }
 }
 ```

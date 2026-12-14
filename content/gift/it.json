@@ -7,7 +7,13 @@
   },
   "splash": {
     "tagline": "Acqua · Nutrizione · Esercizio",
-    "skip": "Salta"
+    "skip": "Salta",
+    "gift": "Hai un regalo!"
+  },
+  "ui": {
+    "themeDark": "Passa al tema scuro",
+    "themeLight": "Passa al tema chiaro",
+    "petTap": "Coccola il tuo pet"
   },
   "hero": {
     "badge": "Quantità limitata · 1 mese gratis",
@@ -62,6 +68,32 @@
       "Apri Suu — Premium è attivo."
     ],
     "download": "Scarica prima l'app"
+  },
+  "pet": {
+    "kicker": "Anche il tuo pet diventa Premium",
+    "title": "Anche il tuo pet festeggerà",
+    "text": "In Suu cresci un gatto o un cane che diventa grande mentre raggiungi i tuoi obiettivi di acqua, pasti e movimento. Con Premium puoi cambiargli nome, scegliere il colore e fargli indossare accessori speciali come la corona.",
+    "cat": "Gatto",
+    "dog": "Cane",
+    "colorLabel": "Colore",
+    "colors": {
+      "classic": "Classico",
+      "gray": "Grigio",
+      "black": "Nero",
+      "white": "Bianco",
+      "golden": "Dorato",
+      "brown": "Marrone"
+    },
+    "names": {
+      "cat": "Briciola",
+      "dog": "Biscotto"
+    },
+    "nameHint": "Cambia nome",
+    "perks": [
+      "Cambia nome",
+      "Scegli il colore",
+      "Accessori speciali come la corona"
+    ]
   },
   "errors": {
     "already_claimed_email": "Questa email ha già ricevuto un codice. Se non lo trovi, te l'abbiamo rimandato.",
