@@ -2,7 +2,10 @@
    Usage (after the h1, e.g. end of <body>):
      <script src="/suu-intro.js"></script>
      <script>SuuIntro.play(document.querySelector('.hero h1'), { logo: '/assets/brand/suu-badge-128.png' });</script>
-   Options: lang: 'tr' (default) | 'en' · once: 'session' (default) | 'visitor' | false · logo · colors {egz,kal,su} · force */
+   Options: lang: 'tr' (default) | 'en' · once: 'session' (default) | 'visitor' | false · logo · colors {egz,kal,su} · force
+   Tema: metin, yollar ve halkalar sayfanın --text rengini izler (koyu temada açık, açık temada koyu).
+   Katman h1.offsetParent'a eklenir; telefonda .hero__copy display:contents olduğundan bu section.hero'dur —
+   renk bu yüzden sayfa CSS'ine değil katmanın kendisine bağlı. */
 (function () {
   var ICON = {
     egz: '<path d="M36 60 H84"/><rect x="24" y="38" width="12" height="44" rx="3"/><rect x="84" y="38" width="12" height="44" rx="3"/><path d="M14 48 V72 M106 48 V72"/>',
@@ -18,6 +21,8 @@
   var DEC = ',';
   function fmt(v) { return v.toFixed(2).replace('.', DEC) + ' L'; }
   var SVGNS = 'http://www.w3.org/2000/svg';
+  // currentColor'ın %p'si (eski tarayıcı color-mix'i tanımazsa önceki rgba bildirimi geçerli kalır)
+  function MIX(p) { return 'color-mix(in srgb,currentColor ' + p + '%,transparent)'; }
   function sv(tag, attrs) { var e = document.createElementNS(SVGNS, tag); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; }
 
   function play(h1, o) {
@@ -42,7 +47,7 @@
 
     var prevOp = h1.style.opacity;
     h1.style.opacity = '0';
-    var ov = el('div', 'position:absolute;left:' + h1.offsetLeft + 'px;top:' + h1.offsetTop + 'px;width:' + W + 'px;height:' + H + 'px;z-index:5;cursor:pointer;color:#fff;font-family:inherit;line-height:1;letter-spacing:0;');
+    var ov = el('div', 'position:absolute;left:' + h1.offsetLeft + 'px;top:' + h1.offsetTop + 'px;width:' + W + 'px;height:' + H + 'px;z-index:5;cursor:pointer;color:#fff;color:var(--text,#fff);font-family:inherit;line-height:1;letter-spacing:0;');
     ov.setAttribute('aria-hidden', 'true');
 
     // paths
@@ -53,7 +58,7 @@
       var x1 = X[id] + dir * (S / 2 + 8), x2 = X.su - dir * (D / 2 + 8);
       var a = H * 0.2 * (id === 'egz' ? -1 : 1);
       var d = 'M' + x1 + ' ' + cy + ' C ' + (x1 + (x2 - x1) * .3) + ' ' + (cy + a) + ', ' + (x1 + (x2 - x1) * .7) + ' ' + (cy + a) + ', ' + x2 + ' ' + cy;
-      var base = sv('path', { d: d, fill: 'none', stroke: '#fff', 'stroke-opacity': '.16', 'stroke-width': '1.5', 'stroke-linecap': 'round', pathLength: '1', 'stroke-dasharray': '1', 'stroke-dashoffset': '1' });
+      var base = sv('path', { d: d, fill: 'none', stroke: 'currentColor', 'stroke-opacity': '.16', 'stroke-width': '1.5', 'stroke-linecap': 'round', pathLength: '1', 'stroke-dasharray': '1', 'stroke-dashoffset': '1' });
       var glow = sv('path', { d: d, fill: 'none', stroke: C[id], 'stroke-opacity': '.28', 'stroke-width': '7', 'stroke-linecap': 'round', pathLength: '1', 'stroke-dasharray': '0 2', opacity: '0' });
       var comet = sv('path', { d: d, fill: 'none', stroke: C[id], 'stroke-width': '2.5', 'stroke-linecap': 'round', pathLength: '1', 'stroke-dasharray': '0 2', opacity: '0' });
       svg.appendChild(base); svg.appendChild(glow); svg.appendChild(comet);
@@ -65,7 +70,7 @@
     var N = {};
     ['egz', 'kal'].forEach(function (id) {
       var w = el('div', 'position:absolute;left:' + (X[id] - S / 2) + 'px;top:' + (cy - S / 2) + 'px;width:' + S + 'px;height:' + S + 'px;opacity:0;');
-      var c = el('div', 'position:absolute;inset:0;border-radius:50%;background:rgba(255,255,255,.035);box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);display:grid;place-items:center;',
+      var c = el('div', 'position:absolute;inset:0;border-radius:50%;background:rgba(255,255,255,.035);background:' + MIX(3.5) + ';box-shadow:inset 0 0 0 1px rgba(255,255,255,.16);box-shadow:inset 0 0 0 1px ' + MIX(16) + ';display:grid;place-items:center;',
         '<svg width="' + S * .46 + '" height="' + S * .46 + '" viewBox="0 0 120 120" fill="none" stroke="' + C[id] + '" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">' + ICON[id] + '</svg>');
       var hi = el('div', 'position:absolute;inset:0;border-radius:50%;box-shadow:inset 0 0 0 1.5px ' + C[id] + ', 0 0 ' + S * .4 + 'px ' + C[id] + '55;opacity:0;');
       var l = el('div', 'position:absolute;left:-40px;right:-40px;top:' + (S + 12) + 'px;text-align:center;font-weight:700;font-size:' + small + 'px;letter-spacing:.18em;opacity:.45;white-space:nowrap;', LABEL[id]);
@@ -76,7 +81,7 @@
     // SU hub with liquid
     var su = el('div', 'position:absolute;left:' + (X.su - D / 2) + 'px;top:' + (cy - D / 2) + 'px;width:' + D + 'px;height:' + D + 'px;opacity:0;');
     var bloom = el('div', 'position:absolute;left:-60%;top:-60%;width:220%;height:220%;border-radius:50%;background:radial-gradient(closest-side,' + C.su + '66,' + C.su + '00);opacity:0;');
-    var body = el('div', 'position:absolute;inset:0;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.04);box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);');
+    var body = el('div', 'position:absolute;inset:0;border-radius:50%;overflow:hidden;background:rgba(255,255,255,.04);background:' + MIX(4) + ';box-shadow:inset 0 0 0 1px rgba(255,255,255,.2);box-shadow:inset 0 0 0 1px ' + MIX(20) + ';');
     var water = el('div', 'position:absolute;left:0;top:0;width:100%;height:100%;');
     var waveW = D * 2;
     var wave = el('div', 'position:absolute;left:0;top:-8px;width:' + waveW + 'px;height:10px;',
