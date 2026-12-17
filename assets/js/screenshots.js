@@ -176,19 +176,16 @@
     // oynatılır. Statik ekran görüntüsü altta kalır: yer tutar (CLS yok),
     // botlar görür, tur yüklenemezse görünen odur.
     var TOUR = {
-        camera: '/assets/tour/camera.jpg',
-        map:    '/assets/tour/map.jpg',
-        mascot: '/assets/tour/mascot.png'
+        plate: '/assets/tour/plate.webp',
+        pet:   '/assets/pet/'
     };
 
-    // Tur metinleri yalnız TR ve EN'de var: Türkçe dışındaki her sayfa EN görür.
+    // Tur metinleri sitenin 10 dilinde var (tr en ar ru de it uk fr es hi);
+    // tanımadığı dilde İngilizce oynar.
     function mountTour(host) {
         if (!window.SuuPhoneTour) return null;
         var lang = (document.documentElement.lang || 'tr').slice(0, 2).toLowerCase();
-        return window.SuuPhoneTour.mount(host, {
-            lang: lang === 'tr' ? 'tr' : 'en',
-            camera: TOUR.camera, map: TOUR.map, mascot: TOUR.mascot
-        });
+        return window.SuuPhoneTour.mount(host, { lang: lang, plate: TOUR.plate, pet: TOUR.pet });
     }
 
     function initTour(root) {
