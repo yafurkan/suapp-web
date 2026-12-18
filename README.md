@@ -11,7 +11,7 @@ Suu'nun pazarlama ve SEO web sitesi. [suuapp.com](https://suuapp.com) adresinde 
 
 Suu artık sadece bir su takip uygulaması değil — **su takibi, kalori sayımı ve egzersiz takibini yapay zekâ ile birleştiren** bir sağlık ve fitness uygulaması. İstanbul'da iki kişilik bağımsız bir ekip (Furkan Mert Fındıklı, Mert Öz) tarafından geliştirilir; Android ve iOS'ta ücretsiz.
 
-- **Google Play:** 4.9★ · 2.847 değerlendirme · **App Store:** puan/sayım teyit bekliyor (bkz. `suu-facts.json` → `_needs_confirmation`)
+- **Mağaza puanı:** sitede sabit yazılmaz (değişir; 18 Ara 2026'da Google Play 4,5★ / 6 değerlendirme idi). Sitede "Google Play ve App Store'da yayında" + mağazaya yönlendirme kullanılır.
 - **Uygulama dil desteği:** Türkçe, English, العربية, Deutsch, Italiano, Русский, हिन्दी, Français, Español (9 dil, RTL dahil; fr + es 2026-12-08'de eklendi)
 - **Site dil desteği:** TR / EN / AR / RU / DE / IT / UK / FR / ES canlı — HI park'ta
 - **Hedef pazar:** Türkiye, MENA, BDT, DACH, İtalya, Ukrayna, Hindistan
@@ -29,11 +29,11 @@ Suu artık sadece bir su takip uygulaması değil — **su takibi, kalori sayım
 - **Suu Endeksi** (0–100 hidrasyon skoru), **Ana Beyin** (adaptif hedef)
 
 ### 2. Kalori ve Beslenme
-- **Fotoğrafla kalori analizi (Premium):** yemek tanıma, porsiyon tahmini, kalori + makro çıkarımı. Görsel kalıcı saklanmaz.
+- **Fotoğrafla kalori analizi (ücretsiz planda da var, günlük haktan düşer):** yemek tanıma, porsiyon tahmini, kalori + makro çıkarımı. Görsel kalıcı saklanmaz.
 - **Sesli/yazılı kayıt:** konuşarak öğün/içecek ekleme; AI katı-sıvı ayrımını otomatik yapar. Ses, cihazın işletim sistemi (Apple Speech / Android SpeechRecognizer) ile metne çevrilir — ses kaydı Suu backend'ine gönderilmez.
 - Kalori, protein, karbonhidrat, yağ takibi ve otomatik makro hesaplama
 - **1–100 beslenme puanı**, günlük denge görünümü
-- **Limit:** günde 3 ücretsiz AI analizi; sınırsız analiz + fotoğraf = Premium
+- **Limit:** ücretsiz planda her gün yapay zekâ öğün analizi ve koç mesajı hakkı var (günlük sınır sunucuda tanımlı, sitede sayı yazılmaz). Fotoğraf, yazı ve ses aynı günlük haktan düşer; yeni hesaplar ilk 3 gün daha fazla hak alır. Premium'da günlük sınır kalkar.
 
 ### 3. Egzersiz Takibi
 - **~50 spor aktivitesi:** koşu, yürüyüş, bisiklet, fitness, yüzme, doğa yürüyüşü, kardiyo…
@@ -60,9 +60,9 @@ Sohbet ederek su ekleme, içecek kaydetme, öğün oluşturma, egzersiz ekleme, 
 
 ## Fiyatlandırma
 
-- **Ücretsiz:** temel su-hidrasyon takibi + günde 3 AI analizi + Apple Health/Health Connect senkronu — her zaman ücretsiz
-- **Premium:** sınırsız AI analizi, fotoğraflı yemek tanıma, dinamik sindirim suyu bildirimleri, gelişmiş makro/mikro istatistikleri, reklamsız, PDF/CSV rapor
-- **Fiyat:** ₺1.199,99/yıl (%50 lansman indirimi, normal ₺2.400) · aylık ₺149,99 · aile planı ₺2.399,99/yıl (6 kişiye kadar) · 7 gün ücretsiz deneme · yerel para birimi otomatik
+- **Ücretsiz:** temel su-hidrasyon takibi + her gün yapay zekâ öğün analizi (fotoğraf, yazı veya ses) + Apple Health/Health Connect senkronu — her zaman ücretsiz
+- **Premium:** sınırsız yapay zekâ öğün analizi (fotoğraf, yazı, ses), dinamik sindirim suyu bildirimleri, gelişmiş makro/mikro istatistikleri, reklamsız, PDF/CSV rapor
+- **Fiyat:** ₺1.199,99/yıl (gerçek fiyat; üstü çizili eski fiyat ya da indirim yazılmaz) · aylık ₺149,99 · aile planı ₺2.399,99/yıl (6 kişiye kadar) · 7 gün ücretsiz deneme yalnız yıllık planda · yerel para birimi otomatik
 
 ## Web Sitesi Yapısı
 

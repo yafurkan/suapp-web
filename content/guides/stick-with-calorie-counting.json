@@ -1,5 +1,5 @@
 {
-  "_note": "Yapay zekâ sorusu rehberi #2 — 'kalori saymayı hep bırakıyorum'. Sınır: sürdürülebilirlik; açık hesabı kalori-acigi'nde, teknik anlatım sesli-kalori-girisi / fotografla-kalori-sayma'da kalır. Günde 3 AI (Suui ile ortak), foto Premium. Kaynaklar 2026-09-27'de doğrulandı.",
+  "_note": "Yapay zekâ sorusu rehberi #2 — 'kalori saymayı hep bırakıyorum'. Sınır: sürdürülebilirlik; açık hesabı kalori-acigi'nde, teknik anlatım sesli-kalori-girisi / fotografla-kalori-sayma'da kalır. Ücretsiz planda her gün AI hakkı (sayı yazılmaz, sunucuda tanımlı; Suui ile ortak); fotoğrafla analiz ücretsiz planda da var, günlük haktan düşer (2026-12-18 düzeltme). Kaynaklar 2026-09-27'de doğrulandı.",
   "kind": "guide",
   "cluster": "kalori-saymak-sikici",
   "published": "2026-09-27",
@@ -94,18 +94,17 @@
           {
             "feature": "Tek cümleyle ya da sesle kaydet",
             "where": "Ana ekran → hızlı ekleme → <strong>Besin Ekle</strong> → mikrofon ya da yazı alanı",
-            "solves": "\"İki yumurta, bir dilim beyaz peynir, iki bardak çay\" demen yeterli; kalori ve makrolar hesaplanır, içecekler ayrı sayılır. Ücretsiz planda günde 3 AI analizi."
+            "solves": "\"İki yumurta, bir dilim beyaz peynir, iki bardak çay\" demen yeterli; kalori ve makrolar hesaplanır, içecekler ayrı sayılır. Ücretsiz planda her gün AI öğün analizi hakkın var."
           },
           {
             "feature": "Fotoğrafla kaydet",
-            "premium": true,
             "where": "<strong>Besin Ekle</strong> → kamera",
-            "solves": "Tabağın fotoğrafından yemekleri ve porsiyonu tahmin eder; kayıt, günün en uzun işi olmaktan çıkar. Fotoğraf kalıcı olarak saklanmaz."
+            "solves": "Tabağın fotoğrafından yemekleri ve porsiyonu tahmin eder; kayıt, günün en uzun işi olmaktan çıkar. Fotoğraf kalıcı olarak saklanmaz. Ücretsiz planda da var; günlük AI hakkından düşer."
           },
           {
             "feature": "Suui'ye söyle",
             "where": "Ana ekrandaki <strong>Suui</strong> asistanı",
-            "solves": "Öğle yemeğini sohbet ederek kaydedersin; aynı günlük 3 AI hakkından düşer."
+            "solves": "Öğle yemeğini sohbet ederek kaydedersin; aynı günlük AI hakkından düşer."
           },
           {
             "feature": "Bugünün öğünleri ve son 7 gün",
@@ -130,7 +129,7 @@
       },
       "cta": {
         "head": "Bir öğünü 10 saniyede kaydet",
-        "sub": "Sesle ve yazıyla kalori takibi · günde 3 ücretsiz AI analizi · iOS ve Android",
+        "sub": "Sesle ve yazıyla kalori takibi · her gün ücretsiz AI analizi · iOS ve Android",
         "button": "Suu'yu Ücretsiz İndir"
       },
       "faq": [
@@ -156,7 +155,7 @@
         },
         {
           "q": "Suu'da kalori takibi ücretsiz mi?",
-          "a": "Sesle ya da yazıyla öğün kaydı ücretsiz planda günde 3 AI analiziyle yapılır. Fotoğrafla analiz ve sınırsız AI Premium'dadır."
+          "a": "Ücretsiz planda her gün AI öğün analizi hakkın var; sesle, yazıyla ya da fotoğrafla analiz aynı günlük haktan düşer. Sınırsız AI Premium'dadır."
         }
       ],
       "references": [
@@ -298,18 +297,17 @@
           {
             "feature": "Log with one sentence or by voice",
             "where": "Home → quick add → <strong>Add Food</strong> → microphone or text field",
-            "solves": "Just say \"two eggs, a slice of feta, two cups of tea\"; calories and macros are calculated, and drinks are counted separately. The free plan includes 3 AI analyses a day."
+            "solves": "Just say \"two eggs, a slice of feta, two cups of tea\"; calories and macros are calculated, and drinks are counted separately. The free plan includes AI meal analysis every day."
           },
           {
             "feature": "Log with a photo",
-            "premium": true,
             "where": "<strong>Add Food</strong> → camera",
-            "solves": "It estimates the foods and portions from a photo of your plate, so logging stops being the longest job of the day. Photos are never stored permanently."
+            "solves": "It estimates the foods and portions from a photo of your plate, so logging stops being the longest job of the day. Photos are never stored permanently. It is on the free plan too and counts toward your daily AI allowance."
           },
           {
             "feature": "Tell Suui",
             "where": "The <strong>Suui</strong> assistant on the home screen",
-            "solves": "Log lunch by chatting; it comes out of the same 3 daily AI uses."
+            "solves": "Log lunch by chatting; it comes out of the same daily AI allowance."
           },
           {
             "feature": "Today's meals and the last 7 days",
@@ -334,7 +332,7 @@
       },
       "cta": {
         "head": "Log a meal in 10 seconds",
-        "sub": "Voice and text calorie tracking · 3 free AI analyses a day · iOS and Android",
+        "sub": "Voice and text calorie tracking · free AI analysis every day · iOS and Android",
         "button": "Download Suu Free"
       },
       "faq": [
@@ -360,7 +358,7 @@
         },
         {
           "q": "Is calorie tracking in Suu free?",
-          "a": "Voice and text meal logging are on the free plan with 3 AI analyses a day. Photo analysis and unlimited AI are Premium."
+          "a": "The free plan includes AI meal analysis every day; voice, text and photo analyses all count toward the same daily allowance. Unlimited AI is Premium."
         }
       ],
       "references": [
@@ -502,18 +500,17 @@
           {
             "feature": "سجّل بجملة واحدة أو بالصوت",
             "where": "الشاشة الرئيسية ← الإضافة السريعة ← <strong>إضافة طعام</strong> ← الميكروفون أو حقل الكتابة",
-            "solves": "يكفي أن تقول «بيضتان وقطعة جبنة وكوبا شاي»؛ تُحسب السعرات والمغذيات الكبرى وتُحتسب المشروبات على حدة. تتضمن الخطة المجانية 3 تحليلات ذكاء اصطناعي يوميًا."
+            "solves": "يكفي أن تقول «بيضتان وقطعة جبنة وكوبا شاي»؛ تُحسب السعرات والمغذيات الكبرى وتُحتسب المشروبات على حدة. تتضمن الخطة المجانية تحليل وجبات بالذكاء الاصطناعي كل يوم."
           },
           {
             "feature": "سجّل بالصورة",
-            "premium": true,
             "where": "<strong>إضافة طعام</strong> ← الكاميرا",
-            "solves": "يقدّر الأطعمة والحصص من صورة طبقك، فلا يعود التسجيل أطول مهمة في يومك. لا تُحفظ الصورة بشكل دائم."
+            "solves": "يقدّر الأطعمة والحصص من صورة طبقك، فلا يعود التسجيل أطول مهمة في يومك. لا تُحفظ الصورة بشكل دائم. متاح في الخطة المجانية أيضًا ويُحتسب من رصيدك اليومي."
           },
           {
             "feature": "أخبر Suui",
             "where": "مساعد <strong>Suui</strong> في الشاشة الرئيسية",
-            "solves": "سجّل غداءك بالمحادثة؛ ويُخصم من الاستخدامات الثلاثة اليومية نفسها."
+            "solves": "سجّل غداءك بالمحادثة؛ ويُخصم من الرصيد اليومي نفسه."
           },
           {
             "feature": "وجبات اليوم وآخر 7 أيام",
@@ -538,7 +535,7 @@
       },
       "cta": {
         "head": "سجّل وجبة في 10 ثوانٍ",
-        "sub": "تتبّع السعرات بالصوت والكتابة · 3 تحليلات ذكاء اصطناعي مجانية يوميًا · iOS وAndroid",
+        "sub": "تتبّع السعرات بالصوت والكتابة · تحليل مجاني بالذكاء الاصطناعي كل يوم · iOS وAndroid",
         "button": "حمّل Suu مجانًا"
       },
       "faq": [
@@ -564,7 +561,7 @@
         },
         {
           "q": "هل تتبّع السعرات في Suu مجاني؟",
-          "a": "تسجيل الوجبات بالصوت والكتابة متاح في الخطة المجانية مع 3 تحليلات ذكاء اصطناعي يوميًا. التحليل بالصورة والذكاء الاصطناعي غير المحدود ضمن Premium."
+          "a": "تتضمن الخطة المجانية تحليل وجبات بالذكاء الاصطناعي كل يوم، وتُحتسب التحليلات بالصوت والكتابة والصورة من الرصيد اليومي نفسه. الذكاء الاصطناعي غير المحدود ضمن Premium."
         }
       ],
       "references": [
@@ -706,18 +703,17 @@
           {
             "feature": "Запись одной фразой или голосом",
             "where": "Главный экран → быстрое добавление → <strong>Добавить еду</strong> → микрофон или поле ввода",
-            "solves": "Достаточно сказать «два яйца, кусок сыра, две чашки чая» — калории и макросы посчитаются, напитки учтутся отдельно. В бесплатном плане 3 AI-анализа в день."
+            "solves": "Достаточно сказать «два яйца, кусок сыра, две чашки чая» — калории и макросы посчитаются, напитки учтутся отдельно. В бесплатном плане AI-анализ блюд доступен каждый день."
           },
           {
             "feature": "Запись по фото",
-            "premium": true,
             "where": "<strong>Добавить еду</strong> → камера",
-            "solves": "Оценивает блюда и порции по фото тарелки, и запись перестаёт быть самой долгой задачей дня. Фото не хранится постоянно."
+            "solves": "Оценивает блюда и порции по фото тарелки, и запись перестаёт быть самой долгой задачей дня. Фото не хранится постоянно. Доступно и в бесплатном плане, расходует дневной лимит AI."
           },
           {
             "feature": "Расскажите Suui",
             "where": "Ассистент <strong>Suui</strong> на главном экране",
-            "solves": "Запишите обед в чате; это расходует те же 3 AI-использования в день."
+            "solves": "Запишите обед в чате; это расходует тот же дневной лимит AI."
           },
           {
             "feature": "Сегодняшние приёмы пищи и последние 7 дней",
@@ -742,7 +738,7 @@
       },
       "cta": {
         "head": "Запишите приём пищи за 10 секунд",
-        "sub": "Подсчёт калорий голосом и текстом · 3 бесплатных AI-анализа в день · iOS и Android",
+        "sub": "Подсчёт калорий голосом и текстом · бесплатный AI-анализ каждый день · iOS и Android",
         "button": "Скачать Suu бесплатно"
       },
       "faq": [
@@ -768,7 +764,7 @@
         },
         {
           "q": "Подсчёт калорий в Suu бесплатный?",
-          "a": "Запись еды голосом и текстом доступна в бесплатном плане с 3 AI-анализами в день. Анализ по фото и безлимитный AI — в Premium."
+          "a": "В бесплатном плане AI-анализ блюд доступен каждый день; анализ голосом, текстом и по фото расходует один и тот же дневной лимит. Безлимитный AI — в Premium."
         }
       ],
       "references": [
@@ -910,18 +906,17 @@
           {
             "feature": "Mit einem Satz oder per Sprache eintragen",
             "where": "Startbildschirm → Schnell hinzufügen → <strong>Essen hinzufügen</strong> → Mikrofon oder Textfeld",
-            "solves": "Sag einfach „zwei Eier, eine Scheibe Käse, zwei Tassen Tee“ – Kalorien und Makros werden berechnet, Getränke separat gezählt. Im kostenlosen Plan 3 KI-Analysen pro Tag."
+            "solves": "Sag einfach „zwei Eier, eine Scheibe Käse, zwei Tassen Tee“ – Kalorien und Makros werden berechnet, Getränke separat gezählt. Im kostenlosen Plan hast du täglich KI-Mahlzeitenanalysen."
           },
           {
             "feature": "Per Foto eintragen",
-            "premium": true,
             "where": "<strong>Essen hinzufügen</strong> → Kamera",
-            "solves": "Schätzt Gerichte und Portionen anhand eines Fotos deines Tellers – das Eintragen ist nicht mehr die längste Aufgabe des Tages. Fotos werden nicht dauerhaft gespeichert."
+            "solves": "Schätzt Gerichte und Portionen anhand eines Fotos deines Tellers – das Eintragen ist nicht mehr die längste Aufgabe des Tages. Fotos werden nicht dauerhaft gespeichert. Auch im kostenlosen Plan enthalten; zählt zu deinem KI-Tageskontingent."
           },
           {
             "feature": "Sag es Suui",
             "where": "Der Assistent <strong>Suui</strong> auf dem Startbildschirm",
-            "solves": "Trag dein Mittagessen im Chat ein; das geht von denselben 3 täglichen KI-Nutzungen ab."
+            "solves": "Trag dein Mittagessen im Chat ein; das geht vom selben KI-Tageskontingent ab."
           },
           {
             "feature": "Heutige Mahlzeiten und letzte 7 Tage",
@@ -946,7 +941,7 @@
       },
       "cta": {
         "head": "Eine Mahlzeit in 10 Sekunden eintragen",
-        "sub": "Kalorien per Sprache und Text · 3 kostenlose KI-Analysen pro Tag · iOS und Android",
+        "sub": "Kalorien per Sprache und Text · täglich kostenlose KI-Analyse · iOS und Android",
         "button": "Suu kostenlos laden"
       },
       "faq": [
@@ -972,7 +967,7 @@
         },
         {
           "q": "Ist das Kalorien-Tracking in Suu kostenlos?",
-          "a": "Mahlzeiten per Sprache und Text einzutragen ist im kostenlosen Plan mit 3 KI-Analysen pro Tag möglich. Foto-Analyse und unbegrenzte KI sind Premium."
+          "a": "Im kostenlosen Plan hast du jeden Tag KI-Mahlzeitenanalysen; Sprach-, Text- und Fotoanalysen zählen zum selben Tageskontingent. Unbegrenzte KI ist Premium."
         }
       ],
       "references": [
@@ -1114,18 +1109,17 @@
           {
             "feature": "Registra con una frase o con la voce",
             "where": "Schermata principale → aggiunta rapida → <strong>Aggiungi cibo</strong> → microfono o campo di testo",
-            "solves": "Basta dire «due uova, una fetta di formaggio, un cappuccino»: calorie e macro vengono calcolati e le bevande contate a parte. Il piano gratuito include 3 analisi AI al giorno."
+            "solves": "Basta dire «due uova, una fetta di formaggio, un cappuccino»: calorie e macro vengono calcolati e le bevande contate a parte. Il piano gratuito include ogni giorno analisi AI dei pasti."
           },
           {
             "feature": "Registra con una foto",
-            "premium": true,
             "where": "<strong>Aggiungi cibo</strong> → fotocamera",
-            "solves": "Stima piatti e porzioni dalla foto del tuo piatto, così registrare non è più il compito più lungo della giornata. Le foto non vengono conservate in modo permanente."
+            "solves": "Stima piatti e porzioni dalla foto del tuo piatto, così registrare non è più il compito più lungo della giornata. Le foto non vengono conservate in modo permanente. È incluso anche nel piano gratuito e usa la tua quota AI giornaliera."
           },
           {
             "feature": "Dillo a Suui",
             "where": "L'assistente <strong>Suui</strong> nella schermata principale",
-            "solves": "Registra il pranzo chattando; si scala dagli stessi 3 utilizzi AI giornalieri."
+            "solves": "Registra il pranzo chattando; si scala dalla stessa quota AI giornaliera."
           },
           {
             "feature": "Pasti di oggi e ultimi 7 giorni",
@@ -1150,7 +1144,7 @@
       },
       "cta": {
         "head": "Registra un pasto in 10 secondi",
-        "sub": "Calorie a voce e per iscritto · 3 analisi AI gratuite al giorno · iOS e Android",
+        "sub": "Calorie a voce e per iscritto · analisi AI gratuita ogni giorno · iOS e Android",
         "button": "Scarica Suu gratis"
       },
       "faq": [
@@ -1176,7 +1170,7 @@
         },
         {
           "q": "Il conteggio delle calorie in Suu è gratuito?",
-          "a": "Registrare i pasti a voce e per iscritto è nel piano gratuito con 3 analisi AI al giorno. L'analisi da foto e l'AI illimitata sono Premium."
+          "a": "Il piano gratuito ti dà ogni giorno analisi AI dei pasti; le analisi a voce, per iscritto e da foto usano la stessa quota giornaliera. L'AI illimitata è Premium."
         }
       ],
       "references": [
@@ -1318,18 +1312,17 @@
           {
             "feature": "Запис одним реченням або голосом",
             "where": "Home → quick add → <strong>Add Food</strong> → мікрофон або текстове поле",
-            "solves": "Досить сказати «два яйця, шматок сиру, дві чашки чаю» — калорії й макроси порахуються, напої врахуються окремо. У безкоштовному плані 3 AI-аналізи на день."
+            "solves": "Досить сказати «два яйця, шматок сиру, дві чашки чаю» — калорії й макроси порахуються, напої врахуються окремо. У безкоштовному плані AI-аналіз страв доступний щодня."
           },
           {
             "feature": "Запис за фото",
-            "premium": true,
             "where": "<strong>Add Food</strong> → камера",
-            "solves": "Оцінює страви й порції за фото тарілки, і запис перестає бути найдовшою справою дня. Фото не зберігається постійно."
+            "solves": "Оцінює страви й порції за фото тарілки, і запис перестає бути найдовшою справою дня. Фото не зберігається постійно. Є й у безкоштовному плані, рахується в денний ліміт AI."
           },
           {
             "feature": "Розкажи Suui",
             "where": "Асистент <strong>Suui</strong> на головному екрані",
-            "solves": "Запиши обід у чаті; це витрачає ті самі 3 AI-використання на день."
+            "solves": "Запиши обід у чаті; це витрачає той самий денний ліміт AI."
           },
           {
             "feature": "Сьогоднішні прийоми їжі й останні 7 днів",
@@ -1355,7 +1348,7 @@
       },
       "cta": {
         "head": "Запиши прийом їжі за 10 секунд",
-        "sub": "Підрахунок калорій голосом і текстом · 3 безкоштовні AI-аналізи на день · iOS та Android",
+        "sub": "Підрахунок калорій голосом і текстом · безкоштовний AI-аналіз щодня · iOS та Android",
         "button": "Завантажити Suu безкоштовно"
       },
       "faq": [
@@ -1381,7 +1374,7 @@
         },
         {
           "q": "Підрахунок калорій у Suu безкоштовний?",
-          "a": "Запис їжі голосом і текстом доступний у безкоштовному плані з 3 AI-аналізами на день. Аналіз за фото й безлімітний AI — у Premium."
+          "a": "Безкоштовний план щодня дає AI-аналіз страв; аналіз голосом, текстом і за фото рахується в той самий денний ліміт. Безлімітний AI — у Premium."
         }
       ],
       "references": [

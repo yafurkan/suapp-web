@@ -66,7 +66,7 @@
             "<strong>Şifreleme:</strong> Hassas veriler AES-256 ile şifrelenir; tüm veri aktarımı SSL/TLS üzerinden yapılır; altyapı Google Firebase.",
             "<strong>Satış yok:</strong> Verilerin reklamverenlere, reklam ağlarına ya da veri komisyoncularına satılmaz; hedefli reklam veya profilleme için kullanılmaz.",
             "<strong>Ses kaydın telefonda kalır:</strong> Sesli girişte konuşman cihazında metne çevrilir; ses kaydı Suu sunucularına hiç gönderilmez.",
-            "<strong>Fotoğrafların saklanmaz:</strong> Fotoğraflı analizde (Premium) görsel yalnızca analiz anında yapay zekâ servisine (Google Gemini) iletilir; Suu görseli kaydetmez, hesabına yalnızca kalori ve makro sonucu yazılır.",
+            "<strong>Fotoğrafların saklanmaz:</strong> Fotoğraflı analizde görsel yalnızca analiz anında yapay zekâ servisine (Google Gemini) iletilir; Suu görseli kaydetmez, hesabına yalnızca kalori ve makro sonucu yazılır.",
             "<strong>Sağlık verisi izinle:</strong> Apple Health ve Health Connect'e yalnızca senin izin verdiğin veriler için erişilir.",
             "<strong>Konum isteğe bağlı:</strong> Yalnızca yaklaşık konum, hava durumuna göre su hedefi için kullanılır.",
             "<strong>Yaş sınırı:</strong> Uygulama 13 yaş ve üzeri kullanıcılar için tasarlanmıştır."
@@ -259,7 +259,7 @@
             "<strong>Encryption:</strong> Sensitive data is encrypted with AES-256; all data transfers use SSL/TLS; the infrastructure is Google Firebase.",
             "<strong>No sale of data:</strong> Your data is not sold to advertisers, ad networks or data brokers, and is not used for targeted advertising or profiling.",
             "<strong>Your voice stays on your phone:</strong> Voice input is converted to text on your device; the audio is never sent to Suu's servers.",
-            "<strong>Your photos are not stored:</strong> In photo analysis (Premium) the image is sent to the AI service (Google Gemini) only for the moment of analysis; Suu doesn't save it — only the calorie and macro result is written to your account.",
+            "<strong>Your photos are not stored:</strong> In photo analysis the image is sent to the AI service (Google Gemini) only for the moment of analysis; Suu doesn't save it — only the calorie and macro result is written to your account.",
             "<strong>Health data only with permission:</strong> Apple Health and Health Connect are accessed only for the data types you allow.",
             "<strong>Location is optional:</strong> Only approximate location is used, to adjust your water goal for the weather.",
             "<strong>Age:</strong> The app is designed for users aged 13 and over."
@@ -452,7 +452,7 @@
             "<strong>التشفير:</strong> تُشفَّر البيانات الحساسة بمعيار AES-256، وتتم كل عمليات نقل البيانات عبر SSL/TLS، والبنية التحتية هي Google Firebase.",
             "<strong>لا بيع للبيانات:</strong> لا تُباع بياناتك للمعلنين أو شبكات الإعلانات أو وسطاء البيانات، ولا تُستخدم للإعلانات الموجّهة أو التنميط.",
             "<strong>صوتك يبقى على هاتفك:</strong> يُحوَّل الإدخال الصوتي إلى نص على جهازك، ولا يُرسل التسجيل الصوتي إلى خوادم Suu أبدًا.",
-            "<strong>صورك لا تُحفظ:</strong> في تحليل الصور (Premium) تُرسل الصورة إلى خدمة الذكاء الاصطناعي (Google Gemini) لحظة التحليل فقط، ولا يحفظها Suu؛ يُكتب في حسابك ناتج السعرات والعناصر الكبرى فقط.",
+            "<strong>صورك لا تُحفظ:</strong> في تحليل الصور تُرسل الصورة إلى خدمة الذكاء الاصطناعي (Google Gemini) لحظة التحليل فقط، ولا يحفظها Suu؛ يُكتب في حسابك ناتج السعرات والعناصر الكبرى فقط.",
             "<strong>البيانات الصحية بإذنك فقط:</strong> يصل التطبيق إلى Apple Health وHealth Connect للبيانات التي تسمح بها فقط.",
             "<strong>الموقع اختياري:</strong> يُستخدم الموقع التقريبي فقط لتعديل هدف الماء حسب الطقس.",
             "<strong>العمر:</strong> التطبيق مصمم للمستخدمين من عمر 13 عامًا فما فوق."
@@ -645,7 +645,7 @@
             "<strong>Шифрование:</strong> чувствительные данные шифруются AES-256, все передачи идут по SSL/TLS, инфраструктура — Google Firebase.",
             "<strong>Без продажи данных:</strong> данные не продаются рекламодателям, рекламным сетям и брокерам данных и не используются для таргетированной рекламы или профилирования.",
             "<strong>Голос остаётся в телефоне:</strong> голосовой ввод превращается в текст на вашем устройстве; аудиозапись никогда не отправляется на серверы Suu.",
-            "<strong>Фото не хранятся:</strong> при анализе по фото (Premium) изображение отправляется в сервис ИИ (Google Gemini) только на момент анализа; Suu его не сохраняет — в аккаунт записывается лишь результат по калориям и макронутриентам.",
+            "<strong>Фото не хранятся:</strong> при анализе по фото изображение отправляется в сервис ИИ (Google Gemini) только на момент анализа; Suu его не сохраняет — в аккаунт записывается лишь результат по калориям и макронутриентам.",
             "<strong>Данные о здоровье — только с разрешения:</strong> доступ к Apple Health и Health Connect есть только к тем типам данных, которые вы разрешили.",
             "<strong>Геолокация по желанию:</strong> используется только приблизительное местоположение, чтобы учитывать погоду в норме воды.",
             "<strong>Возраст:</strong> приложение рассчитано на пользователей от 13 лет."
@@ -838,7 +838,7 @@
             "<strong>Verschlüsselung:</strong> Sensible Daten werden mit AES-256 verschlüsselt, alle Übertragungen laufen über SSL/TLS, die Infrastruktur ist Google Firebase.",
             "<strong>Kein Datenverkauf:</strong> Deine Daten werden nicht an Werbetreibende, Werbenetzwerke oder Datenhändler verkauft und nicht für gezielte Werbung oder Profiling genutzt.",
             "<strong>Deine Stimme bleibt auf dem Handy:</strong> Spracheingaben werden auf deinem Gerät in Text umgewandelt; die Audioaufnahme wird nie an Suus Server gesendet.",
-            "<strong>Fotos werden nicht gespeichert:</strong> Bei der Fotoanalyse (Premium) geht das Bild nur für den Moment der Analyse an den KI-Dienst (Google Gemini); Suu speichert es nicht — in dein Konto wird nur das Ergebnis zu Kalorien und Makros geschrieben.",
+            "<strong>Fotos werden nicht gespeichert:</strong> Bei der Fotoanalyse geht das Bild nur für den Moment der Analyse an den KI-Dienst (Google Gemini); Suu speichert es nicht — in dein Konto wird nur das Ergebnis zu Kalorien und Makros geschrieben.",
             "<strong>Gesundheitsdaten nur mit Erlaubnis:</strong> Auf Apple Health und Health Connect wird nur für die Datentypen zugegriffen, die du erlaubst.",
             "<strong>Standort optional:</strong> Genutzt wird nur der ungefähre Standort, um dein Trinkziel ans Wetter anzupassen.",
             "<strong>Alter:</strong> Die App ist für Nutzerinnen und Nutzer ab 13 Jahren gedacht."
@@ -1031,7 +1031,7 @@
             "<strong>Cifratura:</strong> i dati sensibili sono cifrati con AES-256, tutti i trasferimenti avvengono via SSL/TLS, l'infrastruttura è Google Firebase.",
             "<strong>Nessuna vendita di dati:</strong> i tuoi dati non sono venduti a inserzionisti, reti pubblicitarie o data broker e non sono usati per pubblicità mirata o profilazione.",
             "<strong>La voce resta sul telefono:</strong> l'input vocale viene convertito in testo sul dispositivo; la registrazione audio non viene mai inviata ai server di Suu.",
-            "<strong>Le foto non vengono salvate:</strong> nell'analisi delle foto (Premium) l'immagine va al servizio di IA (Google Gemini) solo per il momento dell'analisi; Suu non la salva — nell'account viene scritto solo il risultato su calorie e macro.",
+            "<strong>Le foto non vengono salvate:</strong> nell'analisi delle foto l'immagine va al servizio di IA (Google Gemini) solo per il momento dell'analisi; Suu non la salva — nell'account viene scritto solo il risultato su calorie e macro.",
             "<strong>Dati sanitari solo con il tuo permesso:</strong> l'accesso ad Apple Health e Health Connect riguarda solo i tipi di dati che autorizzi.",
             "<strong>Posizione facoltativa:</strong> si usa solo la posizione approssimativa, per adattare l'obiettivo d'acqua al meteo.",
             "<strong>Età:</strong> l'app è pensata per utenti dai 13 anni in su."
@@ -1224,7 +1224,7 @@
             "<strong>Шифрування:</strong> чутливі дані шифруються AES-256, усі передачі йдуть через SSL/TLS, інфраструктура — Google Firebase.",
             "<strong>Без продажу даних:</strong> дані не продаються рекламодавцям, рекламним мережам і брокерам даних і не використовуються для таргетованої реклами чи профілювання.",
             "<strong>Голос лишається в телефоні:</strong> голосове введення перетворюється на текст на твоєму пристрої; аудіозапис ніколи не надсилається на сервери Suu.",
-            "<strong>Фото не зберігаються:</strong> під час аналізу за фото (Premium) зображення надсилається до сервісу ШІ (Google Gemini) лише на момент аналізу; Suu його не зберігає — в акаунт записується тільки результат щодо калорій і макронутрієнтів.",
+            "<strong>Фото не зберігаються:</strong> під час аналізу за фото зображення надсилається до сервісу ШІ (Google Gemini) лише на момент аналізу; Suu його не зберігає — в акаунт записується тільки результат щодо калорій і макронутрієнтів.",
             "<strong>Дані про здоров'я — лише з дозволу:</strong> доступ до Apple Health і Health Connect є тільки до тих типів даних, які ти дозволив.",
             "<strong>Геолокація за бажанням:</strong> використовується лише приблизне місцезнаходження, щоб враховувати погоду в нормі води.",
             "<strong>Вік:</strong> застосунок розрахований на користувачів від 13 років."
@@ -1417,7 +1417,7 @@
             "<strong>Chiffrement :</strong> les données sensibles sont chiffrées en AES-256, tous les transferts passent par SSL/TLS, l'infrastructure est Google Firebase.",
             "<strong>Aucune vente de données :</strong> tes données ne sont vendues ni aux annonceurs, ni aux régies publicitaires, ni aux courtiers en données, et ne servent ni à la publicité ciblée ni au profilage.",
             "<strong>La voix reste sur le téléphone :</strong> la saisie vocale est convertie en texte sur l'appareil ; l'enregistrement audio n'est jamais envoyé aux serveurs de Suu.",
-            "<strong>Les photos ne sont pas conservées :</strong> lors de l'analyse photo (Premium), l'image est envoyée au service d'IA (Google Gemini) uniquement le temps de l'analyse ; Suu ne la conserve pas — seul le résultat en calories et macros est enregistré dans le compte.",
+            "<strong>Les photos ne sont pas conservées :</strong> lors de l'analyse photo, l'image est envoyée au service d'IA (Google Gemini) uniquement le temps de l'analyse ; Suu ne la conserve pas — seul le résultat en calories et macros est enregistré dans le compte.",
             "<strong>Données de santé seulement avec ton accord :</strong> l'accès à Apple Santé et à Health Connect ne concerne que les types de données que tu autorises.",
             "<strong>Localisation facultative :</strong> seule la position approximative est utilisée, pour adapter l'objectif d'eau à la météo.",
             "<strong>Âge :</strong> l'appli s'adresse aux utilisateurs de 13 ans et plus."
@@ -1612,7 +1612,7 @@
             "<strong>Cifrado:</strong> los datos sensibles se cifran con AES-256, todas las transferencias van por SSL/TLS y la infraestructura es Google Firebase.",
             "<strong>Sin venta de datos:</strong> tus datos no se venden a anunciantes, redes publicitarias ni intermediarios de datos, y no se usan para publicidad dirigida ni para crear perfiles.",
             "<strong>La voz se queda en el teléfono:</strong> la entrada por voz se convierte en texto en el dispositivo; la grabación de audio nunca se envía a los servidores de Suu.",
-            "<strong>Las fotos no se guardan:</strong> en el análisis por foto (Premium), la imagen va al servicio de IA (Google Gemini) solo durante el análisis; Suu no la guarda — en la cuenta solo se escribe el resultado de calorías y macros.",
+            "<strong>Las fotos no se guardan:</strong> en el análisis por foto, la imagen va al servicio de IA (Google Gemini) solo durante el análisis; Suu no la guarda — en la cuenta solo se escribe el resultado de calorías y macros.",
             "<strong>Datos de salud solo con tu permiso:</strong> el acceso a Apple Salud y a Health Connect se limita a los tipos de datos que autorizas.",
             "<strong>Ubicación opcional:</strong> solo se usa la ubicación aproximada, para adaptar el objetivo de agua al tiempo.",
             "<strong>Edad:</strong> la app está pensada para usuarios a partir de 13 años."

@@ -1,5 +1,5 @@
 {
-  "_note": "Kategori/alternatif sayfası — 'Yazio alternatifi' sorgusu 7 dilde, her pazarın kendi rakip setiyle: TR/AR Cal AI, EN Lose It!, DE FDDB, IT/RU/UK FatSecret. Rakip hücreleri sitedeki mevcut karşılaştırmalarla (best-calorie-counting-app, suu-vs-yazio, suu-vs-cal-ai, free-calorie-counter) tutarlı tutuldu; emin olunamayan rakip özellikleri 'Sınırlı'/'—' ile yazıldı. Apple Watch rakip hücreleri yalnızca suu-facts device_integrations.watch_row'da doğrulanan uygulamalar için ✓; Cal AI ve Lose It! doğrulanmadığı için '—'. Suu tarafı suu-facts.json'a göre: fotoğrafla analiz Premium, ücretsizde günde 3 AI analizi (sesli/yazılı), Apple Watch ücretsiz (sahibi 2026-10-03 teyit), barkod iddiası YOK.",
+  "_note": "Kategori/alternatif sayfası — 'Yazio alternatifi' sorgusu her sayfa dilinde, her pazarın kendi rakip setiyle: TR/AR Cal AI, EN Lose It!, DE FDDB, IT/RU/UK FatSecret. Rakip hücreleri sitedeki mevcut karşılaştırmalarla (best-calorie-counting-app, suu-vs-yazio, suu-vs-cal-ai, free-calorie-counter) tutarlı tutuldu; emin olunamayan rakip özellikleri 'Sınırlı'/'—' ile yazıldı. Apple Watch rakip hücreleri yalnızca suu-facts device_integrations.watch_row'da doğrulanan uygulamalar için ✓; Cal AI ve Lose It! doğrulanmadığı için '—'. Suu tarafı (18 Ara 2026 düzeltmesi): fotoğrafla analiz ücretsiz planda da var ve günlük haktan düşer; ücretsizde her gün AI analizi hakkı (fotoğraf/yazı/ses aynı haktan, sayı yazılmaz), Premium'da sınırsız; Apple Watch ücretsiz (sahibi 2026-10-03 teyit), barkod iddiası YOK.",
   "published": "2026-10-03",
   "modified": "2026-10-03",
   "pages": {
@@ -25,7 +25,7 @@
           {
             "name": "Suu",
             "tag": "kalori, su ve egzersizi tek uygulamada isteyenler için",
-            "body": "iOS ve Android'de ücretsiz. Öğününü Türkçe söyle ya da yaz — “iki yumurta, bir dilim beyaz peynir, bir bardak çay” — yapay zekâ kaloriyi, proteini, karbonhidratı ve yağı saniyeler içinde çıkarır; çayı ayrıca sıvı olarak da sayar. Premium'da tabağın fotoğrafını çekmen yeterli. Yazio'dan asıl farkı birleştirme: 91 içeceği kendi <a href='/blog/kahve-cay-su-sayar-mi.html'>hidrasyon katsayısıyla</a> işler, koşu, yürüyüş ve bisikleti GPS ile haritada canlı kaydeder ve bu üçü birbirini besler — kaydettiğin koşu su hedefini yükseltir, tuzlu ya da proteinli bir öğün sindirim için gereken suyu ekler. Ücretsiz planda günde 3 yapay zekâ analizi var; Apple Watch uygulaması da ücretsiz. Dürüst sınırları: marka veritabanı MyFitnessPal kadar büyük değil; tarif kütüphanesi ve aralıklı oruç zamanlayıcısı yok. <a href='/app?src=yazio-alt-ranked'><strong>Suu'yu ücretsiz indir →</strong></a>"
+            "body": "iOS ve Android'de ücretsiz. Öğününü Türkçe söyle ya da yaz — “iki yumurta, bir dilim beyaz peynir, bir bardak çay” — yapay zekâ kaloriyi, proteini, karbonhidratı ve yağı saniyeler içinde çıkarır; çayı ayrıca sıvı olarak da sayar. Ya da tabağın fotoğrafını çekmen yeterli. Yazio'dan asıl farkı birleştirme: 91 içeceği kendi <a href='/blog/kahve-cay-su-sayar-mi.html'>hidrasyon katsayısıyla</a> işler, koşu, yürüyüş ve bisikleti GPS ile haritada canlı kaydeder ve bu üçü birbirini besler — kaydettiğin koşu su hedefini yükseltir, tuzlu ya da proteinli bir öğün sindirim için gereken suyu ekler. Ücretsiz planda her gün yapay zekâ öğün analizi hakkın var (fotoğraf, yazı veya ses); Apple Watch uygulaması da ücretsiz. Dürüst sınırları: marka veritabanı MyFitnessPal kadar büyük değil; tarif kütüphanesi ve aralıklı oruç zamanlayıcısı yok. <a href='/app?src=yazio-alt-ranked'><strong>Suu'yu ücretsiz indir →</strong></a>"
           },
           {
             "name": "MyFitnessPal",
@@ -130,7 +130,7 @@
             "label": "Fotoğraftan kalori analizi",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Ücretsiz (günlük hak)",
                 "cls": "yes"
               },
               {
@@ -449,7 +449,7 @@
             "label": "Ücretsiz planda kalan",
             "cells": [
               {
-                "text": "Su, GPS'li antrenman, günde 3 AI analizi",
+                "text": "Su, GPS'li antrenman, her gün AI analizi",
                 "cls": "yes"
               },
               {
@@ -495,9 +495,9 @@
           "head": "Öğün kaydı neden bu kadar uzun sürüyor? Konuşarak ve fotoğrafla kalori takibi",
           "body": [
             "Kalori saymayı bırakmanın bir numaralı sebebi sıkılmak: her öğünde arama yapmak, doğru ürünü seçmek, gramı tahmin etmek. Araştırmalar düzenli kayıt tutanların daha fazla kilo verdiğini gösteriyor; asıl mesele kaydı haftalarca sürdürebilmek.",
-            "Suu'da öğünü tek cümleyle söylersin: “Öğlen yarım porsiyon mantı yedim, yanında bir ayran içtim.” Yapay zekâ mantıyı yemek, ayranı içecek olarak ayırır; kaloriyi, makroları ve ayranın hidrasyon katkısını aynı anda kaydeder. Premium'da tabağın fotoğrafını çekmen yeterli. Ses, telefonunun işletim sistemi tarafından metne çevrilir; ses kaydı Suu sunucularına gönderilmez, fotoğraflar da kalıcı olarak saklanmaz."
+            "Suu'da öğünü tek cümleyle söylersin: “Öğlen yarım porsiyon mantı yedim, yanında bir ayran içtim.” Yapay zekâ mantıyı yemek, ayranı içecek olarak ayırır; kaloriyi, makroları ve ayranın hidrasyon katkısını aynı anda kaydeder. Ya da tabağın fotoğrafını çekmen yeterli. Ses, telefonunun işletim sistemi tarafından metne çevrilir; ses kaydı Suu sunucularına gönderilmez, fotoğraflar da kalıcı olarak saklanmaz."
           ],
-          "callout": "<strong>Ücretsiz planda:</strong> günde 3 yapay zekâ analizi (sesli veya yazılı). <strong>Premium'da:</strong> fotoğrafla analiz ve sınırsız analiz — 7 gün ücretsiz denenebilir. Ayrıntılar: <a href='/blog/sesli-kalori-girisi.html'>sesli öğün girişi nasıl çalışır?</a> · <a href='/blog/fotografla-kalori-sayma.html'>fotoğrafla kalori sayma</a> · <a href='/blog/makro-hesaplama.html'>makro hesaplama</a>"
+          "callout": "<strong>Ücretsiz planda:</strong> her gün yapay zekâ öğün analizi (fotoğraf, yazı veya ses). <strong>Premium'da:</strong> sınırsız analiz — yıllık Premium 7 gün ücretsiz denenebilir. Ayrıntılar: <a href='/blog/sesli-kalori-girisi.html'>sesli öğün girişi nasıl çalışır?</a> · <a href='/blog/fotografla-kalori-sayma.html'>fotoğrafla kalori sayma</a> · <a href='/blog/makro-hesaplama.html'>makro hesaplama</a>"
         },
         {
           "head": "Koşu ve antrenmanı da takip etmek istiyorsan hangi uygulama?",
@@ -514,7 +514,7 @@
             "Önerimiz: Yazio'da sağlık senkronunun açık olduğundan emin ol, sonra Suu'yu kurup aynı izni ver. İlk hafta ikisini paralel kullanmak da mantıklı — Suu'nun ücretsiz planı süreli bir deneme değil, kalıcı bir plan."
           ],
           "list": [
-            "<strong>Fiyat:</strong> Suu Premium aylık ₺149,99, yıllık ₺1.199,99 (lansmana özel %50 indirimle; normali ₺2.400). 6 kişiye kadar aile planı yıllık ₺2.399,99. Yıllık plan 7 gün ücretsiz denemeyle başlar.",
+            "<strong>Fiyat:</strong> Suu Premium aylık ₺149,99, yıllık ₺1.199,99. 6 kişiye kadar aile planı yıllık ₺2.399,99. Yıllık plan 7 gün ücretsiz denemeyle başlar.",
             "<strong>Gizlilik:</strong> reklam takibi yapılmaz, veriler üçüncü taraflarla paylaşılmaz, yemek fotoğrafları kalıcı olarak saklanmaz.",
             "<strong>Bağımsız ekip:</strong> Suu İstanbul'da iki kişilik bağımsız bir ekip — kurucu Furkan Mert Fındıklı ve geliştirici Mert Öz — tarafından geliştiriliyor.",
             "<strong>Sosyal sorumluluk:</strong> Premium gelirinin %2'si <a href='/blog/afrika-su-kuyusu-bagis-programi.html'>Afrika'da su kuyusu bağış programına</a> aktarılıyor."
@@ -534,7 +534,7 @@
       },
       "cta": {
         "head": "Kalori, su ve egzersiz — tek uygulamada",
-        "sub": "iOS ve Android'de ücretsiz · Günde 3 ücretsiz yapay zekâ analizi · Premium 7 gün ücretsiz",
+        "sub": "iOS ve Android'de ücretsiz · Her gün ücretsiz yapay zekâ analizi · Yıllık Premium 7 gün ücretsiz",
         "button": "Suu'yu Ücretsiz İndir"
       },
       "faq": [
@@ -544,7 +544,7 @@
         },
         {
           "q": "Yazio ücretsiz mi?",
-          "a": "Yazio ücretsiz indirilir ve temel kalori takibi ücretsiz plandadır; tariflerin ve planların büyük kısmı PRO aboneliğe bağlıdır. Suu'nun ücretsiz planı ise süreli değil: su takibi, GPS'li egzersiz takibi ve günde 3 yapay zekâ analizi kalıcı olarak ücretsizdir."
+          "a": "Yazio ücretsiz indirilir ve temel kalori takibi ücretsiz plandadır; tariflerin ve planların büyük kısmı PRO aboneliğe bağlıdır. Suu'nun ücretsiz planı ise süreli değil: su takibi, GPS'li egzersiz takibi ve her gün yapay zekâ öğün analizi hakkı kalıcı olarak ücretsizdir."
         },
         {
           "q": "Yazio gibi ama su takibi de yapan uygulama var mı?",
@@ -635,7 +635,7 @@
           {
             "name": "Suu",
             "tag": "best if you want calories, water and workouts in one app",
-            "body": "Free on iOS and Android. Say or type your meal — “two eggs, a slice of toast and a flat white” — and the AI extracts calories, protein, carbs and fat in seconds, and logs the coffee as a drink as well. On Premium you can simply photograph the plate. The real difference from Yazio is integration: Suu tracks 91 beverages with their own <a href='/blog/en/coffee-tea-hydration.html'>hydration factor</a>, records runs, walks and rides live with GPS on a map, and the three feed each other — a logged run raises your water goal, a salty or protein-heavy meal adds digestion water. The free tier includes three AI analyses a day, and the Apple Watch app is free too. Honest limits: the branded-food database is smaller than MyFitnessPal's, and there is no recipe library or fasting timer. <a href='/app?src=yazio-alt-ranked'><strong>Get Suu free →</strong></a>"
+            "body": "Free on iOS and Android. Say or type your meal — “two eggs, a slice of toast and a flat white” — and the AI extracts calories, protein, carbs and fat in seconds, and logs the coffee as a drink as well. Or simply photograph the plate. The real difference from Yazio is integration: Suu tracks 91 beverages with their own <a href='/blog/en/coffee-tea-hydration.html'>hydration factor</a>, records runs, walks and rides live with GPS on a map, and the three feed each other — a logged run raises your water goal, a salty or protein-heavy meal adds digestion water. The free tier includes AI meal analyses every day (photo, text or voice), and the Apple Watch app is free too. Honest limits: the branded-food database is smaller than MyFitnessPal's, and there is no recipe library or fasting timer. <a href='/app?src=yazio-alt-ranked'><strong>Get Suu free →</strong></a>"
           },
           {
             "name": "MyFitnessPal",
@@ -740,7 +740,7 @@
             "label": "Photo calorie analysis",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Free (daily allowance)",
                 "cls": "yes"
               },
               {
@@ -1030,7 +1030,7 @@
             "label": "What the free tier keeps",
             "cells": [
               {
-                "text": "Water, GPS workouts, 3 AI analyses/day",
+                "text": "Water, GPS workouts, daily AI analyses",
                 "cls": "yes"
               },
               {
@@ -1076,9 +1076,9 @@
           "head": "Why does logging take so long? Voice and photo calorie tracking",
           "body": [
             "The number one reason people stop counting calories is boredom: searching for every food, picking the right entry, guessing the grams. Research consistently shows that people who keep a food log lose more weight; the hard part is keeping it going for weeks.",
-            "In Suu you log a meal in one sentence: “Half a chicken burrito and a can of Diet Coke for lunch.” The AI separates the food from the drink and records calories, macros and the drink's hydration contribution at once. On Premium you just photograph the plate. Speech is converted to text by your phone's operating system — the audio is never sent to Suu's servers — and meal photos are not stored permanently."
+            "In Suu you log a meal in one sentence: “Half a chicken burrito and a can of Diet Coke for lunch.” The AI separates the food from the drink and records calories, macros and the drink's hydration contribution at once. Or you just photograph the plate. Speech is converted to text by your phone's operating system — the audio is never sent to Suu's servers — and meal photos are not stored permanently."
           ],
-          "callout": "<strong>Free plan:</strong> three AI analyses a day (voice or text). <strong>Premium:</strong> photo analysis and unlimited analyses — try it free for 7 days. More detail: <a href='/blog/en/voice-calorie-logging.html'>how voice logging works</a> · <a href='/blog/en/photo-calorie-counting.html'>photo calorie counting</a> · <a href='/blog/en/ai-calorie-accuracy.html'>how accurate AI calorie apps are</a>"
+          "callout": "<strong>Free plan:</strong> AI meal analysis every day (photo, text or voice). <strong>Premium:</strong> unlimited analyses — try yearly Premium free for 7 days. More detail: <a href='/blog/en/voice-calorie-logging.html'>how voice logging works</a> · <a href='/blog/en/photo-calorie-counting.html'>photo calorie counting</a> · <a href='/blog/en/ai-calorie-accuracy.html'>how accurate AI calorie apps are</a>"
         },
         {
           "head": "Which Yazio alternative also tracks runs and workouts?",
@@ -1115,7 +1115,7 @@
       },
       "cta": {
         "head": "Calories, water and workouts — in one app",
-        "sub": "Free on iOS and Android · 3 free AI analyses a day · Premium free for 7 days",
+        "sub": "Free on iOS and Android · Free AI analyses every day · Yearly Premium free for 7 days",
         "button": "Get Suu Free"
       },
       "faq": [
@@ -1125,7 +1125,7 @@
         },
         {
           "q": "Is Yazio free?",
-          "a": "Yazio is free to download and basic calorie tracking is in the free tier, but most recipes and plans require PRO. Suu's free plan is not time-limited: water tracking, GPS exercise tracking and three AI analyses a day stay free permanently."
+          "a": "Yazio is free to download and basic calorie tracking is in the free tier, but most recipes and plans require PRO. Suu's free plan is not time-limited: water tracking, GPS exercise tracking and daily AI meal analyses stay free permanently."
         },
         {
           "q": "Is there an app like Yazio that also tracks water properly?",
@@ -1220,7 +1220,7 @@
           {
             "name": "Suu",
             "tag": "إن أردت السعرات والماء والتمارين في تطبيق واحد",
-            "body": "مجاني على iOS وAndroid، وبواجهة عربية كاملة من اليمين إلى اليسار. قل وجبتك أو اكتبها — «طبق كبسة دجاج وسلطة وكوب شاي» — فيستخرج الذكاء الاصطناعي السعرات والبروتين والكربوهيدرات والدهون في ثوانٍ، ويحسب الشاي مشروبًا أيضًا. ومع Premium يكفي أن تصوّر الطبق. الفرق الحقيقي عن Yazio هو الربط: يتتبّع Suu 91 مشروبًا لكلٍّ منها <a href='/blog/ar/alqahwa-walshay-walmae.html'>معامل ترطيب</a> خاص، ويسجّل الجري والمشي وركوب الدراجة مباشرة عبر GPS على الخريطة، والثلاثة يغذّي بعضها بعضًا — الجري يرفع هدف الماء، والوجبة المالحة أو الغنية بالبروتين تضيف ماء الهضم. الخطة المجانية تشمل 3 تحليلات بالذكاء الاصطناعي يوميًا، وتطبيق Apple Watch مجاني أيضًا. حدود صريحة: قاعدة بيانات الأطعمة ذات العلامات التجارية أصغر من MyFitnessPal، ولا توجد مكتبة وصفات ولا مؤقّت للصيام. <a href='/app?src=yazio-alt-ranked'><strong>نزّل Suu مجانًا ←</strong></a>"
+            "body": "مجاني على iOS وAndroid، وبواجهة عربية كاملة من اليمين إلى اليسار. قل وجبتك أو اكتبها — «طبق كبسة دجاج وسلطة وكوب شاي» — فيستخرج الذكاء الاصطناعي السعرات والبروتين والكربوهيدرات والدهون في ثوانٍ، ويحسب الشاي مشروبًا أيضًا. أو يكفي أن تصوّر الطبق. الفرق الحقيقي عن Yazio هو الربط: يتتبّع Suu 91 مشروبًا لكلٍّ منها <a href='/blog/ar/alqahwa-walshay-walmae.html'>معامل ترطيب</a> خاص، ويسجّل الجري والمشي وركوب الدراجة مباشرة عبر GPS على الخريطة، والثلاثة يغذّي بعضها بعضًا — الجري يرفع هدف الماء، والوجبة المالحة أو الغنية بالبروتين تضيف ماء الهضم. الخطة المجانية تشمل تحليلات يومية بالذكاء الاصطناعي (صورة أو نص أو صوت)، وتطبيق Apple Watch مجاني أيضًا. حدود صريحة: قاعدة بيانات الأطعمة ذات العلامات التجارية أصغر من MyFitnessPal، ولا توجد مكتبة وصفات ولا مؤقّت للصيام. <a href='/app?src=yazio-alt-ranked'><strong>نزّل Suu مجانًا ←</strong></a>"
           },
           {
             "name": "MyFitnessPal",
@@ -1354,7 +1354,7 @@
             "label": "السعرات من الصورة",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ مجاني (رصيد يومي)",
                 "cls": "yes"
               },
               {
@@ -1644,7 +1644,7 @@
             "label": "ما يبقى في الخطة المجانية",
             "cells": [
               {
-                "text": "الماء وتمارين GPS و3 تحليلات يوميًا",
+                "text": "الماء وتمارين GPS وتحليلات يومية بالذكاء الاصطناعي",
                 "cls": "yes"
               },
               {
@@ -1690,9 +1690,9 @@
           "head": "لماذا يستغرق تسجيل الوجبات وقتًا طويلًا؟ حساب السعرات بالصوت والصورة",
           "body": [
             "السبب الأول للتوقف عن حساب السعرات هو الملل: البحث عن كل طعام، واختيار الإدخال الصحيح، وتخمين الغرامات. تُظهر الأبحاث باستمرار أن من يسجّلون طعامهم يخسرون وزنًا أكثر؛ الصعب هو الاستمرار أسابيع.",
-            "في Suu تسجّل الوجبة بجملة واحدة: «على الغداء نصف طبق مندي لحم وكوب لبن». يفصل الذكاء الاصطناعي الطعام عن المشروب، ويسجّل السعرات والماكروز ومساهمة المشروب في الترطيب دفعة واحدة. ومع Premium يكفي تصوير الطبق. يحوّل نظام تشغيل هاتفك الكلام إلى نص — ولا يُرسَل التسجيل الصوتي أبدًا إلى خوادم Suu — ولا تُحفظ صور الوجبات بشكل دائم."
+            "في Suu تسجّل الوجبة بجملة واحدة: «على الغداء نصف طبق مندي لحم وكوب لبن». يفصل الذكاء الاصطناعي الطعام عن المشروب، ويسجّل السعرات والماكروز ومساهمة المشروب في الترطيب دفعة واحدة. أو يكفي تصوير الطبق. يحوّل نظام تشغيل هاتفك الكلام إلى نص — ولا يُرسَل التسجيل الصوتي أبدًا إلى خوادم Suu — ولا تُحفظ صور الوجبات بشكل دائم."
           ],
-          "callout": "<strong>مجانًا:</strong> 3 تحليلات بالذكاء الاصطناعي يوميًا (بالصوت أو الكتابة). <strong>Premium:</strong> التحليل بالصورة وتحليلات غير محدودة — جرّبه مجانًا 7 أيام. للمزيد: <a href='/blog/ar/tasjil-suerat-bil-sawt.html'>كيف يعمل تسجيل السعرات بالصوت</a> · <a href='/blog/ar/hisab-al-suerat-bil-sura.html'>حساب السعرات بالصورة</a> · <a href='/blog/ar/hisab-al-macro.html'>حساب الماكروز</a>"
+          "callout": "<strong>مجانًا:</strong> تحليل وجبات بالذكاء الاصطناعي كل يوم (صورة أو نص أو صوت). <strong>Premium:</strong> تحليلات غير محدودة — جرّب Premium السنوي مجانًا 7 أيام. للمزيد: <a href='/blog/ar/tasjil-suerat-bil-sawt.html'>كيف يعمل تسجيل السعرات بالصوت</a> · <a href='/blog/ar/hisab-al-suerat-bil-sura.html'>حساب السعرات بالصورة</a> · <a href='/blog/ar/hisab-al-macro.html'>حساب الماكروز</a>"
         },
         {
           "head": "أيّ بديل لـ Yazio يسجّل الجري والتمارين أيضًا؟",
@@ -1729,7 +1729,7 @@
       },
       "cta": {
         "head": "السعرات والماء والتمارين — في تطبيق واحد",
-        "sub": "مجاني على iOS وAndroid · 3 تحليلات مجانية يوميًا · Premium مجانًا 7 أيام",
+        "sub": "مجاني على iOS وAndroid · تحليلات مجانية بالذكاء الاصطناعي كل يوم · Premium السنوي مجانًا 7 أيام",
         "button": "نزّل Suu مجانًا"
       },
       "faq": [
@@ -1739,7 +1739,7 @@
         },
         {
           "q": "هل Yazio مجاني؟",
-          "a": "يمكن تنزيل Yazio مجانًا، والتتبّع الأساسي للسعرات ضمن الخطة المجانية، لكن معظم الوصفات والخطط تتطلّب PRO. أما الخطة المجانية في Suu فليست محدودة بوقت: تتبّع الماء، وتمارين GPS، وتطبيق Apple Watch، و3 تحليلات بالذكاء الاصطناعي يوميًا تبقى مجانية دائمًا."
+          "a": "يمكن تنزيل Yazio مجانًا، والتتبّع الأساسي للسعرات ضمن الخطة المجانية، لكن معظم الوصفات والخطط تتطلّب PRO. أما الخطة المجانية في Suu فليست محدودة بوقت: تتبّع الماء، وتمارين GPS، وتطبيق Apple Watch، وتحليلات الوجبات اليومية بالذكاء الاصطناعي تبقى مجانية دائمًا."
         },
         {
           "q": "هل يوجد تطبيق لحساب السعرات باللغة العربية؟",
@@ -1830,7 +1830,7 @@
           {
             "name": "Suu",
             "tag": "если нужны калории, вода и тренировки в одном приложении",
-            "body": "Бесплатно на iOS и Android. Скажите или напишите, что съели, — «тарелка гречки с курицей, салат и чашка чёрного чая», — и ИИ за секунды определит калории, белки, жиры и углеводы, а чай дополнительно засчитает как напиток. В Premium достаточно сфотографировать тарелку. Главное отличие от Yazio — связка: Suu учитывает 91 напиток с собственным <a href='/blog/ru/kofe-chay-i-voda.html'>коэффициентом гидратации</a>, записывает бег, ходьбу и велозаезды по GPS на карте в реальном времени, и всё это связано между собой — пробежка поднимает норму воды, солёное или белковое блюдо добавляет воду на пищеварение. В бесплатном тарифе — три анализа ИИ в день, приложение для Apple Watch тоже бесплатно. Честные ограничения: база брендовых продуктов меньше, чем у MyFitnessPal, нет библиотеки рецептов и таймера голодания. <a href='/app?src=yazio-alt-ranked'><strong>Скачать Suu бесплатно →</strong></a>"
+            "body": "Бесплатно на iOS и Android. Скажите или напишите, что съели, — «тарелка гречки с курицей, салат и чашка чёрного чая», — и ИИ за секунды определит калории, белки, жиры и углеводы, а чай дополнительно засчитает как напиток. Или достаточно сфотографировать тарелку. Главное отличие от Yazio — связка: Suu учитывает 91 напиток с собственным <a href='/blog/ru/kofe-chay-i-voda.html'>коэффициентом гидратации</a>, записывает бег, ходьбу и велозаезды по GPS на карте в реальном времени, и всё это связано между собой — пробежка поднимает норму воды, солёное или белковое блюдо добавляет воду на пищеварение. В бесплатном тарифе — ежедневный ИИ-анализ (фото, текст или голос), приложение для Apple Watch тоже бесплатно. Честные ограничения: база брендовых продуктов меньше, чем у MyFitnessPal, нет библиотеки рецептов и таймера голодания. <a href='/app?src=yazio-alt-ranked'><strong>Скачать Suu бесплатно →</strong></a>"
           },
           {
             "name": "FatSecret",
@@ -1935,7 +1935,7 @@
             "label": "Калории по фото",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Бесплатно (дневной лимит)",
                 "cls": "yes"
               },
               {
@@ -2225,7 +2225,7 @@
             "label": "Что остаётся в бесплатном тарифе",
             "cells": [
               {
-                "text": "Вода, GPS-тренировки, 3 анализа ИИ в день",
+                "text": "Вода, GPS-тренировки, ежедневный ИИ-анализ",
                 "cls": "yes"
               },
               {
@@ -2271,9 +2271,9 @@
           "head": "Почему записывать еду так долго? Подсчёт калорий голосом и по фото",
           "body": [
             "Главная причина, по которой бросают считать калории, — скука: искать каждый продукт, выбирать правильную запись, угадывать граммы. Исследования раз за разом показывают, что те, кто ведёт пищевой дневник, худеют сильнее; трудно лишь продержаться неделями.",
-            "В Suu блюдо записывается одной фразой: «На обед полтарелки борща со сметаной и кусок чёрного хлеба, запил стаканом морса». ИИ отделяет еду от напитка и сразу записывает калории, БЖУ и вклад напитка в водный баланс. В Premium достаточно сфотографировать тарелку. Речь переводится в текст операционной системой телефона — аудио никогда не отправляется на серверы Suu, — а фотографии блюд не хранятся постоянно."
+            "В Suu блюдо записывается одной фразой: «На обед полтарелки борща со сметаной и кусок чёрного хлеба, запил стаканом морса». ИИ отделяет еду от напитка и сразу записывает калории, БЖУ и вклад напитка в водный баланс. Или достаточно сфотографировать тарелку. Речь переводится в текст операционной системой телефона — аудио никогда не отправляется на серверы Suu, — а фотографии блюд не хранятся постоянно."
           ],
-          "callout": "<strong>Бесплатно:</strong> три анализа ИИ в день (голосом или текстом). <strong>Premium:</strong> анализ по фото и безлимитные анализы — 7 дней бесплатно. Подробнее: <a href='/blog/ru/golosovoj-vvod-kalorij.html'>как работает голосовой ввод</a> · <a href='/blog/ru/kalorii-po-foto.html'>калории по фото</a> · <a href='/blog/ru/raschet-makrosov.html'>расчёт БЖУ</a>"
+          "callout": "<strong>Бесплатно:</strong> ИИ-анализ блюд каждый день (фото, текст или голос). <strong>Premium:</strong> безлимитные анализы — годовой Premium 7 дней бесплатно. Подробнее: <a href='/blog/ru/golosovoj-vvod-kalorij.html'>как работает голосовой ввод</a> · <a href='/blog/ru/kalorii-po-foto.html'>калории по фото</a> · <a href='/blog/ru/raschet-makrosov.html'>расчёт БЖУ</a>"
         },
         {
           "head": "Какой аналог Yazio записывает ещё и пробежки, и тренировки?",
@@ -2310,7 +2310,7 @@
       },
       "cta": {
         "head": "Калории, вода и тренировки — в одном приложении",
-        "sub": "Бесплатно на iOS и Android · 3 анализа ИИ в день бесплатно · Premium 7 дней бесплатно",
+        "sub": "Бесплатно на iOS и Android · бесплатный ИИ-анализ каждый день · годовой Premium 7 дней бесплатно",
         "button": "Скачать Suu бесплатно"
       },
       "faq": [
@@ -2320,7 +2320,7 @@
         },
         {
           "q": "Yazio бесплатный?",
-          "a": "Yazio можно скачать бесплатно, базовый учёт калорий входит в бесплатный тариф, но большая часть рецептов и планов требует PRO. Бесплатный тариф Suu не ограничен по времени: учёт воды, GPS-тренировки, приложение для Apple Watch и три анализа ИИ в день остаются бесплатными навсегда."
+          "a": "Yazio можно скачать бесплатно, базовый учёт калорий входит в бесплатный тариф, но большая часть рецептов и планов требует PRO. Бесплатный тариф Suu не ограничен по времени: учёт воды, GPS-тренировки, приложение для Apple Watch и ежедневный ИИ-анализ блюд остаются бесплатными навсегда."
         },
         {
           "q": "Засчитывается ли чай в норму воды?",
@@ -2411,7 +2411,7 @@
           {
             "name": "Suu",
             "tag": "wenn du Kalorien, Trinken und Training in einer App willst",
-            "body": "Kostenlos für iOS und Android. Sag oder tippe deine Mahlzeit — „zwei Brötchen mit Käse und ein Cappuccino“ — und die KI zieht Kalorien, Eiweiß, Kohlenhydrate und Fett in Sekunden heraus und zählt den Cappuccino zusätzlich als Getränk. Mit Premium reicht ein Foto vom Teller. Der eigentliche Unterschied zu Yazio ist die Verknüpfung: Suu erfasst 91 Getränke mit eigenem <a href='/blog/de/zaehlt-kaffee-zur-trinkmenge.html'>Hydrationsfaktor</a>, zeichnet Läufe, Spaziergänge und Radtouren live per GPS auf der Karte auf, und die drei greifen ineinander — ein Lauf erhöht dein Trinkziel, eine salzige oder eiweißreiche Mahlzeit ergänzt das Wasser für die Verdauung. Gratis sind drei KI-Analysen pro Tag, und die Apple-Watch-App ist ebenfalls kostenlos. Ehrliche Grenzen: kleinere Markendatenbank als FDDB oder MyFitnessPal, keine Rezeptbibliothek, kein Fasten-Timer. <a href='/app?src=yazio-alt-ranked'><strong>Suu kostenlos laden →</strong></a>"
+            "body": "Kostenlos für iOS und Android. Sag oder tippe deine Mahlzeit — „zwei Brötchen mit Käse und ein Cappuccino“ — und die KI zieht Kalorien, Eiweiß, Kohlenhydrate und Fett in Sekunden heraus und zählt den Cappuccino zusätzlich als Getränk. Oder es reicht ein Foto vom Teller. Der eigentliche Unterschied zu Yazio ist die Verknüpfung: Suu erfasst 91 Getränke mit eigenem <a href='/blog/de/zaehlt-kaffee-zur-trinkmenge.html'>Hydrationsfaktor</a>, zeichnet Läufe, Spaziergänge und Radtouren live per GPS auf der Karte auf, und die drei greifen ineinander — ein Lauf erhöht dein Trinkziel, eine salzige oder eiweißreiche Mahlzeit ergänzt das Wasser für die Verdauung. Gratis sind tägliche KI-Analysen (Foto, Text oder Sprache), und die Apple-Watch-App ist ebenfalls kostenlos. Ehrliche Grenzen: kleinere Markendatenbank als FDDB oder MyFitnessPal, keine Rezeptbibliothek, kein Fasten-Timer. <a href='/app?src=yazio-alt-ranked'><strong>Suu kostenlos laden →</strong></a>"
           },
           {
             "name": "FDDB",
@@ -2516,7 +2516,7 @@
             "label": "Kalorien aus dem Foto",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Kostenlos (Tageskontingent)",
                 "cls": "yes"
               },
               {
@@ -2806,7 +2806,7 @@
             "label": "Was die Gratis-Version behält",
             "cells": [
               {
-                "text": "Trinken, GPS-Training, 3 KI-Analysen/Tag",
+                "text": "Trinken, GPS-Training, tägliche KI-Analysen",
                 "cls": "yes"
               },
               {
@@ -2852,9 +2852,9 @@
           "head": "Warum dauert das Eintragen so lange? Kalorien per Sprache und Foto",
           "body": [
             "Der häufigste Grund, mit dem Kalorienzählen aufzuhören, ist Langeweile: jedes Lebensmittel suchen, den richtigen Eintrag wählen, Gramm schätzen. Studien zeigen immer wieder, dass Menschen mit Ernährungsprotokoll mehr abnehmen — schwer ist, es über Wochen durchzuhalten.",
-            "In Suu trägst du eine Mahlzeit in einem Satz ein: „Mittags eine halbe Portion Spätzle mit Rahmsoße und eine Apfelschorle.“ Die KI trennt Essen und Getränk und erfasst Kalorien, Makros und den Hydrationsbeitrag der Schorle auf einmal. Mit Premium fotografierst du einfach den Teller. Die Sprache wird vom Betriebssystem deines Telefons in Text umgewandelt — die Aufnahme geht nie an Suus Server —, und Fotos von Mahlzeiten werden nicht dauerhaft gespeichert."
+            "In Suu trägst du eine Mahlzeit in einem Satz ein: „Mittags eine halbe Portion Spätzle mit Rahmsoße und eine Apfelschorle.“ Die KI trennt Essen und Getränk und erfasst Kalorien, Makros und den Hydrationsbeitrag der Schorle auf einmal. Oder du fotografierst einfach den Teller. Die Sprache wird vom Betriebssystem deines Telefons in Text umgewandelt — die Aufnahme geht nie an Suus Server —, und Fotos von Mahlzeiten werden nicht dauerhaft gespeichert."
           ],
-          "callout": "<strong>Gratis:</strong> drei KI-Analysen pro Tag (Sprache oder Text). <strong>Premium:</strong> Fotoanalyse und unbegrenzte Analysen — sieben Tage kostenlos testen. Mehr dazu: <a href='/blog/de/kalorienzaehlen-per-foto.html'>Kalorienzählen per Foto</a> · <a href='/blog/de/makroberechnung.html'>Makros berechnen</a> · <a href='/blog/de/kaloriendefizit.html'>Kaloriendefizit verstehen</a>"
+          "callout": "<strong>Gratis:</strong> täglich KI-Mahlzeitenanalysen (Foto, Text oder Sprache). <strong>Premium:</strong> unbegrenzte Analysen — im Jahresabo sieben Tage kostenlos testen. Mehr dazu: <a href='/blog/de/kalorienzaehlen-per-foto.html'>Kalorienzählen per Foto</a> · <a href='/blog/de/makroberechnung.html'>Makros berechnen</a> · <a href='/blog/de/kaloriendefizit.html'>Kaloriendefizit verstehen</a>"
         },
         {
           "head": "Welche Yazio-Alternative zeichnet auch Läufe und Training auf?",
@@ -2891,7 +2891,7 @@
       },
       "cta": {
         "head": "Kalorien, Trinken und Training — in einer App",
-        "sub": "Kostenlos für iOS und Android · 3 KI-Analysen pro Tag gratis · Premium 7 Tage kostenlos",
+        "sub": "Kostenlos für iOS und Android · täglich kostenlose KI-Analysen · Premium im Jahresabo 7 Tage kostenlos",
         "button": "Suu kostenlos laden"
       },
       "faq": [
@@ -2901,7 +2901,7 @@
         },
         {
           "q": "Ist Yazio kostenlos?",
-          "a": "Yazio lässt sich kostenlos laden, und das Basis-Tracking ist in der Gratis-Version enthalten; der Großteil der Rezepte und Pläne erfordert aber PRO. Die Gratis-Version von Suu ist nicht befristet: Trinktracking, GPS-Training, die Apple-Watch-App und drei KI-Analysen pro Tag bleiben dauerhaft kostenlos."
+          "a": "Yazio lässt sich kostenlos laden, und das Basis-Tracking ist in der Gratis-Version enthalten; der Großteil der Rezepte und Pläne erfordert aber PRO. Die Gratis-Version von Suu ist nicht befristet: Trinktracking, GPS-Training, die Apple-Watch-App und tägliche KI-Mahlzeitenanalysen bleiben dauerhaft kostenlos."
         },
         {
           "q": "Gibt es eine App wie Yazio, die auch das Trinken richtig erfasst?",
@@ -2992,7 +2992,7 @@
           {
             "name": "Suu",
             "tag": "se vuoi calorie, acqua e allenamento in un'unica app",
-            "body": "Gratis su iOS e Android. Detta o scrivi il pasto — «un piatto di pasta al pomodoro, un'insalata e un caffè» — e l'IA ricava calorie, proteine, carboidrati e grassi in pochi secondi, contando il caffè anche come bevanda. Con Premium basta una foto del piatto. La vera differenza rispetto a Yazio è l'integrazione: Suu gestisce 91 bevande con il proprio <a href='/blog/it/il-caffe-conta-come-acqua.html'>fattore di idratazione</a>, registra corse, camminate e uscite in bici in tempo reale con il GPS sulla mappa, e le tre cose si alimentano a vicenda — una corsa alza l'obiettivo d'acqua, un pasto salato o ricco di proteine aggiunge l'acqua per la digestione. Il piano gratuito include tre analisi IA al giorno e l'app per Apple Watch è gratuita. Limiti onesti: database di prodotti di marca più piccolo di MyFitnessPal, nessuna libreria di ricette, nessun timer per il digiuno. <a href='/app?src=yazio-alt-ranked'><strong>Scarica Suu gratis →</strong></a>"
+            "body": "Gratis su iOS e Android. Detta o scrivi il pasto — «un piatto di pasta al pomodoro, un'insalata e un caffè» — e l'IA ricava calorie, proteine, carboidrati e grassi in pochi secondi, contando il caffè anche come bevanda. Oppure basta una foto del piatto. La vera differenza rispetto a Yazio è l'integrazione: Suu gestisce 91 bevande con il proprio <a href='/blog/it/il-caffe-conta-come-acqua.html'>fattore di idratazione</a>, registra corse, camminate e uscite in bici in tempo reale con il GPS sulla mappa, e le tre cose si alimentano a vicenda — una corsa alza l'obiettivo d'acqua, un pasto salato o ricco di proteine aggiunge l'acqua per la digestione. Il piano gratuito include analisi IA ogni giorno (foto, testo o voce) e l'app per Apple Watch è gratuita. Limiti onesti: database di prodotti di marca più piccolo di MyFitnessPal, nessuna libreria di ricette, nessun timer per il digiuno. <a href='/app?src=yazio-alt-ranked'><strong>Scarica Suu gratis →</strong></a>"
           },
           {
             "name": "FatSecret",
@@ -3097,7 +3097,7 @@
             "label": "Calorie dalla foto",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Gratis (quota giornaliera)",
                 "cls": "yes"
               },
               {
@@ -3387,7 +3387,7 @@
             "label": "Cosa resta nel piano gratuito",
             "cells": [
               {
-                "text": "Acqua, allenamenti GPS, 3 analisi IA al giorno",
+                "text": "Acqua, allenamenti GPS, analisi IA giornaliere",
                 "cls": "yes"
               },
               {
@@ -3433,9 +3433,9 @@
           "head": "Perché registrare i pasti richiede così tanto? Calorie con la voce e con la foto",
           "body": [
             "Il primo motivo per cui si smette di contare le calorie è la noia: cercare ogni alimento, scegliere la voce giusta, stimare i grammi. Gli studi mostrano costantemente che chi tiene un diario alimentare perde più peso; la parte difficile è continuare per settimane.",
-            "In Suu registri un pasto con una frase: «A pranzo mezza porzione di lasagne e un bicchiere d'acqua frizzante.» L'IA separa il cibo dalla bevanda e registra calorie, macro e contributo idrico in un colpo solo. Con Premium basta fotografare il piatto. La voce viene trascritta dal sistema operativo del telefono — l'audio non viene mai inviato ai server di Suu — e le foto dei pasti non vengono conservate."
+            "In Suu registri un pasto con una frase: «A pranzo mezza porzione di lasagne e un bicchiere d'acqua frizzante.» L'IA separa il cibo dalla bevanda e registra calorie, macro e contributo idrico in un colpo solo. Oppure basta fotografare il piatto. La voce viene trascritta dal sistema operativo del telefono — l'audio non viene mai inviato ai server di Suu — e le foto dei pasti non vengono conservate."
           ],
-          "callout": "<strong>Gratis:</strong> tre analisi IA al giorno (voce o testo). <strong>Premium:</strong> analisi da foto e analisi illimitate — prova gratuita di 7 giorni. Approfondisci: <a href='/blog/it/conteggio-calorie-con-foto.html'>conteggio calorie con foto</a> · <a href='/blog/it/calcolo-macro.html'>calcolo dei macro</a> · <a href='/blog/it/deficit-calorico.html'>il deficit calorico</a>"
+          "callout": "<strong>Gratis:</strong> analisi IA dei pasti ogni giorno (foto, testo o voce). <strong>Premium:</strong> analisi illimitate — il piano annuale ha 7 giorni di prova gratuita. Approfondisci: <a href='/blog/it/conteggio-calorie-con-foto.html'>conteggio calorie con foto</a> · <a href='/blog/it/calcolo-macro.html'>calcolo dei macro</a> · <a href='/blog/it/deficit-calorico.html'>il deficit calorico</a>"
         },
         {
           "head": "Quale alternativa a Yazio registra anche corse e allenamenti?",
@@ -3472,7 +3472,7 @@
       },
       "cta": {
         "head": "Calorie, acqua e allenamento — in un'unica app",
-        "sub": "Gratis su iOS e Android · 3 analisi IA gratuite al giorno · Premium gratis per 7 giorni",
+        "sub": "Gratis su iOS e Android · Analisi IA gratuite ogni giorno · Premium annuale gratis per 7 giorni",
         "button": "Scarica Suu gratis"
       },
       "faq": [
@@ -3482,7 +3482,7 @@
         },
         {
           "q": "Yazio è gratis?",
-          "a": "Yazio si scarica gratis e il tracciamento di base è nel piano gratuito, ma gran parte di ricette e piani richiede PRO. Il piano gratuito di Suu non scade: tracciamento dell'acqua, allenamenti GPS, l'app per Apple Watch e tre analisi IA al giorno restano gratuiti per sempre."
+          "a": "Yazio si scarica gratis e il tracciamento di base è nel piano gratuito, ma gran parte di ricette e piani richiede PRO. Il piano gratuito di Suu non scade: tracciamento dell'acqua, allenamenti GPS, l'app per Apple Watch e le analisi IA giornaliere dei pasti restano gratuiti per sempre."
         },
         {
           "q": "Un caffè conta come acqua?",
@@ -3573,7 +3573,7 @@
           {
             "name": "Suu",
             "tag": "якщо потрібні калорії, вода й тренування в одному застосунку",
-            "body": "Безкоштовно на iOS та Android. Продиктуй або напиши, що з'їв, — і ШІ за секунди визначить калорії, білки, жири й вуглеводи, а чай чи каву додатково зарахує як напій. У Premium достатньо сфотографувати тарілку. Головна відмінність від Yazio — зв'язка: Suu враховує 91 напій із власним <a href='/blog/uk/chy-rakhuyetsya-kava-yak-voda.html'>коефіцієнтом гідратації</a>, записує біг, ходьбу й велопоїздки за GPS на карті в реальному часі, і все це пов'язане — пробіжка підвищує норму води, солона чи білкова страва додає воду на травлення. У безкоштовному тарифі — три аналізи ШІ на день, застосунок для Apple Watch теж безкоштовний. Чесні межі: база брендових продуктів менша, ніж у MyFitnessPal, немає бібліотеки рецептів і таймера голодування, а українська локалізація застосунку в планах; поки що зручно користуватися англійською версією інтерфейсу. <a href='/app?src=yazio-alt-ranked'><strong>Завантажити Suu безкоштовно →</strong></a>"
+            "body": "Безкоштовно на iOS та Android. Продиктуй або напиши, що з'їв, — і ШІ за секунди визначить калорії, білки, жири й вуглеводи, а чай чи каву додатково зарахує як напій. Або достатньо сфотографувати тарілку. Головна відмінність від Yazio — зв'язка: Suu враховує 91 напій із власним <a href='/blog/uk/chy-rakhuyetsya-kava-yak-voda.html'>коефіцієнтом гідратації</a>, записує біг, ходьбу й велопоїздки за GPS на карті в реальному часі, і все це пов'язане — пробіжка підвищує норму води, солона чи білкова страва додає воду на травлення. У безкоштовному тарифі — щоденний ШІ-аналіз (фото, текст або голос), застосунок для Apple Watch теж безкоштовний. Чесні межі: база брендових продуктів менша, ніж у MyFitnessPal, немає бібліотеки рецептів і таймера голодування, а українська локалізація застосунку в планах; поки що зручно користуватися англійською версією інтерфейсу. <a href='/app?src=yazio-alt-ranked'><strong>Завантажити Suu безкоштовно →</strong></a>"
           },
           {
             "name": "FatSecret",
@@ -3678,7 +3678,7 @@
             "label": "Калорії за фотографією",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Безкоштовно (денний ліміт)",
                 "cls": "yes"
               },
               {
@@ -3968,7 +3968,7 @@
             "label": "Що лишається в безкоштовному тарифі",
             "cells": [
               {
-                "text": "Вода, GPS-тренування, 3 аналізи ШІ на день",
+                "text": "Вода, GPS-тренування, щоденний ШІ-аналіз",
                 "cls": "yes"
               },
               {
@@ -4014,9 +4014,9 @@
           "head": "Чому записувати їжу так довго? Підрахунок калорій голосом і за фото",
           "body": [
             "Головна причина, з якої кидають рахувати калорії, — нудьга: шукати кожен продукт, обирати правильний запис, вгадувати грами. Дослідження раз у раз показують, що ті, хто веде харчовий щоденник, худнуть більше; важко лише протриматися тижнями.",
-            "У Suu страва записується однією фразою, наприклад: тарілка борщу зі сметаною, скибка житнього хліба і склянка узвару. ШІ відокремлює їжу від напою й одразу записує калорії, макроси та внесок напою у водний баланс. У Premium достатньо сфотографувати тарілку. Мовлення перетворює на текст операційна система телефона — аудіо ніколи не надсилається на сервери Suu, — а фотографії страв не зберігаються постійно."
+            "У Suu страва записується однією фразою, наприклад: тарілка борщу зі сметаною, скибка житнього хліба і склянка узвару. ШІ відокремлює їжу від напою й одразу записує калорії, макроси та внесок напою у водний баланс. Або достатньо сфотографувати тарілку. Мовлення перетворює на текст операційна система телефона — аудіо ніколи не надсилається на сервери Suu, — а фотографії страв не зберігаються постійно."
           ],
-          "callout": "<strong>Безкоштовно:</strong> три аналізи ШІ на день (голосом або текстом). <strong>Premium:</strong> аналіз за фото й безлімітні аналізи — 7 днів безкоштовно. Докладніше: <a href='/blog/uk/pidrakhunok-kaloriy-za-foto.html'>підрахунок калорій за фото</a> · <a href='/blog/uk/rozrakhunok-makrosiv.html'>розрахунок макросів</a> · <a href='/blog/uk/defitsyt-kaloriy.html'>дефіцит калорій</a>"
+          "callout": "<strong>Безкоштовно:</strong> ШІ-аналіз страв щодня (фото, текст або голос). <strong>Premium:</strong> безлімітні аналізи — річний Premium 7 днів безкоштовно. Докладніше: <a href='/blog/uk/pidrakhunok-kaloriy-za-foto.html'>підрахунок калорій за фото</a> · <a href='/blog/uk/rozrakhunok-makrosiv.html'>розрахунок макросів</a> · <a href='/blog/uk/defitsyt-kaloriy.html'>дефіцит калорій</a>"
         },
         {
           "head": "Який аналог Yazio записує ще й пробіжки та тренування?",
@@ -4053,7 +4053,7 @@
       },
       "cta": {
         "head": "Калорії, вода й тренування — в одному застосунку",
-        "sub": "Безкоштовно на iOS та Android · 3 аналізи ШІ на день безкоштовно · Premium 7 днів безкоштовно",
+        "sub": "Безкоштовно на iOS та Android · безкоштовний ШІ-аналіз щодня · річний Premium 7 днів безкоштовно",
         "button": "Завантажити Suu безкоштовно"
       },
       "faq": [
@@ -4063,11 +4063,11 @@
         },
         {
           "q": "Чи безкоштовний Yazio?",
-          "a": "Yazio можна завантажити безкоштовно, базовий облік калорій входить у безкоштовний тариф, але більша частина рецептів і планів потребує PRO. Безкоштовний тариф Suu не обмежений у часі: облік води, GPS-тренування, застосунок для Apple Watch і три аналізи ШІ на день залишаються безкоштовними назавжди."
+          "a": "Yazio можна завантажити безкоштовно, базовий облік калорій входить у безкоштовний тариф, але більша частина рецептів і планів потребує PRO. Безкоштовний тариф Suu не обмежений у часі: облік води, GPS-тренування, застосунок для Apple Watch і щоденний ШІ-аналіз страв залишаються безкоштовними назавжди."
         },
         {
           "q": "Чи є Suu українською мовою?",
-          "a": "Сайт доступний українською, а сам застосунок наразі виходить сімома мовами — турецькою, англійською, арабською, німецькою, італійською, російською та гінді. Українська локалізація застосунку в планах; поки що зручно користуватися англійською версією інтерфейсу."
+          "a": "Сайт доступний українською, а сам застосунок наразі виходить дев'ятьма мовами — турецькою, англійською, арабською, російською, німецькою, італійською, гінді, іспанською та французькою. Українська локалізація застосунку в планах; поки що зручно користуватися англійською версією інтерфейсу."
         },
         {
           "q": "Як перенести дані з Yazio в інший застосунок?",
@@ -4153,7 +4153,7 @@
           {
             "name": "Suu",
             "tag": "si tu veux calories, eau et sport dans une seule app",
-            "body": "Gratuite sur iOS et Android, en français. Dicte ou écris ton repas — « une assiette de pâtes bolognaise, une salade et un café » — et l'IA en tire les calories, les protéines, les glucides et les lipides en quelques secondes, en comptant aussi le café comme boisson. Avec Premium, une photo de l'assiette suffit. La vraie différence avec Yazio, c'est l'intégration : Suu gère 91 boissons avec leur propre <a href='/blog/en/coffee-tea-hydration.html'>facteur d'hydratation</a>, enregistre les courses, marches et sorties à vélo en direct avec le GPS sur la carte, et les trois s'alimentent — une course augmente l'objectif d'eau, un repas salé ou riche en protéines ajoute l'eau de digestion. La version gratuite inclut trois analyses IA par jour et l'app Apple Watch est gratuite. Limites honnêtes : base de produits de marque plus petite que MyFitnessPal, pas de bibliothèque de recettes, pas de minuteur de jeûne. <a href='/app?src=yazio-alt-ranked'><strong>Télécharger Suu gratuitement →</strong></a>"
+            "body": "Gratuite sur iOS et Android, en français. Dicte ou écris ton repas — « une assiette de pâtes bolognaise, une salade et un café » — et l'IA en tire les calories, les protéines, les glucides et les lipides en quelques secondes, en comptant aussi le café comme boisson. Sinon, une photo de l'assiette suffit. La vraie différence avec Yazio, c'est l'intégration : Suu gère 91 boissons avec leur propre <a href='/blog/en/coffee-tea-hydration.html'>facteur d'hydratation</a>, enregistre les courses, marches et sorties à vélo en direct avec le GPS sur la carte, et les trois s'alimentent — une course augmente l'objectif d'eau, un repas salé ou riche en protéines ajoute l'eau de digestion. La version gratuite inclut des analyses IA chaque jour (photo, texte ou voix) et l'app Apple Watch est gratuite. Limites honnêtes : base de produits de marque plus petite que MyFitnessPal, pas de bibliothèque de recettes, pas de minuteur de jeûne. <a href='/app?src=yazio-alt-ranked'><strong>Télécharger Suu gratuitement →</strong></a>"
           },
           {
             "name": "FatSecret",
@@ -4258,7 +4258,7 @@
             "label": "Calories par photo",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Gratuit (quota quotidien)",
                 "cls": "yes"
               },
               {
@@ -4548,7 +4548,7 @@
             "label": "Ce qui reste dans la version gratuite",
             "cells": [
               {
-                "text": "Eau, séances GPS, 3 analyses IA par jour",
+                "text": "Eau, séances GPS, analyses IA quotidiennes",
                 "cls": "yes"
               },
               {
@@ -4594,9 +4594,9 @@
           "head": "Pourquoi noter ses repas prend-il autant de temps ? Calories à la voix et en photo",
           "body": [
             "La première raison d'abandonner le comptage des calories, c'est l'ennui : chercher chaque aliment, choisir la bonne entrée, estimer les grammes. Les études montrent régulièrement que les personnes qui tiennent un journal alimentaire perdent plus de poids ; le plus dur, c'est de continuer pendant des semaines.",
-            "Dans Suu, tu notes un repas en une phrase : « Au déjeuner, une demi-portion de lasagnes et un verre d'eau gazeuse. » L'IA sépare l'aliment de la boisson et enregistre calories, macros et apport en eau d'un coup. Avec Premium, il suffit de photographier l'assiette. La voix est transcrite par le système de ton téléphone — l'audio n'est jamais envoyé aux serveurs de Suu — et les photos de repas ne sont pas conservées."
+            "Dans Suu, tu notes un repas en une phrase : « Au déjeuner, une demi-portion de lasagnes et un verre d'eau gazeuse. » L'IA sépare l'aliment de la boisson et enregistre calories, macros et apport en eau d'un coup. Ou il suffit de photographier l'assiette. La voix est transcrite par le système de ton téléphone — l'audio n'est jamais envoyé aux serveurs de Suu — et les photos de repas ne sont pas conservées."
           ],
-          "callout": "<strong>Gratuit :</strong> trois analyses IA par jour (voix ou texte). <strong>Premium :</strong> analyse par photo et analyses illimitées — le forfait annuel commence par 7 jours d'essai gratuit. À lire aussi : <a href='/blog/fr/meilleure-application-calories.html'>la meilleure application calories</a> · <a href='/blog/fr/yazio-vs-myfitnesspal.html'>Yazio vs MyFitnessPal</a>"
+          "callout": "<strong>Gratuit :</strong> analyse IA des repas chaque jour (photo, texte ou voix). <strong>Premium :</strong> analyses illimitées — le forfait annuel commence par 7 jours d'essai gratuit. À lire aussi : <a href='/blog/fr/meilleure-application-calories.html'>la meilleure application calories</a> · <a href='/blog/fr/yazio-vs-myfitnesspal.html'>Yazio vs MyFitnessPal</a>"
         },
         {
           "head": "Quelle alternative à Yazio enregistre aussi les courses et les entraînements ?",
@@ -4633,7 +4633,7 @@
       },
       "cta": {
         "head": "Calories, eau et sport — dans une seule app",
-        "sub": "Gratuit sur iOS et Android · 3 analyses IA gratuites par jour · Premium gratuit 7 jours avec le forfait annuel",
+        "sub": "Gratuit sur iOS et Android · Analyses IA gratuites chaque jour · Premium gratuit 7 jours avec le forfait annuel",
         "button": "Télécharger Suu gratuitement"
       },
       "faq": [
@@ -4643,7 +4643,7 @@
         },
         {
           "q": "Yazio est-elle gratuite ?",
-          "a": "Yazio se télécharge gratuitement et le suivi de base est dans la version gratuite, mais une grande partie des recettes et des plans demande PRO. La version gratuite de Suu n'expire pas : le suivi de l'eau, les séances GPS, l'app Apple Watch et trois analyses IA par jour restent gratuits pour toujours."
+          "a": "Yazio se télécharge gratuitement et le suivi de base est dans la version gratuite, mais une grande partie des recettes et des plans demande PRO. La version gratuite de Suu n'expire pas : le suivi de l'eau, les séances GPS, l'app Apple Watch et les analyses IA quotidiennes des repas restent gratuits pour toujours."
         },
         {
           "q": "Un café compte-t-il comme de l'eau ?",
@@ -4731,7 +4731,7 @@
           {
             "name": "Suu",
             "tag": "si quieres calorías, agua y ejercicio en una sola app",
-            "body": "Gratis en iOS y Android, en español. Dicta o escribe la comida — «un plato de paella, una ensalada y un café» — y la IA calcula calorías, proteínas, carbohidratos y grasas en segundos, contando también el café como bebida. Con Premium basta una foto del plato. La verdadera diferencia con Yazio es la integración: Suu gestiona 91 bebidas con su propio <a href='/blog/en/coffee-tea-hydration.html'>factor de hidratación</a>, graba carreras, caminatas y salidas en bici en directo con GPS sobre el mapa, y las tres cosas se alimentan entre sí — una carrera sube el objetivo de agua, una comida salada o rica en proteínas añade el agua de digestión. El plan gratis incluye tres análisis con IA al día y la app para Apple Watch es gratis. Límites honestos: base de productos de marca más pequeña que MyFitnessPal, sin biblioteca de recetas y sin temporizador de ayuno. <a href='/app?src=yazio-alt-ranked'><strong>Descargar Suu gratis →</strong></a>"
+            "body": "Gratis en iOS y Android, en español. Dicta o escribe la comida — «un plato de paella, una ensalada y un café» — y la IA calcula calorías, proteínas, carbohidratos y grasas en segundos, contando también el café como bebida. O basta una foto del plato. La verdadera diferencia con Yazio es la integración: Suu gestiona 91 bebidas con su propio <a href='/blog/en/coffee-tea-hydration.html'>factor de hidratación</a>, graba carreras, caminatas y salidas en bici en directo con GPS sobre el mapa, y las tres cosas se alimentan entre sí — una carrera sube el objetivo de agua, una comida salada o rica en proteínas añade el agua de digestión. El plan gratis incluye análisis con IA cada día (foto, texto o voz) y la app para Apple Watch es gratis. Límites honestos: base de productos de marca más pequeña que MyFitnessPal, sin biblioteca de recetas y sin temporizador de ayuno. <a href='/app?src=yazio-alt-ranked'><strong>Descargar Suu gratis →</strong></a>"
           },
           {
             "name": "FatSecret",
@@ -4836,7 +4836,7 @@
             "label": "Calorías por foto",
             "cells": [
               {
-                "text": "✓ Premium",
+                "text": "✓ Gratis (límite diario)",
                 "cls": "yes"
               },
               {
@@ -5126,7 +5126,7 @@
             "label": "Qué queda en el plan gratis",
             "cells": [
               {
-                "text": "Agua, entrenos con GPS, 3 análisis con IA al día",
+                "text": "Agua, entrenos con GPS, análisis con IA diarios",
                 "cls": "yes"
               },
               {
@@ -5172,9 +5172,9 @@
           "head": "¿Por qué registrar comidas lleva tanto tiempo? Calorías por voz y por foto",
           "body": [
             "El primer motivo para dejar de contar calorías es el aburrimiento: buscar cada alimento, elegir la entrada correcta, calcular los gramos. Los estudios muestran una y otra vez que quienes llevan un diario de comidas pierden más peso; lo difícil es seguir durante semanas.",
-            "En Suu registras una comida con una frase: «En la comida, media ración de lasaña y un vaso de agua con gas.» La IA separa la comida de la bebida y registra calorías, macros y aporte de agua de una vez. Con Premium basta con fotografiar el plato. La voz la transcribe el sistema de tu teléfono — el audio nunca se envía a los servidores de Suu — y las fotos de las comidas no se guardan."
+            "En Suu registras una comida con una frase: «En la comida, media ración de lasaña y un vaso de agua con gas.» La IA separa la comida de la bebida y registra calorías, macros y aporte de agua de una vez. O basta con fotografiar el plato. La voz la transcribe el sistema de tu teléfono — el audio nunca se envía a los servidores de Suu — y las fotos de las comidas no se guardan."
           ],
-          "callout": "<strong>Gratis:</strong> tres análisis con IA al día (voz o texto). <strong>Premium:</strong> análisis por foto y análisis ilimitados — el plan anual empieza con 7 días de prueba gratis. Lee también: <a href='/blog/es/mejor-app-contar-calorias.html'>la mejor app para contar calorías</a> · <a href='/blog/es/yazio-vs-myfitnesspal.html'>Yazio vs MyFitnessPal</a>"
+          "callout": "<strong>Gratis:</strong> análisis de comidas con IA cada día (foto, texto o voz). <strong>Premium:</strong> análisis ilimitados — el plan anual empieza con 7 días de prueba gratis. Lee también: <a href='/blog/es/mejor-app-contar-calorias.html'>la mejor app para contar calorías</a> · <a href='/blog/es/yazio-vs-myfitnesspal.html'>Yazio vs MyFitnessPal</a>"
         },
         {
           "head": "¿Qué alternativa a Yazio graba también carreras y entrenamientos?",
@@ -5211,7 +5211,7 @@
       },
       "cta": {
         "head": "Calorías, agua y ejercicio — en una sola app",
-        "sub": "Gratis en iOS y Android · 3 análisis con IA gratis al día · Premium gratis 7 días con el plan anual",
+        "sub": "Gratis en iOS y Android · Análisis con IA gratis cada día · Premium gratis 7 días con el plan anual",
         "button": "Descargar Suu gratis"
       },
       "faq": [
@@ -5221,7 +5221,7 @@
         },
         {
           "q": "¿Yazio es gratis?",
-          "a": "Yazio se descarga gratis y el registro básico está en el plan gratuito, pero gran parte de las recetas y planes requiere PRO. El plan gratis de Suu no caduca: el registro de agua, los entrenamientos con GPS, la app para Apple Watch y tres análisis con IA al día siguen siendo gratis para siempre."
+          "a": "Yazio se descarga gratis y el registro básico está en el plan gratuito, pero gran parte de las recetas y planes requiere PRO. El plan gratis de Suu no caduca: el registro de agua, los entrenamientos con GPS, la app para Apple Watch y los análisis diarios de comidas con IA siguen siendo gratis para siempre."
         },
         {
           "q": "¿Un café cuenta como agua?",
