@@ -126,7 +126,8 @@ def build_jsonld(lang: str, data: dict, facts: dict) -> str:
                 {"@type": "PropertyValue", "name": "beverages", "value": str(n["beverages"])},
                 {"@type": "PropertyValue", "name": "sportActivities", "value": str(n["sport_activities"])},
                 {"@type": "PropertyValue", "name": "languages", "value": str(facts["languages"]["count"])},
-                {"@type": "PropertyValue", "name": "freeAiAnalysesPerDay", "value": str(n["free_ai_analyses_per_day"])},
+            ] + ([{"@type": "PropertyValue", "name": "freeAiAnalysesPerDay", "value": str(n["free_ai_analyses_per_day"])}]
+                 if n.get("free_ai_analyses_per_day") else []) + [
                 {"@type": "PropertyValue", "name": "freeTrialDays", "value": str(n["free_trial_days"])},
             ] + ([{"@type": "PropertyValue", "name": "appleWatch", "value": watch_value}] if watch_value else []),
         }

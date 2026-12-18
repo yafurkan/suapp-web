@@ -1,6 +1,6 @@
 {
   "_comment": "Suu'nun TEK DOĞRULUK KAYNAĞI. Sitedeki her sayfa, llms.txt ailesi, JSON-LD ve ai-plugin.json bu dosyadan beslenir. Bir bilgi değişince ÖNCE burası güncellenir, sonra scripts/check-facts.py çalıştırılır.",
-  "_updated": "2026-12-01",
+  "_updated": "2026-12-18",
   "_schema_version": 1,
   "identity": {
     "name": "Suu",
@@ -152,19 +152,20 @@
     "sport_activities_qualifier": "yaklaşık",
     "hydration_score_range": "0-100",
     "nutrition_score_range": "1-100",
-    "free_ai_analyses_per_day": 3,
+    "free_ai_analyses_per_day": null,
     "free_trial_days": 7,
     "league_max_friends": 4,
-    "_rating_comment": "Her puan kendi mağazasına atfedilir. AggregateRating şeması yalnızca sayımı doğrulanmış mağaza için basılır; count null ise o platformun app node'unda aggregateRating hiç yer almaz. Blended/tek rakam kullanmak yasak — görünür metin de mağazayı adıyla söylemek zorunda.",
-    "rating_google_play": 4.9,
-    "rating_count_google_play": 2847,
+    "_rating_comment": "Her puan kendi mağazasına atfedilir. AggregateRating şeması yalnızca sayımı doğrulanmış mağaza için basılır; count null ise o platformun app node'unda aggregateRating hiç yer almaz. Blended/tek rakam kullanmak yasak — görünür metin de mağazayı adıyla söylemek zorunda. 2026-12-18: sitede 4.9★/2.847 yazıyordu, Google Play'de gerçek puan 4,5★/6 değerlendirmeydi. Değişen puan sitede sabit yazılmaz; görünür metin 'Google Play ve App Store'da yayında' der ve okuru mağazaya yönlendirir. Puan alanları bu yüzden null (AggregateRating basılmaz).",
+    "rating_google_play": null,
+    "rating_count_google_play": null,
     "rating_app_store": null,
     "rating_count_app_store": null,
     "min_ios": "15.0",
     "min_android": "8.0",
     "badges_min": 50,
     "free_friends_max": 4,
-    "_free_friends_comment": "Ücretsiz hesapta arkadaş sınırı 4 (uygulama metni 'Friend limit reached (4/4)', SuuRemoteConfig ile değişebilir). league_max_friends eski ad — lig değil arkadaş sınırı."
+    "_free_friends_comment": "Ücretsiz hesapta arkadaş sınırı 4 (uygulama metni 'Friend limit reached (4/4)', SuuRemoteConfig ile değişebilir). league_max_friends eski ad — lig değil arkadaş sınırı.",
+    "_free_ai_comment": "2026-12-18: Ücretsiz yapay zekâ hakkı sunucuda sayılır ve değişebilir; sitede sayı yazılmaz, 'her gün ücretsiz yapay zekâ öğün analizi (fotoğraf, yazı veya ses)' diye anlatılır. Fotoğrafla analiz ücretsiz planda da var ve aynı günlük haktan düşer; yeni hesaplar ilk 3 gün daha fazla hak alır; Premium'da günlük sınır kalkar (fotoğrafta günlük adil kullanım tavanı var). Kaynak: Suu Güncelleme Raporu, 17 Ara 2026."
   },
   "pillars": [
     {
@@ -564,13 +565,12 @@
   },
   "pricing": {
     "free_tier": {
-      "tr": "Temel su ve hidrasyon takibi, günde 3 ücretsiz AI analizi, Apple Health / Health Connect senkronu — her zaman ücretsiz.",
-      "en": "Core water and hydration tracking, 3 free AI analyses per day, Apple Health / Health Connect sync — free forever.",
-      "_note": "Ücretsiz: su + maden suyu kaydı, GPS'li antrenman, Lider Tablosu + dürtme, seri + koruma, rozetler, günde 3 AI kullanımı (Suui sohbeti ve yazılı/sesli öğün analizi ORTAK kota; firebase FREE_COACH_MESSAGE_LIMIT=3). Premium: fotoğrafla analiz, 89 içeceklik liste, ligler, sınırsız AI. Kaynak: newsuu kodu, 2026-09-27. Ücretsiz ayrıca: ana ekran widget'ları (tek dokunuşla su), Apple Watch uygulaması, Live Activities/Dynamic Island. Premium: Siri ile su ekleme (SiriShortcutsView + IntentHandler kapısı, 2026-09-15)."
+      "tr": "Temel su ve hidrasyon takibi, her gün ücretsiz yapay zekâ öğün analizi (fotoğraf, yazı veya ses), Apple Health / Health Connect senkronu — her zaman ücretsiz.",
+      "en": "Core water and hydration tracking, free AI meal analysis every day (photo, text or voice), Apple Health / Health Connect sync — free forever.",
+      "_note": "2026-12-18 güncel: ücretsiz planda fotoğraf, yazı ve sesle yapay zekâ öğün analizi ile Suui koç mesajı her gün var (günlük hak sunucuda; sayı sitede yazılmaz). Önceki not (2026-09-27, artık geçersiz): günde 3 AI, fotoğraf Premium. Ücretsiz ayrıca: ana ekran widget'ları (tek dokunuşla su), Apple Watch uygulaması, Live Activities/Dynamic Island. Premium: Siri ile su ekleme (SiriShortcutsView + IntentHandler kapısı, 2026-09-15)."
     },
     "premium_unlocks": [
-      "Sınırsız yapay zekâ yemek analizi",
-      "Fotoğrafla yemek tanıma",
+      "Sınırsız yapay zekâ öğün analizi (fotoğraf, yazı, ses)",
       "Gelişmiş beslenme analizi",
       "Premium istatistikler",
       "Dinamik sindirim suyu bildirimleri",
@@ -578,27 +578,25 @@
       "Reklamsız kullanım",
       "91 içecekli listenin tamamı (su ve maden suyu ücretsiz; diğer 89 içecek Premium — Android'de canlı, iOS 2.0.38 ile)",
       "Özel arkadaş ligleri (haftalık Lider Tablosu ücretsiz)",
-      "Sınırsız Suui (AI asistan) mesajı — ücretsizde günde 3, yemek analiziyle ortak kota",
+      "Sınırsız Suui (AI asistan) mesajı — ücretsiz planda günlük hak var",
       "Siri ile sesli su ekleme (iOS)"
     ],
     "trial_days": 7,
     "_trial_scope": "Ücretsiz deneme (7 gün) YALNIZCA yıllık planda; aylık ve aile planında deneme yok — sahibi 2026-12-08 teyit etti, uygulama paywall kodu da denemeyi yalnızca yıllık pakette gösteriyor. Sitede denemeyi aylık/aile kartına veya Offer açıklamasına yazma. \"Denemede kredi kartı gerekmez / no credit card\" YAZMA (mağaza denemeleri ödeme yöntemi ister; 2026-12-08 sahibinin onayıyla kaldırıldı).",
-    "_updated_prices": "Sahibi 2026-10-03'te teyit etti: Türkiye fiyatları aylık ₺149,99, yıllık ₺1.199,99, aile (6 kişiye kadar) yıllık ₺2.399,99. Normal yıllık fiyat (₺2.400) ve %50 lansman indirimi değişmedi. Aile planı kişi sayısı 2026-12-01'de sahibi tarafından 6 olarak teyit edildi (uygulama paywall'u da 'Up to 6 people'; eski sitede yanlışlıkla 3 yazıyordu).",
+    "_updated_prices": "Sahibi 2026-10-03'te teyit etti: Türkiye fiyatları aylık ₺149,99, yıllık ₺1.199,99, aile (6 kişiye kadar) yıllık ₺2.399,99. 2026-12-18: sahibi yıllık planın hiç ₺2.400'den satılmadığını söyledi; üstü çizili ₺2.400 ve '%50 lansman indirimi' sitede YAZILMAZ. Aile planı kişi sayısı 2026-12-01'de sahibi tarafından 6 olarak teyit edildi (uygulama paywall'u da 'Up to 6 people'; eski sitede yanlışlıkla 3 yazıyordu).",
     "_price_scope": "price_try değerleri YALNIZCA Türkiye mağaza fiyatıdır. Diğer ülkelerin fiyatı bilinmiyor: TRY başka para birimine ÇEVRİLMEZ, USD/EUR/SAR/RUB tutarı yazılmaz; TRY fiyatın yanına region_note, genel anlatımda currency_note kullanılır (mağaza fiyatı yerel para biriminde gösterir). Sayı biçimi dile göre: tr/de/it ₺1.199,99 · ru/uk ₺1 199,99 · en/ar/hi ₺1,199.99.",
     "plans": [
       {
         "id": "yearly",
         "price_try": 1199.99,
-        "regular_price_try": 2400,
-        "discount_percent": 50,
         "period": "P1Y",
         "label": {
           "tr": "Yıllık",
           "en": "Yearly"
         },
         "note": {
-          "tr": "Lansmana özel %50 indirim",
-          "en": "50% launch discount"
+          "tr": "İlk 7 gün ücretsiz",
+          "en": "First 7 days free"
         }
       },
       {
