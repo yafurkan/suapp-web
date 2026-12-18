@@ -1,5 +1,5 @@
 {
-  "_note": "Yapay zekâ sorusu rehberi #5 — 'kolayı nasıl bırakırım'. Sınır: davranış değişikliği planı; limitler ve takip kafein-seker-takibi'nde kalır. Rakamlar suu-facts.json → beverage_hydration (kola 0.6, zero 0.85, maden suyu 1.0, 10 g şeker → +100 ml). Kaynak URL'leri 2026-09-27'de doğrulandı. 2026-09-27 düzeltme: içecek listesi (su/maden suyu dışı) Premium — Android'de canlı, iOS 2.0.38'de; ücretsiz yol Suui sohbeti (günde 3 AI mesajı, analyzeNutrition ile ortak kota).",
+  "_note": "Yapay zekâ sorusu rehberi #5 — 'kolayı nasıl bırakırım'. Sınır: davranış değişikliği planı; limitler ve takip kafein-seker-takibi'nde kalır. Rakamlar suu-facts.json → beverage_hydration (kola 0.6, zero 0.85, maden suyu 1.0, 10 g şeker → +100 ml). Kaynak URL'leri 2026-09-27'de doğrulandı. 2026-09-27 düzeltme: içecek listesi (su/maden suyu dışı) Premium — Android'de canlı, iOS 2.0.38'de; ücretsiz yol Suui sohbeti (her gün AI mesaj hakkı — sayı yazılmaz, sunucuda tanımlı; analyzeNutrition ile ortak kota).",
   "kind": "guide",
   "cluster": "kolayi-birakmak",
   "published": "2026-09-27",
@@ -100,7 +100,7 @@
           {
             "feature": "Kolayı Suui'ye söyle",
             "where": "Ana ekrandaki <strong>Suui</strong> asistanı",
-            "solves": "\"Bir kutu kola içtim\" yazman ya da söylemen yeterli; kola, şekeri ve su hedefine etkisiyle birlikte kaydedilir. Ücretsiz planda günde 3 AI mesajı var — 1. haftanın \"ölç\" adımı için yeter."
+            "solves": "\"Bir kutu kola içtim\" yazman ya da söylemen yeterli; kola, şekeri ve su hedefine etkisiyle birlikte kaydedilir. Ücretsiz planda her gün AI koç mesajı hakkın var; 1. haftanın \"ölç\" adımında bunu kullanabilirsin. Premium'da sınır kalkar."
           },
           {
             "feature": "İçecek listesinden tek dokunuşla kaydet",
@@ -310,7 +310,7 @@
           {
             "feature": "Tell Suui about the soda",
             "where": "The <strong>Suui</strong> assistant on the home screen",
-            "solves": "Just type or say \"I had a can of Coke\"; it's logged with its sugar and its effect on your water goal. The free plan includes 3 AI messages a day — enough for week 1's \"measure\" step."
+            "solves": "Just type or say \"I had a can of Coke\"; it's logged with its sugar and its effect on your water goal. The free plan includes AI coach messages every day — use them for week 1's \"measure\" step; Premium removes the limit."
           },
           {
             "feature": "One-tap logging from the drink list",
@@ -520,7 +520,7 @@
           {
             "feature": "أخبر Suui بما شربت",
             "where": "مساعد <strong>Suui</strong> في الشاشة الرئيسية",
-            "solves": "يكفي أن تكتب أو تقول «شربت علبة كولا»؛ تُسجَّل مع سكرها وأثرها على هدف الماء. تتضمن الخطة المجانية 3 رسائل ذكاء اصطناعي يوميًا، وهذا يكفي لخطوة «قِس» في الأسبوع الأول."
+            "solves": "يكفي أن تكتب أو تقول «شربت علبة كولا»؛ تُسجَّل مع سكرها وأثرها على هدف الماء. تتضمن الخطة المجانية رسائل يومية إلى مدرب الذكاء الاصطناعي، ويمكنك استخدامها لخطوة «قِس» في الأسبوع الأول؛ ويزيل Premium الحد."
           },
           {
             "feature": "التسجيل بلمسة من قائمة المشروبات",
@@ -730,7 +730,7 @@
           {
             "feature": "Расскажите о газировке Suui",
             "where": "Ассистент <strong>Suui</strong> на главном экране",
-            "solves": "Достаточно написать или сказать «выпил банку колы» — напиток запишется вместе с сахаром и влиянием на норму воды. В бесплатном плане 3 AI-сообщения в день — этого хватит для шага «измерьте» первой недели."
+            "solves": "Достаточно написать или сказать «выпил банку колы» — напиток запишется вместе с сахаром и влиянием на норму воды. В бесплатном плане есть ежедневные сообщения AI-коучу — их можно использовать для шага «измерьте» первой недели; Premium снимает лимит."
           },
           {
             "feature": "Запись в одно касание из списка напитков",
@@ -940,7 +940,7 @@
           {
             "feature": "Erzähl Suui von der Cola",
             "where": "Der Assistent <strong>Suui</strong> auf dem Startbildschirm",
-            "solves": "Schreib oder sag einfach „Ich hatte eine Dose Cola“ – sie wird mit Zucker und Effekt auf dein Trinkziel eingetragen. Im kostenlosen Plan hast du 3 KI-Nachrichten pro Tag, genug für den Schritt „messen“ in Woche 1."
+            "solves": "Schreib oder sag einfach „Ich hatte eine Dose Cola“ – sie wird mit Zucker und Effekt auf dein Trinkziel eingetragen. Im kostenlosen Plan hast du täglich Nachrichten an den KI-Coach – nutze sie für den Schritt „messen“ in Woche 1; Premium hebt das Limit auf."
           },
           {
             "feature": "Mit einem Tipp aus der Getränkeliste eintragen",
@@ -1150,7 +1150,7 @@
           {
             "feature": "Racconta la bibita a Suui",
             "where": "L'assistente <strong>Suui</strong> nella schermata principale",
-            "solves": "Basta scrivere o dire «ho bevuto una lattina di cola»: viene registrata con lo zucchero e l'effetto sull'obiettivo d'acqua. Il piano gratuito include 3 messaggi AI al giorno, abbastanza per il passo «misura» della settimana 1."
+            "solves": "Basta scrivere o dire «ho bevuto una lattina di cola»: viene registrata con lo zucchero e l'effetto sull'obiettivo d'acqua. Il piano gratuito include ogni giorno messaggi al coach AI, da usare per il passo «misura» della settimana 1; Premium elimina il limite."
           },
           {
             "feature": "Registrazione in un tocco dalla lista bevande",
@@ -1360,7 +1360,7 @@
           {
             "feature": "Розкажи Suui про газований напій",
             "where": "Асистент <strong>Suui</strong> на головному екрані",
-            "solves": "Досить написати чи сказати «випив банку коли» — напій запишеться разом із цукром і впливом на норму води. У безкоштовному плані 3 AI-повідомлення на день — цього вистачить для кроку «виміряй» першого тижня."
+            "solves": "Досить написати чи сказати «випив банку коли» — напій запишеться разом із цукром і впливом на норму води. Безкоштовний план щодня включає повідомлення AI-коучу — використай їх для кроку «виміряй» першого тижня; Premium знімає ліміт."
           },
           {
             "feature": "Запис одним дотиком зі списку напоїв",
