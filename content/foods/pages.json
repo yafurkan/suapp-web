@@ -1,0 +1,3177 @@
+{
+ "_comment": "'Kaç kalori' sayfalarının metni (TR). Sayı YAZMA, yer tutucu kullan: {kcal} = ana yiyeceğin 100 gramı; {kcal@120} = 120 gramı; {kcal@50:KOD} = başka kaydın 50 gramı; '+' ile toplanır; {refuse:Uxxxxx} = USDA atık yüzdesi. Alanlar: kcal, prot, fat, cho, fib, sugar, salt, water. Değerler content/foods/data.json'dan (scripts/import-food-data.py). Üretici: scripts/build-food-pages.py",
+ "published": "2026-12-22",
+ "modified": "2026-12-22",
+ "hub": "kalori-cetveli.html",
+ "dir": "kac-kalori",
+ "pages": {
+  "yumurta": {
+   "name": "Yumurta",
+   "q": "Yumurta kaç kalori?",
+   "title": "Yumurta Kaç Kalori? Haşlanmış, Sahanda, 1 Adet",
+   "group": "kahvalti",
+   "code": "E111132",
+   "what": "haşlanmış yumurta",
+   "desc": "1 adet haşlanmış yumurta yaklaşık {kcal@50} kcal. Haşlanmış, sahanda ve çırpılmış yumurtanın kalorisi, beyazı ile sarısı arasındaki fark ve protein miktarı.",
+   "answer": "Orta boy bir haşlanmış yumurta (kabuksuz yaklaşık 50 g) {kcal@50} kcal ve {prot@50} g protein içerir. 100 gramı {kcal} kcal eder.",
+   "portions": [
+    [
+     "1 orta boy yumurta (kabuksuz)",
+     50
+    ],
+    [
+     "1 büyük yumurta (kabuksuz)",
+     60
+    ],
+    [
+     "2 orta boy yumurta",
+     100
+    ],
+    [
+     "3 orta boy yumurta",
+     150
+    ]
+   ],
+   "variants": [
+    [
+     "Haşlanmış yumurta",
+     "E111132"
+    ],
+    [
+     "Yağsız tavada yumurta",
+     "E111182"
+    ],
+    [
+     "Sahanda yumurta (yağda)",
+     "Y710142"
+    ],
+    [
+     "Çırpılmış yumurta (yağda)",
+     "Y720143"
+    ],
+    [
+     "Sadece beyazı, haşlanmış",
+     "E113132"
+    ],
+    [
+     "Sadece sarısı, haşlanmış",
+     "E112132"
+    ]
+   ],
+   "sections": [
+    [
+     "Farkı pişirme değil, yağ yaratıyor",
+     [
+      "Haşlanmış yumurtanın 100 gramı {kcal} kcal, sahanda yumurtanınki {kcal@100:Y710142} kcal. Aradaki fark tavaya koyduğun yağdan gelir. Yapışmaz tavada yağsız pişirirsen değer {kcal@100:E111182} kcal'de kalır.",
+      "Evde tereyağı ya da zeytinyağıyla pişiriyorsan yağı ayrıca say: 1 tatlı kaşığı (yaklaşık 9 g) zeytinyağı tek başına {kcal@9:Q120000} kcal."
+     ]
+    ],
+    [
+     "Beyazı mı, sarısı mı?",
+     [
+      "Yumurtanın kalorisinin büyük bölümü sarısında. Sarının 100 gramı {kcal@100:E112132} kcal, beyazın 100 gramı yalnızca {kcal@100:E113132} kcal. Protein ise ikisinde de var: 100 gram beyazda {prot@100:E113132} g, 100 gram sarıda {prot@100:E112132} g.",
+      "Yani sadece beyazını yemek kaloriyi çok düşürür, ama sarıdaki proteini de geride bırakır."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "2 haşlanmış yumurta kaç kalori?",
+     "Orta boy 2 haşlanmış yumurta (kabuksuz yaklaşık 100 g) {kcal@100} kcal ve {prot@100} g protein eder."
+    ],
+    [
+     "Sahanda yumurta kaç kalori?",
+     "Yağda pişmiş sahanda yumurtanın 100 gramı {kcal@100:Y710142} kcal. 2 yumurtalık bir sahan için yaklaşık {kcal@100:Y710142} kcal düşün; yağı bol koyarsan artar."
+    ],
+    [
+     "Yumurta beyazı kaç kalori?",
+     "Haşlanmış yumurta beyazının 100 gramı {kcal@100:E113132} kcal. Bir yumurtanın beyazı (yaklaşık 33 g) {kcal@33:E113132} kcal eder."
+    ]
+   ],
+   "related": [
+    "ekmek",
+    "beyaz-peynir",
+    "zeytin"
+   ]
+  },
+  "beyaz-peynir": {
+   "name": "Beyaz peynir",
+   "q": "Beyaz peynir kaç kalori?",
+   "title": "Beyaz Peynir Kaç Kalori? 1 Dilim ve 100 Gram",
+   "group": "kahvalti",
+   "code": "M052000",
+   "what": "inek sütünden tam yağlı beyaz peynir",
+   "desc": "1 kibrit kutusu (30 g) beyaz peynir yaklaşık {kcal@30} kcal. Beyaz peynir, koyun-keçi peyniri, mozzarella ve sarı peynirin kalorisi yan yana.",
+   "answer": "Bir kibrit kutusu kadar (yaklaşık 30 g) tam yağlı beyaz peynir {kcal@30} kcal ve {prot@30} g protein içerir. 100 gramı {kcal} kcal eder.",
+   "portions": [
+    [
+     "1 kibrit kutusu",
+     30
+    ],
+    [
+     "1 kalın dilim",
+     50
+    ],
+    [
+     "2 kibrit kutusu",
+     60
+    ]
+   ],
+   "variants": [
+    [
+     "Beyaz peynir (inek sütü, salamura, tam yağlı)",
+     "M052000"
+    ],
+    [
+     "Feta tipi (koyun-keçi sütü)",
+     "M012200"
+    ],
+    [
+     "Mozzarella",
+     "M032100"
+    ],
+    [
+     "Yarı sert sarı peynir (gouda, %48 yağ)",
+     "M402600"
+    ],
+    [
+     "Parmesan",
+     "M306400"
+    ],
+    [
+     "Ricotta (lor benzeri taze peynir)",
+     "M741600"
+    ]
+   ],
+   "sections": [
+    [
+     "Peynirde kaloriyi yağ ve su belirliyor",
+     [
+      "Peynir sertleştikçe suyu azalır, aynı gramda daha çok yağ ve protein kalır. Bu yüzden 100 gram beyaz peynir {kcal} kcal iken 100 gram yarı sert sarı peynir {kcal@100:M402600} kcal, parmesan {kcal@100:M306400} kcal.",
+      "Kaşar için ayrı bir kayıt bulamadık. Yapıca en yakın olan yarı sert sarı peyniri (gouda) tabloya koyduk; kaşarın ambalajındaki değeri esas al."
+     ]
+    ],
+    [
+     "Tuz tarafı",
+     [
+      "Salamura peynir tuzludur: bu kayıtta 100 gramda {salt} g tuz var, 30 gramlık bir parçada {salt@30} g. Peyniri yemeden önce suda bekletmek tuzunu azaltır, kalorisini kayda değer biçimde değiştirmez."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 dilim beyaz peynir kaç kalori?",
+     "Dilim kalınlığına bağlı: 30 gramlık ince bir dilim {kcal@30} kcal, 50 gramlık kalın bir dilim {kcal@50} kcal eder."
+    ],
+    [
+     "Light beyaz peynir kaç kalori?",
+     "Yağ oranı ürüne göre çok değiştiği için tek bir sayı yanıltıcı olur. Ambalajdaki 100 gram değerini kullan ve yediğin gramla çarp."
+    ],
+    [
+     "Kaşar mı, beyaz peynir mi daha kalorili?",
+     "Aynı gramda sarı peynirler daha kalorilidir. 30 gram yarı sert sarı peynir {kcal@30:M402600} kcal, 30 gram beyaz peynir {kcal@30} kcal eder."
+    ]
+   ],
+   "related": [
+    "yumurta",
+    "zeytin",
+    "ekmek"
+   ]
+  },
+  "zeytin": {
+   "name": "Zeytin",
+   "q": "Zeytin kaç kalori?",
+   "title": "Zeytin Kaç Kalori? 1 Adet, 5 Adet, 100 Gram",
+   "group": "kahvalti",
+   "code": "H520800",
+   "what": "salamura siyah zeytin (çekirdeksiz)",
+   "desc": "5 adet siyah zeytin yaklaşık {kcal@20} kcal. Siyah ve yeşil zeytinin 100 gram kalorisi, yağı ve tuzu; tane hesabıyla birlikte.",
+   "answer": "5 adet orta boy siyah zeytin (çekirdeksiz yaklaşık 20 g) {kcal@20} kcal eder. 100 gram zeytin eti {kcal} kcal ve {fat} g yağ içerir.",
+   "portions": [
+    [
+     "1 orta boy zeytin (çekirdeksiz)",
+     4
+    ],
+    [
+     "5 zeytin",
+     20
+    ],
+    [
+     "10 zeytin",
+     40
+    ],
+    [
+     "1 küçük kase",
+     60
+    ]
+   ],
+   "variants": [
+    [
+     "Siyah zeytin, salamura",
+     "H520800"
+    ],
+    [
+     "Yeşil zeytin",
+     "H510802"
+    ],
+    [
+     "Biber dolgulu yeşil zeytin",
+     "H510900"
+    ],
+    [
+     "Badem dolgulu yeşil zeytin",
+     "H511900"
+    ],
+    [
+     "Zeytinyağı",
+     "Q120000"
+    ]
+   ],
+   "sections": [
+    [
+     "Kalorisi yağından geliyor",
+     [
+      "Zeytin meyve sayılsa da kalorisinin neredeyse tamamı yağdandır: 100 gram siyah zeytinde {fat} g yağ, {prot} g protein var. Yine de zeytinyağının ({kcal@100:Q120000} kcal) çok altında, çünkü büyük bölümü su.",
+      "Üzerine gezdirdiğin zeytinyağını ayrıca say. 1 yemek kaşığı yağ {kcal@13.5:Q120000} kcal, yani 5 zeytinin dört katından fazla."
+     ]
+    ],
+    [
+     "Tane tane mi, gramla mı?",
+     [
+      "Zeytinin boyu türe göre çok değişir. Yukarıdaki adet hesabı çekirdeksiz 4 gramlık orta boy bir taneye göre. İri çeşitlerde bir tane 8 grama yaklaşabilir. Emin değilsen 10 zeytinin çekirdeğini ayıkla, bir kez tart; sonraki kahvaltılarda aynı sayıyı kullan.",
+      "Salamura zeytin tuzludur: 100 gramında {salt} g tuz var."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "10 zeytin kaç kalori?",
+     "Orta boy 10 siyah zeytin (çekirdeksiz yaklaşık 40 g) {kcal@40} kcal eder."
+    ],
+    [
+     "Yeşil zeytin mi siyah zeytin mi daha kalorili?",
+     "Birbirlerine yakınlar: 100 gram siyah zeytin {kcal} kcal, yeşil zeytin {kcal@100:H510802} kcal."
+    ],
+    [
+     "Dolgulu zeytin kaç kalori?",
+     "Dolguya bağlı. 100 gram biber dolgulu yeşil zeytin {kcal@100:H510900} kcal, badem dolgulu {kcal@100:H511900} kcal."
+    ]
+   ],
+   "related": [
+    "zeytinyagi",
+    "beyaz-peynir",
+    "yumurta"
+   ]
+  },
+  "ekmek": {
+   "name": "Ekmek",
+   "q": "Ekmek kaç kalori?",
+   "title": "1 Dilim Ekmek Kaç Kalori? Beyaz, Tam Buğday, Çavdar",
+   "group": "kahvalti",
+   "code": "B311000",
+   "what": "beyaz ekmek",
+   "desc": "1 ince dilim (25 g) beyaz ekmek yaklaşık {kcal@25} kcal. Beyaz, tam buğday, çavdar, tost ekmeği ve lavaşın kalorisi; yarım ve çeyrek ekmek hesabı.",
+   "answer": "Bir ince dilim (yaklaşık 25 g) beyaz ekmek {kcal@25} kcal eder. 100 gram beyaz ekmek {kcal} kcal, 100 gram tam buğday ekmeği {kcal@100:B111000} kcal.",
+   "portions": [
+    [
+     "1 ince dilim",
+     25
+    ],
+    [
+     "1 kalın dilim",
+     50
+    ],
+    [
+     "Çeyrek ekmek (200 g'lık somun)",
+     50
+    ],
+    [
+     "Yarım ekmek (200 g'lık somun)",
+     100
+    ]
+   ],
+   "variants": [
+    [
+     "Beyaz ekmek",
+     "B311000"
+    ],
+    [
+     "Tam buğday ekmeği",
+     "B111000"
+    ],
+    [
+     "Çavdar ekmeği",
+     "B221000"
+    ],
+    [
+     "Tam tahıllı ekmek",
+     "B101000"
+    ],
+    [
+     "Tost ekmeği",
+     "B314000"
+    ],
+    [
+     "Tost ekmeği, kızarmış",
+     "B314072"
+    ],
+    [
+     "Buğday lavaşı / yassı ekmek",
+     "B782100"
+    ]
+   ],
+   "sections": [
+    [
+     "Tam buğday neden daha düşük?",
+     [
+      "100 gram tam buğday ekmeği {kcal@100:B111000} kcal, beyaz ekmek {kcal} kcal. Farkın bir kısmı liften gelir (tam buğdayda {fib@100:B111000} g, beyazda {fib} g), bir kısmı da tam buğday ekmeğinin daha çok su tutmasından.",
+      "Yine de dilim kalınlığına dikkat et. 25 gramlık ince bir beyaz ekmek dilimi {kcal@25} kcal, 50 gramlık kalın bir tam buğday dilimi {kcal@50:B111000} kcal eder. Dilimi değil gramı karşılaştır."
+     ]
+    ],
+    [
+     "Kızartınca kalori artar mı?",
+     [
+      "Hayır, azalmaz da. Kızarmış tost ekmeğinin 100 gramı daha yüksek görünür ({kcal@100:B314072} kcal; kızarmamışı {kcal@100:B314000} kcal), çünkü dilim su kaybedip hafifler. Dilimin toplam kalorisi hemen hemen aynı kalır.",
+      "Asıl fark üstüne sürdüğünde: 1 tatlı kaşığı (10 g) tereyağı {kcal@10:Q611000} kcal, 1 tatlı kaşığı (10 g) bal {kcal@10:S120000} kcal."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Yarım ekmek kaç kalori?",
+     "200 gramlık bir somunun yarısı (100 g) {kcal@100} kcal eder. Somunun 250 gramsa yarısı {kcal@125} kcal."
+    ],
+    [
+     "1 dilim tam buğday ekmeği kaç kalori?",
+     "25 gramlık ince dilim {kcal@25:B111000} kcal, 50 gramlık kalın dilim {kcal@50:B111000} kcal eder."
+    ],
+    [
+     "Lavaş kaç kalori?",
+     "Buğday unundan yassı ekmeğin 100 gramı {kcal@100:B782100} kcal. 60 gramlık bir lavaş {kcal@60:B782100} kcal eder."
+    ]
+   ],
+   "related": [
+    "yumurta",
+    "beyaz-peynir",
+    "bal"
+   ]
+  },
+  "bal": {
+   "name": "Bal",
+   "q": "Bal kaç kalori?",
+   "title": "1 Kaşık Bal Kaç Kalori? Tatlı ve Yemek Kaşığı",
+   "group": "kahvalti",
+   "code": "S120000",
+   "what": "bal",
+   "desc": "1 tatlı kaşığı (10 g) bal yaklaşık {kcal@10} kcal, 1 yemek kaşığı (21 g) {kcal@21} kcal. Bal, şeker ve reçelin kalorisi yan yana.",
+   "answer": "1 tatlı kaşığı bal (yaklaşık 10 g) {kcal@10} kcal, 1 yemek kaşığı bal (yaklaşık 21 g) {kcal@21} kcal eder. 100 gramı {kcal} kcal.",
+   "portions": [
+    [
+     "1 çay kaşığı",
+     7
+    ],
+    [
+     "1 tatlı kaşığı",
+     10
+    ],
+    [
+     "1 yemek kaşığı",
+     21
+    ],
+    [
+     "Kahvaltılık küçük paket",
+     20
+    ]
+   ],
+   "variants": [
+    [
+     "Bal",
+     "S120000"
+    ],
+    [
+     "Toz şeker",
+     "S111000"
+    ],
+    [
+     "Reçel",
+     "S132000"
+    ],
+    [
+     "Fındık kreması",
+     "S145000"
+    ]
+   ],
+   "sections": [
+    [
+     "Bal mı, şeker mi?",
+     [
+      "Aynı gramda bal daha düşük: 100 gram bal {kcal} kcal, toz şeker {kcal@100:S111000} kcal. Sebep basit: balın bir kısmı sudur, toz şekerde ise su yoktur.",
+      "Kaşıkla ölçünce fark kapanır, çünkü bal ağırdır ve aynı kaşığa daha çok gram sığar. 1 tatlı kaşığı (10 g) bal {kcal@10} kcal, 2 küp şeker (yaklaşık 8 g) {kcal@8:S111000} kcal. Baldaki enerjinin çok büyük bölümü şekerden gelir: 100 gramında {sugar} g şeker var."
+     ]
+    ],
+    [
+     "Kaşık ölçüsü neden yanıltıyor?",
+     [
+      "Bal kaşığa yapışır ve kolayca tepeleme olur. En pratik yol kavanozu terazide sıfırlamak, balı alıp ekrandaki eksi değeri okumak. Bir kez yapınca kendi kaşığının kaç gram aldığını öğrenirsin."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 yemek kaşığı bal kaç kalori?",
+     "Yaklaşık 21 gram gelen bir yemek kaşığı bal {kcal@21} kcal eder."
+    ],
+    [
+     "Bal şekerden daha mı az kalorili?",
+     "Gram başına evet: 100 gramda bal {kcal} kcal, şeker {kcal@100:S111000} kcal. Kalorisi yine şekerden geldiği için günlük şeker hesabına bal da girer."
+    ],
+    [
+     "Reçel kaç kalori?",
+     "Reçelin 100 gramı {kcal@100:S132000} kcal, 1 tatlı kaşığı (10 g) {kcal@10:S132000} kcal eder."
+    ]
+   ],
+   "related": [
+    "ekmek",
+    "yulaf",
+    "yogurt"
+   ]
+  },
+  "yulaf": {
+   "name": "Yulaf",
+   "q": "Yulaf kaç kalori?",
+   "title": "Yulaf Kaç Kalori? 1 Kaşık, 40 Gram, 100 Gram",
+   "group": "kahvalti",
+   "code": "C133000",
+   "what": "kuru yulaf ezmesi",
+   "desc": "40 gram kuru yulaf ezmesi yaklaşık {kcal@40} kcal. Kaşık hesabı, sütlü ve sulu yulaf lapası, protein ve lif miktarı.",
+   "answer": "40 gram kuru yulaf ezmesi (yaklaşık 4 tepeleme yemek kaşığı) {kcal@40} kcal, {prot@40} g protein ve {fib@40} g lif içerir. 100 gramı {kcal} kcal eder.",
+   "portions": [
+    [
+     "1 tepeleme yemek kaşığı",
+     10
+    ],
+    [
+     "3 tepeleme yemek kaşığı",
+     30
+    ],
+    [
+     "4 tepeleme yemek kaşığı",
+     40
+    ],
+    [
+     "Büyük kase",
+     60
+    ]
+   ],
+   "variants": [
+    [
+     "Yulaf ezmesi, kuru",
+     "C133000"
+    ],
+    [
+     "Yulaf kepeği, kuru",
+     "C138000"
+    ],
+    [
+     "Sütlü yulaf lapası, şekersiz",
+     "X9A2100"
+    ],
+    [
+     "Suyla yulaf lapası, şekersiz",
+     "X9A2120"
+    ]
+   ],
+   "sections": [
+    [
+     "Kuru mu, pişmiş mi tartmalı?",
+     [
+      "Yulafı her zaman kuruyken tart. Pişince suyu çeker, 100 gramının kalorisi düşer: kuru ezme {kcal} kcal iken suyla pişmiş lapa {kcal@100:X9A2120} kcal. Toplam kalori değişmez, sadece ağırlığı artar.",
+      "En sık yapılan hata, pişmiş lapanın gramını kuru yulafın değeriyle çarpmak."
+     ]
+    ],
+    [
+     "Bir kase gerçekte kaç kalori?",
+     [
+      "40 g yulaf ve 1 su bardağı (200 ml) tam yağlı süt birlikte {kcal@40+kcal@206:M111300} kcal eder. Yarım muz (60 g) eklersen {kcal@40+kcal@206:M111300+kcal@60:F503100} kcal, üstüne 10 g ceviz ve 1 tatlı kaşığı bal koyarsan {kcal@40+kcal@206:M111300+kcal@60:F503100+kcal@10:H120100+kcal@10:S120000} kcal olur.",
+      "Suyla pişirirsen kase, sütün kalorisi kadar hafifler."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 yemek kaşığı yulaf kaç kalori?",
+     "Tepeleme bir yemek kaşığı yulaf ezmesi yaklaşık 10 gramdır ve {kcal@10} kcal eder."
+    ],
+    [
+     "Yulafta kaç gram protein var?",
+     "100 gram kuru yulaf ezmesinde {prot} g, 40 gramlık bir porsiyonda {prot@40} g protein var."
+    ],
+    [
+     "Sütlü yulaf kaç kalori?",
+     "Tam yağlı sütle pişmiş şekersiz yulaf lapasının 100 gramı {kcal@100:X9A2100} kcal. 250 gramlık bir kase {kcal@250:X9A2100} kcal eder."
+    ]
+   ],
+   "related": [
+    "sut",
+    "muz",
+    "bal"
+   ]
+  },
+  "sut": {
+   "name": "Süt",
+   "q": "Süt kaç kalori?",
+   "title": "1 Bardak Süt Kaç Kalori? Tam, Yarım Yağlı, Yağsız",
+   "group": "sut",
+   "code": "M111300",
+   "what": "tam yağlı süt (%3,5 yağ)",
+   "desc": "1 su bardağı (200 ml) tam yağlı süt yaklaşık {kcal@206} kcal. Tam yağlı, yarım yağlı ve yağsız sütün kalorisi, proteini ve yağı.",
+   "answer": "1 su bardağı (200 ml) tam yağlı süt {kcal@206} kcal, yarım yağlı süt {kcal@206:M111200} kcal, yağsız süt {kcal@206:M111100} kcal eder.",
+   "portions": [
+    [
+     "1 çay bardağı (100 ml)",
+     103
+    ],
+    [
+     "1 su bardağı (200 ml)",
+     206
+    ],
+    [
+     "1 kupa (300 ml)",
+     309
+    ],
+    [
+     "1 litre",
+     1030
+    ]
+   ],
+   "variants": [
+    [
+     "Tam yağlı süt (%3,5)",
+     "M111300"
+    ],
+    [
+     "Yarım yağlı süt (%1,5)",
+     "M111200"
+    ],
+    [
+     "Yağsız süt",
+     "M111100"
+    ],
+    [
+     "Laktozsuz tam yağlı süt",
+     "M114300"
+    ],
+    [
+     "Keçi sütü",
+     "M021000"
+    ],
+    [
+     "Koyun sütü",
+     "M011000"
+    ]
+   ],
+   "sections": [
+    [
+     "Yağ oranı değişince protein değişmiyor",
+     [
+      "Tam yağlıdan yarım yağlıya geçince bir bardakta {kcal@206} kcal'den {kcal@206:M111200} kcal'ye inersin. Protein ise neredeyse aynı kalır: 100 gramda tam yağlıda {prot} g, yarım yağlıda {prot@100:M111200} g, yağsızda {prot@100:M111100} g.",
+      "Laktozsuz süt de kaloride fark yaratmaz: laktoz parçalanmıştır, çıkarılmamıştır. Tam yağlısının 100 gramı {kcal@100:M114300} kcal."
+     ]
+    ],
+    [
+     "Sütlü içeceklerde asıl kalori nerede?",
+     [
+      "200 ml süt {kcal@206} kcal; içine attığın 2 küp şeker (8 g) {kcal@8:S111000} kcal daha ekler. Şekersiz sütlü kahvede de kalorinin tamamına yakını sütten gelir; sade kahvenin 100 gramı yalnızca {kcal@100:N410100} kcal.",
+      "Ağırlık notu: 100 ml süt yaklaşık 103 gramdır. Yukarıdaki bardaklar buna göre hesaplandı."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 bardak yarım yağlı süt kaç kalori?",
+     "200 ml yarım yağlı süt {kcal@206:M111200} kcal ve {prot@206:M111200} g protein içerir."
+    ],
+    [
+     "Laktozsuz süt daha mı az kalorili?",
+     "Hayır. Aynı yağ oranında kalorisi normal sütle aynıdır: 100 gram tam yağlı laktozsuz süt {kcal@100:M114300} kcal."
+    ],
+    [
+     "1 litre süt kaç kalori?",
+     "1 litre tam yağlı süt (yaklaşık 1030 g) {kcal@1030} kcal, yarım yağlısı {kcal@1030:M111200} kcal eder."
+    ]
+   ],
+   "related": [
+    "yogurt",
+    "ayran",
+    "yulaf"
+   ]
+  },
+  "yogurt": {
+   "name": "Yoğurt",
+   "q": "Yoğurt kaç kalori?",
+   "title": "Yoğurt Kaç Kalori? 1 Kase ve 1 Kaşık Yoğurt",
+   "group": "sut",
+   "code": "M141300",
+   "what": "tam yağlı sade yoğurt (%3,5 yağ)",
+   "desc": "1 kase (200 g) tam yağlı yoğurt yaklaşık {kcal@200} kcal. Tam yağlı, yarım yağlı, yağsız ve kremalı yoğurdun kalorisi ve proteini.",
+   "answer": "Bir kase (yaklaşık 200 g) tam yağlı sade yoğurt {kcal@200} kcal ve {prot@200} g protein içerir. 100 gramı {kcal} kcal eder.",
+   "portions": [
+    [
+     "1 yemek kaşığı",
+     20
+    ],
+    [
+     "1 küçük kase",
+     150
+    ],
+    [
+     "1 kase",
+     200
+    ],
+    [
+     "1 büyük kase",
+     300
+    ]
+   ],
+   "variants": [
+    [
+     "Tam yağlı yoğurt (%3,5)",
+     "M141300"
+    ],
+    [
+     "Yarım yağlı yoğurt (%1,5–1,8)",
+     "M141200"
+    ],
+    [
+     "Yağsız yoğurt",
+     "M141100"
+    ],
+    [
+     "Kremalı yoğurt (%10 yağ)",
+     "M141500"
+    ],
+    [
+     "Meyveli, şekerli, az yağlı yoğurt",
+     "M241100"
+    ]
+   ],
+   "sections": [
+    [
+     "Süzme yoğurt neden farklı?",
+     [
+      "Süzünce su gider, geriye daha yoğun yoğurt kalır. Süzme yoğurdun 100 gramında bu yüzden hem kalori hem protein daha yüksektir. Ne kadar süzüldüğü markadan markaya değiştiği için ambalajındaki değeri kullan.",
+      "Yağın etkisini görmek için: %10 yağlı kremalı yoğurdun 100 gramı {kcal@100:M141500} kcal, normal tam yağlı yoğurdun neredeyse iki katı."
+     ]
+    ],
+    [
+     "Meyveli yoğurtta şekere bak",
+     [
+      "Yağsız sade yoğurdun 100 gramı {kcal@100:M141100} kcal, şekerli meyveli az yağlı yoğurdunki {kcal@100:M241100} kcal. Fark eklenen şekerden gelir: ilkinde {sugar@100:M141100} g, ikincisinde {sugar@100:M241100} g şeker var.",
+      "Sade yoğurda 100 gram çilek eklersen yalnızca {kcal@100:F301100} kcal eklemiş olursun."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 kaşık yoğurt kaç kalori?",
+     "1 yemek kaşığı (yaklaşık 20 g) tam yağlı yoğurt {kcal@20} kcal eder."
+    ],
+    [
+     "Yağsız yoğurt kaç kalori?",
+     "100 gramı {kcal@100:M141100} kcal, 200 gramlık bir kasesi {kcal@200:M141100} kcal eder. Proteini tam yağlıdan düşük değildir: 100 gramda {prot@100:M141100} g."
+    ],
+    [
+     "Cacık kaç kalori?",
+     "Yoğurdun miktarına bağlı. 150 g tam yağlı yoğurt, 100 g salatalık ve su ile yapılan bir kase {kcal@150+kcal@100:G520100} kcal eder; üzerine 1 tatlı kaşığı (9 g) zeytinyağı eklersen {kcal@150+kcal@100:G520100+kcal@9:Q120000} kcal olur."
+    ]
+   ],
+   "related": [
+    "ayran",
+    "sut",
+    "bal"
+   ]
+  },
+  "ayran": {
+   "name": "Ayran",
+   "q": "Ayran kaç kalori?",
+   "title": "Ayran Kaç Kalori? 200 ml, 300 ml, 1 Bardak",
+   "group": "sut",
+   "code": "M2S8300",
+   "what": "tuzlu ayran",
+   "desc": "1 su bardağı (200 ml) ayran yaklaşık {kcal@200} kcal. Ayranın kalorisi, proteini ve tuzu; kola ve meyve suyuyla karşılaştırması.",
+   "answer": "1 su bardağı (200 ml) ayran {kcal@200} kcal, 300 ml'lik bir şişe {kcal@300} kcal eder. 100 gramında {kcal} kcal ve {prot} g protein var.",
+   "portions": [
+    [
+     "1 su bardağı (200 ml)",
+     200
+    ],
+    [
+     "1 şişe (300 ml)",
+     300
+    ],
+    [
+     "1 büyük bardak (400 ml)",
+     400
+    ]
+   ],
+   "variants": [
+    [
+     "Ayran, tuzlu",
+     "M2S8300"
+    ],
+    [
+     "Tam yağlı yoğurt",
+     "M141300"
+    ],
+    [
+     "Kola",
+     "N330000"
+    ],
+    [
+     "Portakal suyu",
+     "F603600"
+    ],
+    [
+     "Elma suyu",
+     "F110600"
+    ],
+    [
+     "Şekerli buzlu çay",
+     "N019000"
+    ]
+   ],
+   "sections": [
+    [
+     "Evde yaptığın ayranı hesapla",
+     [
+      "Ayranın kalorisi içindeki yoğurttan gelir, su eklemez. 100 g tam yağlı yoğurt ve 100 ml suyla yaptığın bir bardak {kcal@100:M141300} kcal eder. Yoğurdu artırdıkça kalori de artar.",
+      "Hazır ayranların yağ oranı farklı olabilir. Şişedeki 100 ml değerini okumak en doğrusu."
+     ]
+    ],
+    [
+     "Kolayla aynı kaloride, ama aynı şey değil",
+     [
+      "Şaşırtıcı ama 100 gram ayran {kcal} kcal, kola {kcal@100:N330000} kcal. Fark içinde: kolanın enerjisi tamamen şekerden gelir ({sugar@100:N330000} g), ayranda ise {prot} g protein ve {fat} g yağ var.",
+      "Ayranın dikkat isteyen yanı tuzu: 100 gramında {salt} g, 300 ml'lik bir şişede {salt@300} g tuz bulunur. Tuzu kısıtlaman gerekiyorsa tuzsuz ayranı tercih et."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 bardak ayran kaç kalori?",
+     "200 ml ayran {kcal@200} kcal eder."
+    ],
+    [
+     "Ayran mı kola mı daha kalorili?",
+     "100 gramda neredeyse aynılar: ayran {kcal} kcal, kola {kcal@100:N330000} kcal. Kolanın kalorisi tamamen şekerdendir, ayranınki yoğurttan gelir."
+    ],
+    [
+     "Ayranda kaç gram protein var?",
+     "100 gramında {prot} g, 300 ml'lik bir şişede {prot@300} g protein var."
+    ]
+   ],
+   "related": [
+    "yogurt",
+    "doner",
+    "sut"
+   ]
+  },
+  "pirinc-pilavi": {
+   "name": "Pirinç pilavı",
+   "q": "Pilav kaç kalori?",
+   "title": "Pilav Kaç Kalori? 1 Tabak ve 1 Kaşık Pirinç Pilavı",
+   "group": "yemek",
+   "code": "X820252",
+   "what": "tereyağlı pirinç pilavı",
+   "desc": "1 porsiyon (150 g) tereyağlı pirinç pilavı yaklaşık {kcal@150} kcal. Sade haşlanmış pirinç ve bulgur pilavıyla farkı, kaşık hesabı.",
+   "answer": "Bir porsiyon (yaklaşık 150 g) tereyağlı pirinç pilavı {kcal@150} kcal eder. 100 gramı {kcal} kcal; aynı miktarda yağsız haşlanmış pirinç {kcal@100:X820162} kcal.",
+   "portions": [
+    [
+     "1 tepeleme yemek kaşığı",
+     25
+    ],
+    [
+     "1 küçük porsiyon",
+     100
+    ],
+    [
+     "1 porsiyon",
+     150
+    ],
+    [
+     "1 dolu tabak",
+     250
+    ]
+   ],
+   "variants": [
+    [
+     "Tereyağlı pirinç pilavı",
+     "X820252"
+    ],
+    [
+     "Soğanlı, tereyağlı pilav",
+     "X890662"
+    ],
+    [
+     "Haşlanmış pirinç, yağsız",
+     "X820162"
+    ],
+    [
+     "Haşlanmış esmer pirinç",
+     "C351032"
+    ],
+    [
+     "Bulgur pilavı (yağlı)",
+     "X987612"
+    ],
+    [
+     "Çiğ beyaz pirinç",
+     "C352000"
+    ]
+   ],
+   "sections": [
+    [
+     "Yağ miktarı pilavın kaderini belirliyor",
+     [
+      "Buradaki tarif 100 gramda {fat} g yağ içeriyor. Lokanta usulü bol tereyağlı pilavda bu miktar artar. Kabaca hesap: tencereye fazladan koyduğun her yemek kaşığı (yaklaşık 14 g) tereyağı {kcal@14:Q611000} kcal ekler ve porsiyonlara bölünür.",
+      "Kendi tarifini hesaplamak için çiğ malzemeleri topla. 1 su bardağı (yaklaşık 180 g) çiğ pirinç {kcal@180:C352000} kcal, 2 yemek kaşığı (28 g) tereyağı {kcal@28:Q611000} kcal. Toplam {kcal@180:C352000+kcal@28:Q611000} kcal; tencereden kaç tabak çıkıyorsa ona böl."
+     ]
+    ],
+    [
+     "Çiğ ve pişmiş değerleri karıştırma",
+     [
+      "Çiğ pirincin 100 gramı {kcal@100:C352000} kcal, haşlanmışınki {kcal@100:X820162} kcal. Pirinç pişerken kalori kaybetmez, su çekip ağırlaşır. Pişmiş pilavı tartıp çiğ pirincin değeriyle çarparsan sonucu yaklaşık üç kat şişirirsin."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 kaşık pilav kaç kalori?",
+     "Tepeleme bir yemek kaşığı (yaklaşık 25 g) tereyağlı pilav {kcal@25} kcal eder."
+    ],
+    [
+     "Bulgur pilavı mı, pirinç pilavı mı daha kalorili?",
+     "Yağlı tariflerde birbirine yakınlar: 100 gram pirinç pilavı {kcal} kcal, bulgur pilavı {kcal@100:X987612} kcal. Bulgurun farkı lifinde: {fib@100:X987612} g'a karşı {fib} g."
+    ],
+    [
+     "Kuru fasulye pilav kaç kalori?",
+     "200 g kuru fasulye ve 150 g pirinç pilavı birlikte {kcal@200:X571453+kcal@150} kcal eder. Etli ya da bol yağlı fasulyede artar."
+    ]
+   ],
+   "related": [
+    "bulgur-pilavi",
+    "kuru-fasulye",
+    "tavuk-gogsu"
+   ]
+  },
+  "bulgur-pilavi": {
+   "name": "Bulgur pilavı",
+   "q": "Bulgur pilavı kaç kalori?",
+   "title": "Bulgur Pilavı Kaç Kalori? 1 Porsiyon, 100 Gram",
+   "group": "yemek",
+   "code": "X987612",
+   "what": "yağlı, tuzlu pişmiş bulgur",
+   "desc": "1 porsiyon (150 g) bulgur pilavı yaklaşık {kcal@150} kcal. Yağsız haşlanmış bulgur, çiğ bulgur ve pirinç pilavıyla karşılaştırması.",
+   "answer": "Bir porsiyon (yaklaşık 150 g) bulgur pilavı {kcal@150} kcal, {prot@150} g protein ve {fib@150} g lif içerir. 100 gramı {kcal} kcal eder.",
+   "portions": [
+    [
+     "1 tepeleme yemek kaşığı",
+     25
+    ],
+    [
+     "1 küçük porsiyon",
+     100
+    ],
+    [
+     "1 porsiyon",
+     150
+    ],
+    [
+     "1 dolu tabak",
+     250
+    ]
+   ],
+   "variants": [
+    [
+     "Bulgur pilavı (yağ ve tuzla)",
+     "X987612"
+    ],
+    [
+     "Haşlanmış bulgur, yağsız",
+     "C119132"
+    ],
+    [
+     "Çiğ bulgur",
+     "C119100"
+    ],
+    [
+     "Tereyağlı pirinç pilavı",
+     "X820252"
+    ],
+    [
+     "Haşlanmış makarna",
+     "E401032"
+    ]
+   ],
+   "sections": [
+    [
+     "Neden farklı tablolarda farklı sayılar var?",
+     [
+      "Bulgurun ne kadar su çektiği sonucu çok değiştirir. Alman tablosunda yağsız haşlanmış bulgurun 100 gramı {kcal@100:C119132} kcal, Amerikan USDA tablosunda {kcal@100:U20013} kcal. İkisi de yanlış değil: ikincisi pişerken daha çok su çekmiş bulgur.",
+      "Kesin sonuç istiyorsan çiğ bulguru tart. Çiğ bulgurun 100 gramı {kcal@100:C119100} kcal ve bu değer pişirme biçimine göre oynamaz."
+     ]
+    ],
+    [
+     "Pirinç yerine bulgur seçmek ne kazandırır?",
+     [
+      "Kaloride değil, lifte kazandırır. 150 gramlık porsiyonda bulgur pilavı {fib@150} g, pirinç pilavı {fib@150:X820252} g lif içerir. Protein de daha yüksek: {prot@150} g'a karşı {prot@150:X820252} g."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 kaşık bulgur pilavı kaç kalori?",
+     "Tepeleme bir yemek kaşığı (yaklaşık 25 g) bulgur pilavı {kcal@25} kcal eder."
+    ],
+    [
+     "100 gram çiğ bulgur kaç kalori?",
+     "100 gram çiğ bulgur {kcal@100:C119100} kcal, {prot@100:C119100} g protein içerir."
+    ],
+    [
+     "Bulgur pilavı kilo aldırır mı?",
+     "Tek bir yemek kilo aldırmaz, belirleyici olan gün boyu aldığın toplam kaloridir. 150 gramlık porsiyon {kcal@150} kcal; yağı ölçülü koyarsan bu değer düşer."
+    ]
+   ],
+   "related": [
+    "pirinc-pilavi",
+    "makarna",
+    "mercimek-corbasi"
+   ]
+  },
+  "makarna": {
+   "name": "Makarna",
+   "q": "Makarna kaç kalori?",
+   "title": "Makarna Kaç Kalori? 1 Tabak, Pişmiş ve Çiğ",
+   "group": "yemek",
+   "code": "E401032",
+   "what": "haşlanmış sade makarna",
+   "desc": "1 tabak (200 g) haşlanmış sade makarna yaklaşık {kcal@200} kcal. Çiğ makarna, soslu makarna ve tam buğday makarnanın kalorisi.",
+   "answer": "Bir tabak (yaklaşık 200 g) haşlanmış sade makarna {kcal@200} kcal eder. 100 gram pişmiş makarna {kcal} kcal, 100 gram çiğ makarna {kcal@100:E401000} kcal.",
+   "portions": [
+    [
+     "1 küçük porsiyon",
+     150
+    ],
+    [
+     "1 tabak",
+     200
+    ],
+    [
+     "1 dolu tabak",
+     300
+    ]
+   ],
+   "variants": [
+    [
+     "Haşlanmış makarna",
+     "E401032"
+    ],
+    [
+     "Çiğ makarna",
+     "E401000"
+    ],
+    [
+     "Haşlanmış yumurtalı makarna",
+     "E432032"
+    ],
+    [
+     "Haşlanmış tam buğday yumurtalı makarna",
+     "E530032"
+    ],
+    [
+     "Sarımsaklı, yağlı spagetti",
+     "X7A1020"
+    ],
+    [
+     "Bolonez soslu makarna",
+     "X740433"
+    ]
+   ],
+   "sections": [
+    [
+     "Sosu hesaba katmayı unutma",
+     [
+      "200 g sade makarna {kcal@200} kcal. Üzerine 100 g domates sosu koyarsan {kcal@200+kcal@100:X331353} kcal, 100 g kıymalı bolonez sos koyarsan {kcal@200+kcal@100:Y038213} kcal olur.",
+      "Sossuz ama yağlı bir tabakta 1 yemek kaşığı (13,5 g) zeytinyağı {kcal@13.5:Q120000} kcal ekler."
+     ]
+    ],
+    [
+     "Kuru makarnadan tabağa",
+     [
+      "80 g çiğ makarna {kcal@80:E401000} kcal ve pişince iki katından fazla ağırlığa çıkar. Kişi başı 80–100 g çiğ makarna yaygın bir ölçüdür. Pişmişini tartmak yerine çiğini tartıp kişi sayısına bölmek daha kolaydır."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 paket (500 g) makarna kaç kalori?",
+     "500 gram çiğ makarna {kcal@500:E401000} kcal eder. 5 kişiye bölersen kişi başı {kcal@100:E401000} kcal."
+    ],
+    [
+     "Tam buğday makarna daha mı az kalorili?",
+     "Biraz. Yumurtalı çeşitlerde haşlanmış normal makarnanın 100 gramı {kcal@100:E432032} kcal, tam buğdayınki {kcal@100:E530032} kcal. Asıl fark lifte: {fib@100:E432032} g'a karşı {fib@100:E530032} g."
+    ],
+    [
+     "Bolonez soslu makarna kaç kalori?",
+     "Bolonez soslu makarnanın 100 gramı {kcal@100:X740433} kcal, 300 gramlık bir tabağı {kcal@300:X740433} kcal eder."
+    ]
+   ],
+   "related": [
+    "pirinc-pilavi",
+    "bulgur-pilavi",
+    "tavuk-gogsu"
+   ]
+  },
+  "tavuk-gogsu": {
+   "name": "Tavuk göğsü",
+   "q": "Tavuk göğsü kaç kalori?",
+   "title": "Tavuk Göğsü Kaç Kalori? Izgara, Haşlama, 100 Gram",
+   "group": "yemek",
+   "code": "V416172",
+   "what": "derisiz ızgara tavuk göğsü",
+   "desc": "100 gram ızgara tavuk göğsü yaklaşık {kcal} kcal ve {prot} g protein. Haşlama, tava, but ve kanatla karşılaştırması; çiğ-pişmiş farkı.",
+   "answer": "100 gram derisiz ızgara tavuk göğsü {kcal} kcal ve {prot} g protein içerir. 150 gramlık bir porsiyon {kcal@150} kcal eder.",
+   "portions": [
+    [
+     "1 küçük parça",
+     100
+    ],
+    [
+     "1 orta fileto (pişmiş)",
+     120
+    ],
+    [
+     "1 porsiyon",
+     150
+    ],
+    [
+     "1 büyük porsiyon",
+     200
+    ]
+   ],
+   "variants": [
+    [
+     "Izgara tavuk göğsü",
+     "V416172"
+    ],
+    [
+     "Haşlanmış tavuk göğsü",
+     "V416132"
+    ],
+    [
+     "Tavada tavuk göğsü (az yağla)",
+     "Y562032"
+    ],
+    [
+     "Çiğ tavuk göğsü",
+     "V416100"
+    ],
+    [
+     "Izgara kanat, derili",
+     "V417172"
+    ],
+    [
+     "Izgara üst but, derili",
+     "V4A5172"
+    ],
+    [
+     "Izgara baget, derili",
+     "V4B5172"
+    ]
+   ],
+   "sections": [
+    [
+     "Çiğ mi, pişmiş mi tarttın?",
+     [
+      "Çiğ göğsün 100 gramı {kcal@100:V416100} kcal, ızgara edilmişininki {kcal} kcal. Tavuk pişerken su kaybeder ve hafifler, kalorisi aynı kalır ama daha az gramın içine sıkışır.",
+      "Hangisini tartarsan onun değerini kullan. Çiğ tartıp pişmiş değerle hesaplarsan sonuç olduğundan yüksek çıkar."
+     ]
+    ],
+    [
+     "Göğüs, but, kanat",
+     [
+      "Aynı gramda göğüs en hafif parçadır. 100 gram derili ızgara kanat {kcal@100:V417172} kcal, derili üst but {kcal@100:V4A5172} kcal. Fark deriden ve yağdan gelir: göğüste {fat} g, kanatta {fat@100:V417172} g yağ var."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "200 gram tavuk göğsü kaç kalori?",
+     "Izgara, derisiz 200 gram tavuk göğsü {kcal@200} kcal ve {prot@200} g protein eder. Çiğ tarttıysan 200 gram {kcal@200:V416100} kcal'dir."
+    ],
+    [
+     "Haşlanmış tavuk göğsü kaç kalori?",
+     "100 gramı {kcal@100:V416132} kcal ve {prot@100:V416132} g protein içerir."
+    ],
+    [
+     "Tavuk göğsü mü, but mu daha az kalorili?",
+     "Göğüs. 100 gramda ızgara göğüs {kcal} kcal, derili ızgara üst but {kcal@100:V4A5172} kcal. Butu derisiz yersen fark azalır."
+    ]
+   ],
+   "related": [
+    "pirinc-pilavi",
+    "doner",
+    "yumurta"
+   ]
+  },
+  "doner": {
+   "name": "Döner",
+   "q": "Döner kaç kalori?",
+   "title": "Döner Kaç Kalori? Tavuk Döner, Et Döner, Dürüm",
+   "group": "yemek",
+   "code": "Y921162",
+   "what": "ekmek arası tavuk döner",
+   "desc": "250 gramlık ekmek arası tavuk döner yaklaşık {kcal@250} kcal, et döner {kcal@250:Y921062} kcal. Sadece döner etinin kalorisi ve ayranla toplamı.",
+   "answer": "250 gramlık ekmek arası tavuk döner (ekmek, et, salata ve sosla) {kcal@250} kcal, aynı ağırlıkta et döner {kcal@250:Y921062} kcal eder. Sadece tavuk döner etinin 100 gramı {kcal@100:V422072} kcal.",
+   "portions": [
+    [
+     "Küçük boy, ekmek arası",
+     200
+    ],
+    [
+     "Orta boy, ekmek arası",
+     250
+    ],
+    [
+     "Büyük boy, ekmek arası",
+     350
+    ]
+   ],
+   "variants": [
+    [
+     "Ekmek arası tavuk döner (sebze ve soslu)",
+     "Y921162"
+    ],
+    [
+     "Ekmek arası et döner (sebze ve soslu)",
+     "Y921062"
+    ],
+    [
+     "Sade tavuk döner eti",
+     "V422072"
+    ],
+    [
+     "Etsiz döner (sebze, peynir, sos)",
+     "Y9A1040"
+    ],
+    [
+     "Ekmek arası falafel",
+     "Y9A1060"
+    ]
+   ],
+   "sections": [
+    [
+     "Bu değerler hangi dönere ait?",
+     [
+      "Kaynak tablo Almanya'nın resmî gıda veri tabanı olduğu için tarif de oradaki döner: yassı ekmek, et, çiğ sebze ve sos. Türkiye'de ekmek, et, sos ve sebze oranı farklı olduğu için sonuç da değişir.",
+      "Dükkânlar arasında gramaj çok değişir. En iyi tahmin için etin gramını sor (menülerde çoğu zaman yazar), etini ve ekmeğini ayrı hesapla."
+     ]
+    ],
+    [
+     "Parçalara ayırarak hesapla",
+     [
+      "80 g tavuk döner eti {kcal@80:V422072} kcal, 60 g lavaş {kcal@60:B782100} kcal: toplam {kcal@80:V422072+kcal@60:B782100} kcal. 100 g et ve 100 g ekmekle yapılan yarım ekmek döner ise {kcal@100:V422072+kcal@100:B311000} kcal eder.",
+      "Yanına 300 ml ayran {kcal@300:M2S8300} kcal, 330 ml kola yaklaşık {kcal@330:N330000} kcal ekler."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Tavuk döner dürüm kaç kalori?",
+     "İçindeki et ve lavaş miktarına bağlı. 80 g et ve 60 g lavaşla {kcal@80:V422072+kcal@60:B782100} kcal; sos ve patates eklenirse artar."
+    ],
+    [
+     "100 gram tavuk döner kaç kalori?",
+     "Sadece et olarak 100 gram tavuk döner {kcal@100:V422072} kcal ve {prot@100:V422072} g protein içerir."
+    ],
+    [
+     "Et döner mi tavuk döner mi daha kalorili?",
+     "Bu tabloda ekmek arası tavuk döner 100 gramda {kcal} kcal, et döner {kcal@100:Y921062} kcal. Derili tavuktan yapılan döner sanılandan yağlıdır."
+    ]
+   ],
+   "related": [
+    "ayran",
+    "tavuk-gogsu",
+    "patates"
+   ]
+  },
+  "mercimek-corbasi": {
+   "name": "Mercimek çorbası",
+   "q": "Mercimek çorbası kaç kalori?",
+   "title": "Mercimek Çorbası Kaç Kalori? 1 Kase, 100 Gram",
+   "group": "yemek",
+   "code": "X4A8070",
+   "what": "kırmızı mercimek çorbası",
+   "desc": "1 kase (250 g) kırmızı mercimek çorbası yaklaşık {kcal@250} kcal ve {prot@250} g protein. Yağ, ekmek ve kruton eklenince ne değişir?",
+   "answer": "Bir kase (yaklaşık 250 g) kırmızı mercimek çorbası {kcal@250} kcal ve {prot@250} g protein içerir. 100 gramı {kcal} kcal eder.",
+   "portions": [
+    [
+     "1 kepçe",
+     120
+    ],
+    [
+     "1 kase",
+     250
+    ],
+    [
+     "1 büyük kase",
+     350
+    ]
+   ],
+   "variants": [
+    [
+     "Kırmızı mercimek çorbası",
+     "X4A8070"
+    ],
+    [
+     "Sebzeli mercimek çorbası",
+     "X462513"
+    ],
+    [
+     "Kırmızı mercimek, haşlanmış",
+     "H730032"
+    ],
+    [
+     "Kırmızı mercimek, çiğ",
+     "H730000"
+    ],
+    [
+     "Domates çorbası (bağlamalı)",
+     "X444343"
+    ]
+   ],
+   "sections": [
+    [
+     "Kasede asıl farkı yaratanlar",
+     [
+      "Çorbanın kendisi hafiftir, üstüne eklenenler hızla toplanır. 1 tatlı kaşığı (9 g) kızdırılmış yağ {kcal@9:Q120000} kcal, 1 ince dilim ekmek {kcal@25:B311000} kcal ekler. Bir kase çorba, bir dilim ekmek ve üstüne gezdirilen yağ birlikte {kcal@250+kcal@9:Q120000+kcal@25:B311000} kcal olur."
+     ]
+    ],
+    [
+     "Kendi tencereni hesapla",
+     [
+      "1 su bardağı (yaklaşık 180 g) çiğ kırmızı mercimek {kcal@180:H730000} kcal, {prot@180:H730000} g protein. 2 yemek kaşığı (27 g) zeytinyağı {kcal@27:Q120000} kcal. Toplam {kcal@180:H730000+kcal@27:Q120000} kcal; tencereden 6 kase çıkarsa kase başına {kcal@30:H730000+kcal@4.5:Q120000} kcal düşer. Soğan, havuç ve su sonucu az değiştirir, un ve patates biraz artırır."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 tabak mercimek çorbası kaç kalori?",
+     "250 gramlık bir tabak {kcal@250} kcal, 350 gramlık büyük bir tabak {kcal@350} kcal eder."
+    ],
+    [
+     "Mercimek çorbasında kaç gram protein var?",
+     "100 gramında {prot} g, 250 gramlık bir kasede {prot@250} g protein var."
+    ],
+    [
+     "Mercimek çorbası ekmekle kaç kalori?",
+     "Bir kase çorba ve bir ince dilim beyaz ekmek birlikte {kcal@250+kcal@25:B311000} kcal eder."
+    ]
+   ],
+   "related": [
+    "ekmek",
+    "kuru-fasulye",
+    "bulgur-pilavi"
+   ]
+  },
+  "kuru-fasulye": {
+   "name": "Kuru fasulye",
+   "q": "Kuru fasulye kaç kalori?",
+   "title": "Kuru Fasulye Kaç Kalori? 1 Tabak, Pilavla Birlikte",
+   "group": "yemek",
+   "code": "X571453",
+   "what": "domates soslu, etsiz kuru fasulye",
+   "desc": "1 tabak (200 g) etsiz kuru fasulye yaklaşık {kcal@200} kcal; pilavla birlikte {kcal@200+kcal@150:X820252} kcal. Protein, lif ve etli tarif farkı.",
+   "answer": "Bir tabak (yaklaşık 200 g) domates soslu, etsiz kuru fasulye {kcal@200} kcal eder. Yanında 150 g pirinç pilavıyla toplam {kcal@200+kcal@150:X820252} kcal olur.",
+   "portions": [
+    [
+     "1 kepçe",
+     120
+    ],
+    [
+     "1 tabak",
+     200
+    ],
+    [
+     "1 dolu tabak",
+     300
+    ]
+   ],
+   "variants": [
+    [
+     "Kuru fasulye, domates soslu, etsiz",
+     "X571453"
+    ],
+    [
+     "Haşlanmış fasulye, yağlı",
+     "X574312"
+    ],
+    [
+     "Çiğ kuru fasulye",
+     "H739400"
+    ],
+    [
+     "Haşlanmış kuru fasulye, sade",
+     "H740132"
+    ],
+    [
+     "Haşlanmış nohut",
+     "G770432"
+    ]
+   ],
+   "sections": [
+    [
+     "Etli ve bol yağlı tarifte hesap değişir",
+     [
+      "Bu değer az yağlı, etsiz bir tarife ait: 100 gramında {fat} g yağ var. Lokanta usulü kuru fasulyede yağ ve et daha fazladır. Tabağına giren her 1 yemek kaşığı (14 g) tereyağı {kcal@14:Q611000} kcal, 50 g kuşbaşı et (kemiksiz dana, pişmiş) yaklaşık {kcal@50:U281142} kcal ekler."
+     ]
+    ],
+    [
+     "Fasulye pilav bir öğün için çok mu?",
+     [
+      "200 g kuru fasulye, 150 g pirinç pilavı ve 1 bardak ayran birlikte {kcal@200+kcal@150:X820252+kcal@200:M2S8300} kcal ve {prot@200+prot@150:X820252+prot@200:M2S8300} g protein eder. Pilavı 100 grama indirirsen {kcal@200+kcal@100:X820252+kcal@200:M2S8300} kcal'ye iner.",
+      "Lif tarafı güçlü: yalnızca fasulyenin 200 gramında {fib@200} g lif var."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Kuru fasulye pilav kaç kalori?",
+     "200 g etsiz kuru fasulye ve 150 g tereyağlı pilav {kcal@200+kcal@150:X820252} kcal eder."
+    ],
+    [
+     "100 gram çiğ kuru fasulye kaç kalori?",
+     "100 gram çiğ kuru fasulye {kcal@100:H739400} kcal ve {prot@100:H739400} g protein içerir. Pişince su çekip ağırlaşır."
+    ],
+    [
+     "Nohut mu, kuru fasulye mi daha kalorili?",
+     "Sade haşlanmış hâlde nohutun 100 gramı {kcal@100:G770432} kcal, kuru fasulyeninki {kcal@100:H740132} kcal. Yemekte sonucu yağ ve et belirler."
+    ]
+   ],
+   "related": [
+    "pirinc-pilavi",
+    "mercimek-corbasi",
+    "ayran"
+   ]
+  },
+  "patates": {
+   "name": "Patates",
+   "q": "Patates kaç kalori?",
+   "title": "Patates Kaç Kalori? Haşlanmış, Kızartma, Fırında",
+   "group": "yemek",
+   "code": "K110132",
+   "what": "haşlanmış, soyulmuş patates",
+   "desc": "1 orta boy haşlanmış patates (150 g) yaklaşık {kcal@150} kcal, 1 porsiyon patates kızartması (120 g) {kcal@120:X654042} kcal. Fırın, püre ve cips dahil.",
+   "answer": "Orta boy bir haşlanmış patates (yaklaşık 150 g) {kcal@150} kcal eder. Aynı ağırlıkta patates kızartması {kcal@150:X654042} kcal: üç katından fazla.",
+   "portions": [
+    [
+     "1 küçük patates",
+     100
+    ],
+    [
+     "1 orta boy patates",
+     150
+    ],
+    [
+     "1 büyük patates",
+     250
+    ]
+   ],
+   "variants": [
+    [
+     "Haşlanmış patates",
+     "K110132"
+    ],
+    [
+     "Fırında patates (yağsız)",
+     "K110162"
+    ],
+    [
+     "Patates püresi (tam yağlı sütle)",
+     "X634012"
+    ],
+    [
+     "Patates kızartması",
+     "X654042"
+    ],
+    [
+     "Dondurulmuş patates, fırında",
+     "K130262"
+    ],
+    [
+     "Patates cipsi",
+     "K280100"
+    ]
+   ],
+   "sections": [
+    [
+     "Haşlamadan kızartmaya: aynı patates, üç kat kalori",
+     [
+      "Haşlanmış patatesin 100 gramında {fat} g yağ var, kızartmada {fat@100:X654042} g, cipste {fat@100:K280100} g. Patates kızarırken suyunu kaybeder, yerine yağ çeker. Bu yüzden kalori {kcal} kcal'den {kcal@100:X654042} kcal'ye, cipste {kcal@100:K280100} kcal'ye çıkar.",
+      "Dondurulmuş parmak patatesi yağda kızartmak yerine fırında yaparsan 100 gramı {kcal@100:K130262} kcal'de kalır."
+     ]
+    ],
+    [
+     "Kızartma porsiyonları",
+     [
+      "Küçük bir porsiyon (80 g) {kcal@80:X654042} kcal, orta (120 g) {kcal@120:X654042} kcal, büyük (150 g) {kcal@150:X654042} kcal eder. Yanındaki 1 yemek kaşığı (15 g) ketçap yalnızca {kcal@15:R141100} kcal ekler; mayonezli tabakta 100 gramın değeri {kcal@100:Y910060} kcal'ye çıkar."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Patates kızartması kaç kalori?",
+     "100 gramı {kcal@100:X654042} kcal, 120 gramlık bir porsiyonu {kcal@120:X654042} kcal eder."
+    ],
+    [
+     "1 haşlanmış patates kaç kalori?",
+     "Orta boy (150 g) {kcal@150} kcal, büyük boy (250 g) {kcal@250} kcal."
+    ],
+    [
+     "Patates püresi kaç kalori?",
+     "Tam yağlı sütle yapılan pürenin 100 gramı {kcal@100:X634012} kcal, 200 gramlık porsiyonu {kcal@200:X634012} kcal eder. Fazladan tereyağı koyarsan artar."
+    ]
+   ],
+   "related": [
+    "hamburger",
+    "doner",
+    "tavuk-gogsu"
+   ]
+  },
+  "pizza": {
+   "name": "Pizza",
+   "q": "Pizza kaç kalori?",
+   "title": "1 Dilim Pizza Kaç Kalori? Margarita, Karışık",
+   "group": "fastfood",
+   "code": "X912033",
+   "what": "margarita pizza",
+   "desc": "1 dilim (100 g) margarita pizza yaklaşık {kcal} kcal. Mantarlı, salamlı ve dört peynirli pizzanın kalorisi; bütün pizza hesabı.",
+   "answer": "100 gramlık bir dilim margarita pizza {kcal} kcal eder. 400 gramlık bir pizzanın tamamı {kcal@400} kcal.",
+   "portions": [
+    [
+     "1 ince dilim",
+     80
+    ],
+    [
+     "1 orta dilim",
+     100
+    ],
+    [
+     "1 büyük dilim",
+     150
+    ],
+    [
+     "Bütün pizza (400 g)",
+     400
+    ]
+   ],
+   "variants": [
+    [
+     "Margarita",
+     "X912033"
+    ],
+    [
+     "Mantarlı",
+     "X912133"
+    ],
+    [
+     "Salamlı, zeytinli",
+     "X914133"
+    ],
+    [
+     "Jambonlu, salamlı karışık",
+     "X9A5020"
+    ],
+    [
+     "Dört peynirli",
+     "X912233"
+    ],
+    [
+     "Dört mevsim (bol sebzeli)",
+     "X914233"
+    ]
+   ],
+   "sections": [
+    [
+     "Kaloriyi peynir belirliyor",
+     [
+      "Bol sebzeli dört mevsim pizzanın 100 gramı {kcal@100:X914233} kcal, dört peynirli pizzanınki {kcal@100:X912233} kcal. Aynı ağırlıkta iki katından fazla. Malzemesi bol ama peyniri az pizza genellikle daha hafiftir."
+     ]
+    ],
+    [
+     "Dilim sayma, pizzayı tart",
+     [
+      "Dilim büyüklüğü pizzadan pizzaya değişir. Kutudaki ya da menüdeki toplam gramajı bul, dilim sayısına böl. 600 gramlık bir margarita 8 dilime bölünmüşse her dilim 75 g ve {kcal@75} kcal eder; 3 dilim {kcal@225} kcal.",
+      "Kalın hamur ve peynirli kenar toplam ağırlığı, dolayısıyla dilim başına kaloriyi artırır."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "2 dilim pizza kaç kalori?",
+     "Orta boy iki dilim (200 g) margarita {kcal@200} kcal, dört peynirli {kcal@200:X912233} kcal eder."
+    ],
+    [
+     "Bütün bir pizza kaç kalori?",
+     "400 gramlık margarita {kcal@400} kcal, aynı ağırlıkta karışık pizza {kcal@400:X9A5020} kcal."
+    ],
+    [
+     "En az kalorili pizza hangisi?",
+     "Bu tabloda bol sebzeli dört mevsim pizza: 100 gramda {kcal@100:X914233} kcal."
+    ]
+   ],
+   "related": [
+    "hamburger",
+    "patates",
+    "ayran"
+   ]
+  },
+  "hamburger": {
+   "name": "Hamburger",
+   "q": "Hamburger kaç kalori?",
+   "title": "Hamburger Kaç Kalori? Çizburger ve Menü Hesabı",
+   "group": "fastfood",
+   "code": "Y911060",
+   "what": "klasik hamburger",
+   "desc": "110 gramlık klasik hamburger yaklaşık {kcal@110} kcal. Çizburger, çift katlı burger ve patatesli-kolalı menünün toplam kalorisi.",
+   "answer": "110 gramlık klasik bir hamburger {kcal@110} kcal, aynı boy çizburger {kcal@110:Y911160} kcal eder. 100 gram hamburger {kcal} kcal.",
+   "portions": [
+    [
+     "Küçük klasik hamburger",
+     110
+    ],
+    [
+     "Orta boy burger",
+     180
+    ],
+    [
+     "Büyük restoran burgeri",
+     250
+    ]
+   ],
+   "variants": [
+    [
+     "Hamburger",
+     "Y911060"
+    ],
+    [
+     "Çizburger",
+     "Y911160"
+    ],
+    [
+     "Çift katlı çizburger",
+     "Y911260"
+    ],
+    [
+     "Tavuk göğsü, ızgara",
+     "V416172"
+    ],
+    [
+     "Patates kızartması",
+     "X654042"
+    ],
+    [
+     "Kola",
+     "N330000"
+    ]
+   ],
+   "sections": [
+    [
+     "Menüde burger çoğu zaman yarısı bile değil",
+     [
+      "110 g hamburger, 120 g patates kızartması ve 330 ml kola birlikte {kcal@110+kcal@120:X654042+kcal@330:N330000} kcal eder. Hamburgerin payı {kcal@110} kcal; patates tek başına {kcal@120:X654042} kcal, kola {kcal@330:N330000} kcal.",
+      "Kolayı su ya da şekersiz içecekle değiştirmek toplamı {kcal@110+kcal@120:X654042} kcal'ye indirir. Küçük patates (80 g) seçersen {kcal@110+kcal@80:X654042} kcal olur."
+     ]
+    ],
+    [
+     "Restoran burgeri ayrı bir hesap",
+     [
+      "Buradaki değer ince köfteli klasik fast food hamburgerine ait. Kalın köfteli, soslu bir restoran burgeri hem daha ağır hem gram başına daha yağlıdır: çift katlı çizburgerin 100 gramı {kcal@100:Y911260} kcal. 250 gramlık bir burgeri bu değerle hesaplarsan {kcal@250:Y911260} kcal bulursun. Zincir restoranlar kendi kalori tablolarını yayımlar, varsa onu kullan."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Çizburger kaç kalori?",
+     "100 gramı {kcal@100:Y911160} kcal, 110 gramlık klasik bir çizburger {kcal@110:Y911160} kcal eder."
+    ],
+    [
+     "Hamburger menü kaç kalori?",
+     "Küçük hamburger, orta patates ve 330 ml kola ile yaklaşık {kcal@110+kcal@120:X654042+kcal@330:N330000} kcal."
+    ],
+    [
+     "Hamburgerde kaç gram protein var?",
+     "100 gramında {prot} g, 110 gramlık bir hamburgerde {prot@110} g protein var."
+    ]
+   ],
+   "related": [
+    "patates",
+    "pizza",
+    "doner"
+   ]
+  },
+  "muz": {
+   "name": "Muz",
+   "q": "Muz kaç kalori?",
+   "title": "1 Muz Kaç Kalori? Küçük, Orta, Büyük Boy",
+   "group": "meyve",
+   "code": "F503100",
+   "what": "çiğ, soyulmuş muz",
+   "desc": "1 orta boy muz (soyulmuş 120 g) yaklaşık {kcal@120} kcal. Küçük ve büyük muz, kurutulmuş muz ve muzlu süt hesabı.",
+   "answer": "Orta boy, soyulmuş bir muz (yaklaşık 120 g) {kcal@120} kcal eder. 100 gram muz {kcal} kcal ve {sugar} g şeker içerir.",
+   "portions": [
+    [
+     "1 küçük muz (soyulmuş)",
+     90
+    ],
+    [
+     "1 orta boy muz (soyulmuş)",
+     120
+    ],
+    [
+     "1 büyük muz (soyulmuş)",
+     150
+    ],
+    [
+     "Yarım orta boy muz",
+     60
+    ]
+   ],
+   "variants": [
+    [
+     "Muz",
+     "F503100"
+    ],
+    [
+     "Kurutulmuş muz",
+     "F503400"
+    ],
+    [
+     "Elma",
+     "F110100"
+    ],
+    [
+     "Portakal",
+     "F603100"
+    ],
+    [
+     "Avokado",
+     "F502100"
+    ]
+   ],
+   "sections": [
+    [
+     "Kabuğuyla tarttıysan",
+     [
+      "Tablodaki değer yalnızca yenen kısım içindir. Kabuk, muzun toplam ağırlığının yaklaşık %{refuse:U09040} kadarıdır (USDA). Yani kabuğuyla 180 gram gelen bir muzdan geriye yaklaşık 115 g kalır: {kcal@115} kcal.",
+      "Farklı tablolarda biraz farklı sayılar görmen normal. Amerikan USDA tablosunda 100 gram muz {kcal@100:U09040} kcal, buradaki Alman tablosunda {kcal} kcal. Olgunluk, çeşit ve ölçüm yöntemi bu farkı yaratabilir."
+     ]
+    ],
+    [
+     "Muzlu süt kaç kalori?",
+     [
+      "1 orta boy muz ve 1 su bardağı (200 ml) tam yağlı süt {kcal@120+kcal@206:M111300} kcal eder. 1 tatlı kaşığı bal eklersen {kcal@120+kcal@206:M111300+kcal@10:S120000} kcal olur. Kuru muz ise bambaşka bir hesap: suyu gittiği için 100 gramı {kcal@100:F503400} kcal."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Yarım muz kaç kalori?",
+     "Orta boy muzun yarısı (yaklaşık 60 g) {kcal@60} kcal eder."
+    ],
+    [
+     "2 muz kaç kalori?",
+     "Orta boy 2 muz (240 g) {kcal@240} kcal."
+    ],
+    [
+     "Muz mu elma mı daha kalorili?",
+     "Aynı gramda muz: 100 gramda {kcal} kcal, elma {kcal@100:F110100} kcal. Adet hesabında durum değişir: orta boy bir elma (180 g) {kcal@180:F110100} kcal, orta boy bir muz (120 g) {kcal@120} kcal."
+    ]
+   ],
+   "related": [
+    "elma",
+    "yulaf",
+    "sut"
+   ]
+  },
+  "elma": {
+   "name": "Elma",
+   "q": "Elma kaç kalori?",
+   "title": "1 Elma Kaç Kalori? Küçük, Orta, Büyük Elma",
+   "group": "meyve",
+   "code": "F110100",
+   "what": "çiğ elma",
+   "desc": "1 orta boy elma (180 g) yaklaşık {kcal@180} kcal. Küçük ve büyük elma, elma suyu ve diğer meyvelerle karşılaştırma.",
+   "answer": "Orta boy bir elma (yaklaşık 180 g) {kcal@180} kcal eder. 100 gram elma {kcal} kcal ve {fib} g lif içerir.",
+   "portions": [
+    [
+     "1 küçük elma",
+     130
+    ],
+    [
+     "1 orta boy elma",
+     180
+    ],
+    [
+     "1 büyük elma",
+     220
+    ],
+    [
+     "Yarım orta boy elma",
+     90
+    ]
+   ],
+   "variants": [
+    [
+     "Elma",
+     "F110100"
+    ],
+    [
+     "Elma suyu",
+     "F110600"
+    ],
+    [
+     "Armut",
+     "F130100"
+    ],
+    [
+     "Şeftali",
+     "F203100"
+    ],
+    [
+     "Portakal",
+     "F603100"
+    ],
+    [
+     "Muz",
+     "F503100"
+    ]
+   ],
+   "sections": [
+    [
+     "Elma mı, elma suyu mu?",
+     [
+      "200 ml elma suyu yaklaşık {kcal@208:F110600} kcal, orta boy bir elma {kcal@180} kcal. Kalori yakın, ama lif değil: orta boy elmada {fib@180} g, bir bardak elma suyunda {fib@208:F110600} g lif var. Elma suyunu birkaç yudumda içersin, elmayı yemek zaman alır."
+     ]
+    ],
+    [
+     "Yanına ne koyduğun önemli",
+     [
+      "Elma tek başına hafif bir ara öğün. 1 yemek kaşığı (16 g) yer fıstığı ezmesiyle {kcal@180+kcal@16:H880200} kcal, 30 g beyaz peynirle {kcal@180+kcal@30:M052000} kcal olur. Yani kalorinin neredeyse yarısı elmanın yanına koyduğundan gelir."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "Yeşil elma mı, kırmızı elma mı daha az kalorili?",
+     "Buradaki tablo elmayı renge göre ayırmıyor: 100 gramı {kcal} kcal. Fark varsa bile, elmanın büyüklüğü sonucu çok daha fazla değiştirir."
+    ],
+    [
+     "2 elma kaç kalori?",
+     "Orta boy 2 elma (360 g) {kcal@360} kcal eder."
+    ],
+    [
+     "1 bardak elma suyu kaç kalori?",
+     "200 ml elma suyu yaklaşık {kcal@208:F110600} kcal."
+    ]
+   ],
+   "related": [
+    "muz",
+    "karpuz",
+    "uzum"
+   ]
+  },
+  "karpuz": {
+   "name": "Karpuz",
+   "q": "Karpuz kaç kalori?",
+   "title": "Karpuz Kaç Kalori? 1 Dilim ve 100 Gram Karpuz",
+   "group": "meyve",
+   "code": "F535100",
+   "what": "kabuksuz karpuz",
+   "desc": "1 dilim karpuz (kabuksuz 250 g) yaklaşık {kcal@250} kcal. Karpuz, kavun ve diğer yaz meyvelerinin kalorisi; peynirle karpuz hesabı.",
+   "answer": "Kabuksuz 250 gramlık bir karpuz dilimi {kcal@250} kcal eder. 100 gram karpuz {kcal} kcal ile en hafif meyvelerden biridir.",
+   "portions": [
+    [
+     "1 kase küp karpuz",
+     150
+    ],
+    [
+     "1 dilim (kabuksuz)",
+     250
+    ],
+    [
+     "1 büyük dilim (kabuksuz)",
+     400
+    ],
+    [
+     "1 kg (kabuksuz)",
+     1000
+    ]
+   ],
+   "variants": [
+    [
+     "Karpuz",
+     "F535100"
+    ],
+    [
+     "Kavun",
+     "F533100"
+    ],
+    [
+     "Çilek",
+     "F301100"
+    ],
+    [
+     "Şeftali",
+     "F203100"
+    ],
+    [
+     "Kiraz",
+     "F211100"
+    ],
+    [
+     "Üzüm (beyaz)",
+     "F312100"
+    ]
+   ],
+   "sections": [
+    [
+     "Hafif, ama porsiyonu büyük",
+     [
+      "Karpuzun 100 gramı {kcal} kcal, çünkü büyük bölümü su: 100 gramında {water} g. Sorun genellikle miktar. Yarım kilo karpuz {kcal@500} kcal, bir kilosu {kcal@1000} kcal eder.",
+      "Kabuğuyla tarttıysan yenen kısmı hesapla. USDA'ya göre bütün karpuzun yaklaşık %{refuse:U09326} kadarı kabuk ve çekirdektir: 1 kg'lık kabuklu dilimden geriye yaklaşık yarısı kalır."
+     ]
+    ],
+    [
+     "Peynir karpuz kaç kalori?",
+     [
+      "250 g karpuz ve 50 g beyaz peynir birlikte {kcal@250+kcal@50:M052000} kcal eder. Kalorinin çoğu peynirden gelir: 50 gramı tek başına {kcal@50:M052000} kcal. Yanında bir dilim ekmek (25 g) varsa {kcal@250+kcal@50:M052000+kcal@25:B311000} kcal olur."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 dilim karpuz kaç kalori?",
+     "Kabuksuz 250 g gelen bir dilim {kcal@250} kcal, 400 g gelen büyük bir dilim {kcal@400} kcal eder."
+    ],
+    [
+     "Karpuz mu kavun mu daha kalorili?",
+     "Kavun biraz daha kalorili: 100 gramda {kcal@100:F533100} kcal, karpuz {kcal} kcal."
+    ],
+    [
+     "Karpuzda ne kadar şeker var?",
+     "100 gramında {sugar} g, 250 gramlık bir dilimde {sugar@250} g şeker var."
+    ]
+   ],
+   "related": [
+    "elma",
+    "uzum",
+    "beyaz-peynir"
+   ]
+  },
+  "uzum": {
+   "name": "Üzüm",
+   "q": "Üzüm kaç kalori?",
+   "title": "Üzüm Kaç Kalori? 1 Kase, 10 Tane, 100 Gram",
+   "group": "meyve",
+   "code": "F312100",
+   "what": "beyaz üzüm",
+   "desc": "1 kase üzüm (150 g) yaklaşık {kcal@150} kcal, 10 tane üzüm {kcal@49} kcal. Beyaz ve siyah üzüm, kuru üzüm ve diğer meyveler.",
+   "answer": "Bir kase üzüm (yaklaşık 150 g) {kcal@150} kcal eder. 100 gram beyaz üzüm {kcal} kcal, kırmızı/siyah üzüm {kcal@100:F311100} kcal.",
+   "portions": [
+    [
+     "10 tane",
+     49
+    ],
+    [
+     "1 küçük kase",
+     100
+    ],
+    [
+     "1 kase",
+     150
+    ],
+    [
+     "1 orta salkım",
+     250
+    ]
+   ],
+   "variants": [
+    [
+     "Beyaz (yeşil) üzüm",
+     "F312100"
+    ],
+    [
+     "Kırmızı / siyah üzüm",
+     "F311100"
+    ],
+    [
+     "Kuru üzüm",
+     "U09298"
+    ],
+    [
+     "Kiraz",
+     "F211100"
+    ],
+    [
+     "İncir",
+     "F505100"
+    ],
+    [
+     "Çilek",
+     "F301100"
+    ]
+   ],
+   "sections": [
+    [
+     "Üzüm neden çabuk toplanıyor?",
+     [
+      "Üzüm meyvelerin tatlı ucunda: 100 gramında {sugar} g şeker var, çilekte {sugar@100:F301100} g. Atıştırırken saymadığın için kase kase gider. Önüne bütün salkımı değil, bir kase koymak hesabı kolaylaştırır."
+     ]
+    ],
+    [
+     "Kuru üzüm ayrı bir yiyecek gibi",
+     [
+      "Kuruyunca su gider, şeker kalır. 100 gram çekirdeksiz kuru üzüm {kcal@100:U09298} kcal (USDA). 1 yemek kaşığı (10 g) {kcal@10:U09298} kcal eder; aynı kaloriyi taze üzümden almak için yaklaşık 40 gram, yani 8–9 tane yemen gerekir."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "10 tane üzüm kaç kalori?",
+     "Orta boy 10 tane (yaklaşık 49 g) beyaz üzüm {kcal@49} kcal eder."
+    ],
+    [
+     "1 kilo üzüm kaç kalori?",
+     "1 kg beyaz üzüm {kcal@1000} kcal, kırmızı üzüm {kcal@1000:F311100} kcal."
+    ],
+    [
+     "Kuru üzüm kaç kalori?",
+     "100 gramı {kcal@100:U09298} kcal, 1 yemek kaşığı (10 g) {kcal@10:U09298} kcal eder."
+    ]
+   ],
+   "related": [
+    "elma",
+    "karpuz",
+    "hurma"
+   ]
+  },
+  "hurma": {
+   "name": "Hurma",
+   "q": "Hurma kaç kalori?",
+   "title": "1 Hurma Kaç Kalori? Medjool ve Küçük Hurma",
+   "group": "meyve",
+   "code": "U09421",
+   "what": "Medjool hurma (çekirdeksiz)",
+   "desc": "1 büyük Medjool hurma (24 g) yaklaşık {kcal@24} kcal, küçük bir hurma (7 g) {kcal@7:U09087} kcal. 3 hurma, 5 hurma ve iftar hesabı.",
+   "answer": "Büyük bir Medjool hurma (çekirdeksiz yaklaşık 24 g) {kcal@24} kcal, küçük bir hurma (yaklaşık 7 g) {kcal@7:U09087} kcal eder. 100 gramı {kcal} kcal.",
+   "portions": [
+    [
+     "1 büyük Medjool hurma",
+     24
+    ],
+    [
+     "2 Medjool hurma",
+     48
+    ],
+    [
+     "3 Medjool hurma",
+     72
+    ],
+    [
+     "5 küçük hurma",
+     35
+    ]
+   ],
+   "variants": [
+    [
+     "Medjool hurma",
+     "U09421"
+    ],
+    [
+     "Deglet Nour (küçük, yarı kuru)",
+     "U09087"
+    ],
+    [
+     "Kuru hurma (suyu çok azalmış)",
+     "F504400"
+    ],
+    [
+     "Taze hurma",
+     "F504100"
+    ],
+    [
+     "Kuru incir",
+     "F505400"
+    ],
+    [
+     "Kuru kayısı",
+     "F201400"
+    ]
+   ],
+   "sections": [
+    [
+     "Boyu, çeşidinden daha önemli",
+     [
+      "Medjool ile küçük hurmanın 100 gramı neredeyse aynı kaloride: {kcal} ve {kcal@100:U09087} kcal. Adet hesabında ise bir Medjool üç küçük hurmaya bedel. Elindeki hurmayı bir kez çekirdeksiz tart, gerisi kolay.",
+      "Hurma kurudukça değer yükselir. Suyu iyice azalmış kuru hurmanın 100 gramı {kcal@100:F504400} kcal, taze hurmanınki {kcal@100:F504100} kcal."
+     ]
+    ],
+    [
+     "İftarda hurma",
+     [
+      "1 büyük Medjool hurma {kcal@24} kcal; üstüne bir kase mercimek çorbası (250 g) içersen iftarın başlangıcı {kcal@24+kcal@250:X4A8070} kcal eder. 100 gram Medjool hurmada {sugar} g şeker var. Diyabetin varsa ya da kan şekeri ilacı kullanıyorsan miktarı doktorunla konuş."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "3 hurma kaç kalori?",
+     "3 büyük Medjool hurma (72 g) {kcal@72} kcal, 3 küçük hurma (yaklaşık 21 g) {kcal@21:U09087} kcal eder."
+    ],
+    [
+     "Hurmanın şekeri ne kadar?",
+     "1 büyük Medjool hurmada yaklaşık {sugar@24} g şeker var."
+    ],
+    [
+     "Hurma mı, kuru incir mi daha kalorili?",
+     "Çok yakınlar: 100 gram Medjool hurma {kcal} kcal, kuru incir {kcal@100:F505400} kcal."
+    ]
+   ],
+   "related": [
+    "uzum",
+    "ceviz",
+    "mercimek-corbasi"
+   ]
+  },
+  "avokado": {
+   "name": "Avokado",
+   "q": "Avokado kaç kalori?",
+   "title": "Avokado Kaç Kalori? Yarım, 1 Adet, 100 Gram",
+   "group": "meyve",
+   "code": "F502100",
+   "what": "kabuksuz, çekirdeksiz avokado",
+   "desc": "Yarım avokado (70 g) yaklaşık {kcal@70} kcal, bütünü {kcal@140} kcal. Avokadonun yağı ve lifi, avokadolu tost hesabı.",
+   "answer": "Yarım avokado (kabuksuz ve çekirdeksiz yaklaşık 70 g) {kcal@70} kcal, bütünü (140 g) {kcal@140} kcal eder. 100 gramı {kcal} kcal ve {fat} g yağ içerir.",
+   "portions": [
+    [
+     "1 yemek kaşığı ezme",
+     15
+    ],
+    [
+     "Yarım avokado",
+     70
+    ],
+    [
+     "1 avokado",
+     140
+    ]
+   ],
+   "variants": [
+    [
+     "Avokado",
+     "F502100"
+    ],
+    [
+     "Avokado ezmesi (guacamole)",
+     "X389000"
+    ],
+    [
+     "Siyah zeytin",
+     "H520800"
+    ],
+    [
+     "Muz",
+     "F503100"
+    ],
+    [
+     "Zeytinyağı",
+     "Q120000"
+    ]
+   ],
+   "sections": [
+    [
+     "Meyve ama kalorisi yağdan",
+     [
+      "Avokado diğer meyvelere benzemez: 100 gramında yalnızca {sugar} g şeker, buna karşılık {fat} g yağ var. Bu yüzden 100 gramı elmanın iki katından fazla kalori verir ({kcal@100:F110100} kcal'ye karşı {kcal} kcal).",
+      "Çeşide göre yağ oranı oynar. Amerikan USDA tablosunda 100 gram avokado {kcal@100:U09037} kcal. Koyu, pürüzlü kabuklu avokadolar genellikle daha yağlıdır; elindeki öyleyse üst değeri kullan."
+     ]
+    ],
+    [
+     "Avokadolu tost kaç kalori?",
+     [
+      "1 dilim (50 g) tam buğday ekmeği, yarım avokado ve 1 haşlanmış yumurta birlikte {kcal@50:B111000+kcal@70+kcal@50:E111132} kcal ve {prot@50:B111000+prot@70+prot@50:E111132} g protein eder. Üzerine 1 tatlı kaşığı (9 g) zeytinyağı gezdirirsen {kcal@50:B111000+kcal@70+kcal@50:E111132+kcal@9:Q120000} kcal olur."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 avokado kaç kalori?",
+     "Kabuğu ve çekirdeği çıkarılmış 140 gramlık bir avokado {kcal@140} kcal eder. Yağlı çeşitlerde (USDA değeriyle) {kcal@140:U09037} kcal'ye çıkabilir."
+    ],
+    [
+     "Avokado kilo aldırır mı?",
+     "Tek bir yiyecek değil, günlük toplam kalori belirler. Yarım avokado {kcal@70} kcal; miktarı bilmek yeterli."
+    ],
+    [
+     "Avokadoda kaç gram lif var?",
+     "100 gramında {fib} g, yarım avokadoda {fib@70} g lif var."
+    ]
+   ],
+   "related": [
+    "zeytinyagi",
+    "yumurta",
+    "ekmek"
+   ]
+  },
+  "ceviz": {
+   "name": "Ceviz",
+   "q": "Ceviz kaç kalori?",
+   "title": "1 Ceviz Kaç Kalori? 3 Ceviz, 1 Avuç, 100 Gram",
+   "group": "kuruyemis",
+   "code": "H120100",
+   "what": "ceviz içi",
+   "desc": "1 tam ceviz içi (5 g) yaklaşık {kcal@5} kcal, 1 avuç (30 g) {kcal@30} kcal. Ceviz, fındık, badem ve fıstığın kalorisi yan yana.",
+   "answer": "Bir tam ceviz içi (2 yarım, yaklaşık 5 g) {kcal@5} kcal, bir avuç ceviz içi (yaklaşık 30 g) {kcal@30} kcal eder. 100 gramı {kcal} kcal.",
+   "portions": [
+    [
+     "1 tam ceviz içi",
+     5
+    ],
+    [
+     "3 ceviz içi",
+     15
+    ],
+    [
+     "5 ceviz içi",
+     25
+    ],
+    [
+     "1 avuç",
+     30
+    ]
+   ],
+   "variants": [
+    [
+     "Ceviz",
+     "H120100"
+    ],
+    [
+     "Fındık",
+     "H130100"
+    ],
+    [
+     "Badem",
+     "H210100"
+    ],
+    [
+     "Antep fıstığı",
+     "H250100"
+    ],
+    [
+     "Yer fıstığı, kavrulmuş",
+     "H110600"
+    ],
+    [
+     "Kaju",
+     "H170100"
+    ]
+   ],
+   "sections": [
+    [
+     "Kuruyemişlerin en kalorilisi",
+     [
+      "Bu tablodaki kuruyemişler içinde 100 gramı en yüksek olan ceviz: {kcal} kcal. Bademde bu değer {kcal@100:H210100} kcal. Fark yağdan geliyor: 100 gram cevizde {fat} g, bademde {fat@100:H210100} g yağ var.",
+      "30 gramlık bir avuç ceviz {kcal@30} kcal, aynı miktarda badem {kcal@30:H210100} kcal. Paketten yerken avuç sayısı kolayca kaçar, önce küçük bir kaseye koy."
+     ]
+    ],
+    [
+     "Kabuklu ceviz alıyorsan",
+     [
+      "USDA'ya göre kabuklu cevizin yaklaşık %{refuse:U12155} kadarı kabuktur. Yani kabuklu 100 gramdan kabaca 45 g iç çıkar. Tabloyu kullanırken içini tart ya da adet say. Taneler iriyse bir ceviz içi 6–7 grama ulaşabilir."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "3 ceviz kaç kalori?",
+     "3 tam ceviz içi (yaklaşık 15 g) {kcal@15} kcal eder."
+    ],
+    [
+     "1 avuç ceviz kaç kalori?",
+     "30 gramlık bir avuç {kcal@30} kcal ve {prot@30} g protein eder."
+    ],
+    [
+     "Ceviz mi badem mi daha kalorili?",
+     "Ceviz. 100 gramda {kcal} kcal, badem {kcal@100:H210100} kcal. Protein bademde daha yüksek: {prot@100:H210100} g'a karşı {prot} g."
+    ]
+   ],
+   "related": [
+    "findik",
+    "badem",
+    "hurma"
+   ]
+  },
+  "findik": {
+   "name": "Fındık",
+   "q": "Fındık kaç kalori?",
+   "title": "Fındık Kaç Kalori? 10 Adet, 1 Avuç, 100 Gram",
+   "group": "kuruyemis",
+   "code": "H130100",
+   "what": "fındık içi",
+   "desc": "10 adet fındık yaklaşık {kcal@10} kcal, 1 avuç (30 g) {kcal@30} kcal. Fındık içi, fındık ezmesi ve fındık kremasının kalorisi.",
+   "answer": "10 adet fındık içi (yaklaşık 10 g) {kcal@10} kcal, bir avuç (yaklaşık 30 g) {kcal@30} kcal eder. 100 gramı {kcal} kcal.",
+   "portions": [
+    [
+     "1 adet",
+     1
+    ],
+    [
+     "10 adet",
+     10
+    ],
+    [
+     "20 adet",
+     20
+    ],
+    [
+     "1 avuç",
+     30
+    ]
+   ],
+   "variants": [
+    [
+     "Fındık içi",
+     "H130100"
+    ],
+    [
+     "Fındık ezmesi (katkısız)",
+     "H130800"
+    ],
+    [
+     "Kakaolu fındık kreması",
+     "S145000"
+    ],
+    [
+     "Ceviz",
+     "H120100"
+    ],
+    [
+     "Badem",
+     "H210100"
+    ],
+    [
+     "Fındıklı sütlü çikolata",
+     "S536000"
+    ]
+   ],
+   "sections": [
+    [
+     "Fındık, fındık ezmesi, fındık kreması",
+     [
+      "Katkısız fındık ezmesi öğütülmüş fındıktır, kalorisi de aynıdır: 100 gramı {kcal@100:H130800} kcal. Kakaolu fındık kreması daha düşük görünür ({kcal@100:S145000} kcal), ama içinde {sugar@100:S145000} g şeker var; fındıkta {sugar} g.",
+      "Kaşıkla karşılaştır: 1 tatlı kaşığı (10 g) fındık kreması {kcal@10:S145000} kcal, 10 adet fındık {kcal@10} kcal."
+     ]
+    ],
+    [
+     "Avuç hesabı",
+     [
+      "Fındık içi tane başına yaklaşık 1 gram gelir, bu da saymayı kolaylaştırır: kaç tane yediysen kabaca o kadar gram. 25–30 tane bir avuç eder. Tuzlu ya da kavrulmuş olması kaloriyi çok değiştirmez, yağda kavrulmuş olanda biraz artar."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 adet fındık kaç kalori?",
+     "Yaklaşık 1 gramlık bir fındık {kcal@1} kcal eder."
+    ],
+    [
+     "100 gram fındık kaç kalori?",
+     "{kcal} kcal. İçinde {fat} g yağ, {prot} g protein ve {fib} g lif var."
+    ],
+    [
+     "Fındık kreması mı fındık mı daha kalorili?",
+     "Gram başına fındık: {kcal} kcal'ye karşı {kcal@100:S145000} kcal. Kremada ise kalorinin önemli kısmı şekerden gelir."
+    ]
+   ],
+   "related": [
+    "ceviz",
+    "badem",
+    "sut"
+   ]
+  },
+  "badem": {
+   "name": "Badem",
+   "q": "Badem kaç kalori?",
+   "title": "Badem Kaç Kalori? 1 Adet, 10 Adet, 1 Avuç",
+   "group": "kuruyemis",
+   "code": "H210100",
+   "what": "çiğ tatlı badem",
+   "desc": "10 adet badem (12 g) yaklaşık {kcal@12} kcal, 1 avuç (30 g) {kcal@30} kcal. Bademin proteini, lifi ve diğer kuruyemişlerle karşılaştırması.",
+   "answer": "10 adet badem (yaklaşık 12 g) {kcal@12} kcal, bir avuç (yaklaşık 30 g) {kcal@30} kcal ve {prot@30} g protein eder. 100 gramı {kcal} kcal.",
+   "portions": [
+    [
+     "1 adet",
+     1.2
+    ],
+    [
+     "10 adet",
+     12
+    ],
+    [
+     "20 adet",
+     24
+    ],
+    [
+     "1 avuç",
+     30
+    ]
+   ],
+   "variants": [
+    [
+     "Badem",
+     "H210100"
+    ],
+    [
+     "Badem ezmesi (katkısız)",
+     "H212800"
+    ],
+    [
+     "Fındık",
+     "H130100"
+    ],
+    [
+     "Ceviz",
+     "H120100"
+    ],
+    [
+     "Antep fıstığı",
+     "H250100"
+    ],
+    [
+     "Yer fıstığı, kavrulmuş",
+     "H110600"
+    ]
+   ],
+   "sections": [
+    [
+     "Proteini yüksek, kalorisi görece düşük",
+     [
+      "Badem bu tablodaki yaygın kuruyemişler içinde 100 gramı en düşük kalorili olanlardan: {kcal} kcal. Fındık {kcal@100:H130100} kcal, ceviz {kcal@100:H120100} kcal. Protein bakımından da ikisini geçer: {prot} g'a karşı fındıkta {prot@100:H130100} g, cevizde {prot@100:H120100} g.",
+      "Amerikan USDA tablosunda bademin 100 gramı {kcal@100:U12061} kcal görünür. Avuç başına fark birkaç kaloridir."
+     ]
+    ],
+    [
+     "Ara öğünde kaç badem?",
+     [
+      "10 badem ve orta boy bir elma {kcal@12+kcal@180:F110100} kcal, 20 badem ve bir kase (150 g) yoğurt {kcal@24+kcal@150:M141300} kcal eder. Kuruyemişi paketten değil, küçük bir kaseden yemek miktarı görünür kılar."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 badem kaç kalori?",
+     "Yaklaşık 1,2 gramlık bir badem {kcal@1.2} kcal eder."
+    ],
+    [
+     "20 badem kaç kalori?",
+     "20 badem (yaklaşık 24 g) {kcal@24} kcal ve {prot@24} g protein eder."
+    ],
+    [
+     "Badem mi fındık mı daha kalorili?",
+     "Fındık. 100 gramda {kcal@100:H130100} kcal, badem {kcal} kcal."
+    ]
+   ],
+   "related": [
+    "findik",
+    "ceviz",
+    "elma"
+   ]
+  },
+  "baklava": {
+   "name": "Baklava",
+   "q": "Baklava kaç kalori?",
+   "title": "1 Dilim Baklava Kaç Kalori? 3 Dilim, 1 Porsiyon",
+   "group": "tatli",
+   "code": "D702000",
+   "what": "kuruyemişli baklava",
+   "desc": "1 dilim baklava (45 g) yaklaşık {kcal@45} kcal, 3 dilim {kcal@135} kcal. Baklava, sütlaç, dondurma ve çikolatanın kalorisi yan yana.",
+   "answer": "Bir dilim baklava (yaklaşık 45 g) {kcal@45} kcal, 3 dilimlik bir porsiyon {kcal@135} kcal eder. 100 gramı {kcal} kcal ve {fat} g yağ içerir.",
+   "portions": [
+    [
+     "1 küçük dilim",
+     35
+    ],
+    [
+     "1 dilim",
+     45
+    ],
+    [
+     "2 dilim",
+     90
+    ],
+    [
+     "3 dilim",
+     135
+    ]
+   ],
+   "variants": [
+    [
+     "Baklava",
+     "D702000"
+    ],
+    [
+     "Sütlaç (tam yağlı sütle)",
+     "X810033"
+    ],
+    [
+     "Vanilyalı dondurma",
+     "S241000"
+    ],
+    [
+     "Sütlü çikolata",
+     "S530000"
+    ],
+    [
+     "Bitter çikolata",
+     "S560000"
+    ]
+   ],
+   "sections": [
+    [
+     "Tarif değişince sayı da değişir",
+     [
+      "Buradaki kayıt yağı ve kuruyemişi bol bir tarife ait. Şerbeti fazla, içi daha az baklavada 100 gramın kalorisi düşer, çünkü şerbetin bir kısmı sudur. Bu yüzden başka tablolarda daha düşük değerler de görebilirsin.",
+      "Dilimin boyu en az tarif kadar önemli: 35 gramlık küçük bir dilim {kcal@35} kcal, 60 gramlık iri bir dilim {kcal@60} kcal eder."
+     ]
+    ],
+    [
+     "Sütlü tatlı mı, şerbetli tatlı mı?",
+     [
+      "200 gramlık bir kase sütlaç {kcal@200:X810033} kcal, yani bir dilim baklavadan biraz fazla. Porsiyon olarak karşılaştırdığında sütlü tatlı daha hafif kalır: 3 dilim baklava {kcal@135} kcal. 2 top (yaklaşık 100 g) vanilyalı dondurma ise {kcal@100:S241000} kcal."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 porsiyon baklava kaç kalori?",
+     "3 dilimlik (135 g) bir porsiyon {kcal@135} kcal eder. 4 dilim gelen yerlerde (180 g) {kcal@180} kcal."
+    ],
+    [
+     "2 dilim baklava kaç kalori?",
+     "2 dilim (yaklaşık 90 g) {kcal@90} kcal."
+    ],
+    [
+     "Baklava mı sütlaç mı daha kalorili?",
+     "Aynı gramda baklava, sütlacın yaklaşık dört katı kalori verir: 100 gramda {kcal} kcal, sütlaç {kcal@100:X810033} kcal."
+    ]
+   ],
+   "related": [
+    "ceviz",
+    "findik",
+    "sut"
+   ]
+  },
+  "zeytinyagi": {
+   "name": "Zeytinyağı",
+   "q": "Zeytinyağı kaç kalori?",
+   "title": "1 Kaşık Zeytinyağı Kaç Kalori? Yemek, Tatlı Kaşığı",
+   "group": "yag",
+   "code": "Q120000",
+   "what": "zeytinyağı",
+   "desc": "1 yemek kaşığı zeytinyağı (13,5 g) yaklaşık {kcal@13.5} kcal, 1 tatlı kaşığı {kcal@9} kcal. Tereyağıyla farkı ve salatadaki gizli kalori.",
+   "answer": "1 yemek kaşığı zeytinyağı (yaklaşık 13,5 g) {kcal@13.5} kcal, 1 tatlı kaşığı (yaklaşık 9 g) {kcal@9} kcal eder. 100 gramı {kcal} kcal.",
+   "portions": [
+    [
+     "1 çay kaşığı",
+     4.5
+    ],
+    [
+     "1 tatlı kaşığı",
+     9
+    ],
+    [
+     "1 yemek kaşığı",
+     13.5
+    ],
+    [
+     "Yarım çay bardağı (50 ml)",
+     46
+    ]
+   ],
+   "variants": [
+    [
+     "Zeytinyağı",
+     "Q120000"
+    ],
+    [
+     "Tereyağı",
+     "Q611000"
+    ],
+    [
+     "Margarin",
+     "Q481000"
+    ],
+    [
+     "Tahin",
+     "Q901000"
+    ],
+    [
+     "Fındık yağı",
+     "Q140000"
+    ]
+   ],
+   "sections": [
+    [
+     "Salatanın gizli kalorisi",
+     [
+      "1 domates (120 g), 1 salatalık (120 g) ve marul (50 g) birlikte yalnızca {kcal@120:G561100+kcal@120:G520100+kcal@50:G105100} kcal. Üzerine 2 yemek kaşığı zeytinyağı gezdirdiğinde {kcal@120:G561100+kcal@120:G520100+kcal@50:G105100+kcal@27} kcal olur: kalorinin büyük bölümü yağdan gelir.",
+      "Yağı kaşıkla ölçmek, şişeden dökmekten çok daha doğru sonuç verir."
+     ]
+    ],
+    [
+     "Bütün sıvı yağlar aynı",
+     [
+      "Ayçiçek, fındık, zeytinyağı fark etmez: hepsi neredeyse saf yağdır ve 100 gramı 900 kcal civarındadır. Tereyağının 100 gramı {kcal@100:Q611000} kcal ile biraz düşük görünür, çünkü içinde su da var. Aralarındaki fark kaloride değil, yağın türündedir."
+     ]
+    ]
+   ],
+   "faq": [
+    [
+     "1 tatlı kaşığı zeytinyağı kaç kalori?",
+     "Yaklaşık 9 gramlık bir tatlı kaşığı {kcal@9} kcal eder."
+    ],
+    [
+     "Zeytinyağı mı tereyağı mı daha kalorili?",
+     "Gram başına zeytinyağı: 100 gramda {kcal} kcal, tereyağı {kcal@100:Q611000} kcal."
+    ],
+    [
+     "Yemekteki yağı nasıl hesaplarım?",
+     "Tencereye koyduğun yağı ölç, kişi sayısına böl. 4 kişilik yemeğe 3 yemek kaşığı (40,5 g) koyduysan kişi başı {kcal@10.125} kcal düşer."
+    ]
+   ],
+   "related": [
+    "zeytin",
+    "avokado",
+    "ekmek"
+   ]
+  }
+ },
+ "table": [
+  {
+   "group": "Meyve",
+   "rows": [
+    {
+     "name": "Muz",
+     "code": "F503100",
+     "page": "muz"
+    },
+    {
+     "name": "Elma",
+     "code": "F110100",
+     "page": "elma"
+    },
+    {
+     "name": "Karpuz",
+     "code": "F535100",
+     "page": "karpuz"
+    },
+    {
+     "name": "Kavun",
+     "code": "F533100"
+    },
+    {
+     "name": "Üzüm, beyaz",
+     "code": "F312100",
+     "page": "uzum"
+    },
+    {
+     "name": "Üzüm, kırmızı / siyah",
+     "code": "F311100",
+     "page": "uzum"
+    },
+    {
+     "name": "Çilek",
+     "code": "F301100"
+    },
+    {
+     "name": "Portakal",
+     "code": "F603100"
+    },
+    {
+     "name": "Mandalina",
+     "code": "F606100"
+    },
+    {
+     "name": "Kivi",
+     "code": "F514100"
+    },
+    {
+     "name": "Armut",
+     "code": "F130100"
+    },
+    {
+     "name": "Şeftali",
+     "code": "F203100"
+    },
+    {
+     "name": "Kayısı",
+     "code": "F201100"
+    },
+    {
+     "name": "Erik",
+     "code": "F220100"
+    },
+    {
+     "name": "Kiraz",
+     "code": "F211100"
+    },
+    {
+     "name": "Vişne",
+     "code": "F212100"
+    },
+    {
+     "name": "Nar",
+     "code": "F506100"
+    },
+    {
+     "name": "İncir, taze",
+     "code": "F505100"
+    },
+    {
+     "name": "Ananas",
+     "code": "F501100"
+    },
+    {
+     "name": "Mango",
+     "code": "F516100"
+    },
+    {
+     "name": "Ahududu",
+     "code": "F302100"
+    },
+    {
+     "name": "Greyfurt",
+     "code": "F604100"
+    },
+    {
+     "name": "Limon",
+     "code": "F601100"
+    },
+    {
+     "name": "Avokado",
+     "code": "F502100",
+     "page": "avokado"
+    },
+    {
+     "name": "Hurma (Medjool)",
+     "code": "U09421",
+     "page": "hurma"
+    },
+    {
+     "name": "Kuru incir",
+     "code": "F505400"
+    },
+    {
+     "name": "Kuru kayısı",
+     "code": "F201400"
+    },
+    {
+     "name": "Kuru erik",
+     "code": "F220400"
+    },
+    {
+     "name": "Kuru üzüm",
+     "code": "U09298",
+     "page": "uzum"
+    }
+   ]
+  },
+  {
+   "group": "Sebze",
+   "rows": [
+    {
+     "name": "Domates",
+     "code": "G561100"
+    },
+    {
+     "name": "Salatalık",
+     "code": "G520100"
+    },
+    {
+     "name": "Kırmızı biber",
+     "code": "G543100"
+    },
+    {
+     "name": "Yeşil biber",
+     "code": "G541100"
+    },
+    {
+     "name": "Havuç",
+     "code": "G620100"
+    },
+    {
+     "name": "Soğan",
+     "code": "G480100"
+    },
+    {
+     "name": "Patlıcan, çiğ",
+     "code": "G510100"
+    },
+    {
+     "name": "Patlıcan kızartması",
+     "code": "X551142"
+    },
+    {
+     "name": "Kabak",
+     "code": "G582100"
+    },
+    {
+     "name": "Ispanak, haşlanmış",
+     "code": "G210132"
+    },
+    {
+     "name": "Marul",
+     "code": "G105100"
+    },
+    {
+     "name": "Karnabahar, haşlanmış",
+     "code": "G311132"
+    },
+    {
+     "name": "Taze fasulye, haşlanmış",
+     "code": "G710132"
+    },
+    {
+     "name": "Mantar",
+     "code": "K701100"
+    },
+    {
+     "name": "Mısır, haşlanmış",
+     "code": "G570132"
+    },
+    {
+     "name": "Patates, haşlanmış",
+     "code": "K110132",
+     "page": "patates"
+    },
+    {
+     "name": "Patates kızartması",
+     "code": "X654042",
+     "page": "patates"
+    }
+   ]
+  },
+  {
+   "group": "Ekmek ve tahıl",
+   "rows": [
+    {
+     "name": "Beyaz ekmek",
+     "code": "B311000",
+     "page": "ekmek"
+    },
+    {
+     "name": "Tam buğday ekmeği",
+     "code": "B111000",
+     "page": "ekmek"
+    },
+    {
+     "name": "Çavdar ekmeği",
+     "code": "B221000",
+     "page": "ekmek"
+    },
+    {
+     "name": "Tost ekmeği",
+     "code": "B314000",
+     "page": "ekmek"
+    },
+    {
+     "name": "Lavaş / yassı ekmek",
+     "code": "B782100",
+     "page": "ekmek"
+    },
+    {
+     "name": "Yulaf ezmesi, kuru",
+     "code": "C133000",
+     "page": "yulaf"
+    },
+    {
+     "name": "Pirinç pilavı, tereyağlı",
+     "code": "X820252",
+     "page": "pirinc-pilavi"
+    },
+    {
+     "name": "Pirinç, yağsız haşlanmış",
+     "code": "X820162",
+     "page": "pirinc-pilavi"
+    },
+    {
+     "name": "Bulgur pilavı",
+     "code": "X987612",
+     "page": "bulgur-pilavi"
+    },
+    {
+     "name": "Makarna, haşlanmış",
+     "code": "E401032",
+     "page": "makarna"
+    },
+    {
+     "name": "Patlamış mısır, yağsız ve sade",
+     "code": "C533000"
+    },
+    {
+     "name": "Kestane",
+     "code": "H230100"
+    }
+   ]
+  },
+  {
+   "group": "Et, tavuk, balık, yumurta",
+   "rows": [
+    {
+     "name": "Tavuk göğsü, ızgara",
+     "code": "V416172",
+     "page": "tavuk-gogsu"
+    },
+    {
+     "name": "Tavuk kanat, ızgara, derili",
+     "code": "V417172",
+     "page": "tavuk-gogsu"
+    },
+    {
+     "name": "Tavuk üst but, ızgara, derili",
+     "code": "V4A5172",
+     "page": "tavuk-gogsu"
+    },
+    {
+     "name": "Tavuk döner eti",
+     "code": "V422072",
+     "page": "doner"
+    },
+    {
+     "name": "Ekmek arası tavuk döner",
+     "code": "Y921162",
+     "page": "doner"
+    },
+    {
+     "name": "Ekmek arası et döner",
+     "code": "Y921062",
+     "page": "doner"
+    },
+    {
+     "name": "Dana biftek (sırt), ızgara",
+     "code": "U131172"
+    },
+    {
+     "name": "Kuzu pirzola, ızgara",
+     "code": "U727172"
+    },
+    {
+     "name": "Somon, ızgara",
+     "code": "T410072"
+    },
+    {
+     "name": "Hamsi, çiğ",
+     "code": "T104100"
+    },
+    {
+     "name": "Sardalya, çiğ",
+     "code": "T105100"
+    },
+    {
+     "name": "Alabalık, çiğ",
+     "code": "T422100"
+    },
+    {
+     "name": "Ton balığı, suda, süzülmüş",
+     "code": "T121902"
+    },
+    {
+     "name": "Ton balığı, yağda, süzülmüş",
+     "code": "T121702"
+    },
+    {
+     "name": "Yumurta, haşlanmış",
+     "code": "E111132",
+     "page": "yumurta"
+    },
+    {
+     "name": "Sahanda yumurta",
+     "code": "Y710142",
+     "page": "yumurta"
+    }
+   ]
+  },
+  {
+   "group": "Bakliyat ve çorba",
+   "rows": [
+    {
+     "name": "Mercimek çorbası",
+     "code": "X4A8070",
+     "page": "mercimek-corbasi"
+    },
+    {
+     "name": "Kuru fasulye, etsiz",
+     "code": "X571453",
+     "page": "kuru-fasulye"
+    },
+    {
+     "name": "Nohut, haşlanmış",
+     "code": "G770432"
+    },
+    {
+     "name": "Meksika fasulyesi, haşlanmış",
+     "code": "H742132"
+    },
+    {
+     "name": "Kırmızı mercimek, haşlanmış",
+     "code": "H730032",
+     "page": "mercimek-corbasi"
+    },
+    {
+     "name": "Humus",
+     "code": "H960000"
+    },
+    {
+     "name": "Falafel",
+     "code": "Y9A1050"
+    },
+    {
+     "name": "Domates çorbası, bağlamalı",
+     "code": "X444343"
+    }
+   ]
+  },
+  {
+   "group": "Süt ürünleri",
+   "rows": [
+    {
+     "name": "Süt, tam yağlı",
+     "code": "M111300",
+     "page": "sut"
+    },
+    {
+     "name": "Süt, yarım yağlı",
+     "code": "M111200",
+     "page": "sut"
+    },
+    {
+     "name": "Süt, yağsız",
+     "code": "M111100",
+     "page": "sut"
+    },
+    {
+     "name": "Yoğurt, tam yağlı",
+     "code": "M141300",
+     "page": "yogurt"
+    },
+    {
+     "name": "Yoğurt, yağsız",
+     "code": "M141100",
+     "page": "yogurt"
+    },
+    {
+     "name": "Ayran",
+     "code": "M2S8300",
+     "page": "ayran"
+    },
+    {
+     "name": "Beyaz peynir",
+     "code": "M052000",
+     "page": "beyaz-peynir"
+    },
+    {
+     "name": "Yarı sert sarı peynir (gouda)",
+     "code": "M402600",
+     "page": "beyaz-peynir"
+    },
+    {
+     "name": "Mozzarella",
+     "code": "M032100",
+     "page": "beyaz-peynir"
+    },
+    {
+     "name": "Parmesan",
+     "code": "M306400",
+     "page": "beyaz-peynir"
+    }
+   ]
+  },
+  {
+   "group": "Kuruyemiş",
+   "rows": [
+    {
+     "name": "Ceviz",
+     "code": "H120100",
+     "page": "ceviz"
+    },
+    {
+     "name": "Fındık",
+     "code": "H130100",
+     "page": "findik"
+    },
+    {
+     "name": "Badem",
+     "code": "H210100",
+     "page": "badem"
+    },
+    {
+     "name": "Antep fıstığı",
+     "code": "H250100"
+    },
+    {
+     "name": "Yer fıstığı, kavrulmuş",
+     "code": "H110600"
+    },
+    {
+     "name": "Kaju",
+     "code": "H170100"
+    },
+    {
+     "name": "Ay çekirdeği (iç)",
+     "code": "H430100"
+    },
+    {
+     "name": "Kabak çekirdeği (iç)",
+     "code": "H310100"
+    }
+   ]
+  },
+  {
+   "group": "Yağ, sos, sürmelik",
+   "rows": [
+    {
+     "name": "Zeytinyağı",
+     "code": "Q120000",
+     "page": "zeytinyagi"
+    },
+    {
+     "name": "Tereyağı",
+     "code": "Q611000"
+    },
+    {
+     "name": "Zeytin, siyah",
+     "code": "H520800",
+     "page": "zeytin"
+    },
+    {
+     "name": "Zeytin, yeşil",
+     "code": "H510802",
+     "page": "zeytin"
+    },
+    {
+     "name": "Tahin",
+     "code": "Q901000"
+    },
+    {
+     "name": "Bal",
+     "code": "S120000",
+     "page": "bal"
+    },
+    {
+     "name": "Reçel",
+     "code": "S132000",
+     "page": "bal"
+    },
+    {
+     "name": "Toz şeker",
+     "code": "S111000"
+    },
+    {
+     "name": "Kakaolu fındık kreması",
+     "code": "S145000",
+     "page": "findik"
+    },
+    {
+     "name": "Ketçap",
+     "code": "R141100"
+    }
+   ]
+  },
+  {
+   "group": "Fast food, tatlı, içecek",
+   "rows": [
+    {
+     "name": "Pizza, margarita",
+     "code": "X912033",
+     "page": "pizza"
+    },
+    {
+     "name": "Hamburger",
+     "code": "Y911060",
+     "page": "hamburger"
+    },
+    {
+     "name": "Çizburger",
+     "code": "Y911160",
+     "page": "hamburger"
+    },
+    {
+     "name": "Patates cipsi",
+     "code": "K280100",
+     "page": "patates"
+    },
+    {
+     "name": "Baklava",
+     "code": "D702000",
+     "page": "baklava"
+    },
+    {
+     "name": "Sütlaç",
+     "code": "X810033",
+     "page": "baklava"
+    },
+    {
+     "name": "Vanilyalı dondurma",
+     "code": "S241000"
+    },
+    {
+     "name": "Sütlü çikolata",
+     "code": "S530000"
+    },
+    {
+     "name": "Bitter çikolata",
+     "code": "S560000"
+    },
+    {
+     "name": "Kola",
+     "code": "N330000"
+    },
+    {
+     "name": "Portakal suyu",
+     "code": "F603600"
+    },
+    {
+     "name": "Elma suyu",
+     "code": "F110600"
+    },
+    {
+     "name": "Şekerli buzlu çay",
+     "code": "N019000"
+    },
+    {
+     "name": "Latte macchiato, tam yağlı sütle",
+     "code": "N418000"
+    },
+    {
+     "name": "Filtre kahve, sade",
+     "code": "N410100"
+    },
+    {
+     "name": "Siyah çay, şekersiz",
+     "code": "N630000"
+    }
+   ]
+  }
+ ]
+}

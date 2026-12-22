@@ -2,7 +2,9 @@
   "_note": "2026-12-21 yılbaşı partisi TR (yalnız TR, hreflang ortağı yok). TürKomp (turkomp.tarimorman.gov.tr) ve HSGM bu ortamdan erişilemedi (bağlantı karşı taraftan kesiliyor) → RU/UK rehberlerindeki gibi BLS 4.0 kullanıldı (blsdb.de çevrimiçi arama, 2026-12-21). BLS /100 g (kod): Pute Fleisch mit Haut gebraten ohne Fett (Ofen) V484162 221; Pute Brust ohne Haut gebraten (Ofen) V486162 164; Pilaw (Reis mit Zwiebeln und Butter) X890662 167; Pinienkern H320100 660; Rosine/Sultanine F840100 288; Kartoffel geschält gekocht K110132 76; Karotte/Möhre gekocht G620132 34; Erbse grün Konserve abgetropft G760902 61; Gewürzgurke abgetropft G520802 33; Mayonnaise (Fertigprodukt) Q991000 750; Joghurt mild 3,5 % M141300 67; Haselnuss geröstet ohne Fett H130610 679; Pistazie geröstet gesalzen H250700 588; Walnuss H120100 721; Aprikose getrocknet F201400 216; Feige getrocknet F505400 276; Mandarine roh F606100 53; Granatapfel roh F506100 79; Baklava D702000 561 (yağ 38, şeker 27,4); Erdbeersahnetorte D313300 234; Schwarzwälder Kirschtorte D300600 258; Rotwein trocken P2A3000 70 (alkol 9,2 g); Weißwein trocken P210000 64 (8,68 g); Sekt brut P2A6110 69 (9,38 g); Spirituosen mit Anis P7A1000 231 (alkol 33,05 g ≈ %40 hacim, çapraz kontrol). Hesaplar: Rus salatası 1500 g (patates 600, havuç 200, bezelye 200, turşu 150, mayonez 200, yoğurt 150) = 2296 kcal → 153/100 g, 200 g 306; mayonezin payı %65; hafif (mayonez 100 + yoğurt 250) 1613 → 107,5/100 g, 200 g 215 (−91). İç pilav 200 g pilav 334 + 10 g dolmalık fıstık 66 + 10 g kuru üzüm 29 ≈ 429. Hindi 150 g derili 332 / derisiz göğüs 246 (−86). Avuç = 30 g: fındık 204, Antep fıstığı 176, ceviz 216, kayısı 65, incir 83, üzüm 86; üç avuç (fındık+fıstık+ceviz) 596. Baklava dilim 35 g ≈ 196. Pasta 120 g ≈ 281–310. Rakı %45 hacim: duble 70 ml → 31,5 ml etanol × 0,789 = 24,9 g × 7 = 174 kcal (tek 35 ml ≈ 87); BLS anasonlu içki 70 ml ≈ 66 g → 152 (≈ %40) — %45'lik rakı biraz daha fazla. Şarap 150 ml: kırmızı 105 (17,5 ml etanol → +440 ml), beyaz 96, köpüklü brüt 104 (17,8 ml → +445 ml). Örnek gece 2267 kcal. Üç değişiklik (derisiz göğüs + yoğurtlu salata + ikinci duble yerine su) 351. Suu: 10 ml saf alkol → su hedefi +250 ml (suu-facts goal_adjustments); alkol hidrasyon katsayısı YAYINLANMAZ. Leblebi: güvenilir veri tabanı değeri bulunamadı (BLS'de yok, Open Food Facts'te Türkiye etiketi yok) → rakam verilmedi. HSGM fiziksel aktivite cümlesi diğer TR rehberlerde doğrulanmış ifadenin aynısı (haftanın 5 günü en az 30 dakika). WHO sağlıklı beslenme (2000 kcal örneği) ve WHO Avrupa 2023 alkol açıklaması bu ortamdan okunup doğrulandı.",
   "kind": "guide",
   "cluster": "yilbasi-sofrasi-kalori",
-  "target_langs": ["tr"],
+  "target_langs": [
+    "tr"
+  ],
   "published": "2026-12-21",
   "modified": "2026-12-21",
   "pages": {
@@ -12,9 +14,15 @@
       "badge": "🎄 Rehber · Yılbaşı",
       "h1": "Yılbaşı sofrası kaç kalori? Hindi, iç pilav, Rus salatası, kuruyemiş, baklava ve rakı rakamlarla",
       "about": [
-        {"name": "Yılbaşı"},
-        {"name": "Besinlerin kalori değeri"},
-        {"name": "Kilo kontrolü"}
+        {
+          "name": "Yılbaşı"
+        },
+        {
+          "name": "Besinlerin kalori değeri"
+        },
+        {
+          "name": "Kilo kontrolü"
+        }
       ],
       "meta": {
         "title": "Yılbaşı Sofrası Kaç Kalori? Hindi, Pilav, Rakı | Suu",
@@ -230,6 +238,11 @@
           "href": "/kalori-acigi-hesaplayici.html",
           "title": "Kalori açığı hesaplayıcı",
           "desc": "Günlük ihtiyacın bir dakikada."
+        },
+        {
+          "href": "/kalori-cetveli.html",
+          "title": "Kalori cetveli",
+          "desc": "Kuruyemiş, pilav, baklava ve daha fazlası."
         },
         {
           "href": "/blog/alkol-sonrasi-hidrasyon.html",

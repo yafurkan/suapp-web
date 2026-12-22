@@ -113,7 +113,8 @@ L["tr"] = dict(
     related=[("Araç", "/kalori-acigi-hesaplayici.html", "Günlük kalori ihtiyacı ve kalori açığı hesaplayıcı"),
              ("Blog", "/blog/makro-hesaplama.html", "Makro hesaplama: protein, karbonhidrat, yağ"),
              ("Rehber", "/blog/spora-baslayinca-kilo-artisi.html", "Spora başlayınca kilo neden artar?"),
-             ("Araç", "/su-hesaplayici.html", "Kiloya göre günlük su ihtiyacı")],
+             ("Araç", "/su-hesaplayici.html", "Kiloya göre günlük su ihtiyacı"),
+             ("Tablo", "/kalori-cetveli.html", "Kalori cetveli: yiyeceklerin kalorisi ve proteini")],
     disclaimer="Bu araç genel bilgi verir, tıbbi tavsiye değildir. Kişisel ihtiyacın için bir sağlık uzmanına danış.",
 )
 

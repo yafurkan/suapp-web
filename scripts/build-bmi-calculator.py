@@ -113,6 +113,7 @@ L["tr"] = dict(
     related=[("Araç", "/kalori-acigi-hesaplayici.html", "Günlük kalori ihtiyacı ve kalori açığı hesaplayıcı"),
              ("Araç", "/protein-hesaplayici.html", "Günlük protein ihtiyacı hesaplayıcı"),
              ("Araç", "/su-hesaplayici.html", "Kiloya göre günlük su ihtiyacı"),
+             ("Tablo", "/kalori-cetveli.html", "Kalori cetveli: hangi yiyecek kaç kalori?"),
              ("Rehber", "/blog/neden-kilo-veremiyorum.html", "Neden kilo veremiyorum?")],
 )
 
