@@ -774,6 +774,10 @@ hr { border: 0; border-top: 1px solid var(--border); margin: var(--sp-10) 0; }
 .devsw { --phone-w: 320px; display: flex; flex-direction: column; perspective: 1600px; }
 .devsw__stage {
     display: grid;
+    /* Genişlik açıkça verilir: yalnız max-width varken kutu resim yüklenene
+       kadar ~86px'e çöküyor, resim gelince 659px'e açılıp sayfayı itiyordu
+       (CLS 0,25 — 2026-12). img'deki width/height oranı yüksekliği ayırır. */
+    width: 100%;
     max-width: var(--phone-w);
     margin-inline: auto;
     transform-style: preserve-3d;
