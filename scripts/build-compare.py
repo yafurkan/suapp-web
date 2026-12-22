@@ -139,6 +139,25 @@ def fresh_date(lang: str, page: dict) -> str:
     return (FRESH.get(rel_path(lang, page["slug"])) or {}).get("modified") or ""
 
 
+
+# Google Play puanı CTA kutularında (suu-facts numbers). Yalnızca puanı VE sayımı
+# doğrulanmış mağaza gösterilir; App Store null olduğu sürece hiç yazılmaz
+# (check-facts: app-store-rating-claim). Sayı biçimi dile göre.
+_DEC_COMMA = {"tr", "de", "it", "fr", "es", "ru", "uk"}
+_THOUSANDS = {"tr": ".", "de": ".", "it": ".", "es": ".", "fr": "\u202f", "ru": "\u00a0", "uk": "\u00a0"}
+
+
+def play_rating(lang: str, facts: dict) -> dict | None:
+    n = facts.get("numbers", {})
+    rating, count = n.get("rating_google_play"), n.get("rating_count_google_play")
+    if not rating or not count:
+        return None
+    r = f"{rating:.1f}"
+    if lang in _DEC_COMMA:
+        r = r.replace(".", ",")
+    c = f"{int(count):,}".replace(",", _THOUSANDS.get(lang, ","))
+    return {"rating": r, "count": c}
+
 def page_dates(data: dict, page: dict, lang: str) -> tuple[str, str]:
     """(yayın, güncelleme) ISO tarihleri — iki tür için ortak.
 
@@ -564,7 +583,7 @@ def main() -> int:
 
             ctx = {
                 "lang": lang, "dir": direction, "locale": locale, "url": url, "topic": topic,
-                "facts": facts, "ui": UI[lang],
+                "facts": facts, "ui": UI[lang], "play_rating": play_rating(lang, facts),
                 "published": page_published,
                 "published_display": shown,
                 "published_iso": published_iso,
