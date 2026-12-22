@@ -1,0 +1,268 @@
+{
+  "_note": "2026-12-22 Dry January DE (nur DE, kein hreflang-Partner; Aufbau nach dry-january.json, aber OHNE britische NHS-Zahlen). Quellen und Zahlen: [1] University of Sussex 2019 (Pressemitteilung, Zahlen wie im _note von dry-january.json): Teilnehmende am Dry January 2018, 2.821 bei der Anmeldung, 816 erneut im August; 93 % Erfolgsgefühl, 88 % Geld gespart, 71 % besser geschlafen, 67 % mehr Energie, 58 % abgenommen, 80 % mehr Kontrolle; August: 4,3 → 3,3 Trinktage pro Woche, betrunken 3,4 → 2,1 Mal pro Monat; Online-Selbstauskunft, Großbritannien. Britische „Units“ (8,6 → 7,1 pro Tag) bewusst weggelassen (Definition stammt vom NHS, hier nicht zitiert). [2] BLS 4.0 (blsdb.de Online-Suche, abgerufen 2026-12-22), Werte pro 100 g: Pilsner Bier P163000 38 kcal, 3,88 g Alkohol (71,21 % der Energie aus Alkohol); Lagerbier hell P161000 36 kcal, 3,61 g; Hefeweizen/Weizenbier naturtrüb P151100 42 kcal, 4,18 g; Radler (Pilsner Bier mit Zitronenlimonade) P192000 38 kcal, 1,94 g Alkohol, 4,69 g Zucker; Rotwein trocken P2A3000 70 kcal, 9,2 g; Weißwein trocken P210000 64 kcal, 8,68 g; Weißwein-Schorle mit Mineralwasser P285000 33 kcal, 4,43 g; Cocktail Gin Tonic P9A4000 55 kcal, 4,79 g; Wodka P712000 225 kcal, 32,1 g; Pilsner Bier alkoholfrei P163100 18 kcal, 0,214 g Alkohol, 1,6 g Zucker; Pilsner Bier 0,0 % vol P163110 19 kcal, 0 g Alkohol (Labelangabe); Hefeweizen alkoholfrei P151110 22 kcal, 0,212 g Alkohol, 2,4 g Zucker; Sekt alkoholfrei N005000 22 kcal, 5,2 g Zucker; Natürliches Mineralwasser mit Kohlensäure N127000 0 kcal. 100 ml ≈ 100 g angenommen. Rechnungen: Pils 0,5 l = 190 kcal (0,33 l ≈ 125), 19,4 g Alkohol ÷ 0,789 = 24,6 ml → Suu +615 ml („gut 600 ml“); Helles 0,5 l = 180; Weizen 0,5 l = 210; Radler 0,5 l = 190; Rotwein 0,2 l = 140; Weißwein 0,2 l = 128 ≈ 130; Weißweinschorle 0,25 l = 82,5 („gut 80“); Gin Tonic 0,2 l = 110; Wodka 2 cl = 45 kcal, 6,4 g Alkohol ≈ 8 ml → +~200 ml; 5 × 190 = 950 kcal/Woche, × 31/7 = 4.207 ≈ 4.200 kcal im Januar; alkoholfreies Pils 0,5 l = 90; alkoholfreies Weizen 0,5 l = 110 kcal, 12 g Zucker; alkoholfreier Sekt 0,1 l = 22 kcal. [3] DGE-Positionspapier Alkohol 2024 („Am besten null Promille“, möglichst wenig oder gar kein Alkohol; Alkohol 7 kcal/g) – nur die Aussagen, die bereits in kalorien-weihnachten.json/abnehmen-nach-weihnachten.json verwendet werden. [4] WHO-Regionalbüro für Europa 2023 (englische Seite, am 2026-12-22 geprüft): keine unbedenkliche Menge; IARC-Gruppe 1 (wie Asbest, Strahlung, Tabak); mindestens sieben Krebsarten, u. a. Darmkrebs und Brustkrebs bei Frauen; der Alkohol schadet, nicht das Getränk; „the more you drink, the more harmful it is – or, in other words, the less you drink, the safer it is“; Europäische Region mit dem höchsten Alkoholkonsum weltweit. [5] UKHSA Rapid Evidence Summary (Forschung bis Juli 2023): widersprüchliche Studien, keine Schwelle bekannt. [6] Hobson & Maughan 2010: harntreibende Wirkung bei bereits Flüssigkeitsarmen abgeschwächt. [7] Polhuis 2017: ältere Männer, ~30 g Alkohol als Wein oder Spirituose = kleine, kurze harntreibende Wirkung, als Bier nicht. [8] Lally 2010: Median 66 Tage bis zur Automatisierung. [9] gesund.bund.de: mindestens 150 Minuten moderate Bewegung pro Woche (NICHT 150–300); 5 × 15 = 75 Min = Hälfte. Suu (suu-facts.json): +250 ml Wasserziel pro 10 ml reinem Alkohol (Hydrationskoeffizient für Alkohol wird NICHT veröffentlicht); 3 kostenlose KI-Nutzungen pro Tag, gemeinsames Kontingent für Suui und Mahlzeiten-Analyse; Getränkeliste Premium außer Wasser und Sprudelwasser; Kräutertee 0,98; Serie (≥ 50 % des Trinkziels) + Serien-Freeze kostenlos; Gehen per GPS kostenlos. Menüpfade wörtlich aus kalorien-weihnachten.json, how-to-quit-soda.json und water-drinking-habits.json (de). Notruf 112 im Gesundheitshinweis (Allgemeinwissen). Keine Angaben zu gesetzlichen Promillegrenzen für „alkoholfrei“ (nicht verifiziert).",
+  "kind": "guide",
+  "cluster": "dry-january-de",
+  "target_langs": [
+    "de"
+  ],
+  "published": "2026-12-22",
+  "modified": "2026-12-22",
+  "pages": {
+    "de": {
+      "slug": "dry-january-ohne-alkohol",
+      "read_minutes": 8,
+      "badge": "🍹 Ratgeber · Trinkgewohnheiten",
+      "h1": "Dry January – ein Monat ohne Alkohol: was sich ändert, was du stattdessen trinkst und wie du durchhältst",
+      "about": [
+        {
+          "name": "Dry January"
+        },
+        {
+          "name": "Alkoholkonsum"
+        },
+        {
+          "name": "Gewohnheiten ändern"
+        }
+      ],
+      "meta": {
+        "title": "Dry January: ein Monat ohne Alkohol – so klappt's | Suu",
+        "description": "Dry January in echten Zahlen: Kalorien von Bier und Wein (BLS 4.0), was Teilnehmende berichten, ob Alkohol dehydriert und wie du durchhältst.",
+        "keywords": "dry january, ein monat ohne alkohol, alkoholfreier januar, dry january tipps, kalorien bier, kalorien wein, alkoholfreies bier kalorien, dehydriert alkohol",
+        "og_title": "Dry January: Was 31 Tage ohne Alkohol wirklich bringen",
+        "og_description": "In einer britischen Studie schliefen 71 % besser und 88 % sparten Geld. Kalorien von Pils, Wein und Radler – und was du stattdessen trinken kannst."
+      },
+      "answer": "Dry January heißt: vom 1. bis 31. Januar kein Alkohol. In einer Studie der University of Sussex unter britischen Teilnehmenden gaben 71 % an, besser zu schlafen, 88 % sparten Geld und 58 % nahmen ab – und im August tranken sie noch an einem Tag pro Woche weniger. Laut Bundeslebensmittelschlüssel hat ein halber Liter Pils rund 190 kcal, ein Glas trockener Rotwein (0,2 l) etwa 140. Am meisten hilft ein Ersatzgetränk für genau die Momente, in denen du sonst trinkst, und ein einfacher täglicher Punktestand. Suu trägt jedes Getränk neben Wasser, Mahlzeiten und Training ein.",
+      "health_note": {
+        "head": "Dieser Artikel ist keine medizinische Beratung.",
+        "body": [
+          "Er dient der allgemeinen Information und ersetzt keine Diagnose oder Behandlung. Wenn du jeden Tag viel trinkst, hör nicht plötzlich auf eigene Faust auf – ein Alkoholentzug kann gefährlich werden. Sprich vorher mit deiner Hausärztin oder deinem Hausarzt; sie helfen dir, sicher zu reduzieren oder aufzuhören.",
+          "Hol dir zeitnah ärztliche Hilfe, wenn:"
+        ],
+        "red_flags": [
+          "du nach dem Reduzieren oder Aufhören zitterst, stark schwitzt, Herzrasen hast oder sehr unruhig und ängstlich bist",
+          "du Dinge siehst oder hörst, die nicht da sind, verwirrt wirst oder einen Krampfanfall hast – dann ruf sofort den Notruf 112",
+          "du es nicht schaffst, ein paar Tage nichts zu trinken, oder morgens Alkohol brauchst, um dich besser zu fühlen"
+        ]
+      },
+      "disclosure": "Diesen Ratgeber haben wir als das zweiköpfige Team geschrieben, das Suu entwickelt. Wir empfehlen unsere App, aber die Zahlen stammen aus dem Bundeslebensmittelschlüssel des Max Rubner-Instituts, von der Deutschen Gesellschaft für Ernährung, der WHO, der University of Sussex und aus begutachteten Studien – die Tipps funktionieren auch ohne Suu.",
+      "intro": [
+        "Dry January ist schnell erklärt: vom 1. bis 31. Januar kein Alkohol. Nach Glühwein, Weihnachtsfeiern und Silvestersekt bietet sich das als Neustart an – und anders als „weniger trinken“ hat ein Monat eine Ziellinie.",
+        "Dieser Ratgeber zeigt, was Teilnehmende berichten, was Feierabendbier, Weinschorle und Radler an Kalorien mitbringen, was DGE und WHO zum Alkohol sagen, was du stattdessen trinken kannst – und warum „Alkohol entzieht dem Körper Wasser“ weniger eindeutig ist, als es klingt."
+      ],
+      "analysis": [
+        {
+          "head": "Was Teilnehmende nach einem Monat berichten",
+          "body": [
+            "Die folgenden Zahlen stammen aus Großbritannien. Forschende der University of Sussex haben Teilnehmende am Dry January 2018 befragt: 2.821 bei der Anmeldung und 816 erneut im August.<sup><a href=\"#ref1\">1</a></sup> Von ihnen gaben an:"
+          ],
+          "list": [
+            "<strong>93 %</strong>: ein Gefühl, etwas geschafft zu haben",
+            "<strong>88 %</strong>: Geld gespart",
+            "<strong>71 %</strong>: besser geschlafen, <strong>67 %</strong>: mehr Energie",
+            "<strong>58 %</strong>: abgenommen",
+            "<strong>80 %</strong>: mehr Kontrolle über das eigene Trinken"
+          ],
+          "callout": "Der Effekt hielt über den Januar hinaus: Im August tranken die Teilnehmenden an 3,3 statt 4,3 Tagen pro Woche und waren 2,1 statt 3,4 Mal im Monat betrunken.<sup><a href=\"#ref1\">1</a></sup> Es handelt sich um Online-Befragungen mit Selbstauskunft, nicht um eine kontrollierte Studie – lies die Zahlen als Erfahrungen, nicht als Beweis."
+        },
+        {
+          "head": "Bier, Wein, Schorle: die Kalorien im Glas",
+          "body": [
+            "Werte laut Bundeslebensmittelschlüssel (BLS 4.0), der deutschen Nährstoffdatenbank des Max Rubner-Instituts, die seit Dezember 2025 als Open Data frei verfügbar ist.<sup><a href=\"#ref2\">2</a></sup> Die Portionen haben wir selbst gewählt und jeweils dazugeschrieben (100 ml ≈ 100 g):"
+          ],
+          "list": [
+            "<strong>Pils</strong>, 0,5 l ≈ 190 kcal (0,33 l ≈ 125 kcal)<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Helles</strong> (Lagerbier hell), 0,5 l ≈ 180 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Hefeweizen</strong>, 0,5 l ≈ 210 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Radler</strong>, 0,5 l ≈ 190 kcal – so viel wie Pils: nur halb so viel Alkohol, dafür 4,7 g Zucker pro 100 g aus der Limonade<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Rotwein</strong> (trocken), Glas 0,2 l ≈ 140 kcal; <strong>Weißwein</strong> (trocken), 0,2 l ≈ 130 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Weißweinschorle</strong>, 0,25 l: gut 80 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Gin Tonic</strong>, 0,2 l ≈ 110 kcal; ein <strong>Kurzer</strong> (Wodka, 2 cl) ≈ 45 kcal<sup><a href=\"#ref2\">2</a></sup>"
+          ],
+          "callout": "Alkohol liefert 7 kcal pro Gramm, wie die Deutsche Gesellschaft für Ernährung betont<sup><a href=\"#ref3\">3</a></sup> – beim Pils stammen laut BLS gut 70 % der Energie aus dem Alkohol.<sup><a href=\"#ref2\">2</a></sup> Ein Feierabendbier (0,5 l Pils) an fünf Abenden pro Woche sind rund 950 kcal pro Woche, über den ganzen Januar etwa 4.200 kcal."
+        },
+        {
+          "head": "Was DGE und WHO zum Alkohol sagen",
+          "body": [
+            "Die DGE bringt ihre Position auf die Formel „am besten null Promille“: Sie rät, möglichst wenig oder gar keinen Alkohol zu trinken.<sup><a href=\"#ref3\">3</a></sup>",
+            "Das WHO-Regionalbüro für Europa sieht keine Menge, die für die Gesundheit unbedenklich ist. Alkohol ist von der Internationalen Agentur für Krebsforschung (IARC) als Karzinogen der Gruppe 1 eingestuft – derselben Gruppe wie Asbest und Tabak – und verursacht mindestens sieben Krebsarten, darunter Darmkrebs und Brustkrebs bei Frauen. Schaden richtet der Alkohol an, nicht das Getränk – egal ob Bier, Wein oder Schnaps, teuer oder billig.<sup><a href=\"#ref4\">4</a></sup>"
+          ],
+          "callout": "Die Europäische Region der WHO hat weltweit den höchsten Alkoholkonsum. Die einzige sichere Aussage laut WHO: Je mehr du trinkst, desto schädlicher – je weniger, desto sicherer.<sup><a href=\"#ref4\">4</a></sup> Ein Monat Pause ist ein guter Zeitpunkt, deine Menge für die Zeit danach neu festzulegen."
+        },
+        {
+          "head": "Entzieht Alkohol dem Körper Wasser? Weniger eindeutig als gedacht",
+          "body": [
+            "„Alkohol entwässert“ hört man so oft, dass es wie eine feste Tatsache klingt. Die Studienlage ist uneinheitlicher. Eine Kurzübersicht der britischen Gesundheitsbehörde UKHSA, die Forschung bis Juli 2023 auswertet, findet widersprüchliche Ergebnisse – manche Studien zeigen direkt nach dem Trinken mehr Urin, andere keine Veränderung – und kann nicht sagen, ab welcher Alkoholmenge man dehydriert.<sup><a href=\"#ref5\">5</a></sup>",
+            "Einzelne Studien deuten darauf hin, dass es auf das Getränk und auf den Ausgangszustand ankommt. Bei Menschen, die schon wenig Flüssigkeit im Körper hatten, war die harntreibende Wirkung des Alkohols abgeschwächt<sup><a href=\"#ref6\">6</a></sup>, und bei älteren Männern lösten etwa 30 g Alkohol als Wein oder Spirituose eine kleine, kurze harntreibende Wirkung aus, dieselbe Menge als Bier dagegen nicht.<sup><a href=\"#ref7\">7</a></sup>"
+          ],
+          "callout": "Suu geht trotzdem auf Nummer sicher: Jeder 10 ml reiner Alkohol erhöht das Wasserziel des Tages um 250 ml. Ein halber Liter Pils enthält laut BLS rund 19 g Alkohol, also knapp 25 ml<sup><a href=\"#ref2\">2</a></sup> – das Ziel steigt um gut 600 ml. Im Dry January geht es beim Trinken also weniger darum, Schaden auszugleichen, als darum, was das Glas ersetzt."
+        },
+        {
+          "head": "Was du stattdessen trinken kannst",
+          "body": [
+            "Oft hängt die Gewohnheit am Moment – Feierabend, Abendessen, Stammtisch – genauso wie am Alkohol. Leg dir dein Ersatzgetränk zurecht, bevor der Moment kommt:"
+          ],
+          "list": [
+            "<strong>Sprudelwasser mit Zitrone oder Gurke:</strong> kalt, prickelnd, im richtigen Glas – und laut BLS 0 kcal.<sup><a href=\"#ref2\">2</a></sup> In Suu zählt es voll zum Trinkziel und lässt sich kostenlos aus der Getränkeliste eintragen.",
+            "<strong>Alkoholfreies Bier:</strong> hält das Feierabend-Ritual am Leben. Alkoholfreies Pils hat laut BLS 18 kcal pro 100 g, ein halber Liter also rund 90 kcal – weniger als halb so viel wie normales Pils. „Alkoholfrei“ heißt dabei nicht immer null: Im BLS enthält alkoholfreies Pils 0,2 g Alkohol pro 100 g, die Sorte „0,0 %“ laut Etikett 0 g.<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Alkoholfreies Weizen:</strong> rund 110 kcal pro halbem Liter, mit 2,4 g Zucker pro 100 g.<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Alkoholfreier Sekt:</strong> nur rund 22 kcal pro 0,1-l-Glas, aber mit 5,2 g Zucker pro 100 g eher etwas für besondere Anlässe.<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Kräutertee:</strong> ein warmes Getränk für den Abend, das in Suu fast vollständig als Wasser zählt (Hydratationsfaktor 0,98).",
+            "<strong>Cola light &amp; Co.:</strong> als Brücke in Ordnung – wie du davon später wieder runterkommst, steht in unserem <a href=\"/blog/de/cola-abgewoehnen.html\">Plan zum Cola-Abgewöhnen</a>."
+          ]
+        },
+        {
+          "head": "So hältst du den Monat durch – und danach",
+          "body": [
+            "Neue Gewohnheiten brauchen Zeit: In einer Studie dauerte es im Median 66 Tage, bis ein neues Verhalten automatisch ablief.<sup><a href=\"#ref8\">8</a></sup> Ein Monat ist also eher ein Neustart als die endgültige Lösung – umso interessanter, dass die britischen Teilnehmenden im August noch weniger tranken. Diese Tricks helfen:"
+          ],
+          "list": [
+            "<strong>Schreib deinen Grund auf</strong> – Schlaf, Geld, Fitness, klarere Morgen – und lies ihn am Freitagabend.",
+            "<strong>Zähl das Geld:</strong> Notier, was du sonst pro Woche für Getränke ausgibst, und schau zu, wie die Summe wächst.",
+            "<strong>Plan die schwierigen Abende:</strong> Geburtstag, Firmenfeier, Stammtisch – entscheide vorher, was du trinkst.",
+            "<strong>Geh zur Bierzeit eine zügige Runde:</strong> 15 Minuten an fünf Abenden sind schon die Hälfte der empfohlenen mindestens 150 Minuten moderater Bewegung pro Woche.<sup><a href=\"#ref9\">9</a></sup>",
+            "<strong>Einmal geschwächelt?</strong> Mach einfach weiter. Es geht um ein besseres Verhältnis zum Alkohol, nicht um eine perfekte Bilanz.",
+            "<strong>Ab Februar:</strong> Behalte feste alkoholfreie Tage pro Woche bei. Die DGE sagt „am besten null Promille“.<sup><a href=\"#ref3\">3</a></sup>"
+          ]
+        }
+      ],
+      "in_app": {
+        "head": "Wo du das in Suu verfolgst",
+        "lead": "Die Menünamen sind genau so wie in der App:",
+        "steps": [
+          {
+            "feature": "Getränke in einem Satz eintragen",
+            "where": "Der Assistent <strong>Suui</strong> auf dem Startbildschirm",
+            "solves": "Schreib „ein alkoholfreies Weizen und ein Sprudelwasser“ – beides wird eingetragen. Wird es doch mal ein Glas, erhöht jeder 10 ml reiner Alkohol das Wasserziel des Tages um 250 ml. Im kostenlosen Plan 3 KI-Nachrichten pro Tag, gemeinsam mit der Mahlzeiten-Analyse."
+          },
+          {
+            "feature": "Mit einem Tipp aus der Getränkeliste",
+            "premium": true,
+            "where_ios": "Startbildschirm → Schnell hinzufügen → <strong>Schnellgetränk</strong>",
+            "where_android": "Startbildschirm → <strong>Getränk hinzufügen</strong>",
+            "solves": "Alle 91 Getränke mit ihrer Wirkung auf dein Trinkziel – deine Ersatzgetränke stehen direkt nebeneinander. Im kostenlosen Plan lassen sich Wasser und Sprudelwasser aus der Liste eintragen."
+          },
+          {
+            "feature": "Serie und Serien-Freeze",
+            "where": "Die Anzeige <strong>Serie</strong> auf dem Startbildschirm",
+            "solves": "An jedem Tag, an dem du mindestens die Hälfte deines Trinkziels erreichst, wächst deine Serie – ein täglicher Punktestand, den du gerade an den Abenden schützen willst, die dich auf die Probe stellen. Verpasst du einen Tag, schützt sie ein <strong>Serien-Freeze</strong>."
+          },
+          {
+            "feature": "Intelligente Benachrichtigungen",
+            "where_ios": "Einstellungen → Benachrichtigungseinstellungen → <strong>Intelligente Benachrichtigungen</strong>",
+            "where_android": "Einstellungen → <strong>Smarte Benachrichtigungen</strong>",
+            "solves": "Lass dich zu der Uhrzeit ans Wasser erinnern, zu der du sonst zum Feierabendbier greifst – dann hast du das Ersatzgetränk schon in der Hand."
+          },
+          {
+            "feature": "Die Woche statt des Tages ansehen",
+            "where": "Bildschirm <strong>Ernährung</strong> → <strong>Letzte 7 Tage (Kalorien)</strong>",
+            "solves": "Die Kalorien eingetragener Getränke zählen in die Tagessumme – Abende ohne Bier und Wein stehen direkt neben den anderen Tagen der Woche."
+          }
+        ],
+        "note": "Serie, Serien-Freeze und Gehen per GPS sind kostenlos; aus der Getränkeliste sind im kostenlosen Plan Wasser und Sprudelwasser verfügbar.",
+        "button": "Suu kostenlos laden"
+      },
+      "verdict": {
+        "head": "Kurz gesagt",
+        "body": [
+          "Dry January funktioniert am besten als Neustart mit Plan: wissen, was im Glas steckt (rund 190 kcal pro halbem Liter Pils, etwa 140 pro Glas Rotwein), ein Ersatzgetränk für die entscheidenden Momente bereithalten und einen einfachen täglichen Punktestand führen.",
+          "In der Sussex-Befragung schliefen die meisten Teilnehmenden besser, sparten Geld und tranken Monate später noch weniger. Du brauchst keinen perfekten Monat – sondern einen, der dir den Februar leichter macht."
+        ]
+      },
+      "cta": {
+        "head": "Einen Monat ohne Alkohol in Zahlen sehen",
+        "sub": "Wasser, Kalorien und Sport in einer App · kostenlos für iOS und Android",
+        "button": "Suu kostenlos laden"
+      },
+      "faq": [
+        {
+          "q": "Was bringt Dry January?",
+          "a": "In einer Befragung der University of Sussex unter britischen Teilnehmenden von 2018 sparten 88 % Geld, 71 % schliefen besser, 67 % hatten mehr Energie und 58 % nahmen ab; im August tranken sie an einem Tag pro Woche weniger. Es handelt sich um Selbstauskünfte, nicht um eine kontrollierte Studie."
+        },
+        {
+          "q": "Wie viele Kalorien spare ich im Dry January?",
+          "a": "Das hängt davon ab, was du sonst trinkst. Laut BLS 4.0 hat ein halber Liter Pils rund 190 kcal: Wer an fünf Abenden pro Woche ein Feierabendbier trinkt, spart im Januar etwa 4.200 kcal – mit Wein, Radler oder Cocktails entsprechend mehr oder weniger."
+        },
+        {
+          "q": "Wie viele Kalorien haben Bier und Wein?",
+          "a": "Laut Bundeslebensmittelschlüssel (BLS 4.0) hat Pils 38 kcal pro 100 g (0,5 l ≈ 190 kcal), Hefeweizen 42 kcal (0,5 l ≈ 210 kcal), trockener Rotwein 70 kcal (0,2 l ≈ 140 kcal) und trockener Weißwein 64 kcal (0,2 l ≈ 130 kcal)."
+        },
+        {
+          "q": "Ist alkoholfreies Bier wirklich alkoholfrei?",
+          "a": "Nicht immer ganz. Im BLS enthält alkoholfreies Pils 0,2 g Alkohol pro 100 g, die Sorte „0,0 %“ laut Etikett 0 g. Mit 18 kcal pro 100 g hat alkoholfreies Pils weniger als halb so viele Kalorien wie normales."
+        },
+        {
+          "q": "Entzieht Alkohol dem Körper Wasser?",
+          "a": "Weniger eindeutig als oft behauptet. Eine Kurzübersicht der britischen Gesundheitsbehörde UKHSA findet widersprüchliche Studien und keine klare Schwelle. Wein und Spirituosen scheinen kurz und leicht harntreibend zu wirken, Bier weniger."
+        },
+        {
+          "q": "Ist es gefährlich, plötzlich mit dem Trinken aufzuhören?",
+          "a": "Für die meisten Menschen nicht. Wer aber jeden Tag viel trinkt, kann bei einem abrupten Stopp Entzugserscheinungen bekommen, die ärztlich behandelt werden müssen – sprich dann vorher mit deiner Hausärztin oder deinem Hausarzt."
+        },
+        {
+          "q": "Zählt Suu Alkohol?",
+          "a": "Ja. Erzähl dem Assistenten Suui, was du getrunken hast, oder wähl das Getränk aus der Getränkeliste (Premium). Jeder 10 ml reiner Alkohol erhöht das Wasserziel des Tages um 250 ml."
+        }
+      ],
+      "references": [
+        {
+          "label": "University of Sussex — How 'Dry January' is the secret to better sleep, saving money and losing weight (2019, englisch)",
+          "href": "https://www.sussex.ac.uk/broadcast/read/47131"
+        },
+        {
+          "label": "Max Rubner-Institut — Bundeslebensmittelschlüssel (BLS), Version 4.0 – Deutsche Nährstoffdatenbank (2025)",
+          "href": "https://blsdb.de/"
+        },
+        {
+          "label": "Deutsche Gesellschaft für Ernährung — Am besten null Promille: DGE-Positionspapier zu Alkohol (2024)",
+          "href": "https://www.dge.de/presse/meldungen/2024/dge-positionspapier-zu-alkohol/"
+        },
+        {
+          "label": "WHO-Regionalbüro für Europa — No level of alcohol consumption is safe for our health (2023, englisch)",
+          "href": "https://www.who.int/europe/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
+        },
+        {
+          "label": "UK Health Security Agency — Minimum amount of alcohol to cause dehydration: a rapid evidence summary (englisch)",
+          "href": "https://assets.publishing.service.gov.uk/media/6932d5954bedc0e76230414a/Minimum-amount-of-alcohol-to-cause-dehydration-rapid-evidence-summary.pdf"
+        },
+        {
+          "label": "Hobson RM, Maughan RJ — Hydration status and the diuretic action of a small dose of alcohol. Alcohol and Alcoholism, 2010",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/20497950/"
+        },
+        {
+          "label": "Polhuis KCMM et al. — The diuretic action of weak and strong alcoholic beverages in elderly men: a randomized diet-controlled crossover trial. Nutrients, 2017",
+          "href": "https://doi.org/10.3390/nu9070660"
+        },
+        {
+          "label": "Lally P et al. — How are habits formed: modelling habit formation in the real world. European Journal of Social Psychology, 2010",
+          "href": "https://doi.org/10.1002/ejsp.674"
+        },
+        {
+          "label": "gesund.bund.de (Bundesministerium für Gesundheit) — Gesund durch Bewegung",
+          "href": "https://gesund.bund.de/gesund-durch-bewegung"
+        }
+      ],
+      "related": [
+        {
+          "href": "/blog/de/cola-abgewoehnen.html",
+          "title": "Cola abgewöhnen",
+          "desc": "Ein 4-Wochen-Plan für das andere Gewohnheitsgetränk."
+        },
+        {
+          "href": "/blog/de/abnehmen-nach-weihnachten.html",
+          "title": "Abnehmen nach Weihnachten",
+          "desc": "Wasser oder Fett – und ein ruhiger Plan für Januar."
+        },
+        {
+          "href": "/kaloriendefizit-rechner.html",
+          "title": "Kaloriendefizit-Rechner",
+          "desc": "Deinen Tagesbedarf in einer Minute berechnen."
+        },
+        {
+          "href": "/blog/de/zaehlt-kaffee-zur-trinkmenge.html",
+          "title": "Zählt Kaffee zur Trinkmenge?",
+          "desc": "Welche Getränke wie viel zählen – mit Tabelle."
+        }
+      ]
+    }
+  }
+}

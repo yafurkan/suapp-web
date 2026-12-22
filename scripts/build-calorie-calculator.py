@@ -48,6 +48,27 @@ ACT_KEYS = ["sedentary", "light", "moderate", "active", "extra"]
 ACT_MULT = {"sedentary": 1.2, "light": 1.375, "moderate": 1.55, "active": 1.725, "extra": 1.9}
 ACT_ICON = {"sedentary": "🪑", "light": "🚶", "moderate": "🏃", "active": "🏋️", "extra": "🔥"}
 
+
+# İndirme kutusunda Google Play puanı (suu-facts). Yalnızca puanı VE sayımı
+# doğrulanmış mağaza; App Store null olduğu sürece yazılmaz. Kelime
+# content/languages.json → ui.ratings_word.
+_FACTS = json.loads((ROOT / "content" / "suu-facts.json").read_text(encoding="utf-8"))
+_LANGS = json.loads((ROOT / "content" / "languages.json").read_text(encoding="utf-8"))["languages"]
+_THOUSANDS = {"tr": ".", "de": ".", "it": ".", "es": ".", "fr": "\u202f", "ru": "\u00a0", "uk": "\u00a0"}
+
+
+def play_rating_html(lang: str) -> str:
+    n = _FACTS.get("numbers", {})
+    rating, count = n.get("rating_google_play"), n.get("rating_count_google_play")
+    word = _LANGS.get(lang, {}).get("ui", {}).get("ratings_word")
+    if not rating or not count or not word:
+        return ""
+    r = f"{float(rating):.1f}"
+    if lang in ("tr", "de", "it", "fr", "es", "ru", "uk"):
+        r = r.replace(".", ",")
+    c = f"{int(count):,}".replace(",", _THOUSANDS.get(lang, ","))
+    return f'\n                <p class="rating">★ {r} Google Play · {c} {html.escape(word)}</p>'
+
 L: dict[str, dict] = {}
 
 L["tr"] = dict(
@@ -710,6 +731,7 @@ def render(lang: str, c: dict) -> str:
         .app-cta {{ background:linear-gradient(135deg,#F57C00,#FFB74D); border-radius:20px; padding:26px; text-align:center; color:white; margin:18px 0; }}
         .app-cta h3 {{ font-size:1.2rem; font-weight:800; margin-bottom:8px; }}
         .app-cta p {{ opacity:0.95; margin-bottom:16px; font-size:0.9rem; }}
+        .app-cta .rating {{ margin:12px 0 0; font-size:0.82rem; opacity:0.9; }}
         .store-btns {{ display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }}
         .btn-store {{ display:inline-flex; align-items:center; gap:8px; padding:11px 20px; border-radius:50px; font-weight:700; font-size:0.88rem; text-decoration:none; }}
         .btn-ios {{ background:white; color:#1a1a2e; }}
@@ -807,7 +829,7 @@ def render(lang: str, c: dict) -> str:
                 <div class="store-btns">
                     <a href="/app?src=calc-deficit" class="btn-store btn-ios" data-cta="calc-deficit"><i class="fab fa-apple"></i> App Store</a>
                     <a href="/app?src=calc-deficit" class="btn-store btn-android" data-cta="calc-deficit"><i class="fab fa-google-play"></i> Google Play</a>
-                </div>
+                </div>{play_rating_html(lang)}
             </div>
             <button class="restart-btn" onclick="restart()"><i class="fas fa-redo"></i> {e(c['recalc'])}</button>
         </div>
