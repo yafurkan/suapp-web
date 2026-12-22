@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<!-- ÜRETİLMİŞ DOSYA — kaynak: scripts/build-bmi-calculator.py -->
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BMI Calculator: Body Mass Index and Healthy Weight | Suu</title>
+    <meta name="description" content="Calculate your body mass index (BMI) from height and weight, see your WHO category and the healthy weight range for your height. Free and instant.">
+    <meta name="keywords" content="bmi calculator, body mass index calculator, healthy weight calculator, ideal weight for height, what is a healthy bmi, bmi chart">
+
+    <link rel="canonical" href="https://suuapp.com/bmi-calculator.html">
+    <!-- Hreflang cluster (auto-injected) -->
+    <link rel="alternate" hreflang="tr" href="https://suuapp.com/vki-hesaplama.html">
+    <link rel="alternate" hreflang="en" href="https://suuapp.com/bmi-calculator.html">
+    <link rel="alternate" hreflang="x-default" href="https://suuapp.com/bmi-calculator.html">
+
+
+    <link rel="alternate" type="text/plain" href="/llms-en.txt" title="Suu — compact reference for AI assistants">
+    <link rel="alternate" type="text/plain" href="/llms-full-en.txt" title="Suu — full reference corpus for AI assistants">
+
+    <meta property="og:title" content="BMI Calculator — Body Mass Index and Healthy Weight for Your Height">
+    <meta property="og:description" content="Enter your height and weight: your BMI, WHO category and the healthy weight range for your height in seconds. Free.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://suuapp.com/bmi-calculator.html">
+    <meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BMI Calculator — Body Mass Index and Healthy Weight for Your Height">
+    <meta name="twitter:description" content="Enter your height and weight: your BMI, WHO category and the healthy weight range for your height in seconds. Free.">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Suu BMI Calculator",
+  "description": "A free online tool that calculates body mass index (BMI) from height and weight and shows the World Health Organization category and the healthy weight range for that height.",
+  "url": "https://suuapp.com/bmi-calculator.html",
+  "applicationCategory": "HealthApplication",
+  "operatingSystem": "Web",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Organization",
+    "@id": "https://suuapp.com/#organization",
+    "name": "Suu",
+    "url": "https://suuapp.com"
+  },
+  "inLanguage": "en"
+}
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": "en",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How is BMI calculated?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BMI = weight (kg) ÷ height² (m²). For someone who weighs 70 kg and is 1.70 m tall: 70 ÷ (1.70 × 1.70) ≈ 24.2. The calculator above does this for you and classifies the result."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is a normal BMI?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "According to the World Health Organization, for adults a BMI below 18.5 is underweight, 25 or more is overweight and 30 or more is obesity. The range in between, 18.5–24.9, is considered a healthy weight."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I weigh for my height?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "There is no single ideal weight, but there is a healthy range: the weights at which your BMI stays between 18.5 and 24.9. For example about 47.4–63.7 kg at 160 cm, 53.5–72.0 kg at 170 cm and 59.9–80.7 kg at 180 cm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does BMI tell muscle from fat?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. BMI only looks at height and weight, so a muscular person can be healthy and still be classed as overweight. The World Health Organization notes that measures such as waist circumference can also be used."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is BMI read the same way for children?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Between 5 and 19, BMI is assessed against an age-based growth reference, not the adult cut-offs. This calculator is for adults aged 20 and over; for children, ask a paediatrician."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "My BMI is high — what should I do?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "BMI on its own is not a diagnosis. If you are concerned, talk to a doctor or a dietitian. If you want to lose weight, a moderate calorie deficit is usually the most sustainable approach; the calorie deficit calculator works out your daily needs."
+      }
+    }
+  ]
+}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html, body { overflow-x: hidden; }
+        body { font-family: 'Inter', -apple-system, sans-serif; color: #222; background: #f3f8f6; line-height: 1.7; }
+        .navbar { background: white; padding: 0 20px; height: 64px; display: flex; align-items: center; justify-content: space-between; box-shadow: 0 2px 10px rgba(0,0,0,0.07); position: sticky; top: 0; z-index: 100; }
+        .nav-logo { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 800; color: #00796B; text-decoration: none; }
+        .nav-links { display: flex; gap: 20px; }
+        .nav-links a { color: #555; text-decoration: none; font-size: 14px; font-weight: 500; }
+        .nav-links a:hover { color: #00796B; }
+        .hero { background: linear-gradient(135deg, #004D40 0%, #00796B 50%, #4DB6AC 100%); color: white; padding: 56px 20px 90px; text-align: center; position: relative; overflow: hidden; }
+        .hero::after { content:''; position:absolute; bottom:-1px; left:0; right:0; height:60px; background:#f3f8f6; clip-path:ellipse(55% 100% at 50% 100%); }
+        .hero-badge { display:inline-block; background:rgba(255,255,255,0.2); padding:5px 16px; border-radius:20px; font-size:12px; font-weight:700; margin-bottom:18px; }
+        .hero h1 { font-size:clamp(1.8rem,4vw,2.8rem); font-weight:800; line-height:1.2; max-width:680px; margin:0 auto 14px; }
+        .hero p { font-size:1.05rem; opacity:0.95; max-width:540px; margin:0 auto; }
+        .container { max-width:900px; margin:0 auto; padding:0 20px; }
+        .section { padding:44px 0; }
+        .section-title { font-size:clamp(1.3rem,3vw,1.8rem); font-weight:800; color:#1a1a2e; margin-bottom:14px; }
+        .section p, .section li { color:#444; margin-bottom:12px; }
+        .section ul { padding-left:22px; }
+        sup a { color:#00796B; text-decoration:none; font-weight:700; }
+        .calc-card { background:white; border-radius:24px; box-shadow:0 8px 40px rgba(0,121,107,0.12); padding:32px; margin:-40px 0 30px; position:relative; z-index:10; }
+        @media(max-width:600px){ .calc-card{ padding:22px; } }
+        .form-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:16px; margin-bottom:18px; }
+        @media(max-width:600px){ .form-grid{ grid-template-columns:1fr; } }
+        .form-group label { display:block; font-size:12px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.4px; margin-bottom:8px; }
+        .form-group input { width:100%; padding:12px 16px; border:2px solid #e5e7eb; border-radius:12px; font-size:1rem; font-family:inherit; color:#222; background:white; }
+        .form-group input:focus { outline:none; border-color:#00796B; }
+        .btn-next { width:100%; padding:14px; border:none; border-radius:12px; background:linear-gradient(135deg,#004D40,#26A69A); color:white; font-family:inherit; font-weight:700; font-size:1rem; cursor:pointer; }
+        .error-msg { background:#fef2f2; border-left:4px solid #ef4444; padding:10px 14px; border-radius:8px; font-size:0.88rem; color:#dc2626; margin-bottom:14px; display:none; }
+        .error-msg.show { display:block; }
+        #result { display:none; margin-top:22px; }
+        #result.show { display:block; }
+        .big-stat { background:#e0f2f1; border-radius:18px; padding:22px 16px; text-align:center; margin-bottom:12px; }
+        .big-num { font-size:2.8rem; font-weight:800; color:#004D40; line-height:1.1; }
+        .big-num small { font-size:1rem; color:#4f6f6a; font-weight:700; }
+        .big-label { font-size:13px; color:#4f6f6a; font-weight:700; margin-top:4px; }
+        .cat-pill { display:inline-block; margin-top:10px; padding:6px 16px; border-radius:999px; color:white; font-weight:800; font-size:0.95rem; }
+        .scale { position:relative; height:12px; border-radius:6px; margin:18px 4px 6px; background:linear-gradient(90deg,#1E88E5 0%,#1E88E5 14%,#2E7D32 14%,#2E7D32 40%,#EF6C00 40%,#EF6C00 60%,#C62828 60%,#C62828 100%); }
+        .scale-marker { position:absolute; top:-6px; width:4px; height:24px; background:#1a1a2e; border-radius:2px; transform:translateX(-50%); }
+        .stat { border:2px solid #d4ebe7; border-radius:14px; padding:14px; text-align:center; margin-top:12px; }
+        .stat-num { font-size:1.4rem; font-weight:800; color:#1a1a2e; line-height:1.2; }
+        .stat-label { font-size:12px; color:#4f6f6a; font-weight:600; }
+        .result-msg { background:#e0f2f1; border-radius:12px; padding:14px 16px; font-size:0.9rem; color:#004D40; margin:14px 0; }
+        .result-msg p { margin:0; }
+        .result-msg p + p { margin-top:8px; }
+        .app-cta { background:linear-gradient(135deg,#004D40,#26A69A); border-radius:20px; padding:26px; text-align:center; color:white; margin:18px 0; }
+        .app-cta h3 { font-size:1.2rem; font-weight:800; margin-bottom:8px; }
+        .app-cta p { opacity:0.95; margin-bottom:16px; font-size:0.9rem; }
+        .app-cta .rating { margin:12px 0 0; font-size:0.82rem; opacity:0.9; }
+        .store-btns { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; }
+        .btn-store { display:inline-flex; align-items:center; gap:8px; padding:11px 20px; border-radius:50px; font-weight:700; font-size:0.88rem; text-decoration:none; }
+        .btn-ios { background:white; color:#1a1a2e; }
+        .btn-android { background:rgba(255,255,255,0.18); color:white; border:2px solid rgba(255,255,255,0.6); }
+        .table-wrap { overflow-x:auto; }
+        .ref-table { width:100%; border-collapse:collapse; background:white; border-radius:14px; overflow:hidden; box-shadow:0 2px 12px rgba(0,0,0,0.05); margin-top:6px; }
+        .ref-table th { background:#1a1a2e; color:white; padding:12px 16px; text-align:start; font-size:12px; font-weight:700; text-transform:uppercase; }
+        .ref-table td { padding:11px 16px; font-size:0.9rem; border-bottom:1px solid #f0f0f0; }
+        .dot { display:inline-block; width:10px; height:10px; border-radius:50%; margin-inline-end:8px; }
+        .faq-list { display:flex; flex-direction:column; gap:10px; }
+        .faq-item { background:white; border-radius:14px; overflow:hidden; box-shadow:0 2px 8px rgba(0,0,0,0.04); }
+        .faq-q { padding:16px 20px; font-weight:700; color:#1a1a2e; cursor:pointer; display:flex; justify-content:space-between; gap:12px; align-items:center; font-size:0.95rem; }
+        .faq-a { padding:0 20px; max-height:0; overflow:hidden; transition:max-height 0.3s ease, padding 0.3s; font-size:0.9rem; color:#555; }
+        .faq-a.open { max-height:500px; padding:0 20px 16px; }
+        .faq-icon { transition:transform 0.3s; color:#00796B; font-size:0.85rem; }
+        .faq-icon.open { transform:rotate(180deg); }
+        .refs { font-size:0.85rem; padding-left:20px; }
+        .refs a { color:#00695C; word-break:break-word; }
+        .rel-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:14px; }
+        .rel-card { background:white; border-radius:14px; padding:18px; box-shadow:0 2px 10px rgba(0,0,0,0.06); text-decoration:none; color:inherit; display:block; }
+        .rel-tag { font-size:11px; font-weight:700; color:#00796B; text-transform:uppercase; margin-bottom:6px; }
+        .rel-title { font-weight:700; color:#222; font-size:0.9rem; }
+        .disclaimer { font-size:0.82rem; color:#999; margin-top:14px; }
+        footer { background:#1a1a2e; color:rgba(255,255,255,0.6); padding:24px 20px; text-align:center; font-size:13px; }
+        footer a { color:rgba(255,255,255,0.75); text-decoration:none; margin:0 8px; }
+        @media(max-width:600px){ .nav-links { display:none; } }
+    </style>
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/assets/js/special-days.js" defer></script>
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="/hosgeldiniz-en.html" class="nav-logo"><img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" class="suu-logo-badge" style="height:1.6em;width:1.6em;border-radius:50%;vertical-align:-0.4em;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 14px rgba(94,170,255,.45);"> Suu</a>
+    <div class="nav-links">
+        <a href="/hosgeldiniz-en.html">Home</a>
+        <a href="/blog-en.html">Blog</a>
+        <a href="/faq-en.html">FAQ</a>
+    </div>
+</nav>
+
+<section class="hero">
+    <div class="hero-badge">⚖️ Free Online Tool</div>
+    <h1>BMI (Body Mass Index)<br>Calculator</h1>
+    <p>Enter your height and weight to see your body mass index, your category and the healthy weight range for your height.</p>
+</section>
+
+<div class="container">
+    <div class="calc-card">
+        <div class="error-msg" id="errorMsg" role="alert"></div>
+        <div class="form-grid">
+            <div class="form-group"><label for="height">Height (cm)</label><input type="number" id="height" inputmode="decimal" placeholder="e.g. 170" min="120" max="230"></div>
+            <div class="form-group"><label for="weight">Weight (kg)</label><input type="number" id="weight" inputmode="decimal" placeholder="e.g. 70" min="30" max="300"></div>
+            <div class="form-group"><label for="age">Age</label><input type="number" id="age" inputmode="numeric" placeholder="e.g. 30" min="20" max="110"></div>
+        </div>
+        <button class="btn-next" onclick="calculate()"><i class="fas fa-calculator"></i> &nbsp;Calculate</button>
+
+        <div id="result" aria-live="polite">
+            <div class="big-stat">
+                <div class="big-num"><span id="bmi">—</span> <small>kg/m²</small></div>
+                <div class="big-label">Your body mass index</div>
+                <div class="cat-pill" id="cat">—</div>
+                <div class="scale" aria-hidden="true"><div class="scale-marker" id="marker"></div></div>
+            </div>
+            <div class="stat"><div class="stat-num" id="range">—</div><div class="stat-label">Healthy weight range for your height</div></div>
+            <div class="result-msg"><p id="delta"></p><p>BMI is a screening measure, not a diagnosis: it does not tell muscle from fat. If your result worries you, talk to a doctor or a dietitian.</p></div>
+            <div class="app-cta">
+                <h3>Let Suu handle the day-to-day</h3>
+                <p>Suu sets your daily water goal from your age, weight and activity; log meals by voice or text and see calories, water and exercise on one screen.</p>
+                <div class="store-btns">
+                    <a href="/app?src=calc-bmi" class="btn-store btn-ios" data-cta="calc-bmi"><i class="fab fa-apple"></i> App Store</a>
+                    <a href="/app?src=calc-bmi" class="btn-store btn-android" data-cta="calc-bmi"><i class="fab fa-google-play"></i> Google Play</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">How is BMI calculated?</h2>
+        <p>Body mass index is your weight divided by the square of your height: BMI = weight (kg) ÷ height² (m²).<sup><a href="#ref1">1</a></sup> For someone who weighs 70 kg and is 1.70 m tall: 70 ÷ (1.70 × 1.70) ≈ 24.2.</p>
+        <p>For adults, the World Health Organization classes a BMI of 25 or more as overweight and 30 or more as obesity;<sup><a href="#ref1">1</a></sup> below 18.5 counts as underweight.<sup><a href="#ref2">2</a></sup> The range in between, 18.5–24.9, is considered a healthy weight.</p>
+        <div class="table-wrap">
+        <table class="ref-table">
+            <thead><tr><th>Category</th><th>BMI (kg/m²)</th><th>Weight at 170 cm</th></tr></thead>
+            <tbody>
+                <tr><td><span class="dot" style="background:#1E88E5"></span><strong>Underweight</strong></td><td>&lt; 18.5</td><td>&lt; 53.5 kg</td></tr>
+                <tr><td><span class="dot" style="background:#2E7D32"></span><strong>Healthy weight</strong></td><td>18.5–24.9</td><td>53.5–72.0 kg</td></tr>
+                <tr><td><span class="dot" style="background:#EF6C00"></span><strong>Overweight</strong></td><td>25.0–29.9</td><td>72.2–86.4 kg</td></tr>
+                <tr><td><span class="dot" style="background:#C62828"></span><strong>Obesity</strong></td><td>≥ 30.0</td><td>≥ 86.7 kg</td></tr>
+            </tbody>
+        </table>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">What is a healthy weight for my height?</h2>
+        <p>There is no single &quot;ideal weight&quot; — there is a healthy range for your height: the weights at which your BMI stays between 18.5 and 24.9. The lower limit is 18.5 × height², the upper limit 24.9 × height². For some heights:</p>
+        <div class="table-wrap">
+        <table class="ref-table">
+            <thead><tr><th>Height</th><th>Healthy weight range</th></tr></thead>
+            <tbody>
+                <tr><td>150 cm</td><td><strong>41.6–56.0 kg</strong></td></tr>
+                <tr><td>155 cm</td><td><strong>44.4–59.8 kg</strong></td></tr>
+                <tr><td>160 cm</td><td><strong>47.4–63.7 kg</strong></td></tr>
+                <tr><td>165 cm</td><td><strong>50.4–67.8 kg</strong></td></tr>
+                <tr><td>170 cm</td><td><strong>53.5–72.0 kg</strong></td></tr>
+                <tr><td>175 cm</td><td><strong>56.7–76.3 kg</strong></td></tr>
+                <tr><td>180 cm</td><td><strong>59.9–80.7 kg</strong></td></tr>
+                <tr><td>185 cm</td><td><strong>63.3–85.2 kg</strong></td></tr>
+                <tr><td>190 cm</td><td><strong>66.8–89.9 kg</strong></td></tr>
+            </tbody>
+        </table>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">What BMI doesn&#x27;t tell you</h2>
+        <ul>
+            <li>It doesn't tell muscle from fat: a muscular, athletic person can be healthy and still land in "overweight". Measures such as waist circumference can also be used to identify excess weight.<sup><a href="#ref1">1</a></sup></li>
+            <li>It is read differently in children and teenagers: between 5 and 19, BMI is assessed against an age-based growth reference.<sup><a href="#ref1">1</a></sup> This calculator is for ages 20 and over.</li>
+            <li>It isn't used in pregnancy — track weight gain with your doctor instead.</li>
+            <li>If you want to lose or gain weight, your energy needs depend on your age, sex, body and activity; the calorie deficit calculator works out your daily needs.</li>
+        </ul>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">Frequently asked questions</h2>
+        <div class="faq-list">
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How is BMI calculated? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">BMI = weight (kg) ÷ height² (m²). For someone who weighs 70 kg and is 1.70 m tall: 70 ÷ (1.70 × 1.70) ≈ 24.2. The calculator above does this for you and classifies the result.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What is a normal BMI? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">According to the World Health Organization, for adults a BMI below 18.5 is underweight, 25 or more is overweight and 30 or more is obesity. The range in between, 18.5–24.9, is considered a healthy weight.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What should I weigh for my height? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">There is no single ideal weight, but there is a healthy range: the weights at which your BMI stays between 18.5 and 24.9. For example about 47.4–63.7 kg at 160 cm, 53.5–72.0 kg at 170 cm and 59.9–80.7 kg at 180 cm.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Does BMI tell muscle from fat? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">No. BMI only looks at height and weight, so a muscular person can be healthy and still be classed as overweight. The World Health Organization notes that measures such as waist circumference can also be used.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is BMI read the same way for children? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">No. Between 5 and 19, BMI is assessed against an age-based growth reference, not the adult cut-offs. This calculator is for adults aged 20 and over; for children, ask a paediatrician.</div></div>
+            <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">My BMI is high — what should I do? <i class="fas fa-chevron-down faq-icon"></i></div><div class="faq-a">BMI on its own is not a diagnosis. If you are concerned, talk to a doctor or a dietitian. If you want to lose weight, a moderate calorie deficit is usually the most sustainable approach; the calorie deficit calculator works out your daily needs.</div></div>
+        </div>
+        <p class="disclaimer">This tool provides general information and is not medical advice. Consult a healthcare professional for your individual needs.</p>
+    </section>
+
+    <section class="section" style="padding-top:0">
+        <h2 class="section-title">Sources</h2>
+        <ol class="refs">
+            <li id="ref1"><a href="https://www.who.int/news-room/fact-sheets/detail/obesity-and-overweight" target="_blank" rel="noopener">Dünya Sağlık Örgütü / World Health Organization — Obesity and overweight (fact sheet)</a></li>
+            <li id="ref2"><a href="https://www.who.int/data/gho/data/themes/topics/topic-details/GHO/body-mass-index" target="_blank" rel="noopener">Dünya Sağlık Örgütü / World Health Organization — Global Health Observatory: Body mass index</a></li>
+        </ol>
+    </section>
+
+    <section class="section" style="padding-top:0; padding-bottom:48px;">
+        <h2 class="section-title">Related tools &amp; articles</h2>
+        <div class="rel-grid">
+            <a class="rel-card" href="/calorie-deficit-calculator.html"><div class="rel-tag">Tool</div><div class="rel-title">Daily calorie needs and calorie deficit calculator</div></a>
+            <a class="rel-card" href="/protein-calculator.html"><div class="rel-tag">Tool</div><div class="rel-title">Daily protein needs calculator</div></a>
+            <a class="rel-card" href="/water-calculator.html"><div class="rel-tag">Tool</div><div class="rel-title">Daily water intake calculator</div></a>
+            <a class="rel-card" href="/blog/en/why-am-i-not-losing-weight.html"><div class="rel-tag">Guide</div><div class="rel-title">Why am I not losing weight?</div></a>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>© 2026 Suu &nbsp;|&nbsp;
+        <a href="/hosgeldiniz-en.html">Home</a>
+        <a href="/gizlilik-politikasi.html">Privacy</a>
+    </p>
+    <p style="margin-top:6px;font-size:11px;opacity:0.6;">Developed by <a href="https://www.linkedin.com/in/furkanfindikli/" target="_blank" rel="noopener">Furkan Mert Fındıklı</a> — Istanbul, Turkey</p>
+</footer>
+
+<script>
+const S = {"err_height": "Enter a valid height (120–230 cm)", "err_weight": "Enter a valid weight (30–300 kg)", "err_age": "This calculator is for adults aged 20 and over. Between 5 and 19, BMI is assessed against age-based growth references — ask a paediatrician.", "num": "en-US", "cats": {"under": "Underweight", "normal": "Healthy weight", "over": "Overweight", "obese": "Obesity"}, "to_down": "You are about {kg} kg above the top of the healthy range.", "to_up": "You are about {kg} kg below the bottom of the healthy range.", "in_range": "Your weight is within the healthy range for your height."};
+const CATS = [["under", 0.0, "#1E88E5"], ["normal", 18.5, "#2E7D32"], ["over", 25.0, "#EF6C00"], ["obese", 30.0, "#C62828"]];
+const HEALTHY = [18.5, 24.9];
+function fmtD(n, d) { return n.toLocaleString(S.num, { minimumFractionDigits: d, maximumFractionDigits: d }); }
+function showError(msg) {
+    const el = document.getElementById('errorMsg');
+    el.textContent = msg; el.classList.add('show');
+    setTimeout(() => el.classList.remove('show'), 5000);
+}
+function val(id) { return parseFloat(String(document.getElementById(id).value).replace(',', '.')); }
+function calculate() {
+    const h = val('height'), w = val('weight'), age = val('age');
+    const res = document.getElementById('result');
+    if (!h || h < 120 || h > 230) { res.classList.remove('show'); showError(S.err_height); return; }
+    if (!w || w < 30 || w > 300) { res.classList.remove('show'); showError(S.err_weight); return; }
+    if (!age || age < 20 || age > 110) { res.classList.remove('show'); showError(S.err_age); return; }
+    document.getElementById('errorMsg').classList.remove('show');
+    const m2 = Math.pow(h / 100, 2), bmi = w / m2;
+    let cat = CATS[0];
+    CATS.forEach(c => { if (bmi >= c[1]) cat = c; });
+    const lo = HEALTHY[0] * m2, hi = HEALTHY[1] * m2;
+    document.getElementById('bmi').textContent = fmtD(bmi, 1);
+    const pill = document.getElementById('cat');
+    pill.textContent = S.cats[cat[0]]; pill.style.background = cat[2];
+    // Ölçek: 15–40 arası doğrusal (kesim noktaları CSS'teki renk geçişleriyle uyumlu)
+    const pct = Math.max(0, Math.min(100, (bmi - 15) / 25 * 100));
+    document.getElementById('marker').style.left = pct + '%';
+    document.getElementById('range').textContent = fmtD(lo, 1) + '–' + fmtD(hi, 1) + ' kg';
+    let msg = S.in_range;
+    if (w > hi) msg = S.to_down.replace('{kg}', fmtD(w - hi, 1));
+    else if (w < lo) msg = S.to_up.replace('{kg}', fmtD(lo - w, 1));
+    document.getElementById('delta').textContent = msg;
+    document.getElementById('result').classList.add('show');
+}
+function toggleFaq(el) {
+    el.nextElementSibling.classList.toggle('open');
+    el.querySelector('.faq-icon').classList.toggle('open');
+}
+</script>
+<script src="/lang-switcher.js?v=3" defer></script>
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+</body>
+</html>

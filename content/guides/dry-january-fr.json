@@ -1,0 +1,253 @@
+{
+  "_note": "2026-12-22 Dry January FR (FR uniquement, pas de partenaire hreflang ; structure inspirée de dry-january.json, sans aucun chiffre britannique NHS). Sources et chiffres : [1] Université du Sussex 2019 (communiqué, mêmes chiffres que le _note de dry-january.json) : participants au Dry January 2018, 2 821 à l'inscription, 816 à nouveau en août ; 93 % sentiment d'accomplissement, 88 % argent économisé, 71 % meilleur sommeil, 67 % plus d'énergie, 58 % perte de poids, 80 % plus de contrôle ; en août : 4,3 → 3,3 jours de consommation par semaine, ivresse 3,4 → 2,1 fois par mois ; questionnaires auto-déclaratifs, Royaume-Uni. Les « unités » britanniques (8,6 → 7,1 par jour) sont volontairement omises (leur définition vient du NHS, non cité ici). [2] Ciqual (Anses), valeurs déjà vérifiées dans le _note de calories-noel.json, pour 100 g : champagne 5207 76,1 kcal (alcool 9,9 g) ; vin rouge 5214 75,7 kcal (alcool 10,8 g) ; vin blanc sec 5215 55,3 kcal ; kir royal 1019 87,3 kcal. 100 ml ≈ 100 g. 7 kcal/g d'alcool cohérent avec Ciqual (10,8 × 7 = 75,6 ≈ 75,7 pour le vin rouge). Calculs : vin rouge 12,5 cl = 94,6 ≈ 95 kcal, 13,5 g d'alcool ÷ 0,789 = 17,1 ml → objectif Suu +428 ≈ +430 ml ; vin blanc sec 12,5 cl = 69,1 ≈ 70 kcal ; champagne 10 cl ≈ 76 kcal, 9,9 g ÷ 0,789 = 12,5 ml → +~315 ml ; kir royal 10 cl ≈ 87 kcal ; un verre de rouge par soir × 31 = 2 933 ≈ 2 900 kcal ; apéro du vendredi 2 × 76,1 + 94,6 = 246,8 ≈ 245 kcal. [3] BLS 4.0 (Max Rubner-Institut, base allemande, blsdb.de consulté le 2026-12-22), pour 100 g : Pilsner Bier P163000 38 kcal, alcool 3,88 g (71 % de l'énergie vient de l'alcool) → demi 25 cl ≈ 95 kcal, 9,7 g d'alcool ≈ 12,3 ml → +~305 ml ; pinte 50 cl ≈ 190 kcal ; Pilsner Bier, alkoholfrei P163100 18 kcal (sucres 1,6 g) → demi ≈ 45 kcal. Spiritueux (calcul, sans base de données) : 4 cl à 40 % vol = 16 ml d'alcool pur × 0,789 g/ml = 12,6 g × 7 kcal = 88 ≈ 90 kcal ; 16 ml → +400 ml dans Suu. [4] Bureau régional de l'OMS pour l'Europe 2023, page FR vérifiée le 2026-12-22 : aucun niveau de consommation sans danger ; groupe 1 du CIRC (avec l'amiante, les radiations et le tabac) ; au moins sept types de cancer, dont intestin et sein chez la femme ; le risque vient de l'alcool quel que soit le type de boisson ; aucune étude ne montre que les bénéfices potentiels (maladies cardiovasculaires, diabète de type 2) l'emportent sur le risque de cancer ; « plus l'on boit, plus c'est nocif […] moins on boit, moins on court de risques » ; la Région européenne a la consommation la plus élevée au monde. [5] UKHSA, synthèse rapide (recherches jusqu'à juillet 2023) : études contradictoires (parfois plus d'urine juste après, parfois aucun changement), impossible de dire quelle quantité d'alcool déshydrate. [6] Hobson & Maughan 2010 : effet sur la diurèse atténué chez les personnes déjà en manque de liquide. [7] Polhuis 2017 : hommes âgés, ~30 g d'alcool en vin ou spiritueux = effet diurétique léger et bref, pas en bière. [8] Lally 2010 : médiane de 66 jours pour qu'une habitude devienne automatique. Suu (suu-facts.json) : +250 ml d'objectif d'eau par 10 ml d'alcool pur (coefficient d'hydratation de l'alcool NON publié) ; quota IA quotidien gratuit partagé entre Suui et l'analyse des repas (aucun chiffre publié, 2026-12-18) ; liste de boissons Premium sauf eau et eau pétillante (facteur 1,0) ; tisane 0,98 ; série + gel de série gratuits ; marche GPS gratuite. Chemins d'interface copiés de calories-noel.json et maigrir-apres-les-fetes.json ; les noms FR de l'écran série, des notifications intelligentes et de l'animal virtuel ne sont pas vérifiés → aucun chemin publié pour eux. Santé publique France / ameli / mangerbouger non vérifiables d'ici → non cités, aucun « repère » chiffré. Organisateurs du défi en France non vérifiés → non nommés. Numéros d'urgence 15 et 112 (connaissance générale) dans la note santé.",
+  "kind": "guide",
+  "cluster": "dry-january-fr",
+  "target_langs": [
+    "fr"
+  ],
+  "published": "2026-12-22",
+  "modified": "2026-12-22",
+  "pages": {
+    "fr": {
+      "slug": "dry-january-mois-sans-alcool",
+      "read_minutes": 8,
+      "badge": "🍹 Guide · Boissons",
+      "h1": "Dry January : un mois sans alcool — ce qui change, quoi boire à la place et comment tenir",
+      "about": [
+        {
+          "name": "Dry January"
+        },
+        {
+          "name": "Consommation d'alcool"
+        },
+        {
+          "name": "Changement d'habitudes"
+        }
+      ],
+      "meta": {
+        "title": "Dry January : un mois sans alcool, mode d'emploi | Suu",
+        "description": "Dry January en vrais chiffres : sommeil, argent, calories du vin et de la bière, le mythe de la déshydratation et comment tenir tout le mois.",
+        "keywords": "dry january, défi de janvier, mois sans alcool, arrêter l'alcool un mois, bienfaits dry january, calories vin rouge, calories bière, que boire à la place de l'alcool, l'alcool déshydrate-t-il",
+        "og_title": "Dry January : ce qui change vraiment en 31 jours",
+        "og_description": "Dans une étude britannique, 71 % des participants dormaient mieux et 88 % avaient économisé. Les calories de tes verres, quoi boire à la place et comment tenir."
+      },
+      "answer": "Dry January, c'est un mois sans alcool, du 1er au 31 janvier. Dans une étude de l'université du Sussex auprès de participants britanniques, 71 % disaient mieux dormir, 88 % avoir économisé de l'argent et 58 % avoir perdu du poids — et en août, ils buvaient encore un jour de moins par semaine. Côté calories, un verre de vin rouge de 12,5 cl apporte environ 95 kcal et une coupe de champagne environ 76 (table Ciqual de l'Anses). Ce qui aide le plus : une boisson de remplacement prête pour l'heure de l'apéro et un suivi simple au quotidien. Suu enregistre chaque boisson à côté de ton eau, de tes repas et de tes séances.",
+      "health_note": {
+        "head": "Cet article n'est pas un avis médical.",
+        "body": [
+          "Il est purement informatif et ne remplace ni un diagnostic ni un traitement. Si tu bois beaucoup tous les jours, n'arrête pas brutalement sans avis médical : le sevrage d'alcool peut être dangereux. Parles-en d'abord à ton médecin, qui peut t'aider à réduire ou à arrêter en toute sécurité.",
+          "Consulte rapidement un médecin si :"
+        ],
+        "red_flags": [
+          "Après avoir réduit ou arrêté l'alcool, tes mains tremblent, tu transpires, ton cœur s'emballe, ou tu ressens une forte anxiété ou une agitation",
+          "Tu vois ou entends des choses qui n'existent pas, tu as des moments de confusion ou tu fais une crise convulsive — appelle le 15 ou le 112",
+          "Tu n'arrives pas à passer quelques jours sans boire, ou tu as besoin d'alcool le matin pour te sentir mieux"
+        ]
+      },
+      "disclosure": "Nous avons écrit ce guide en tant qu'équipe de deux personnes qui développe Suu. Nous recommandons notre appli, mais les chiffres viennent de la table Ciqual de l'Anses, du Bureau régional de l'OMS pour l'Europe, de l'université du Sussex et d'études publiées dans des revues à comité de lecture : tu peux suivre les mêmes conseils sans Suu.",
+      "intro": [
+        "Dry January — ou « Défi de Janvier » — tient en une règle : pas d'alcool du 1er au 31 janvier. Après les fêtes, l'idée a de quoi séduire, notamment parce qu'elle a une ligne d'arrivée. Un mois, ça paraît faisable ; « boire moins », beaucoup moins.",
+        "Ce guide fait le point sur ce que rapportent les participants, sur ce que pèsent tes verres habituels — vin, champagne, bière — en calories, sur ce qu'il vaut mieux boire à la place, et sur une idée reçue à nuancer : que chaque verre te déshydrate."
+      ],
+      "analysis": [
+        {
+          "head": "Ce que rapportent les participants après un mois",
+          "body": [
+            "Les chiffres qui suivent viennent du Royaume-Uni. Des chercheurs de l'université du Sussex ont interrogé des participants au Dry January 2018 : 2 821 au moment de l'inscription, puis 816 à nouveau en août.<sup><a href=\"#ref1\">1</a></sup> Parmi eux :"
+          ],
+          "list": [
+            "<strong>93 %</strong> ont ressenti un sentiment d'accomplissement",
+            "<strong>88 %</strong> ont économisé de l'argent",
+            "<strong>71 %</strong> ont mieux dormi et <strong>67 %</strong> avaient plus d'énergie",
+            "<strong>58 %</strong> ont perdu du poids",
+            "<strong>80 %</strong> se sentaient davantage maîtres de leur consommation"
+          ],
+          "callout": "L'effet a duré au-delà de janvier : en août, les participants buvaient 3,3 jours par semaine au lieu de 4,3 et étaient ivres 2,1 fois par mois au lieu de 3,4.<sup><a href=\"#ref1\">1</a></sup> Ce sont des questionnaires en ligne remplis par les participants eux-mêmes, pas un essai contrôlé : à lire comme un ressenti, pas comme une preuve."
+        },
+        {
+          "head": "Vin, champagne, bière : tes verres en calories",
+          "body": [
+            "L'alcool apporte 7 kcal par gramme : dans la table Ciqual de l'Anses, presque toute l'énergie du vin rouge vient de ses 10,8 g d'alcool pour 100 g.<sup><a href=\"#ref2\">2</a></sup> Valeurs Ciqual (100 ml ≈ 100 g), avec des portions choisies par nous et écrites à côté de chaque chiffre :"
+          ],
+          "list": [
+            "<strong>Vin rouge</strong>, verre de 12,5 cl ≈ 95 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Vin blanc sec</strong>, verre de 12,5 cl ≈ 70 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Champagne</strong>, coupe de 10 cl ≈ 76 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Kir royal</strong>, 10 cl ≈ 87 kcal<sup><a href=\"#ref2\">2</a></sup>",
+            "<strong>Bière blonde</strong> (pils, valeur de la base allemande BLS : 38 kcal pour 100 g) : demi de 25 cl ≈ 95 kcal, pinte de 50 cl ≈ 190 kcal<sup><a href=\"#ref3\">3</a></sup>",
+            "<strong>Whisky, vodka ou gin</strong> à 40 %, 4 cl ≈ 90 kcal — notre calcul : 16 ml d'alcool pur × 0,789 g/ml ≈ 12,6 g, × 7 kcal<sup><a href=\"#ref2\">2</a></sup>"
+          ],
+          "callout": "Un verre de vin rouge chaque soir, c'est environ 2 900 kcal sur les 31 jours de janvier. L'apéro du vendredi — deux coupes de champagne et un verre de rouge — en représente à lui seul environ 245.<sup><a href=\"#ref2\">2</a></sup>"
+        },
+        {
+          "head": "Ce que dit l'Organisation mondiale de la santé",
+          "body": [
+            "Pour le Bureau régional de l'OMS pour l'Europe, aucun niveau de consommation d'alcool n'est sans danger pour la santé. L'alcool est classé dans le groupe 1 des agents cancérigènes par le Centre international de recherche sur le cancer, le même groupe que l'amiante et le tabac, et il provoque au moins sept types de cancer, dont le cancer de l'intestin et le cancer du sein chez la femme.<sup><a href=\"#ref4\">4</a></sup>",
+            "C'est l'alcool lui-même qui pose problème, quel que soit le type de boisson, son prix ou sa qualité. Et le fameux verre de rouge « bon pour le cœur » ? Selon l'OMS Europe, aucune étude ne montre que les effets bénéfiques potentiels d'une consommation faible ou modérée sur les maladies cardiovasculaires et le diabète de type 2 l'emportent sur le risque de cancer.<sup><a href=\"#ref4\">4</a></sup>"
+          ],
+          "callout": "La Région européenne de l'OMS a la consommation d'alcool la plus élevée au monde. Le message retenu par l'OMS est simple : plus on boit, plus c'est nocif ; moins on boit, moins on court de risques.<sup><a href=\"#ref4\">4</a></sup> Un mois sans alcool est un bon moment pour décider de ce que tu veux garder ensuite."
+        },
+        {
+          "head": "L'alcool déshydrate-t-il vraiment ? Moins nettement qu'on le croit",
+          "body": [
+            "« L'alcool déshydrate » est répété si souvent que ça semble acquis. Les preuves sont plus nuancées. Une synthèse rapide de l'agence sanitaire britannique UKHSA, qui couvre les recherches jusqu'en juillet 2023, constate que les études se contredisent — certaines montrent plus d'urine juste après avoir bu, d'autres aucun changement — et qu'on ne peut pas dire à partir de quelle quantité l'alcool déshydrate.<sup><a href=\"#ref5\">5</a></sup>",
+            "Les essais suggèrent que cela dépend de la boisson et de ton état d'hydratation de départ. Chez des personnes déjà en manque de liquide, l'effet de l'alcool sur la quantité d'urine était atténué<sup><a href=\"#ref6\">6</a></sup>, et chez des hommes âgés, environ 30 g d'alcool bus sous forme de vin ou d'alcool fort ont provoqué un effet diurétique léger et bref, alors que la même quantité sous forme de bière, non.<sup><a href=\"#ref7\">7</a></sup>"
+          ],
+          "callout": "Suu choisit quand même la prudence : chaque 10 ml d'alcool pur ajoutent 250 ml à l'objectif d'eau de la journée. Un verre de rouge de 12,5 cl contient environ 13,5 g d'alcool, soit environ 17 ml<sup><a href=\"#ref2\">2</a></sup> : l'objectif monte d'environ 430 ml. Pendant Dry January, l'enjeu côté hydratation n'est donc pas de réparer des dégâts, mais de choisir ce qui remplace le verre."
+        },
+        {
+          "head": "Que boire à la place ?",
+          "body": [
+            "L'habitude tient souvent au moment — l'apéro, le dîner, le verre après le travail — autant qu'à l'alcool. Prépare ta boisson de remplacement avant que le moment arrive :"
+          ],
+          "list": [
+            "<strong>Eau pétillante avec du citron ou des fruits :</strong> fraîche, avec des bulles, servie dans un vrai verre. Dans Suu, elle compte entièrement dans ton eau et s'ajoute gratuitement depuis la liste des boissons.",
+            "<strong>Bière sans alcool :</strong> elle garde le rituel. Dans la base allemande BLS, une pils sans alcool apporte 18 kcal pour 100 g, soit environ 45 kcal le demi, contre environ 95 pour une pils classique.<sup><a href=\"#ref3\">3</a></sup> Jette quand même un œil à l'étiquette : certaines sont plus sucrées que d'autres.",
+            "<strong>Un mocktail maison :</strong> eau pétillante, citron vert, menthe et glaçons — le geste de l'apéro, sans l'alcool.",
+            "<strong>Tisane ou infusion :</strong> une boisson chaude pour le soir, comptée presque entièrement comme de l'eau dans Suu (facteur d'hydratation de 0,98 pour les tisanes).",
+            "<strong>Chez des amis ou au bar :</strong> commande en premier, ou arrive avec ta propre bouteille sans alcool : la décision est prise avant qu'on te propose un verre."
+          ]
+        },
+        {
+          "head": "Comment tenir le mois… et après",
+          "body": [
+            "Une nouvelle habitude prend du temps : dans une étude, il a fallu en médiane 66 jours pour qu'elle devienne automatique.<sup><a href=\"#ref8\">8</a></sup> Un mois, c'est donc une remise à zéro plutôt qu'une solution définitive — d'où l'intérêt de voir que les participants britanniques buvaient encore moins en août. Quelques astuces aident :"
+          ],
+          "list": [
+            "<strong>Écris ta raison</strong> — sommeil, argent, forme, matins plus faciles — et relis-la le vendredi soir.",
+            "<strong>Compte l'argent économisé :</strong> note ce que tu dépenses d'habitude chaque semaine en verres et regarde la somme grimper.",
+            "<strong>Prépare les soirées à risque :</strong> anniversaire, pot de départ, dîner de famille — décide de ta boisson avant d'arriver.",
+            "<strong>Un écart ?</strong> Continue. Le but, c'est une meilleure relation à l'alcool, pas un sans-faute.",
+            "<strong>En février :</strong> garde des jours sans alcool chaque semaine. Pour l'OMS Europe, moins on boit, moins on court de risques.<sup><a href=\"#ref4\">4</a></sup>"
+          ]
+        }
+      ],
+      "in_app": {
+        "head": "Où le suivre dans Suu",
+        "lead": "Les noms des menus sont ceux de l'appli :",
+        "steps": [
+          {
+            "feature": "Enregistre tes boissons en une phrase",
+            "where": "L'assistant <strong>Suui</strong> sur l'écran principal",
+            "solves": "Écris « une bière sans alcool et une eau pétillante » : les deux sont enregistrées. Si tu bois quand même un verre, 10 ml d'alcool pur ajoutent 250 ml à l'objectif d'eau de la journée. Le plan gratuit inclut un quota IA quotidien, partagé avec l'analyse des repas ; l'ajout en un geste depuis la liste des boissons est Premium."
+          },
+          {
+            "feature": "Enregistre l'apéro sans alcool",
+            "where": "Écran principal → Ajout rapide → <strong>Ajouter un aliment</strong> → micro ou champ de texte",
+            "solves": "Un apéro sans alcool reste un apéro : dis « une poignée de cacahuètes et trois tranches de saucisson », calories et macros sont calculées. Cela utilise le même quota IA quotidien gratuit."
+          },
+          {
+            "feature": "Regarde la semaine, pas la journée",
+            "where": "Écran <strong>Nutrition</strong> → <strong>7 derniers jours (calories)</strong>",
+            "solves": "Les calories des boissons que tu enregistres comptent dans le total : les soirs sans vin se voient à côté des autres jours, et tu juges ton mois sur la semaine entière."
+          },
+          {
+            "feature": "Remplace le verre par une marche",
+            "where": "Écran principal → Ajout rapide → <strong>Ajouter une séance</strong> → Marche → démarrer",
+            "solves": "Une marche à l'heure de l'apéro est enregistrée avec la durée, la distance et le parcours ; les calories brûlées sont estimées."
+          }
+        ],
+        "note": "La marche avec GPS est gratuite, tout comme la série quotidienne et son gel de série. Depuis la liste des boissons, l'eau et l'eau pétillante s'ajoutent gratuitement.",
+        "button": "Télécharger Suu gratuitement"
+      },
+      "verdict": {
+        "head": "En bref",
+        "body": [
+          "Dry January marche mieux comme une remise à zéro avec un plan : savoir ce que pèsent tes verres (environ 95 kcal pour un verre de rouge, 76 pour une coupe de champagne), avoir une boisson de remplacement prête pour l'apéro et garder un suivi simple chaque jour.",
+          "Dans l'étude du Sussex, la plupart des participants dormaient mieux et avaient économisé, et ils buvaient encore moins des mois plus tard. Pas besoin d'un mois parfait : il te faut un mois qui rend février plus facile."
+        ]
+      },
+      "cta": {
+        "head": "Garde le score d'un mois sans alcool",
+        "sub": "Eau, calories et sport dans une seule appli · gratuit sur iOS et Android",
+        "button": "Télécharger Suu gratuitement"
+      },
+      "faq": [
+        {
+          "q": "Quels sont les bienfaits du Dry January ?",
+          "a": "Dans une étude de l'université du Sussex sur des participants britanniques de 2018, 88 % avaient économisé de l'argent, 71 % dormaient mieux, 67 % avaient plus d'énergie et 58 % avaient perdu du poids ; en août, ils buvaient encore un jour de moins par semaine. Il s'agit de questionnaires remplis par les participants, pas d'un essai contrôlé."
+        },
+        {
+          "q": "Combien de calories j'économise en un mois sans alcool ?",
+          "a": "Cela dépend de ce que tu bois d'habitude. D'après la table Ciqual, un verre de vin rouge de 12,5 cl apporte environ 95 kcal : un verre chaque soir représente environ 2 900 kcal sur le mois de janvier, davantage avec l'apéro ou les cocktails sucrés."
+        },
+        {
+          "q": "Combien de calories dans un verre de vin ou une bière ?",
+          "a": "Selon Ciqual, le vin rouge apporte 75,7 kcal pour 100 g (≈ 95 kcal le verre de 12,5 cl), le vin blanc sec 55,3 (≈ 70 kcal) et le champagne 76,1 (≈ 76 kcal la coupe de 10 cl). Pour la bière, la base allemande BLS donne 38 kcal pour 100 g pour une pils, soit environ 95 kcal le demi."
+        },
+        {
+          "q": "L'alcool déshydrate-t-il vraiment ?",
+          "a": "Moins nettement qu'on le pense. Une synthèse de l'agence sanitaire britannique UKHSA constate que les études se contredisent et ne permettent pas de dire à partir de quelle quantité l'alcool déshydrate. Le vin et les alcools forts semblent avoir un effet diurétique léger et bref ; la bière, moins."
+        },
+        {
+          "q": "Que boire à la place de l'alcool ?",
+          "a": "De l'eau pétillante avec du citron, une bière sans alcool (environ 45 kcal le demi pour une pils sans alcool selon la base allemande BLS), un mocktail maison ou une tisane. Choisis quelque chose qui te plaît au moment précis où tu boirais d'habitude : l'apéro, le dîner, le bar."
+        },
+        {
+          "q": "Est-ce dangereux d'arrêter l'alcool d'un coup ?",
+          "a": "Pour la plupart des gens, non. Mais si tu bois beaucoup tous les jours, un arrêt brutal peut provoquer un sevrage qui demande une prise en charge médicale : parles-en à ton médecin avant de commencer."
+        },
+        {
+          "q": "Suu suit-elle l'alcool ?",
+          "a": "Oui. Dis à l'assistant Suui ce que tu as bu, ou choisis la boisson dans la liste (Premium). Chaque 10 ml d'alcool pur ajoutent 250 ml à l'objectif d'eau de la journée."
+        }
+      ],
+      "references": [
+        {
+          "label": "Université du Sussex — How 'Dry January' is the secret to better sleep, saving money and losing weight (2019, en anglais)",
+          "href": "https://www.sussex.ac.uk/broadcast/read/47131"
+        },
+        {
+          "label": "Anses — Table de composition nutritionnelle des aliments Ciqual",
+          "href": "https://ciqual.anses.fr/"
+        },
+        {
+          "label": "Max Rubner-Institut (Allemagne) — Bundeslebensmittelschlüssel (BLS), version 4.0 : base de données allemande de composition des aliments (2025)",
+          "href": "https://blsdb.de/"
+        },
+        {
+          "label": "Bureau régional de l'OMS pour l'Europe — Aucun niveau de consommation d'alcool n'est sans danger pour notre santé (2023)",
+          "href": "https://www.who.int/europe/fr/news/item/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health"
+        },
+        {
+          "label": "UK Health Security Agency — Minimum amount of alcohol to cause dehydration: a rapid evidence summary (en anglais)",
+          "href": "https://assets.publishing.service.gov.uk/media/6932d5954bedc0e76230414a/Minimum-amount-of-alcohol-to-cause-dehydration-rapid-evidence-summary.pdf"
+        },
+        {
+          "label": "Hobson RM, Maughan RJ — Hydration status and the diuretic action of a small dose of alcohol. Alcohol and Alcoholism, 2010",
+          "href": "https://pubmed.ncbi.nlm.nih.gov/20497950/"
+        },
+        {
+          "label": "Polhuis KCMM et al. — The diuretic action of weak and strong alcoholic beverages in elderly men: a randomized diet-controlled crossover trial. Nutrients, 2017",
+          "href": "https://doi.org/10.3390/nu9070660"
+        },
+        {
+          "label": "Lally P et al. — How are habits formed: modelling habit formation in the real world. European Journal of Social Psychology, 2010",
+          "href": "https://doi.org/10.1002/ejsp.674"
+        }
+      ],
+      "related": [
+        {
+          "href": "/blog/fr/maigrir-apres-les-fetes.html",
+          "title": "Maigrir après les fêtes",
+          "desc": "Eau ou graisse, et un plan tranquille pour janvier."
+        },
+        {
+          "href": "/blog/fr/calories-noel.html",
+          "title": "Calories de Noël",
+          "desc": "Champagne, foie gras et bûche en chiffres Ciqual."
+        },
+        {
+          "href": "/calculateur-deficit-calorique.html",
+          "title": "Calculateur de déficit calorique",
+          "desc": "Tes besoins quotidiens en une minute."
+        },
+        {
+          "href": "/blog/fr/meilleure-application-boire-eau.html",
+          "title": "Meilleure application pour boire de l'eau",
+          "desc": "WaterMinder, Waterllama et Suu comparées."
+        }
+      ]
+    }
+  }
+}

@@ -236,6 +236,9 @@
         <div class="btn-row" style="margin-block-start:var(--sp-4)">
             <a href="/app?src=guide-inapp-{{ topic }}" class="btn btn--primary" data-cta="guide-inapp">{{ in_app.button }}</a>
         </div>
+{%- if play_rating %}
+        <p class="small text-subtle" style="margin-block-start:var(--sp-2)">★ {{ play_rating.rating }} Google Play · {{ play_rating.count }} {{ ui.ratings_word }}</p>
+{%- endif %}
     </section>
 {%- endif %}
 
@@ -253,6 +256,9 @@
             <div class="btn-row btn-row--center" style="margin-block-start:var(--sp-6)">
                 <a href="/app?src={{ cta_src }}" class="btn btn--secondary btn--lg">{{ cta.button }}</a>
             </div>
+{%- if play_rating %}
+            <p class="small" style="margin-block-start:var(--sp-3);opacity:.9">★ {{ play_rating.rating }} Google Play · {{ play_rating.count }} {{ ui.ratings_word }}</p>
+{%- endif %}
         </div>
     </section>
 

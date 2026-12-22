@@ -53,19 +53,79 @@
     a:hover {
       text-decoration: underline;
     }
+
+    /* Masaüstü: telefona QR ile geçiş */
+    #desktop { display: none; }
+    body.is-desktop #redirect { display: none; }
+    body.is-desktop #desktop { display: block; }
+    body.is-desktop main { max-width: 420px; padding: 32px 28px; }
+
+    #desktop h1 {
+      margin: 0 0 8px;
+      font-size: 24px;
+      line-height: 1.3;
+    }
+
+    .qr {
+      display: block;
+      width: 220px;
+      height: 220px;
+      margin: 18px auto 14px;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.12);
+    }
+
+    .stores {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin: 14px 0 16px;
+    }
+
+    .stores a {
+      display: block;
+      padding: 11px 8px;
+      border-radius: 10px;
+      background: #0f172a;
+      color: #fff;
+      font-size: 14px;
+    }
+
+    .stores a:hover {
+      text-decoration: none;
+      background: #1e293b;
+    }
+
+    .back {
+      font-size: 14px;
+    }
   </style>
     <script src="/assets/js/analytics.js" defer></script>
     <script src="/assets/js/special-days.js" defer></script>
 </head>
 <body>
   <main>
-    <p id="t1">Taking you to Suu…</p>
-    <p id="t2">If nothing happens, use one of the links below.</p>
+    <div id="redirect">
+      <p id="t1">Taking you to Suu…</p>
+      <p id="t2">If nothing happens, use one of the links below.</p>
 
-    <div class="links">
-      <a id="l-ios" href="https://apps.apple.com/app/id6757619920">iPhone (App Store)</a>
-      <a id="l-android" href="https://play.google.com/store/apps/details?id=com.sutakip.suutakippro">Android (Google Play)</a>
-      <a id="l-web" href="/hosgeldiniz-en.html">suuapp.com</a>
+      <div class="links">
+        <a id="l-ios" href="https://apps.apple.com/app/id6757619920">iPhone (App Store)</a>
+        <a id="l-android" href="https://play.google.com/store/apps/details?id=com.sutakip.suutakippro">Android (Google Play)</a>
+        <a id="l-web" href="/hosgeldiniz-en.html">suuapp.com</a>
+      </div>
+    </div>
+
+    <div id="desktop">
+      <h1 id="d-title">Get Suu on your phone</h1>
+      <p id="d-text">Scan this code with your phone's camera — it opens Suu in the App Store or Google Play.</p>
+      <img class="qr" src="/assets/qr-app.svg" width="220" height="220" alt="QR code: suuapp.com/app" />
+      <div class="stores">
+        <a id="d-ios" href="https://apps.apple.com/app/id6757619920">App Store</a>
+        <a id="d-android" href="https://play.google.com/store/apps/details?id=com.sutakip.suutakippro">Google Play</a>
+      </div>
+      <a id="d-back" class="back" href="/hosgeldiniz-en.html">Back to the homepage</a>
     </div>
   </main>
 
@@ -73,23 +133,48 @@
     // Tüm site CTA'ları buraya gelir (/app?src=...). Dünya trafiği için:
     // dil = ?lang= → gelinen suuapp.com sayfasının dili → tarayıcı dili → en.
     // Play: hl=<dil> + src kurulum yönlendiricisi (utm_campaign). App Store: bölgesiz bağlantı,
-    // Apple kullanıcının kendi mağazasına çevirir. Masaüstü: o dilin ana sayfası.
+    // Apple kullanıcının kendi mağazasına çevirir.
+    // Masaüstü: eskiden o dilin ana sayfasına dönülüyordu — "İndir"e basan masaüstü
+    // ziyaretçisi geldiği sayfaya geri düşüyordu. Artık telefona geçiş için QR
+    // (/app?src=qr-desktop) ve iki mağaza bağlantısı gösterilir.
     (function () {
-      var LANGS = ["tr", "en", "ar", "ru", "de", "it", "uk"];
+      var LANGS = ["tr", "en", "ar", "ru", "de", "it", "uk", "fr", "es"];
       var HOME = {
         tr: "/", en: "/hosgeldiniz-en.html", ar: "/hosgeldiniz-ar.html", ru: "/hosgeldiniz-ru.html",
-        de: "/hosgeldiniz-de.html", it: "/hosgeldiniz-it.html", uk: "/hosgeldiniz-uk.html"
+        de: "/hosgeldiniz-de.html", it: "/hosgeldiniz-it.html", uk: "/hosgeldiniz-uk.html",
+        fr: "/hosgeldiniz-fr.html", es: "/hosgeldiniz-es.html"
       };
       // Dil eki taşımayan İngilizce kök sayfalar
       var EN_ROOT = /^\/(starbucks-dehydration|water-calculator|about|download)\.html$/;
+      // [yönlendiriliyor, yedek bağlantılar, masaüstü başlık, masaüstü açıklama, ana sayfa]
       var T = {
-        tr: ["Seni Suu'ya yönlendiriyorum…", "Otomatik yönlenmezse aşağıdaki bağlantıları kullan."],
-        en: ["Taking you to Suu…", "If nothing happens, use one of the links below."],
-        ar: ["جارٍ نقلك إلى Suu…", "إذا لم يحدث شيء، استخدم أحد الروابط أدناه."],
-        ru: ["Переходим в Suu…", "Если ничего не произошло, воспользуйтесь ссылками ниже."],
-        de: ["Du wirst zu Suu weitergeleitet …", "Falls nichts passiert, nutze einen der Links unten."],
-        it: ["Ti stiamo portando su Suu…", "Se non succede nulla, usa uno dei link qui sotto."],
-        uk: ["Переходимо до Suu…", "Якщо нічого не сталося, скористайся посиланнями нижче."]
+        tr: ["Seni Suu'ya yönlendiriyorum…", "Otomatik yönlenmezse aşağıdaki bağlantıları kullan.",
+             "Suu'yu telefonuna indir", "Telefonunun kamerasıyla bu kodu okut; Suu, App Store'da ya da Google Play'de açılır.",
+             "Ana sayfaya dön"],
+        en: ["Taking you to Suu…", "If nothing happens, use one of the links below.",
+             "Get Suu on your phone", "Scan this code with your phone's camera — it opens Suu in the App Store or Google Play.",
+             "Back to the homepage"],
+        ar: ["جارٍ نقلك إلى Suu…", "إذا لم يحدث شيء، استخدم أحد الروابط أدناه.",
+             "حمّل Suu على هاتفك", "امسح هذا الرمز بكاميرا هاتفك، وسيفتح Suu في App Store أو Google Play.",
+             "العودة إلى الصفحة الرئيسية"],
+        ru: ["Переходим в Suu…", "Если ничего не произошло, воспользуйтесь ссылками ниже.",
+             "Установите Suu на телефон", "Отсканируйте код камерой телефона — Suu откроется в App Store или Google Play.",
+             "На главную"],
+        de: ["Du wirst zu Suu weitergeleitet …", "Falls nichts passiert, nutze einen der Links unten.",
+             "Hol dir Suu aufs Handy", "Scanne den Code mit der Handykamera – Suu öffnet sich im App Store oder bei Google Play.",
+             "Zur Startseite"],
+        it: ["Ti stiamo portando su Suu…", "Se non succede nulla, usa uno dei link qui sotto.",
+             "Scarica Suu sul telefono", "Inquadra il codice con la fotocamera del telefono: Suu si apre nell'App Store o su Google Play.",
+             "Torna alla home"],
+        uk: ["Переходимо до Suu…", "Якщо нічого не сталося, скористайся посиланнями нижче.",
+             "Встанови Suu на телефон", "Відскануй код камерою телефона — Suu відкриється в App Store або Google Play.",
+             "На головну"],
+        fr: ["On t'emmène vers Suu…", "Si rien ne se passe, utilise l'un des liens ci-dessous.",
+             "Installe Suu sur ton téléphone", "Scanne ce code avec l'appareil photo de ton téléphone : Suu s'ouvre dans l'App Store ou sur Google Play.",
+             "Retour à l'accueil"],
+        es: ["Te llevamos a Suu…", "Si no pasa nada, usa uno de los enlaces de abajo.",
+             "Descarga Suu en tu móvil", "Escanea este código con la cámara del móvil: Suu se abre en la App Store o en Google Play.",
+             "Volver al inicio"]
       };
 
       var params = new URLSearchParams(location.search);
@@ -146,7 +231,14 @@
       } else if (ios) {
         window.location.replace(appStoreUrl);
       } else {
-        window.location.replace(webUrl);
+        document.getElementById("d-title").textContent = T[lang][2];
+        document.getElementById("d-text").textContent = T[lang][3];
+        document.getElementById("d-back").textContent = T[lang][4];
+        document.getElementById("d-back").href = webUrl;
+        document.getElementById("d-ios").href = appStoreUrl;
+        document.getElementById("d-android").href = playStoreUrl;
+        document.title = "Suu — " + T[lang][2];
+        document.body.className = "is-desktop";
       }
     })();
   </script>

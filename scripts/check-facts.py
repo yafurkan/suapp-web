@@ -278,7 +278,7 @@ def build_rules(facts: dict) -> list[dict]:
             "pattern": re.compile(
                 r"(?i)günde\s+3\s+(?:ücretsiz\s+)?(?:AI|yapay|sesli|mesaj)|3\s+(?:free\s+)?(?:voice\s+or\s+text\s+)?AI\s+(?:analys|messag)"
                 r"|3\s+KI-(?:Analysen|Nachrichten)|3\s+(?:Sprach- oder Text-KI)|3\s+analisi\s+IA|3\s+ИИ-(?:анализ|сообщ)"
-                r"|3\s+تحليلات|3\s+análisis\s+con\s+IA|3\s+analyses\s+IA|रोज़\s+3\s+(?:AI|आवाज़)|3\s+аналіз\w*\s+ШІ"
+                r"|three\s+free\s+AI|3\s+(?:messages|utilisations)\s+IA|3\s+رسائل|3\s+تحليلات|3\s+análisis\s+con\s+IA|3\s+analyses\s+IA|रोज़\s+3\s+(?:AI|आवाज़)|3\s+аналіз\w*\s+ШІ"
             ),
             "message": "Eski ücretsiz yapay zekâ hakkı ('günde 3 AI analizi')",
             "fix": "her gün ücretsiz yapay zekâ öğün analizi (fotoğraf, yazı veya ses) — sayı yazılmaz",
