@@ -242,7 +242,10 @@ def compact(lang: str, facts: dict, home: dict, registry: dict) -> str:
     out.append(f"- {n['beverages']} · {nl['bev']}")
     out.append(f"- ~{n['sport_activities']} · {nl['sport']}")
     out.append(f"- {facts['languages']['count']} · {nl['applang']}")
-    out.append(f"- {n['free_ai_analyses_per_day']} · {nl['ai']}")
+    # Ücretsiz yapay zekâ hakkı sunucuda tanımlı ve değişebilir; sayı yalnızca
+    # suu-facts'te dolu ise basılır (2026-12-18: null — "her gün" diye anlatılır).
+    if n.get("free_ai_analyses_per_day"):
+        out.append(f"- {n['free_ai_analyses_per_day']} · {nl['ai']}")
     out.append(f"- {n['free_trial_days']} · {nl['trial']}")
     # Puanlar mağaza adıyla birlikte verilir; sayımı doğrulanmamış mağaza hiç yazılmaz.
     if n.get("rating_google_play") and n.get("rating_count_google_play"):

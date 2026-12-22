@@ -170,11 +170,13 @@
             {{ store_buttons('hero') }}
             <p class="small text-subtle" style="margin-block-start:var(--sp-4)">{{ hero.trial_note | safe }}</p>
             <div class="trust-row">
-                <span class="trust-row__item">
-                    <span class="trust-row__stars" aria-hidden="true">★★★★★</span>
-                    <span>{{ hero.trust_rating }}</span>
-                </span>
+                {#- Sabit mağaza puanı yazılmaz: puan değiştikçe metin yanlış kalıyordu
+                    (2026-12: sitede 4.9★/2.847, Play'de 4,5★/6). trust_rating artık
+                    "Google Play ve App Store'da yayında" cümlesidir. #}
+                <span class="trust-row__item">{{ hero.trust_rating }}</span>
+{%- if hero.trust_reviews %}
                 <span class="trust-row__item">{{ hero.trust_reviews }}</span>
+{%- endif %}
                 <span class="trust-row__item">{{ hero.trust_health }}</span>
                 <span class="trust-row__item">{{ hero.trust_langs }}</span>
 {%- if hero.trust_track %}

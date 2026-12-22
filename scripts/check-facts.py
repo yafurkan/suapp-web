@@ -248,6 +248,43 @@ def build_rules(facts: dict) -> list[dict]:
         },
     ]
 
+    # 2026-12-18: sitede sabit Google Play puanı (4.9★ / 2.847) yazıyordu; gerçek
+    # puan 4,5★ / 6 idi. Değişen puan sitede sabit yazılmaz (bkz. numbers._rating_comment).
+    rules += [
+        {
+            "id": "stale-store-rating",
+            "severity": ERROR,
+            "pattern": re.compile(r"2[.,\u00a0\u202f ]?847\b|4[.,]9\s*[★⭐]|★\s*4[.,]9\b"),
+            "message": "Sabit/eski mağaza puanı (4.9★ · 2.847)",
+            "fix": "puan yazma: 'Google Play ve App Store'da yayında' + mağazaya yönlendir",
+        },
+        {
+            # Yıllık plan hiç ₺2.400'den satılmadı (sahibi, 2026-12-18).
+            "id": "fake-launch-discount",
+            "severity": ERROR,
+            "pattern": re.compile(
+                r"(?i)lansman\w*\s+(?:özel|indirim)|%50\s+indirim|launch discount|Launch-Rabatt"
+                r"|sconto\s+(?:di\s+)?lancio|descuento de lanzamiento|remise de lancement"
+                r"|-50\s?% de lancement|خصم إطلاق|लॉन्च (?:पर )?(?:50% )?छूट|скидк\w* 50\s?% на старте"
+                r"|знижк\w* 50\s?% на старті|₺\s?2[.,\u00a0\u202f ]400(?![.,]?\d)|2[.,\u00a0\u202f ]400\s?₺"
+            ),
+            "message": "Üstü çizili ₺2.400 / '%50 lansman indirimi' (yıllık plan hiç bu fiyattan satılmadı)",
+            "fix": "Yıllık Premium ₺1.199,99 ve ilk 7 gün ücretsiz",
+        },
+        {
+            # Ücretsiz yapay zekâ hakkı sunucuda; sayı sitede yazılmaz, fotoğraf ücretsizde de var.
+            "id": "stale-free-ai-quota",
+            "severity": ERROR,
+            "pattern": re.compile(
+                r"(?i)günde\s+3\s+(?:ücretsiz\s+)?(?:AI|yapay|sesli|mesaj)|3\s+(?:free\s+)?(?:voice\s+or\s+text\s+)?AI\s+(?:analys|messag)"
+                r"|3\s+KI-(?:Analysen|Nachrichten)|3\s+(?:Sprach- oder Text-KI)|3\s+analisi\s+IA|3\s+ИИ-(?:анализ|сообщ)"
+                r"|three\s+free\s+AI|3\s+(?:messages|utilisations)\s+IA|3\s+رسائل|3\s+تحليلات|3\s+análisis\s+con\s+IA|3\s+analyses\s+IA|रोज़\s+3\s+(?:AI|आवाज़)|3\s+аналіз\w*\s+ШІ"
+            ),
+            "message": "Eski ücretsiz yapay zekâ hakkı ('günde 3 AI analizi')",
+            "fix": "her gün ücretsiz yapay zekâ öğün analizi (fotoğraf, yazı veya ses) — sayı yazılmaz",
+        },
+    ]
+
     # App Store puanı: suu-facts'te null iken sitede "5.0 App Store / 5.0★ AS" yazılamaz.
     # Gerçek puan girilince kural kendiliğinden kapanır.
     if facts["numbers"].get("rating_app_store") is None:
@@ -260,8 +297,7 @@ def build_rules(facts: dict) -> list[dict]:
                 r"|(?i:App\s*Store)[^<\n\d]{0,12}5[.,]0\s*★"
             ),
             "message": "Doğrulanmamış App Store puanı (rating_app_store null)",
-            "fix": f"yalnızca Google Play puanı: {facts['numbers']['rating_google_play']}★ "
-                   f"({facts['numbers']['rating_count_google_play']} değerlendirme)",
+            "fix": "puan yazma: 'Google Play ve App Store'da yayında'",
         })
 
     # Apple Watch: mağaza açıklaması "yakında" diyorsa, "var" iddiaları hatadır.

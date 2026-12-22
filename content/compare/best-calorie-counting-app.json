@@ -1,5 +1,5 @@
 {
-  "_note": "KALORİ SÜTUNU GİRİŞ SAYFASI. 2026-08-24'te elle yazılmış HTML'den boru hattına taşındı. Taşımada düzeltilen canlı yanlış iddialar: '5.0 App Store' ve '4.9★ GP · 5.0★ AS' (rating_app_store null — teyit edilmemiş), 'EN / TR / RU / AR' (9 dil) ve dil listesinde tekrarlanan 'DE, IT, HI, DE, IT, HI' hatası. Eklenen rakip varlıkları: MacroFactor, Lose It!, Noom — üçü de suu-facts competitors listesinde ama sitede hiç/az geçiyordu; 'X alternatifi' sorgularında anahtar bunlar. Hedef sorgular: best calorie counting app, best macro tracking app, MyFitnessPal alternative, best free calorie counter.",
+  "_note": "KALORİ SÜTUNU GİRİŞ SAYFASI. 2026-08-24'te elle yazılmış HTML'den boru hattına taşındı. Taşımada düzeltilen canlı yanlış iddialar: sabit App Store ve Google Play puan rozetleri (teyit edilmemiş; sitede sabit puan yazılmaz), eski dört dilli liste (doğrusu 9 dil) ve dil listesinde tekrarlanan diller hatası. Eklenen rakip varlıkları: MacroFactor, Lose It!, Noom — üçü de suu-facts competitors listesinde ama sitede hiç/az geçiyordu; 'X alternatifi' sorgularında anahtar bunlar. Hedef sorgular: best calorie counting app, best macro tracking app, MyFitnessPal alternative, best free calorie counter.",
   "published": "2026-07-07",
   "modified": "2026-10-06",
   "pages": {
@@ -25,7 +25,7 @@
           {
             "name": "Suu",
             "tag": "best if logging is what you keep skipping",
-            "body": "Free on iOS and Android. Photograph the meal or say it out loud and the AI extracts calories, protein, carbs and fat; it separates solids from liquids automatically, so a coffee logged by voice lands in both the calorie total and the hydration total. Also tracks 91 beverages with its own hydration factor and records GPS workouts across ~50 activities, and the three feed each other — a logged run raises the water goal, a salty meal adds digestion water. Free tier includes three voice or text AI analyses a day plus water and sparkling water logging; photo analysis and the full 91-drink list are Premium. The other thing that keeps people logging is the companion: you pick a cat or a dog that grows from baby to elder as you keep hitting your goals, and three new daily missions every night — log two meals, move for 15 minutes, hit your water goal — give you a small reason to open the app tomorrow. Honest limits: the branded-food database is smaller than MyFitnessPal's and there is no recipe library."
+            "body": "Free on iOS and Android. Photograph the meal or say it out loud and the AI extracts calories, protein, carbs and fat; it separates solids from liquids automatically, so a coffee logged by voice lands in both the calorie total and the hydration total. Also tracks 91 beverages with its own hydration factor and records GPS workouts across ~50 activities, and the three feed each other — a logged run raises the water goal, a salty meal adds digestion water. Free tier includes daily AI analyses by photo, voice or text plus water and sparkling water logging; unlimited AI analysis and the full 91-drink list are Premium. The other thing that keeps people logging is the companion: you pick a cat or a dog that grows from baby to elder as you keep hitting your goals, and three new daily missions every night — log two meals, move for 15 minutes, hit your water goal — give you a small reason to open the app tomorrow. Honest limits: the branded-food database is smaller than MyFitnessPal's and there is no recipe library."
           },
           {
             "name": "MyFitnessPal",
@@ -101,8 +101,8 @@
             "label": "Photo calorie analysis",
             "cells": [
               {
-                "text": "Premium",
-                "cls": "soon"
+                "text": "✓ Free (daily allowance)",
+                "cls": "yes"
               },
               {
                 "text": "Premium",
@@ -451,7 +451,7 @@
             "label": "Interface languages",
             "cells": [
               {
-                "text": "7",
+                "text": "9",
                 "cls": "yes"
               },
               {
@@ -476,7 +476,7 @@
             "label": "Free tier usability",
             "cells": [
               {
-                "text": "✓ Water, GPS + 3 AI analyses/day",
+                "text": "✓ Water, GPS + daily AI analyses",
                 "cls": "yes"
               },
               {
@@ -533,7 +533,7 @@
           ],
           "list": [
             "<strong>\"The food I eat is never in there.\"</strong> → MyFitnessPal. Its database advantage over everything else here is real and unlikely to be closed.",
-            "<strong>\"Entering meals takes too long.\"</strong> → Suu. A photograph or a spoken sentence is the fastest input in this group; the free tier includes three voice or text AI analyses a day, and photo logging is Premium.",
+            "<strong>\"Entering meals takes too long.\"</strong> → Suu. A photograph or a spoken sentence is the fastest input in this group; the free tier includes AI analyses every day, by photo, voice or text, and Premium removes the daily limit.",
             "<strong>\"My target stopped working after a month.\"</strong> → MacroFactor. It infers your real expenditure from your weight trend instead of trusting a signup formula.",
             "<strong>\"I need to know my iron and B12, not just calories.\"</strong> → Cronometer. Nothing else here is close.",
             "<strong>\"I need something to cook and a fasting window.\"</strong> → Yazio, or Lifesum if the plans matter more than the recipes."
@@ -571,7 +571,7 @@
       },
       "cta": {
         "head": "Log the meal in five seconds",
-        "sub": "Free on iOS and Android · 3 AI analyses a day on the free tier",
+        "sub": "Free on iOS and Android · Free AI analyses every day on the free tier",
         "button": "Download Suu Free"
       },
       "faq": [
@@ -581,7 +581,7 @@
         },
         {
           "q": "What is the best free calorie counting app?",
-          "a": "Suu and Cronometer have the most usable free tiers. Suu's free tier includes calorie and macro tracking, water and sparkling water logging, GPS workout recording and three voice or text AI analyses a day (other drinks can be logged by telling Suu AI, within the same daily quota); photo analysis and the full 91-drink list are Premium. Cronometer's free tier gives strong micronutrient tracking. MyFitnessPal, Yazio and Lifesum all restrict significant features to Premium, and MyFitnessPal moved barcode scanning behind its paywall."
+          "a": "Suu and Cronometer have the most usable free tiers. Suu's free tier includes calorie and macro tracking, water and sparkling water logging, GPS workout recording and daily AI analyses by photo, voice or text (other drinks can be logged by telling Suu AI, within the same daily quota); unlimited AI analysis and the full 91-drink list are Premium. Cronometer's free tier gives strong micronutrient tracking. MyFitnessPal, Yazio and Lifesum all restrict significant features to Premium, and MyFitnessPal moved barcode scanning behind its paywall."
         },
         {
           "q": "What is the best calorie counter app in the UK?",
@@ -601,7 +601,7 @@
         },
         {
           "q": "Which calorie app also tracks water and exercise?",
-          "a": "Suu does all three as one connected system: calories from photo or voice, hydration across 91 beverages with its own hydration factor, and GPS workout recording across about 50 activities; photo analysis and the full 91-drink list are Premium. A logged run raises the water goal for estimated sweat loss and a high-sodium meal adds the water digestion requires. MyFitnessPal records exercise but treats water as a plain counter."
+          "a": "Suu does all three as one connected system: calories from photo or voice, hydration across 91 beverages with its own hydration factor, and GPS workout recording across about 50 activities; unlimited AI analysis and the full 91-drink list are Premium. A logged run raises the water goal for estimated sweat loss and a high-sodium meal adds the water digestion requires. MyFitnessPal records exercise but treats water as a plain counter."
         },
         {
           "q": "Which calorie counting app supports Arabic?",
@@ -677,7 +677,7 @@
           {
             "name": "Suu",
             "tag": "wenn das Eintragen das Problem ist",
-            "body": "Kostenlos für iOS und Android. Mahlzeit fotografieren oder einsprechen — die KI zieht Kalorien, Eiweiß, Kohlenhydrate und Fett heraus und trennt Festes von Flüssigem automatisch, sodass ein per Sprache erfasster Kaffee zugleich in der Kalorien- und in der Trinkbilanz landet. Dazu 91 Getränke mit echtem Dehydrationsfaktor und GPS-Aufzeichnung für rund 50 Sportarten, und die drei greifen ineinander. Gratis sind drei KI-Analysen pro Tag per Sprache oder Text sowie das Eintragen von Wasser und Mineralwasser; Fotoanalyse und die vollständige Liste mit 91 Getränken gehören zu Premium. Ehrliche Grenzen: kleinere Markendatenbank als MyFitnessPal oder FDDB, keine Rezeptbibliothek."
+            "body": "Kostenlos für iOS und Android. Mahlzeit fotografieren oder einsprechen — die KI zieht Kalorien, Eiweiß, Kohlenhydrate und Fett heraus und trennt Festes von Flüssigem automatisch, sodass ein per Sprache erfasster Kaffee zugleich in der Kalorien- und in der Trinkbilanz landet. Dazu 91 Getränke mit echtem Dehydrationsfaktor und GPS-Aufzeichnung für rund 50 Sportarten, und die drei greifen ineinander. Gratis sind tägliche KI-Analysen per Foto, Sprache oder Text sowie das Eintragen von Wasser und Mineralwasser; unbegrenzte KI-Analysen und die vollständige Liste mit 91 Getränken gehören zu Premium. Ehrliche Grenzen: kleinere Markendatenbank als MyFitnessPal oder FDDB, keine Rezeptbibliothek."
           },
           {
             "name": "FDDB",
@@ -753,8 +753,8 @@
             "label": "Kalorien aus dem Foto",
             "cells": [
               {
-                "text": "Premium",
-                "cls": "soon"
+                "text": "✓ Kostenlos (Tageskontingent)",
+                "cls": "yes"
               },
               {
                 "text": "Begrenzt",
@@ -1128,7 +1128,7 @@
             "label": "Brauchbarkeit der Gratis-Version",
             "cells": [
               {
-                "text": "✓ Wasser, GPS + 3 KI-Analysen/Tag",
+                "text": "✓ Wasser, GPS + tägliche KI-Analysen",
                 "cls": "yes"
               },
               {
@@ -1185,7 +1185,7 @@
           ],
           "list": [
             "<strong>\"Was ich esse, ist nie drin.\"</strong> → FDDB für deutsche Supermarktprodukte, MyFitnessPal für internationale Marken und Restaurants.",
-            "<strong>\"Eintragen dauert zu lang.\"</strong> → Suu. Ein Foto oder ein gesprochener Satz ist die schnellste Eingabe in dieser Gruppe; drei KI-Analysen pro Tag per Sprache oder Text sind gratis, die Fotoerfassung gehört zu Premium.",
+            "<strong>\"Eintragen dauert zu lang.\"</strong> → Suu. Ein Foto oder ein gesprochener Satz ist die schnellste Eingabe in dieser Gruppe; KI-Analysen per Foto, Sprache oder Text sind täglich gratis, Premium hebt das Tageslimit auf.",
             "<strong>\"Mein Ziel hat nach einem Monat nicht mehr funktioniert.\"</strong> → MacroFactor, das die tatsächliche Energieverbrennung aus deinem Gewichtsverlauf ableitet statt aus einer Anmeldeformel.",
             "<strong>\"Ich brauche Eisen und B12, nicht nur Kalorien.\"</strong> → Cronometer. Nichts hier kommt nahe heran.",
             "<strong>\"Ich brauche Rezepte und ein Fastenfenster.\"</strong> → Yazio, oder Lifesum, wenn dir die Pläne wichtiger sind als die Rezepte."
@@ -1222,7 +1222,7 @@
       },
       "cta": {
         "head": "Mahlzeit in fünf Sekunden eintragen",
-        "sub": "Kostenlos für iOS und Android · 3 KI-Analysen pro Tag gratis",
+        "sub": "Kostenlos für iOS und Android · täglich kostenlose KI-Analysen",
         "button": "Suu kostenlos laden"
       },
       "faq": [
@@ -1232,11 +1232,11 @@
         },
         {
           "q": "Welche Kalorien-App ist wirklich kostenlos?",
-          "a": "Suu, FDDB und Cronometer haben brauchbare Gratis-Stufen. Bei Suu sind Kalorien- und Makroerfassung, das Eintragen von Wasser und Mineralwasser, GPS-Workouts und drei KI-Analysen pro Tag per Sprache oder Text kostenlos (andere Getränke trägst du ein, indem du sie Suu AI sagst, im Rahmen desselben Tageskontingents); Fotoanalyse und die vollständige Liste mit 91 Getränken gehören zu Premium. FDDB lässt sich gratis als Datenbank nutzen, Cronometer bietet gratis starke Mikronährstoffe. Yazio, Lifesum und MyFitnessPal halten wesentliche Funktionen zurück — bei MyFitnessPal inzwischen auch den Barcode-Scanner."
+          "a": "Suu, FDDB und Cronometer haben brauchbare Gratis-Stufen. Bei Suu sind Kalorien- und Makroerfassung, das Eintragen von Wasser und Mineralwasser, GPS-Workouts und tägliche KI-Analysen per Foto, Sprache oder Text kostenlos (andere Getränke trägst du ein, indem du sie Suu AI sagst, im Rahmen desselben Tageskontingents); unbegrenzte KI-Analysen und die vollständige Liste mit 91 Getränken gehören zu Premium. FDDB lässt sich gratis als Datenbank nutzen, Cronometer bietet gratis starke Mikronährstoffe. Yazio, Lifesum und MyFitnessPal halten wesentliche Funktionen zurück — bei MyFitnessPal inzwischen auch den Barcode-Scanner."
         },
         {
           "q": "Was ist die beste Yazio-Alternative?",
-          "a": "Das hängt davon ab, was du an Yazio ersetzt. Für deutsche Produktdaten FDDB, für internationale Restaurants MyFitnessPal, für Mikronährstoffe Cronometer, für ein sich anpassendes Kalorienziel MacroFactor. Wenn dich am meisten stört, dass Rezepte und Pläne hinter PRO liegen und die Eingabe langsam ist, ist Suu die nächstliegende Alternative — Mahlzeiten trägst du per Sprache ein, mit Premium auch per Foto, und Wasser und Mineralwasser erfasst du ohne Bezahlschranke."
+          "a": "Das hängt davon ab, was du an Yazio ersetzt. Für deutsche Produktdaten FDDB, für internationale Restaurants MyFitnessPal, für Mikronährstoffe Cronometer, für ein sich anpassendes Kalorienziel MacroFactor. Wenn dich am meisten stört, dass Rezepte und Pläne hinter PRO liegen und die Eingabe langsam ist, ist Suu die nächstliegende Alternative — Mahlzeiten trägst du per Sprache oder Foto ein, und Wasser und Mineralwasser erfasst du ohne Bezahlschranke."
         },
         {
           "q": "Kann eine App Kalorien zuverlässig aus einem Foto erkennen?",
@@ -1244,7 +1244,7 @@
         },
         {
           "q": "Welche Kalorien-App erfasst auch Trinken und Sport?",
-          "a": "Suu führt alle drei als verbundenes System: Kalorien per Foto oder Sprache, Trinkmenge über 91 Getränke mit echtem Dehydrationsfaktor und GPS-Aufzeichnung für rund 50 Sportarten; Fotoanalyse und die vollständige Liste mit 91 Getränken gehören zu Premium. Ein eingetragener Lauf hebt das Trinkziel um den geschätzten Schweißverlust, eine salzreiche Mahlzeit um das Wasser, das die Verdauung braucht. MyFitnessPal erfasst Sport, behandelt Trinken aber als reinen Zähler."
+          "a": "Suu führt alle drei als verbundenes System: Kalorien per Foto oder Sprache, Trinkmenge über 91 Getränke mit echtem Dehydrationsfaktor und GPS-Aufzeichnung für rund 50 Sportarten; unbegrenzte KI-Analysen und die vollständige Liste mit 91 Getränken gehören zu Premium. Ein eingetragener Lauf hebt das Trinkziel um den geschätzten Schweißverlust, eine salzreiche Mahlzeit um das Wasser, das die Verdauung braucht. MyFitnessPal erfasst Sport, behandelt Trinken aber als reinen Zähler."
         },
         {
           "q": "Lohnt sich MyFitnessPal Premium noch, seit der Barcode-Scanner kostet?",
@@ -1320,7 +1320,7 @@
           {
             "name": "Suu",
             "tag": "se è la registrazione che salti sempre",
-            "body": "Gratis su iOS e Android. Fotografi il pasto o lo detti e l'IA estrae calorie, proteine, carboidrati e grassi; separa da sola i solidi dai liquidi, così un caffè registrato a voce finisce sia nel totale calorico sia in quello dell'idratazione. Traccia anche 91 bevande con un vero fattore di disidratazione e registra allenamenti GPS su circa 50 attività, e i tre si alimentano a vicenda. Il piano gratuito include tre analisi AI al giorno a voce o per iscritto e la registrazione di acqua e acqua frizzante; l'analisi da foto e l'elenco completo di 91 bevande fanno parte di Premium. Limiti onesti: database dei prodotti di marca più piccolo di MyFitnessPal e nessuna libreria di ricette."
+            "body": "Gratis su iOS e Android. Fotografi il pasto o lo detti e l'IA estrae calorie, proteine, carboidrati e grassi; separa da sola i solidi dai liquidi, così un caffè registrato a voce finisce sia nel totale calorico sia in quello dell'idratazione. Traccia anche 91 bevande con un vero fattore di disidratazione e registra allenamenti GPS su circa 50 attività, e i tre si alimentano a vicenda. Il piano gratuito include analisi AI giornaliere da foto, a voce o per iscritto e la registrazione di acqua e acqua frizzante; l'analisi AI illimitata e l'elenco completo di 91 bevande fanno parte di Premium. Limiti onesti: database dei prodotti di marca più piccolo di MyFitnessPal e nessuna libreria di ricette."
           },
           {
             "name": "MyFitnessPal",
@@ -1396,8 +1396,8 @@
             "label": "Calorie da foto",
             "cells": [
               {
-                "text": "Premium",
-                "cls": "soon"
+                "text": "✓ Gratis (quota giornaliera)",
+                "cls": "yes"
               },
               {
                 "text": "Premium",
@@ -1771,7 +1771,7 @@
             "label": "Utilità del piano gratuito",
             "cells": [
               {
-                "text": "✓ acqua, GPS + 3 analisi AI/giorno",
+                "text": "✓ acqua, GPS + analisi AI giornaliere",
                 "cls": "yes"
               },
               {
@@ -1828,7 +1828,7 @@
           ],
           "list": [
             "<strong>\"Quello che mangio non c'è mai.\"</strong> → FatSecret per i prodotti italiani, MyFitnessPal per marche internazionali e ristoranti.",
-            "<strong>\"Inserire i pasti richiede troppo tempo.\"</strong> → Suu. Una foto o una frase detta a voce è l'inserimento più rapido del gruppo; il piano gratuito include tre analisi AI al giorno a voce o per iscritto, mentre l'analisi da foto fa parte di Premium.",
+            "<strong>\"Inserire i pasti richiede troppo tempo.\"</strong> → Suu. Una foto o una frase detta a voce è l'inserimento più rapido del gruppo; il piano gratuito include ogni giorno analisi AI da foto, a voce o per iscritto, e Premium elimina il limite giornaliero.",
             "<strong>\"Dopo un mese l'obiettivo non funzionava più.\"</strong> → MacroFactor, che deduce il dispendio reale dall'andamento del peso invece che da una formula iniziale.",
             "<strong>\"Mi servono ferro e B12, non solo le calorie.\"</strong> → Cronometer. Qui non c'è niente che le si avvicini.",
             "<strong>\"Mi serve qualcosa da cucinare e una finestra di digiuno.\"</strong> → Yazio, o Melarossa se preferisci un piano mediterraneo già pronto."
@@ -1865,7 +1865,7 @@
       },
       "cta": {
         "head": "Registra il pasto in cinque secondi",
-        "sub": "Gratis su iOS e Android · 3 analisi AI al giorno nel piano gratuito",
+        "sub": "Gratis su iOS e Android · Analisi AI gratuite ogni giorno nel piano gratuito",
         "button": "Scarica Suu gratis"
       },
       "faq": [
@@ -1875,7 +1875,7 @@
         },
         {
           "q": "Qual è la migliore app conta calorie gratis?",
-          "a": "FatSecret, Suu e Cronometer hanno i piani gratuiti più utilizzabili. FatSecret include barcode, diario e macro senza paywall. Il piano gratuito di Suu comprende calorie e macro, la registrazione di acqua e acqua frizzante, gli allenamenti GPS e tre analisi AI al giorno a voce o per iscritto (le altre bevande si registrano dicendole a Suu AI, entro la stessa quota giornaliera); l'analisi da foto e l'elenco completo di 91 bevande fanno parte di Premium. Cronometer offre gratis un ottimo tracciamento dei micronutrienti. MyFitnessPal, Yazio e Lifesum riservano funzioni importanti al Premium."
+          "a": "FatSecret, Suu e Cronometer hanno i piani gratuiti più utilizzabili. FatSecret include barcode, diario e macro senza paywall. Il piano gratuito di Suu comprende calorie e macro, la registrazione di acqua e acqua frizzante, gli allenamenti GPS e analisi AI giornaliere da foto, a voce o per iscritto (le altre bevande si registrano dicendole a Suu AI, entro la stessa quota giornaliera); l'analisi AI illimitata e l'elenco completo di 91 bevande fanno parte di Premium. Cronometer offre gratis un ottimo tracciamento dei micronutrienti. MyFitnessPal, Yazio e Lifesum riservano funzioni importanti al Premium."
         },
         {
           "q": "Qual è la migliore alternativa a MyFitnessPal?",
@@ -1887,7 +1887,7 @@
         },
         {
           "q": "Quale app conta calorie traccia anche acqua e allenamento?",
-          "a": "Suu gestisce tutti e tre come un sistema collegato: calorie da foto o voce, idratazione su 91 bevande con un vero fattore di disidratazione e registrazione GPS su circa 50 attività; l'analisi da foto e l'elenco completo di 91 bevande fanno parte di Premium. Una corsa registrata alza l'obiettivo d'acqua per il sudore stimato e un pasto salato aggiunge l'acqua che serve alla digestione. MyFitnessPal registra l'attività fisica ma tratta l'acqua come un semplice contatore."
+          "a": "Suu gestisce tutti e tre come un sistema collegato: calorie da foto o voce, idratazione su 91 bevande con un vero fattore di disidratazione e registrazione GPS su circa 50 attività; l'analisi AI illimitata e l'elenco completo di 91 bevande fanno parte di Premium. Una corsa registrata alza l'obiettivo d'acqua per il sudore stimato e un pasto salato aggiunge l'acqua che serve alla digestione. MyFitnessPal registra l'attività fisica ma tratta l'acqua come un semplice contatore."
         },
         {
           "q": "Ha ancora senso MyFitnessPal Premium ora che il barcode è a pagamento?",
@@ -1963,7 +1963,7 @@
           {
             "name": "Suu",
             "tag": "якщо ти постійно пропускаєш записування",
-            "body": "Безкоштовно на iOS та Android. Сфотографуй страву або продиктуй її — ШІ визначить калорії, білки, вуглеводи й жири; він сам відділяє тверде від рідкого, тож продиктована кава потрапляє і в калорії, і в гідратацію. Ще веде 91 напій зі справжнім коефіцієнтом зневоднення й записує тренування з GPS на близько 50 видів активності, і ці три речі живлять одна одну. Безкоштовний тариф включає три аналізи ШІ на день голосом або текстом і запис води та мінеральної води; аналіз за фото й повний список із 91 напою входять у Premium. Чесні межі: база брендових продуктів менша, ніж у MyFitnessPal, і немає бібліотеки рецептів."
+            "body": "Безкоштовно на iOS та Android. Сфотографуй страву або продиктуй її — ШІ визначить калорії, білки, вуглеводи й жири; він сам відділяє тверде від рідкого, тож продиктована кава потрапляє і в калорії, і в гідратацію. Ще веде 91 напій зі справжнім коефіцієнтом зневоднення й записує тренування з GPS на близько 50 видів активності, і ці три речі живлять одна одну. Безкоштовний тариф включає щоденні аналізи ШІ за фото, голосом або текстом і запис води та мінеральної води; необмежений ШІ-аналіз і повний список із 91 напою входять у Premium. Чесні межі: база брендових продуктів менша, ніж у MyFitnessPal, і немає бібліотеки рецептів."
           },
           {
             "name": "MyFitnessPal",
@@ -2039,8 +2039,8 @@
             "label": "Калорії за фотографією",
             "cells": [
               {
-                "text": "Premium",
-                "cls": "soon"
+                "text": "✓ Безкоштовно (денний ліміт)",
+                "cls": "yes"
               },
               {
                 "text": "Premium",
@@ -2414,7 +2414,7 @@
             "label": "Придатність безкоштовного тарифу",
             "cells": [
               {
-                "text": "✓ вода, GPS + 3 аналізи ШІ/день",
+                "text": "✓ вода, GPS + щоденні аналізи ШІ",
                 "cls": "yes"
               },
               {
@@ -2471,7 +2471,7 @@
           ],
           "list": [
             "<strong>«Того, що я їм, там ніколи немає.»</strong> → MyFitnessPal для брендів і закладів, FatSecret для щоденного асортименту без платної стіни.",
-            "<strong>«Вносити страви надто довго.»</strong> → Suu. Фотографія або сказана вголос фраза — найшвидше введення в цій групі; безкоштовно доступні три аналізи ШІ на день голосом або текстом, а запис за фото входить у Premium.",
+            "<strong>«Вносити страви надто довго.»</strong> → Suu. Фотографія або сказана вголос фраза — найшвидше введення в цій групі; безкоштовні аналізи ШІ за фото, голосом або текстом доступні щодня, а Premium знімає денний ліміт.",
             "<strong>«Через місяць норма перестала працювати.»</strong> → MacroFactor, який виводить реальні витрати з динаміки ваги, а не з формули при реєстрації.",
             "<strong>«Мені потрібне залізо і B12, а не лише калорії.»</strong> → Cronometer. Тут ніщо не наближається.",
             "<strong>«Потрібні рецепти й вікно голодування.»</strong> → Yazio, або Lifesum, якщо готовий план важливіший за рецепти."
@@ -2508,7 +2508,7 @@
       },
       "cta": {
         "head": "Запиши страву за п'ять секунд",
-        "sub": "Безкоштовно на iOS та Android · 3 аналізи ШІ на день у безкоштовному тарифі",
+        "sub": "Безкоштовно на iOS та Android · безкоштовний ШІ-аналіз щодня в безкоштовному тарифі",
         "button": "Завантажити Suu безкоштовно"
       },
       "faq": [
@@ -2518,7 +2518,7 @@
         },
         {
           "q": "Який безкоштовний застосунок для підрахунку калорій найкращий?",
-          "a": "Найпридатніші безкоштовні тарифи в FatSecret, Suu і Cronometer. FatSecret безкоштовно дає штрихкоди, щоденник і макроси. Безкоштовний тариф Suu включає калорії та макроси, запис води й мінеральної води, тренування з GPS і три аналізи ШІ на день голосом або текстом (інші напої можна записати, сказавши про них Suu AI, у межах того самого денного ліміту); аналіз за фото й повний список із 91 напою входять у Premium. Cronometer безкоштовно дає сильне відстеження мікронутрієнтів. MyFitnessPal, Yazio і Lifesum тримають важливі функції в Premium."
+          "a": "Найпридатніші безкоштовні тарифи в FatSecret, Suu і Cronometer. FatSecret безкоштовно дає штрихкоди, щоденник і макроси. Безкоштовний тариф Suu включає калорії та макроси, запис води й мінеральної води, тренування з GPS і щоденні аналізи ШІ за фото, голосом або текстом (інші напої можна записати, сказавши про них Suu AI, у межах того самого денного ліміту); необмежений ШІ-аналіз і повний список із 91 напою входять у Premium. Cronometer безкоштовно дає сильне відстеження мікронутрієнтів. MyFitnessPal, Yazio і Lifesum тримають важливі функції в Premium."
         },
         {
           "q": "Яка найкраща альтернатива MyFitnessPal?",
@@ -2530,11 +2530,11 @@
         },
         {
           "q": "Який лічильник калорій веде ще й воду та тренування?",
-          "a": "Suu поєднує всі три в одну пов'язану систему: калорії з фото або голосом, гідратація по 91 напою зі справжнім коефіцієнтом зневоднення й запис із GPS на близько 50 видів активності; аналіз за фото й повний список із 91 напою входять у Premium. Записана пробіжка піднімає норму води на оцінену втрату з потом, а солона страва додає воду на травлення. MyFitnessPal фіксує фізичну активність, але воду веде як простий лічильник."
+          "a": "Suu поєднує всі три в одну пов'язану систему: калорії з фото або голосом, гідратація по 91 напою зі справжнім коефіцієнтом зневоднення й запис із GPS на близько 50 видів активності; необмежений ШІ-аналіз і повний список із 91 напою входять у Premium. Записана пробіжка піднімає норму води на оцінену втрату з потом, а солона страва додає воду на травлення. MyFitnessPal фіксує фізичну активність, але воду веде як простий лічильник."
         },
         {
           "q": "Чи є Suu українською мовою?",
-          "a": "Сайт доступний українською, а сам застосунок наразі виходить сімома мовами — турецькою, англійською, арабською, німецькою, італійською, російською та гінді. Українська локалізація застосунку в планах; поки що зручно користуватися англійською версією інтерфейсу."
+          "a": "Сайт доступний українською, а сам застосунок наразі виходить дев'ятьма мовами — турецькою, англійською, арабською, російською, німецькою, італійською, гінді, іспанською та французькою. Українська локалізація застосунку в планах; поки що зручно користуватися англійською версією інтерфейсу."
         },
         {
           "q": "Чи працює Suu на Apple Watch, із Siri та віджетами?",
@@ -2604,7 +2604,7 @@
           {
             "name": "Suu",
             "tag": "si c'est la saisie que tu sautes toujours",
-            "body": "Gratuite sur iOS et Android, désormais en français. Tu photographies ton repas ou tu le dictes, et l'IA en extrait les calories, les protéines, les glucides et les lipides ; elle sépare seule le solide du liquide, donc un café noté à la voix compte à la fois dans les calories et dans l'hydratation. Elle suit aussi 91 boissons avec un vrai facteur d'hydratation et enregistre des séances GPS sur une cinquantaine d'activités, et les trois s'alimentent mutuellement. La version gratuite inclut trois analyses IA par jour à la voix ou par texte et le suivi de l'eau ; l'analyse par photo et la liste complète des 91 boissons font partie de Premium. Limites honnêtes : base de produits de marque plus petite que MyFitnessPal et pas de bibliothèque de recettes."
+            "body": "Gratuite sur iOS et Android, désormais en français. Tu photographies ton repas ou tu le dictes, et l'IA en extrait les calories, les protéines, les glucides et les lipides ; elle sépare seule le solide du liquide, donc un café noté à la voix compte à la fois dans les calories et dans l'hydratation. Elle suit aussi 91 boissons avec un vrai facteur d'hydratation et enregistre des séances GPS sur une cinquantaine d'activités, et les trois s'alimentent mutuellement. La version gratuite inclut des analyses IA quotidiennes par photo, à la voix ou par texte et le suivi de l'eau ; l'analyse IA illimitée et la liste complète des 91 boissons font partie de Premium. Limites honnêtes : base de produits de marque plus petite que MyFitnessPal et pas de bibliothèque de recettes."
           },
           {
             "name": "MyFitnessPal",
@@ -2680,8 +2680,8 @@
             "label": "Calories par photo",
             "cells": [
               {
-                "text": "Premium",
-                "cls": "soon"
+                "text": "✓ Gratuit (quota quotidien)",
+                "cls": "yes"
               },
               {
                 "text": "Premium",
@@ -3055,7 +3055,7 @@
             "label": "Utilité de la version gratuite",
             "cells": [
               {
-                "text": "✓ eau, GPS + 3 analyses IA/jour",
+                "text": "✓ eau, GPS + analyses IA quotidiennes",
                 "cls": "yes"
               },
               {
@@ -3112,7 +3112,7 @@
           ],
           "list": [
             "<strong>« Ce que je mange n'y est jamais. »</strong> → MyFitnessPal pour les marques internationales et les restaurants, FatSecret ou Yazio pour les produits courants.",
-            "<strong>« Saisir mes repas prend trop de temps. »</strong> → Suu. Une photo ou une phrase dictée est la saisie la plus rapide du groupe ; la version gratuite inclut trois analyses IA par jour à la voix ou par texte, l'analyse par photo fait partie de Premium.",
+            "<strong>« Saisir mes repas prend trop de temps. »</strong> → Suu. Une photo ou une phrase dictée est la saisie la plus rapide du groupe ; la version gratuite inclut chaque jour des analyses IA par photo, à la voix ou par texte, et Premium supprime la limite quotidienne.",
             "<strong>« Au bout d'un mois, mon objectif ne marchait plus. »</strong> → MacroFactor, qui déduit ta dépense réelle de l'évolution de ton poids plutôt que d'une formule de départ.",
             "<strong>« J'ai besoin de suivre le fer et la B12, pas seulement les calories. »</strong> → Cronometer. Rien ici ne s'en approche.",
             "<strong>« Il me faut des idées de recettes et une fenêtre de jeûne. »</strong> → Yazio."
@@ -3149,7 +3149,7 @@
       },
       "cta": {
         "head": "Note ton repas en cinq secondes",
-        "sub": "Gratuit sur iOS et Android · 3 analyses IA par jour dans la version gratuite",
+        "sub": "Gratuit sur iOS et Android · Analyses IA gratuites chaque jour dans la version gratuite",
         "button": "Télécharger Suu gratuitement"
       },
       "faq": [
@@ -3159,7 +3159,7 @@
         },
         {
           "q": "Quelle est la meilleure application gratuite pour compter les calories ?",
-          "a": "FatSecret, Suu et Cronometer ont les versions gratuites les plus utilisables. FatSecret inclut code-barres, journal et macros sans paywall. La version gratuite de Suu comprend les calories et les macros, le suivi de l'eau, les entraînements GPS et trois analyses IA par jour à la voix ou par texte ; l'analyse par photo et la liste complète des 91 boissons font partie de Premium. Cronometer offre gratuitement un excellent suivi des micronutriments. MyFitnessPal, Yazio et Lifesum réservent des fonctions importantes à leur offre payante."
+          "a": "FatSecret, Suu et Cronometer ont les versions gratuites les plus utilisables. FatSecret inclut code-barres, journal et macros sans paywall. La version gratuite de Suu comprend les calories et les macros, le suivi de l'eau, les entraînements GPS et des analyses IA quotidiennes par photo, à la voix ou par texte ; l'analyse IA illimitée et la liste complète des 91 boissons font partie de Premium. Cronometer offre gratuitement un excellent suivi des micronutriments. MyFitnessPal, Yazio et Lifesum réservent des fonctions importantes à leur offre payante."
         },
         {
           "q": "Quelle est la meilleure alternative à MyFitnessPal ?",
@@ -3171,7 +3171,7 @@
         },
         {
           "q": "Quelle appli de calories suit aussi l'eau et le sport ?",
-          "a": "Suu gère les trois comme un système connecté : calories par photo ou à la voix, hydratation sur 91 boissons avec un vrai facteur par boisson et enregistrement GPS sur une cinquantaine d'activités ; l'analyse par photo et la liste complète des 91 boissons font partie de Premium. Une course enregistrée augmente l'objectif d'eau selon la transpiration estimée, et un repas salé ajoute l'eau nécessaire à la digestion. MyFitnessPal enregistre l'activité physique mais traite l'eau comme un simple compteur."
+          "a": "Suu gère les trois comme un système connecté : calories par photo ou à la voix, hydratation sur 91 boissons avec un vrai facteur par boisson et enregistrement GPS sur une cinquantaine d'activités ; l'analyse IA illimitée et la liste complète des 91 boissons font partie de Premium. Une course enregistrée augmente l'objectif d'eau selon la transpiration estimée, et un repas salé ajoute l'eau nécessaire à la digestion. MyFitnessPal enregistre l'activité physique mais traite l'eau comme un simple compteur."
         },
         {
           "q": "Foodvisor ou Yazio : laquelle choisir ?",
@@ -3252,7 +3252,7 @@
           {
             "name": "Suu",
             "tag": "si lo que siempre te saltas es registrar",
-            "body": "Gratis en iOS y Android, ahora también en español. Fotografías la comida o la dictas y la IA extrae calorías, proteínas, carbohidratos y grasas; separa sola lo sólido de lo líquido, así que un café registrado por voz cuenta tanto en las calorías como en la hidratación. También registra 91 bebidas con un factor de hidratación real y graba entrenamientos con GPS en unas 50 actividades, y las tres partes se alimentan entre sí. El plan gratis incluye tres análisis con IA al día por voz o texto y el registro de agua; el análisis por foto y la lista completa de 91 bebidas son Premium. Límites honestos: base de productos de marca más pequeña que MyFitnessPal y sin biblioteca de recetas."
+            "body": "Gratis en iOS y Android, ahora también en español. Fotografías la comida o la dictas y la IA extrae calorías, proteínas, carbohidratos y grasas; separa sola lo sólido de lo líquido, así que un café registrado por voz cuenta tanto en las calorías como en la hidratación. También registra 91 bebidas con un factor de hidratación real y graba entrenamientos con GPS en unas 50 actividades, y las tres partes se alimentan entre sí. El plan gratis incluye análisis con IA diarios por foto, voz o texto y el registro de agua; el análisis con IA ilimitado y la lista completa de 91 bebidas son Premium. Límites honestos: base de productos de marca más pequeña que MyFitnessPal y sin biblioteca de recetas."
           },
           {
             "name": "MyFitnessPal",
@@ -3328,8 +3328,8 @@
             "label": "Calorías por foto",
             "cells": [
               {
-                "text": "Premium",
-                "cls": "soon"
+                "text": "✓ Gratis (límite diario)",
+                "cls": "yes"
               },
               {
                 "text": "Premium",
@@ -3703,7 +3703,7 @@
             "label": "Utilidad del plan gratis",
             "cells": [
               {
-                "text": "✓ agua, GPS + 3 análisis IA/día",
+                "text": "✓ agua, GPS + análisis IA diarios",
                 "cls": "yes"
               },
               {
@@ -3760,7 +3760,7 @@
           ],
           "list": [
             "<strong>“Lo que como nunca está.”</strong> → MyFitnessPal para marcas internacionales y restaurantes, FatSecret o Yazio para productos habituales.",
-            "<strong>“Registrar las comidas me lleva demasiado tiempo.”</strong> → Suu. Una foto o una frase dictada es el registro más rápido del grupo; el plan gratis incluye tres análisis con IA al día por voz o texto, y el análisis por foto es Premium.",
+            "<strong>“Registrar las comidas me lleva demasiado tiempo.”</strong> → Suu. Una foto o una frase dictada es el registro más rápido del grupo; el plan gratis incluye análisis con IA cada día por foto, voz o texto, y Premium elimina el límite diario.",
             "<strong>“Al mes, el objetivo ya no funcionaba.”</strong> → MacroFactor, que deduce tu gasto real de la evolución de tu peso en lugar de una fórmula inicial.",
             "<strong>“Necesito controlar el hierro y la B12, no solo las calorías.”</strong> → Cronometer. Nada aquí se le acerca.",
             "<strong>“Necesito ideas para cocinar y una ventana de ayuno.”</strong> → Yazio, o Lifesum si prefieres un plan mediterráneo ya hecho."
@@ -3797,7 +3797,7 @@
       },
       "cta": {
         "head": "Registra tu comida en cinco segundos",
-        "sub": "Gratis en iOS y Android · 3 análisis con IA al día en el plan gratis",
+        "sub": "Gratis en iOS y Android · Análisis con IA gratis cada día en el plan gratis",
         "button": "Descargar Suu gratis"
       },
       "faq": [
@@ -3807,7 +3807,7 @@
         },
         {
           "q": "¿Cuál es la mejor app gratis para contar calorías?",
-          "a": "FatSecret, Suu y Cronometer tienen los planes gratis más útiles. FatSecret incluye código de barras, diario y macros sin muro de pago. El plan gratis de Suu incluye calorías y macros, el registro de agua, los entrenamientos con GPS y tres análisis con IA al día por voz o texto; el análisis por foto y la lista completa de 91 bebidas son Premium. Cronometer ofrece gratis un excelente seguimiento de micronutrientes. MyFitnessPal, Yazio y Lifesum reservan funciones importantes para su versión de pago."
+          "a": "FatSecret, Suu y Cronometer tienen los planes gratis más útiles. FatSecret incluye código de barras, diario y macros sin muro de pago. El plan gratis de Suu incluye calorías y macros, el registro de agua, los entrenamientos con GPS y análisis con IA diarios por foto, voz o texto; el análisis con IA ilimitado y la lista completa de 91 bebidas son Premium. Cronometer ofrece gratis un excelente seguimiento de micronutrientes. MyFitnessPal, Yazio y Lifesum reservan funciones importantes para su versión de pago."
         },
         {
           "q": "¿Cuál es la mejor alternativa a MyFitnessPal?",
@@ -3819,7 +3819,7 @@
         },
         {
           "q": "¿Qué app de calorías registra también el agua y el ejercicio?",
-          "a": "Suu gestiona las tres cosas como un sistema conectado: calorías por foto o voz, hidratación con 91 bebidas y un factor real por bebida, y registro con GPS en unas 50 actividades; el análisis por foto y la lista completa de 91 bebidas son Premium. Una carrera registrada sube el objetivo de agua según el sudor estimado, y una comida salada añade el agua que necesita la digestión. MyFitnessPal registra la actividad física pero trata el agua como un simple contador."
+          "a": "Suu gestiona las tres cosas como un sistema conectado: calorías por foto o voz, hidratación con 91 bebidas y un factor real por bebida, y registro con GPS en unas 50 actividades; el análisis con IA ilimitado y la lista completa de 91 bebidas son Premium. Una carrera registrada sube el objetivo de agua según el sudor estimado, y una comida salada añade el agua que necesita la digestión. MyFitnessPal registra la actividad física pero trata el agua como un simple contador."
         },
         {
           "q": "¿Sigue mereciendo la pena MyFitnessPal Premium ahora que el código de barras es de pago?",
