@@ -357,6 +357,7 @@ def compact(lang: str, facts: dict, home: dict, registry: dict) -> str:
     out.append(f"- Website: {page_url(lang, registry, 'home')}")
     for family, label in [("features", "Features"), ("premium", "Pricing"), ("faq", "FAQ"),
                           ("download", "Download"), ("water-calculator", "Water calculator"),
+                          ("calorie-table", "Calorie table — kcal, protein, fat and carbs per 100 g (Turkish, source: BLS 4.0)"),
                           ("blog-index", "Blog"), ("who-is-for", "Who is it for"),
                           ("suu-index", "Suu Index"), ("adaptive-brain", "Adaptive Hydration Brain"),
                           ("press", "Press & media kit"),

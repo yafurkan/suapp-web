@@ -140,6 +140,7 @@ python3 scripts/build-homepages.py --apply --lang xx  # ana sayfa (tüm diller i
 python3 scripts/build-i18n-map.py --apply           # i18n-map.json + lang-switcher.js
 python3 scripts/build-llms.py --apply               # llms.txt ailesi (10 dil × 2)
 python3 scripts/build-compare.py --apply            # karşılaştırma/kategori cevap sayfaları
+python3 scripts/build-food-pages.py --apply         # kalori cetveli + "kaç kalori" sayfaları (TR)
 python3 scripts/build-feeds.py --apply              # RSS beslemeleri (dil başına, son 40)
 python3 scripts/build-gift-pages.py --apply          # hediye kod sayfaları (7 dil) + panel
 python3 scripts/new-blog-index.py <dil> --apply       # yeni dil için blog indeksi kabuğu (bir kez)
@@ -187,6 +188,8 @@ git push origin main
 **Blog indeksleri üretilir (2026-10-14):** `blog.html`, `blog-en.html` … elle düzenlenmez. Kategoriler, küme→kategori ataması ve 7 dilin arayüz metni `content/blog-index.json`'da, şablon `content/blog-index.html.j2`'de. Yazı başlığı/özeti/tarihi/görseli yazının kendi meta verisinden okunur; sayılar (yazı, kategori, son güncelleme) build anında hesaplanır. Yeni yazı eklerken kümesini `assign` altında bir kategoriye yaz; yazmazsan script slug'dan tahmin edip uyarır. Kart görselleri og:image PNG'sinden `assets/og/blog/thumb/*.webp` (600×315) olarak üretilir — bu yüzden `generate-og.py` ÖNCE çalışmalı.
 
 **Sıra önemli:** `inject-hreflang.py`, sayfa üreten her script'ten SONRA çalışmalı — `build-compare.py` ve `build-compare-hub.py` sayfayı baştan yazdığı için enjekte edilmiş hreflang bloğunu düşürür. `sync-blog-schema.py` de `sync-blog-index.py`'den sonra gelir (biri kart, diğeri `Blog.blogPost` şeması).
+
+**"Kaç kalori" sayfaları (`build-food-pages.py`):** metin `content/foods/pages.json`, besin değerleri `content/foods/data.json`. Metne elle kalori yazılmaz; `{kcal@120}` gibi yer tutucular veriden hesaplanır. Kaynak BLS 4.0 (Max Rubner-Institut, CC BY 4.0 — sayfadaki kaynak notu kaldırılamaz) ve birkaç kayıt için USDA SR28. Yeni yiyecek: kodu `pages.json`'a ekle → `import-food-data.py <BLS.xlsx> <ABBREV.txt> --apply` → `build-food-pages.py --apply` → `inject-hreflang`, `build-i18n-map`, `update-sitemap`. Simit, börek, köfte, lahmacun gibi yiyecekler kaynakta kayıt olmadığı için yok; tahmini değerle eklenmez.
 
 **Karşılaştırma sayfalarında tarih ve şema (`build-compare.py`):**
 

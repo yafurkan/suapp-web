@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+
+    <!-- ÜRETİLMİŞ DOSYA — elle düzenlemeyin.
+         Kaynak: content/foods/pages.json + content/foods/data.json + content/foods/hub.html.j2
+         Yeniden üret: python3 scripts/build-food-pages.py --apply -->
+
+    <title>{{ title }} | Suu</title>
+    <meta name="description" content="{{ desc }}">
+    <meta name="apple-itunes-app" content="app-id={{ facts.links.app_store_id }}">
+
+    <link rel="canonical" href="{{ url }}">
+
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ desc }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ url }}">
+    <meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="tr_TR">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="{{ facts.links.twitter_handle }}">
+    <meta name="twitter:title" content="{{ title }}">
+    <meta name="twitter:description" content="{{ desc }}">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/suu.css?v=6">
+    <style>
+        .food-table { min-width: 0; }
+        .food-table th { letter-spacing: 0; }
+        .food-table td:first-child { overflow-wrap: anywhere; }
+        .food-table td.num, .food-table th.num { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+        .food-table tr.grp th { position: static; background: var(--bg-sunken); color: var(--text); font-size: var(--fs-sm); font-weight: var(--fw-bold); }
+        @media (max-width: 600px) { .food-table th, .food-table td { padding: var(--sp-3) var(--sp-2); } .food-table .opt { display: none; } }
+        .finder { display: flex; flex-wrap: wrap; gap: var(--sp-4); align-items: end; }
+        .finder > div { flex: 1 1 14rem; }
+        .finder label { display: block; margin-block-end: var(--sp-2); font-size: var(--fs-sm); font-weight: var(--fw-semibold); color: var(--text); }
+        .finder input, .finder select { width: 100%; min-height: 48px; padding: var(--sp-2) var(--sp-4); border: 2px solid var(--border-strong); border-radius: var(--r-md); background: var(--bg); color: var(--text); font: inherit; }
+        .finder input:focus-visible, .finder select:focus-visible { outline: 3px solid var(--su-500); outline-offset: 2px; }
+    </style>
+
+    <script type="application/ld+json">
+{{ jsonld | safe }}
+    </script>
+
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/lang-switcher.js?v=3" defer></script>
+    <script src="/assets/js/theme.js?v=1" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+{% include 'nav.html.j2' %}
+
+<main id="main">
+
+<header class="section" style="padding-block-end:var(--sp-8)">
+    <div class="container container--narrow">
+        <nav class="breadcrumb small text-subtle" aria-label="Sayfa yolu" style="margin-block-end:var(--sp-4)">
+            <a href="/">Suu</a>
+            <span aria-hidden="true"> › </span>
+            <span aria-current="page">Kalori cetveli</span>
+        </nav>
+        <h1>Kalori cetveli: {{ total }} yiyeceğin kalorisi</h1>
+        <p class="small text-subtle">Güncelleme <time datetime="{{ modified }}">{{ modified_display }}</time> · Kaynak: BLS 4.0, USDA</p>
+    </div>
+</header>
+
+<div class="container container--narrow stack--lg" style="padding-block-end:var(--sp-24)">
+
+    <div class="answer-box">
+        <p><strong>Nasıl okunur:</strong> Tablodaki bütün değerler 100 gram içindir. Yediğin miktarı bulmak için kaloriyi gramla çarpıp 100'e böl: {{ example }}</p>
+    </div>
+
+    <section aria-labelledby="tablo">
+        <h2 id="tablo">Besinlerin kalori tablosu</h2>
+        <div class="finder" id="finder">
+            <div><label for="ara">Yiyecek ara</label><input type="search" id="ara" placeholder="ör. muz, pilav, ayran" autocomplete="off"></div>
+            <div><label for="sirala">Sırala</label>
+                <select id="sirala">
+                    <option value="">Gruplara göre</option>
+                    <option value="kcal-asc">Kalorisi en düşükten</option>
+                    <option value="kcal-desc">Kalorisi en yüksekten</option>
+                    <option value="prot-desc">Proteini en yüksekten</option>
+                </select></div>
+        </div>
+        <p class="small text-subtle" id="sonuc" aria-live="polite" style="margin-block:var(--sp-3)">{{ total }} yiyecek</p>
+        <div class="table-scroll">
+            <table class="table food-table" id="cetvel">
+                <caption class="sr-only">Yiyeceklerin 100 gram için kalori, protein, yağ ve karbonhidrat değerleri</caption>
+                <thead><tr><th scope="col">100 gram için</th><th scope="col" class="num">Kalori</th><th scope="col" class="num">Protein</th><th scope="col" class="num opt">Yağ</th><th scope="col" class="num opt">Karb.</th></tr></thead>
+{%- for g in groups %}
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">{{ g.name }}</th></tr>
+{%- for r in g.rows %}
+                    <tr data-k="{{ r.k }}" data-p="{{ r.p }}"><td>{% if r.href %}<a href="{{ r.href }}">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}</td><td class="num"><strong>{{ r.kcal }}</strong></td><td class="num">{{ r.prot }}</td><td class="num opt">{{ r.fat }}</td><td class="num opt">{{ r.cho }}</td></tr>
+{%- endfor %}
+                </tbody>
+{%- endfor %}
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>Porsiyon hesabı olan yiyecekler</h2>
+        <p>Bu sayfalarda adet, dilim, kaşık ve kase hesabı hazır. Kendi gramını yazıp sonucu da görebilirsin.</p>
+        <div class="cards">
+{%- for c in cards %}
+            <a class="card" href="{{ c.href }}">
+                <h3 style="font-size:var(--fs-md)">{{ c.q }}</h3>
+                <p>{{ c.line }}</p>
+            </a>
+{%- endfor %}
+        </div>
+    </section>
+
+    <section>
+        <h2>Kaloriyi doğru saymanın üç kuralı</h2>
+        <ul>
+            <li><strong>Çiğ ile pişmişi karıştırma.</strong> Pirinç, makarna ve yulaf pişince su çeker, et ve tavuk su kaybeder. Hangisini tarttıysan onun değerini kullan.</li>
+            <li><strong>Yağı ayrı say.</strong> {{ oil_line }}</li>
+            <li><strong>Yenen kısmı tart.</strong> Değerler kabuksuz, çekirdeksiz ağırlık içindir.</li>
+        </ul>
+    </section>
+
+    <section class="cta-band" style="border-radius:var(--r-lg);padding-block:var(--sp-12)" data-cta="food">
+        <div class="container">
+            <h2 style="font-size:var(--fs-2xl)">Tabloya bakmadan da say</h2>
+            <p>Tabağının fotoğrafını çek, yaz ya da sesli söyle: Suu kalorisini tahmin edip gününe eklesin. Her gün ücretsiz yapay zekâ öğün analizi hakkın var.</p>
+            <div class="btn-row btn-row--center" style="margin-block-start:var(--sp-6)">
+                <a href="/app?src=food-hub" class="btn btn--secondary btn--lg">Suu'yu ücretsiz indir</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Sık sorulan sorular</h2>
+        <div class="faq">
+{%- for item in faq %}
+            <details class="faq__item"{% if loop.first %} open{% endif %}>
+                <summary>{{ item.q }}</summary>
+                <div><p>{{ item.a }}</p></div>
+            </details>
+{%- endfor %}
+        </div>
+    </section>
+
+    <section>
+        <h2>İlgili araçlar</h2>
+        <div class="cards">
+            <a class="card" href="/kalori-acigi-hesaplayici.html"><h3 style="font-size:var(--fs-md)">Kalori açığı hesaplayıcı</h3><p>Günlük kalori ihtiyacını ve hedefini bul.</p></a>
+            <a class="card" href="/protein-hesaplayici.html"><h3 style="font-size:var(--fs-md)">Protein hesaplayıcı</h3><p>Günde kaç gram protein alman gerektiğini gör.</p></a>
+            <a class="card" href="/vki-hesaplama.html"><h3 style="font-size:var(--fs-md)">VKİ hesaplama</h3><p>Boyuna göre sağlıklı kilo aralığını öğren.</p></a>
+        </div>
+    </section>
+
+    {% include 'source.html.j2' %}
+</div>
+
+</main>
+
+{% include 'footer.html.j2' %}
+
+<script>
+(function () {
+    var table = document.getElementById('cetvel'), ara = document.getElementById('ara'), sir = document.getElementById('sirala'), sonuc = document.getElementById('sonuc');
+    var bodies = [].slice.call(table.querySelectorAll('tbody[data-group]'));
+    var rows = [];
+    function norm(s) {
+        return s.toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/ş/g, 's').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/[âá]/g, 'a').replace(/î/g, 'i');
+    }
+    bodies.forEach(function (b) {
+        [].slice.call(b.querySelectorAll('tr[data-k]')).forEach(function (tr) {
+            rows.push({ tr: tr, body: b, k: +tr.getAttribute('data-k'), p: +tr.getAttribute('data-p'), t: norm(tr.cells[0].textContent) });
+        });
+    });
+    var flat = document.createElement('tbody'); flat.hidden = true; table.appendChild(flat);
+    function draw() {
+        var q = norm(ara.value.trim()), m = sir.value, n = 0;
+        var order = rows.slice();
+        if (m) order.sort(function (a, b) { return m === 'kcal-asc' ? a.k - b.k : m === 'kcal-desc' ? b.k - a.k : b.p - a.p; });
+        order.forEach(function (r) {
+            var show = !q || r.t.split(/[^a-z0-9]+/).some(function (w) { return w.indexOf(q) === 0; }) || r.t.indexOf(q) === 0 || (q.indexOf(' ') > 0 && r.t.indexOf(q) >= 0);
+            r.tr.hidden = !show; if (show) n++;
+            (m ? flat : r.body).appendChild(r.tr);
+        });
+        flat.hidden = !m;
+        bodies.forEach(function (b) { b.hidden = !!m || !b.querySelector('tr[data-k]:not([hidden])'); });
+        sonuc.textContent = n ? n + ' yiyecek' : 'Aramanla eşleşen yiyecek yok. Başka bir adla dene.';
+    }
+    ara.addEventListener('input', draw); sir.addEventListener('change', draw);
+})();
+</script>
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+</body>
+</html>

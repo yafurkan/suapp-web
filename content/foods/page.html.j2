@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+
+    <!-- ÜRETİLMİŞ DOSYA — elle düzenlemeyin.
+         Kaynak: content/foods/pages.json + content/foods/data.json + content/foods/page.html.j2
+         Yeniden üret: python3 scripts/build-food-pages.py --apply -->
+
+    <title>{{ title }} | Suu</title>
+    <meta name="description" content="{{ desc }}">
+    <meta name="apple-itunes-app" content="app-id={{ facts.links.app_store_id }}">
+
+    <link rel="canonical" href="{{ url }}">
+
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ desc }}">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="{{ url }}">
+    <meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="tr_TR">
+    <meta property="article:published_time" content="{{ published }}">
+    <meta property="article:modified_time" content="{{ modified }}">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="{{ facts.links.twitter_handle }}">
+    <meta name="twitter:title" content="{{ title }}">
+    <meta name="twitter:description" content="{{ desc }}">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/suu.css?v=6">
+    <style>
+        .food-table { min-width: 0; }
+        .food-table th { letter-spacing: 0; }
+        .food-table td:first-child { overflow-wrap: anywhere; }
+        .food-table td.num, .food-table th.num { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+        @media (max-width: 480px) { .food-table th, .food-table td { padding: var(--sp-3) var(--sp-2); } }
+        .gram { padding: var(--sp-6); border: 1px solid var(--border); border-radius: var(--r-lg); background: var(--surface); box-shadow: var(--shadow-sm); }
+        .gram__row { display: flex; flex-wrap: wrap; align-items: end; gap: var(--sp-4) var(--sp-6); }
+        .gram label { display: block; margin-block-end: var(--sp-2); font-size: var(--fs-sm); font-weight: var(--fw-semibold); color: var(--text); }
+        .gram input { width: 8.5rem; min-height: 48px; padding: var(--sp-2) var(--sp-4); border: 2px solid var(--border-strong); border-radius: var(--r-md); background: var(--bg); color: var(--text); font: inherit; font-size: var(--fs-lg); }
+        .gram input:focus-visible { outline: 3px solid var(--su-500); outline-offset: 2px; }
+        .gram output { font-size: var(--fs-2xl); font-weight: var(--fw-bold); color: var(--text); line-height: 1.2; }
+        .gram__macros { margin: var(--sp-3) 0 0; font-size: var(--fs-sm); color: var(--text-muted); }
+        .gram__chips { display: flex; flex-wrap: wrap; gap: var(--sp-2); margin-block-start: var(--sp-4); }
+        .gram__chips button { min-height: 44px; padding: var(--sp-2) var(--sp-4); border: 1px solid var(--border-strong); border-radius: var(--r-full); background: var(--bg-subtle); color: var(--text); font: inherit; font-size: var(--fs-sm); cursor: pointer; }
+        .gram__chips button:hover { border-color: var(--su-500); }
+    </style>
+
+    <script type="application/ld+json">
+{{ jsonld | safe }}
+    </script>
+
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/lang-switcher.js?v=3" defer></script>
+    <script src="/assets/js/theme.js?v=1" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+{% include 'nav.html.j2' %}
+
+<main id="main">
+
+<header class="section" style="padding-block-end:var(--sp-8)">
+    <div class="container container--narrow">
+        <nav class="breadcrumb small text-subtle" aria-label="Sayfa yolu" style="margin-block-end:var(--sp-4)">
+            <a href="/">Suu</a>
+            <span aria-hidden="true"> › </span>
+            <a href="/{{ hub }}">Kalori cetveli</a>
+            <span aria-hidden="true"> › </span>
+            <span aria-current="page">{{ name }}</span>
+        </nav>
+        <h1>{{ q }}</h1>
+        <p class="small text-subtle">Güncelleme <time datetime="{{ modified }}">{{ modified_display }}</time> · Kaynak: {{ src_short }}</p>
+    </div>
+</header>
+
+<div class="container container--narrow stack--lg" style="padding-block-end:var(--sp-24)">
+
+    <div class="answer-box">
+        <p><strong>Kısa cevap:</strong> {{ answer }}</p>
+    </div>
+
+    <section class="gram" aria-labelledby="gram-h">
+        <h2 id="gram-h" style="font-size:var(--fs-xl)">Kendi gramını hesapla</h2>
+        <div class="gram__row">
+            <div>
+                <label for="gram">{{ what_cap }} (gram)</label>
+                <input type="number" id="gram" inputmode="decimal" min="1" max="5000" step="any" value="{{ default_g }}">
+            </div>
+            <output id="gram-out" for="gram" aria-live="polite">{{ default_kcal }} kcal</output>
+        </div>
+        <p class="gram__macros" id="gram-macros">{{ default_macros }}</p>
+        <div class="gram__chips">
+{%- for p in portions %}
+            <button type="button" data-g="{{ p.g }}">{{ p.label }}</button>
+{%- endfor %}
+        </div>
+    </section>
+
+    <section>
+        <h2>{{ name }}: porsiyona göre kalori</h2>
+        <div class="table-scroll">
+            <table class="table food-table">
+                <caption class="sr-only">{{ name }} porsiyonlarının gramı, kalorisi ve 2.000 kcal'lik günlük referanstaki payı</caption>
+                <thead><tr><th scope="col">Porsiyon</th><th scope="col" class="num">Gram</th><th scope="col" class="num">Kalori</th><th scope="col" class="num">Günlük %</th></tr></thead>
+                <tbody>
+{%- for p in portions %}
+                    <tr><td>{{ p.label }}</td><td class="num">{{ p.g_txt }}</td><td class="num"><strong>{{ p.kcal }}</strong></td><td class="num">%{{ p.pct }}</td></tr>
+{%- endfor %}
+                    <tr><td>100 gram</td><td class="num">100</td><td class="num"><strong>{{ per100.kcal }}</strong></td><td class="num">%{{ per100.pct }}</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="small text-subtle" style="margin-block-start:var(--sp-3)">Gramlar yaklaşık ev ölçüsüdür, resmî porsiyon değildir. Günlük %, etiketlerde kullanılan 2.000 kcal'lik referansa göredir; senin ihtiyacın farklı olabilir. <a href="/kalori-acigi-hesaplayici.html">Günlük kalori ihtiyacını hesapla</a>.</p>
+    </section>
+
+    <section>
+        <h2>100 gramında ne var?</h2>
+        <div class="table-scroll">
+            <table class="table food-table">
+                <caption class="sr-only">100 gram {{ what }} besin değerleri</caption>
+                <thead><tr><th scope="col">Besin değeri</th><th scope="col" class="num">100 gramda</th></tr></thead>
+                <tbody>
+{%- for n in nutrients %}
+                    <tr><td>{{ n.label }}</td><td class="num">{{ n.value }}</td></tr>
+{%- endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>Çeşitleri ve benzerleriyle karşılaştır</h2>
+        <div class="table-scroll">
+            <table class="table food-table">
+                <caption class="sr-only">{{ name }} çeşitleri ve benzer yiyecekler, 100 gram için</caption>
+                <thead><tr><th scope="col">100 gram için</th><th scope="col" class="num">Kalori</th><th scope="col" class="num">Protein</th><th scope="col" class="num">Yağ</th></tr></thead>
+                <tbody>
+{%- for v in variants %}
+                    <tr><td>{% if v.href %}<a href="{{ v.href }}">{{ v.label }}</a>{% else %}{{ v.label }}{% endif %}{% if v.usda %} <span class="text-subtle">(USDA)</span>{% endif %}</td><td class="num"><strong>{{ v.kcal }}</strong></td><td class="num">{{ v.prot }}</td><td class="num">{{ v.fat }}</td></tr>
+{%- endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+{%- for s in sections %}
+
+    <section>
+        <h2>{{ s.h }}</h2>
+{%- for p in s.p %}
+        <p>{{ p }}</p>
+{%- endfor %}
+    </section>
+{%- endfor %}
+
+    <section class="cta-band" style="border-radius:var(--r-lg);padding-block:var(--sp-12)" data-cta="food">
+        <div class="container">
+            <h2 style="font-size:var(--fs-2xl)">Tartmadan da say</h2>
+            <p>Tabağının fotoğrafını çek, yaz ya da sesli söyle: Suu kalorisini tahmin edip gününe eklesin. Her gün ücretsiz yapay zekâ öğün analizi hakkın var.</p>
+            <div class="btn-row btn-row--center" style="margin-block-start:var(--sp-6)">
+                <a href="/app?src=food-{{ slug }}" class="btn btn--secondary btn--lg">Suu'yu ücretsiz indir</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Sık sorulan sorular</h2>
+        <div class="faq">
+{%- for item in faq %}
+            <details class="faq__item"{% if loop.first %} open{% endif %}>
+                <summary>{{ item.q }}</summary>
+                <div><p>{{ item.a }}</p></div>
+            </details>
+{%- endfor %}
+        </div>
+    </section>
+
+    <section>
+        <h2>Bunlara da bak</h2>
+        <div class="cards">
+{%- for r in related %}
+            <a class="card" href="{{ r.href }}">
+                <h3 style="font-size:var(--fs-md)">{{ r.q }}</h3>
+                <p>{{ r.line }}</p>
+            </a>
+{%- endfor %}
+            <a class="card" href="/{{ hub }}">
+                <h3 style="font-size:var(--fs-md)">Kalori cetveli</h3>
+                <p>{{ total }} yiyeceğin kalorisi, proteini, yağı ve karbonhidratı tek tabloda.</p>
+            </a>
+        </div>
+    </section>
+
+    {% include 'source.html.j2' %}
+</div>
+
+</main>
+
+{% include 'footer.html.j2' %}
+
+<script>
+(function () {
+    var V = {{ js_values | safe }};
+    var inp = document.getElementById('gram'), out = document.getElementById('gram-out'), mac = document.getElementById('gram-macros');
+    function f(n, d) { return n.toLocaleString('tr-TR', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+    function draw() {
+        var g = parseFloat(String(inp.value).replace(',', '.'));
+        if (!(g > 0) || g > 5000) { out.textContent = '— kcal'; mac.textContent = '1 ile 5.000 gram arasında bir değer yaz.'; return; }
+        out.textContent = f(Math.round(V.kcal * g / 100), 0) + ' kcal';
+        mac.textContent = 'Protein ' + f(V.prot * g / 100, 1) + ' g · Yağ ' + f(V.fat * g / 100, 1) + ' g · Karbonhidrat ' + f(V.cho * g / 100, 1) + ' g';
+    }
+    inp.addEventListener('input', draw);
+    document.querySelectorAll('.gram__chips button').forEach(function (b) {
+        b.addEventListener('click', function () { inp.value = b.getAttribute('data-g'); draw(); });
+    });
+})();
+</script>
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+</body>
+</html>

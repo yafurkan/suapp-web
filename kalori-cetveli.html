@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+
+    <!-- ÜRETİLMİŞ DOSYA — elle düzenlemeyin.
+         Kaynak: content/foods/pages.json + content/foods/data.json + content/foods/hub.html.j2
+         Yeniden üret: python3 scripts/build-food-pages.py --apply -->
+
+    <title>Kalori Cetveli: Besinlerin Kalori Tablosu | Suu</title>
+    <meta name="description" content="126 yiyeceğin 100 gram kalorisi, proteini, yağı ve karbonhidratı tek tabloda. Ara, sırala; yumurta, ekmek, pilav, muz ve daha fazlasında porsiyon hesabı.">
+    <meta name="apple-itunes-app" content="app-id=6757619920">
+
+    <link rel="canonical" href="https://suuapp.com/kalori-cetveli.html">
+
+    <meta property="og:title" content="Kalori Cetveli: Besinlerin Kalori Tablosu">
+    <meta property="og:description" content="126 yiyeceğin 100 gram kalorisi, proteini, yağı ve karbonhidratı tek tabloda. Ara, sırala; yumurta, ekmek, pilav, muz ve daha fazlasında porsiyon hesabı.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://suuapp.com/kalori-cetveli.html">
+    <meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+    <meta property="og:site_name" content="Suu">
+    <meta property="og:locale" content="tr_TR">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@SuuTakip">
+    <meta name="twitter:title" content="Kalori Cetveli: Besinlerin Kalori Tablosu">
+    <meta name="twitter:description" content="126 yiyeceğin 100 gram kalorisi, proteini, yağı ve karbonhidratı tek tabloda. Ara, sırala; yumurta, ekmek, pilav, muz ve daha fazlasında porsiyon hesabı.">
+    <meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+
+    <link rel="icon" href="/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/suu.css?v=6">
+    <style>
+        .food-table { min-width: 0; }
+        .food-table th { letter-spacing: 0; }
+        .food-table td:first-child { overflow-wrap: anywhere; }
+        .food-table td.num, .food-table th.num { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+        .food-table tr.grp th { position: static; background: var(--bg-sunken); color: var(--text); font-size: var(--fs-sm); font-weight: var(--fw-bold); }
+        @media (max-width: 600px) { .food-table th, .food-table td { padding: var(--sp-3) var(--sp-2); } .food-table .opt { display: none; } }
+        .finder { display: flex; flex-wrap: wrap; gap: var(--sp-4); align-items: end; }
+        .finder > div { flex: 1 1 14rem; }
+        .finder label { display: block; margin-block-end: var(--sp-2); font-size: var(--fs-sm); font-weight: var(--fw-semibold); color: var(--text); }
+        .finder input, .finder select { width: 100%; min-height: 48px; padding: var(--sp-2) var(--sp-4); border: 2px solid var(--border-strong); border-radius: var(--r-md); background: var(--bg); color: var(--text); font: inherit; }
+        .finder input:focus-visible, .finder select:focus-visible { outline: 3px solid var(--su-500); outline-offset: 2px; }
+    </style>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://suuapp.com/kalori-cetveli.html#webpage",
+      "url": "https://suuapp.com/kalori-cetveli.html",
+      "name": "Kalori Cetveli: Besinlerin Kalori Tablosu",
+      "description": "126 yiyeceğin 100 gram kalorisi, proteini, yağı ve karbonhidratı tek tabloda. Ara, sırala; yumurta, ekmek, pilav, muz ve daha fazlasında porsiyon hesabı.",
+      "inLanguage": "tr",
+      "datePublished": "2026-12-22",
+      "dateModified": "2026-12-22",
+      "isPartOf": {
+        "@id": "https://suuapp.com/#website"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://suuapp.com/#organization",
+        "name": "Suu",
+        "url": "https://suuapp.com"
+      },
+      "breadcrumb": {
+        "@id": "https://suuapp.com/kalori-cetveli.html#breadcrumb"
+      },
+      "citation": {
+        "@type": "Dataset",
+        "name": "Bundeslebensmittelschlüssel (BLS) 4.0",
+        "url": "https://blsdb.de/",
+        "description": "Almanya'nın resmî gıda besin değerleri veri tabanı (Max Rubner-Institut, 2025).",
+        "creator": {
+          "@type": "Organization",
+          "name": "Max Rubner-Institut"
+        },
+        "license": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://suuapp.com/kalori-cetveli.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Suu",
+          "item": "https://suuapp.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Kalori cetveli",
+          "item": "https://suuapp.com/kalori-cetveli.html"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://suuapp.com/kalori-cetveli.html#list",
+      "name": "Porsiyon hesabı olan yiyecekler",
+      "numberOfItems": 30,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Yumurta kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/yumurta.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Beyaz peynir kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/beyaz-peynir.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Zeytin kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/zeytin.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Ekmek kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/ekmek.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Bal kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/bal.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Yulaf kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/yulaf.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Süt kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/sut.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Yoğurt kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/yogurt.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Ayran kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/ayran.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Pilav kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/pirinc-pilavi.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "Bulgur pilavı kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/bulgur-pilavi.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "Makarna kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/makarna.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "Tavuk göğsü kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/tavuk-gogsu.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "Döner kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/doner.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "Mercimek çorbası kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/mercimek-corbasi.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "Kuru fasulye kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/kuru-fasulye.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "Patates kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/patates.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "Pizza kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/pizza.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "Hamburger kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/hamburger.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "Muz kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/muz.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "Elma kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/elma.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "Karpuz kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/karpuz.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "Üzüm kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/uzum.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "Hurma kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/hurma.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "Avokado kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/avokado.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "Ceviz kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/ceviz.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "name": "Fındık kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/findik.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "name": "Badem kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/badem.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "name": "Baklava kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/baklava.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "Zeytinyağı kaç kalori?",
+          "url": "https://suuapp.com/kac-kalori/zeytinyagi.html"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://suuapp.com/kalori-cetveli.html#faq",
+      "inLanguage": "tr",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kalori cetveli nasıl kullanılır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yiyeceği bul, 100 gram değerini yediğin gramla çarp ve 100'e böl. Örneğin 150 gram pirinç pilavı: 152 × 150 ÷ 100 = 228 kcal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En düşük kalorili yiyecekler hangileri?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bu tabloda sebzeler: 100 gramda marul 18, salatalık 16, domates 22, kabak 22 kcal. Meyvede en düşükler greyfurt ve karpuz: ikisi de 35 kcal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "En yüksek kalorili yiyecekler hangileri?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yağlar ve kuruyemişler. 100 gramda zeytinyağı 899, tereyağı 747, ceviz 721, fındık 667 kcal. Bu yüzden onları kaşık ve adetle ölçmek önemli."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Neden başka sitelerde farklı sayılar var?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Çeşit, olgunluk, tarif ve ölçüm yöntemi değişir. Örneğin 100 gram muz Alman tablosunda 79 kcal, Amerikan USDA tablosunda 89 kcal. Birkaç kalorilik farklar günlük takibi bozmaz; önemli olan aynı kaynağı kullanmaya devam etmek."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Günde kaç kalori almalıyım?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yaşına, boyuna, kilona, cinsiyetine ve hareketine bağlı. Kalori açığı hesaplayıcımız birkaç saniyede sana özel bir tahmin verir. Hastalığın varsa ya da hamileysen doktoruna veya bir diyetisyene danış."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+
+    <script src="/assets/js/analytics.js" defer></script>
+    <script src="/lang-switcher.js?v=3" defer></script>
+    <script src="/assets/js/theme.js?v=1" defer></script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<nav class="nav">
+    <div class="container nav__inner">
+        <a href="/" class="nav__logo"><img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" class="suu-logo-badge" style="height:1.6em;width:1.6em;border-radius:50%;vertical-align:-0.4em"> Suu</a>
+        <ul class="nav__links">
+            <li><a href="/kalori-cetveli.html">Kalori cetveli</a></li>
+            <li><a href="/kalori-acigi-hesaplayici.html">Kalori hesaplayıcı</a></li>
+            <li><a href="/blog.html">Blog</a></li>
+        </ul>
+        <div class="nav__actions">
+            <a href="/app?src=food-nav" class="btn btn--primary" data-cta="nav"
+               style="min-height:40px;padding:var(--sp-2) var(--sp-5);font-size:var(--fs-sm)">Ücretsiz indir</a>
+        </div>
+    </div>
+</nav>
+
+<main id="main">
+
+<header class="section" style="padding-block-end:var(--sp-8)">
+    <div class="container container--narrow">
+        <nav class="breadcrumb small text-subtle" aria-label="Sayfa yolu" style="margin-block-end:var(--sp-4)">
+            <a href="/">Suu</a>
+            <span aria-hidden="true"> › </span>
+            <span aria-current="page">Kalori cetveli</span>
+        </nav>
+        <h1>Kalori cetveli: 126 yiyeceğin kalorisi</h1>
+        <p class="small text-subtle">Güncelleme <time datetime="2026-12-22">22 Aralık 2026</time> · Kaynak: BLS 4.0, USDA</p>
+    </div>
+</header>
+
+<div class="container container--narrow stack--lg" style="padding-block-end:var(--sp-24)">
+
+    <div class="answer-box">
+        <p><strong>Nasıl okunur:</strong> Tablodaki bütün değerler 100 gram içindir. Yediğin miktarı bulmak için kaloriyi gramla çarpıp 100'e böl: 150 gram muz için 79 × 150 ÷ 100 = 119 kcal.</p>
+    </div>
+
+    <section aria-labelledby="tablo">
+        <h2 id="tablo">Besinlerin kalori tablosu</h2>
+        <div class="finder" id="finder">
+            <div><label for="ara">Yiyecek ara</label><input type="search" id="ara" placeholder="ör. muz, pilav, ayran" autocomplete="off"></div>
+            <div><label for="sirala">Sırala</label>
+                <select id="sirala">
+                    <option value="">Gruplara göre</option>
+                    <option value="kcal-asc">Kalorisi en düşükten</option>
+                    <option value="kcal-desc">Kalorisi en yüksekten</option>
+                    <option value="prot-desc">Proteini en yüksekten</option>
+                </select></div>
+        </div>
+        <p class="small text-subtle" id="sonuc" aria-live="polite" style="margin-block:var(--sp-3)">126 yiyecek</p>
+        <div class="table-scroll">
+            <table class="table food-table" id="cetvel">
+                <caption class="sr-only">Yiyeceklerin 100 gram için kalori, protein, yağ ve karbonhidrat değerleri</caption>
+                <thead><tr><th scope="col">100 gram için</th><th scope="col" class="num">Kalori</th><th scope="col" class="num">Protein</th><th scope="col" class="num opt">Yağ</th><th scope="col" class="num opt">Karb.</th></tr></thead>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Meyve</th></tr>
+                    <tr data-k="79.0" data-p="1.319"><td><a href="/kac-kalori/muz.html">Muz</a></td><td class="num"><strong>79</strong></td><td class="num">1,3 g</td><td class="num opt">0,4 g</td><td class="num opt">15,9 g</td></tr>
+                    <tr data-k="58.0" data-p="0.424"><td><a href="/kac-kalori/elma.html">Elma</a></td><td class="num"><strong>58</strong></td><td class="num">0,4 g</td><td class="num opt">0,5 g</td><td class="num opt">11,7 g</td></tr>
+                    <tr data-k="35.0" data-p="0.6"><td><a href="/kac-kalori/karpuz.html">Karpuz</a></td><td class="num"><strong>35</strong></td><td class="num">0,6 g</td><td class="num opt">0,4 g</td><td class="num opt">7,0 g</td></tr>
+                    <tr data-k="46.0" data-p="0.505"><td>Kavun</td><td class="num"><strong>46</strong></td><td class="num">0,5 g</td><td class="num opt">0,1 g</td><td class="num opt">10,1 g</td></tr>
+                    <tr data-k="72.0" data-p="0.7"><td><a href="/kac-kalori/uzum.html">Üzüm, beyaz</a></td><td class="num"><strong>72</strong></td><td class="num">0,7 g</td><td class="num opt">0,2 g</td><td class="num opt">15,5 g</td></tr>
+                    <tr data-k="80.0" data-p="0.6"><td><a href="/kac-kalori/uzum.html">Üzüm, kırmızı / siyah</a></td><td class="num"><strong>80</strong></td><td class="num">0,6 g</td><td class="num opt">0,1 g</td><td class="num opt">17,5 g</td></tr>
+                    <tr data-k="38.0" data-p="0.82"><td>Çilek</td><td class="num"><strong>38</strong></td><td class="num">0,8 g</td><td class="num opt">0,4 g</td><td class="num opt">5,9 g</td></tr>
+                    <tr data-k="49.0" data-p="1.0"><td>Portakal</td><td class="num"><strong>49</strong></td><td class="num">1,0 g</td><td class="num opt">0,2 g</td><td class="num opt">8,9 g</td></tr>
+                    <tr data-k="53.0" data-p="1.0"><td>Mandalina</td><td class="num"><strong>53</strong></td><td class="num">1,0 g</td><td class="num opt">0,3 g</td><td class="num opt">10,1 g</td></tr>
+                    <tr data-k="61.0" data-p="0.9"><td>Kivi</td><td class="num"><strong>61</strong></td><td class="num">0,9 g</td><td class="num opt">0,5 g</td><td class="num opt">10,1 g</td></tr>
+                    <tr data-k="58.0" data-p="0.3"><td>Armut</td><td class="num"><strong>58</strong></td><td class="num">0,3 g</td><td class="num opt">0,3 g</td><td class="num opt">13,2 g</td></tr>
+                    <tr data-k="39.0" data-p="0.7"><td>Şeftali</td><td class="num"><strong>39</strong></td><td class="num">0,7 g</td><td class="num opt">0,1 g</td><td class="num opt">8,0 g</td></tr>
+                    <tr data-k="42.0" data-p="0.8"><td>Kayısı</td><td class="num"><strong>42</strong></td><td class="num">0,8 g</td><td class="num opt">0,1 g</td><td class="num opt">8,2 g</td></tr>
+                    <tr data-k="48.0" data-p="0.3"><td>Erik</td><td class="num"><strong>48</strong></td><td class="num">0,3 g</td><td class="num opt">0,2 g</td><td class="num opt">10,7 g</td></tr>
+                    <tr data-k="70.0" data-p="0.9"><td>Kiraz</td><td class="num"><strong>70</strong></td><td class="num">0,9 g</td><td class="num opt">0,3 g</td><td class="num opt">15,3 g</td></tr>
+                    <tr data-k="69.0" data-p="0.9"><td>Vişne</td><td class="num"><strong>69</strong></td><td class="num">0,9 g</td><td class="num opt">0,5 g</td><td class="num opt">13,7 g</td></tr>
+                    <tr data-k="79.0" data-p="0.7"><td>Nar</td><td class="num"><strong>79</strong></td><td class="num">0,7 g</td><td class="num opt">0,6 g</td><td class="num opt">16,1 g</td></tr>
+                    <tr data-k="52.0" data-p="1.3"><td>İncir, taze</td><td class="num"><strong>52</strong></td><td class="num">1,3 g</td><td class="num opt">0,5 g</td><td class="num opt">9,6 g</td></tr>
+                    <tr data-k="46.0" data-p="0.5"><td>Ananas</td><td class="num"><strong>46</strong></td><td class="num">0,5 g</td><td class="num opt">0,1 g</td><td class="num opt">9,4 g</td></tr>
+                    <tr data-k="60.0" data-p="0.7"><td>Mango</td><td class="num"><strong>60</strong></td><td class="num">0,7 g</td><td class="num opt">0,5 g</td><td class="num opt">12,0 g</td></tr>
+                    <tr data-k="43.0" data-p="1.0"><td>Ahududu</td><td class="num"><strong>43</strong></td><td class="num">1,0 g</td><td class="num opt">0,3 g</td><td class="num opt">5,2 g</td></tr>
+                    <tr data-k="35.0" data-p="0.5"><td>Greyfurt</td><td class="num"><strong>35</strong></td><td class="num">0,5 g</td><td class="num opt">0,2 g</td><td class="num opt">6,5 g</td></tr>
+                    <tr data-k="40.0" data-p="0.7"><td>Limon</td><td class="num"><strong>40</strong></td><td class="num">0,7 g</td><td class="num opt">0,4 g</td><td class="num opt">3,2 g</td></tr>
+                    <tr data-k="132.0" data-p="1.37"><td><a href="/kac-kalori/avokado.html">Avokado</a></td><td class="num"><strong>132</strong></td><td class="num">1,4 g</td><td class="num opt">12,5 g</td><td class="num opt">1,4 g</td></tr>
+                    <tr data-k="277.0" data-p="1.81"><td><a href="/kac-kalori/hurma.html">Hurma (Medjool)</a></td><td class="num"><strong>277</strong></td><td class="num">1,8 g</td><td class="num opt">0,2 g</td><td class="num opt">68,3 g</td></tr>
+                    <tr data-k="276.0" data-p="3.54"><td>Kuru incir</td><td class="num"><strong>276</strong></td><td class="num">3,5 g</td><td class="num opt">1,3 g</td><td class="num opt">55,2 g</td></tr>
+                    <tr data-k="216.0" data-p="2.66"><td>Kuru kayısı</td><td class="num"><strong>216</strong></td><td class="num">2,7 g</td><td class="num opt">0,2 g</td><td class="num opt">44,0 g</td></tr>
+                    <tr data-k="205.0" data-p="2.29"><td>Kuru erik</td><td class="num"><strong>205</strong></td><td class="num">2,3 g</td><td class="num opt">—</td><td class="num opt">44,2 g</td></tr>
+                    <tr data-k="299.0" data-p="3.07"><td><a href="/kac-kalori/uzum.html">Kuru üzüm</a></td><td class="num"><strong>299</strong></td><td class="num">3,1 g</td><td class="num opt">0,5 g</td><td class="num opt">75,5 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Sebze</th></tr>
+                    <tr data-k="22.0" data-p="0.95"><td>Domates</td><td class="num"><strong>22</strong></td><td class="num">1,0 g</td><td class="num opt">0,1 g</td><td class="num opt">3,3 g</td></tr>
+                    <tr data-k="16.0" data-p="1.062"><td>Salatalık</td><td class="num"><strong>16</strong></td><td class="num">1,1 g</td><td class="num opt">0,2 g</td><td class="num opt">2,0 g</td></tr>
+                    <tr data-k="36.0" data-p="1.025"><td>Kırmızı biber</td><td class="num"><strong>36</strong></td><td class="num">1,0 g</td><td class="num opt">0,2 g</td><td class="num opt">6,2 g</td></tr>
+                    <tr data-k="38.0" data-p="1.08"><td>Yeşil biber</td><td class="num"><strong>38</strong></td><td class="num">1,1 g</td><td class="num opt">0,2 g</td><td class="num opt">6,9 g</td></tr>
+                    <tr data-k="40.0" data-p="0.84"><td>Havuç</td><td class="num"><strong>40</strong></td><td class="num">0,8 g</td><td class="num opt">0,4 g</td><td class="num opt">6,5 g</td></tr>
+                    <tr data-k="34.0" data-p="1.156"><td>Soğan</td><td class="num"><strong>34</strong></td><td class="num">1,2 g</td><td class="num opt">0,2 g</td><td class="num opt">6,0 g</td></tr>
+                    <tr data-k="19.0" data-p="0.57"><td>Patlıcan, çiğ</td><td class="num"><strong>19</strong></td><td class="num">0,6 g</td><td class="num opt">0,2 g</td><td class="num opt">3,0 g</td></tr>
+                    <tr data-k="159.0" data-p="1.05"><td>Patlıcan kızartması</td><td class="num"><strong>159</strong></td><td class="num">1,1 g</td><td class="num opt">14,2 g</td><td class="num opt">4,6 g</td></tr>
+                    <tr data-k="22.0" data-p="1.3"><td>Kabak</td><td class="num"><strong>22</strong></td><td class="num">1,3 g</td><td class="num opt">0,3 g</td><td class="num opt">3,0 g</td></tr>
+                    <tr data-k="18.0" data-p="2.36"><td>Ispanak, haşlanmış</td><td class="num"><strong>18</strong></td><td class="num">2,4 g</td><td class="num opt">0,3 g</td><td class="num opt">0,5 g</td></tr>
+                    <tr data-k="18.0" data-p="1.5"><td>Marul</td><td class="num"><strong>18</strong></td><td class="num">1,5 g</td><td class="num opt">0,2 g</td><td class="num opt">1,7 g</td></tr>
+                    <tr data-k="37.0" data-p="1.9"><td>Karnabahar, haşlanmış</td><td class="num"><strong>37</strong></td><td class="num">1,9 g</td><td class="num opt">0,9 g</td><td class="num opt">5,1 g</td></tr>
+                    <tr data-k="34.0" data-p="2.1"><td>Taze fasulye, haşlanmış</td><td class="num"><strong>34</strong></td><td class="num">2,1 g</td><td class="num opt">0,3 g</td><td class="num opt">4,1 g</td></tr>
+                    <tr data-k="28.0" data-p="3.66"><td>Mantar</td><td class="num"><strong>28</strong></td><td class="num">3,7 g</td><td class="num opt">0,3 g</td><td class="num opt">2,9 g</td></tr>
+                    <tr data-k="61.0" data-p="3.012"><td>Mısır, haşlanmış</td><td class="num"><strong>61</strong></td><td class="num">3,0 g</td><td class="num opt">1,1 g</td><td class="num opt">8,6 g</td></tr>
+                    <tr data-k="76.0" data-p="2.0"><td><a href="/kac-kalori/patates.html">Patates, haşlanmış</a></td><td class="num"><strong>76</strong></td><td class="num">2,0 g</td><td class="num opt">0,1 g</td><td class="num opt">15,8 g</td></tr>
+                    <tr data-k="239.0" data-p="3.368"><td><a href="/kac-kalori/patates.html">Patates kızartması</a></td><td class="num"><strong>239</strong></td><td class="num">3,4 g</td><td class="num opt">10,7 g</td><td class="num opt">31,1 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Ekmek ve tahıl</th></tr>
+                    <tr data-k="272.0" data-p="8.69"><td><a href="/kac-kalori/ekmek.html">Beyaz ekmek</a></td><td class="num"><strong>272</strong></td><td class="num">8,7 g</td><td class="num opt">3,0 g</td><td class="num opt">50,5 g</td></tr>
+                    <tr data-k="180.0" data-p="7.554"><td><a href="/kac-kalori/ekmek.html">Tam buğday ekmeği</a></td><td class="num"><strong>180</strong></td><td class="num">7,6 g</td><td class="num opt">0,9 g</td><td class="num opt">31,9 g</td></tr>
+                    <tr data-k="220.0" data-p="6.0"><td><a href="/kac-kalori/ekmek.html">Çavdar ekmeği</a></td><td class="num"><strong>220</strong></td><td class="num">6,0 g</td><td class="num opt">1,2 g</td><td class="num opt">43,0 g</td></tr>
+                    <tr data-k="261.0" data-p="8.29"><td><a href="/kac-kalori/ekmek.html">Tost ekmeği</a></td><td class="num"><strong>261</strong></td><td class="num">8,3 g</td><td class="num opt">3,6 g</td><td class="num opt">46,8 g</td></tr>
+                    <tr data-k="248.0" data-p="8.2"><td><a href="/kac-kalori/ekmek.html">Lavaş / yassı ekmek</a></td><td class="num"><strong>248</strong></td><td class="num">8,2 g</td><td class="num opt">2,3 g</td><td class="num opt">47,0 g</td></tr>
+                    <tr data-k="348.0" data-p="13.22"><td><a href="/kac-kalori/yulaf.html">Yulaf ezmesi, kuru</a></td><td class="num"><strong>348</strong></td><td class="num">13,2 g</td><td class="num opt">6,7 g</td><td class="num opt">53,3 g</td></tr>
+                    <tr data-k="152.0" data-p="2.463"><td><a href="/kac-kalori/pirinc-pilavi.html">Pirinç pilavı, tereyağlı</a></td><td class="num"><strong>152</strong></td><td class="num">2,5 g</td><td class="num opt">5,4 g</td><td class="num opt">23,2 g</td></tr>
+                    <tr data-k="112.0" data-p="2.535"><td><a href="/kac-kalori/pirinc-pilavi.html">Pirinç, yağsız haşlanmış</a></td><td class="num"><strong>112</strong></td><td class="num">2,5 g</td><td class="num opt">0,2 g</td><td class="num opt">24,6 g</td></tr>
+                    <tr data-k="171.0" data-p="5.1"><td><a href="/kac-kalori/bulgur-pilavi.html">Bulgur pilavı</a></td><td class="num"><strong>171</strong></td><td class="num">5,1 g</td><td class="num opt">3,6 g</td><td class="num opt">28,2 g</td></tr>
+                    <tr data-k="146.0" data-p="5.4"><td><a href="/kac-kalori/makarna.html">Makarna, haşlanmış</a></td><td class="num"><strong>146</strong></td><td class="num">5,4 g</td><td class="num opt">0,7 g</td><td class="num opt">28,7 g</td></tr>
+                    <tr data-k="338.0" data-p="12.0"><td>Patlamış mısır, yağsız ve sade</td><td class="num"><strong>338</strong></td><td class="num">12,0 g</td><td class="num opt">4,4 g</td><td class="num opt">55,3 g</td></tr>
+                    <tr data-k="210.0" data-p="2.925"><td>Kestane</td><td class="num"><strong>210</strong></td><td class="num">2,9 g</td><td class="num opt">1,9 g</td><td class="num opt">41,2 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Et, tavuk, balık, yumurta</th></tr>
+                    <tr data-k="140.0" data-p="30.29"><td><a href="/kac-kalori/tavuk-gogsu.html">Tavuk göğsü, ızgara</a></td><td class="num"><strong>140</strong></td><td class="num">30,3 g</td><td class="num opt">2,1 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="286.0" data-p="28.8"><td><a href="/kac-kalori/tavuk-gogsu.html">Tavuk kanat, ızgara, derili</a></td><td class="num"><strong>286</strong></td><td class="num">28,8 g</td><td class="num opt">19,0 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="309.0" data-p="27.42"><td><a href="/kac-kalori/tavuk-gogsu.html">Tavuk üst but, ızgara, derili</a></td><td class="num"><strong>309</strong></td><td class="num">27,4 g</td><td class="num opt">22,1 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="268.0" data-p="27.65"><td><a href="/kac-kalori/doner.html">Tavuk döner eti</a></td><td class="num"><strong>268</strong></td><td class="num">27,7 g</td><td class="num opt">17,5 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="199.0" data-p="13.08"><td><a href="/kac-kalori/doner.html">Ekmek arası tavuk döner</a></td><td class="num"><strong>199</strong></td><td class="num">13,1 g</td><td class="num opt">7,9 g</td><td class="num opt">18,0 g</td></tr>
+                    <tr data-k="177.0" data-p="11.2"><td><a href="/kac-kalori/doner.html">Ekmek arası et döner</a></td><td class="num"><strong>177</strong></td><td class="num">11,2 g</td><td class="num opt">5,3 g</td><td class="num opt">20,0 g</td></tr>
+                    <tr data-k="151.0" data-p="26.283"><td>Dana biftek (sırt), ızgara</td><td class="num"><strong>151</strong></td><td class="num">26,3 g</td><td class="num opt">5,1 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="292.0" data-p="25.371"><td>Kuzu pirzola, ızgara</td><td class="num"><strong>292</strong></td><td class="num">25,4 g</td><td class="num opt">21,1 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="206.0" data-p="22.944"><td>Somon, ızgara</td><td class="num"><strong>206</strong></td><td class="num">22,9 g</td><td class="num opt">12,6 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="204.0" data-p="20.1"><td>Hamsi, çiğ</td><td class="num"><strong>204</strong></td><td class="num">20,1 g</td><td class="num opt">13,7 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="151.0" data-p="19.4"><td>Sardalya, çiğ</td><td class="num"><strong>151</strong></td><td class="num">19,4 g</td><td class="num opt">8,2 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="156.0" data-p="21.552"><td>Alabalık, çiğ</td><td class="num"><strong>156</strong></td><td class="num">21,6 g</td><td class="num opt">7,6 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="95.0" data-p="22.87"><td>Ton balığı, suda, süzülmüş</td><td class="num"><strong>95</strong></td><td class="num">22,9 g</td><td class="num opt">0,4 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="207.0" data-p="28.262"><td>Ton balığı, yağda, süzülmüş</td><td class="num"><strong>207</strong></td><td class="num">28,3 g</td><td class="num opt">10,5 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="144.0" data-p="14.1"><td><a href="/kac-kalori/yumurta.html">Yumurta, haşlanmış</a></td><td class="num"><strong>144</strong></td><td class="num">14,1 g</td><td class="num opt">9,6 g</td><td class="num opt">0,3 g</td></tr>
+                    <tr data-k="210.0" data-p="13.419"><td><a href="/kac-kalori/yumurta.html">Sahanda yumurta</a></td><td class="num"><strong>210</strong></td><td class="num">13,4 g</td><td class="num opt">17,2 g</td><td class="num opt">0,4 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Bakliyat ve çorba</th></tr>
+                    <tr data-k="91.0" data-p="4.9"><td><a href="/kac-kalori/mercimek-corbasi.html">Mercimek çorbası</a></td><td class="num"><strong>91</strong></td><td class="num">4,9 g</td><td class="num opt">3,2 g</td><td class="num opt">9,4 g</td></tr>
+                    <tr data-k="83.0" data-p="4.4"><td><a href="/kac-kalori/kuru-fasulye.html">Kuru fasulye, etsiz</a></td><td class="num"><strong>83</strong></td><td class="num">4,4 g</td><td class="num opt">2,1 g</td><td class="num opt">9,0 g</td></tr>
+                    <tr data-k="151.0" data-p="8.4"><td>Nohut, haşlanmış</td><td class="num"><strong>151</strong></td><td class="num">8,4 g</td><td class="num opt">3,0 g</td><td class="num opt">17,4 g</td></tr>
+                    <tr data-k="129.0" data-p="8.6"><td>Meksika fasulyesi, haşlanmış</td><td class="num"><strong>129</strong></td><td class="num">8,6 g</td><td class="num opt">1,0 g</td><td class="num opt">15,2 g</td></tr>
+                    <tr data-k="113.0" data-p="8.8"><td><a href="/kac-kalori/mercimek-corbasi.html">Kırmızı mercimek, haşlanmış</a></td><td class="num"><strong>113</strong></td><td class="num">8,8 g</td><td class="num opt">0,8 g</td><td class="num opt">16,3 g</td></tr>
+                    <tr data-k="324.0" data-p="5.9"><td>Humus</td><td class="num"><strong>324</strong></td><td class="num">5,9 g</td><td class="num opt">28,5 g</td><td class="num opt">8,0 g</td></tr>
+                    <tr data-k="193.0" data-p="8.88"><td>Falafel</td><td class="num"><strong>193</strong></td><td class="num">8,9 g</td><td class="num opt">8,0 g</td><td class="num opt">17,0 g</td></tr>
+                    <tr data-k="44.0" data-p="0.49"><td>Domates çorbası, bağlamalı</td><td class="num"><strong>44</strong></td><td class="num">0,5 g</td><td class="num opt">3,7 g</td><td class="num opt">1,9 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Süt ürünleri</th></tr>
+                    <tr data-k="62.0" data-p="3.55"><td><a href="/kac-kalori/sut.html">Süt, tam yağlı</a></td><td class="num"><strong>62</strong></td><td class="num">3,6 g</td><td class="num opt">3,5 g</td><td class="num opt">4,0 g</td></tr>
+                    <tr data-k="44.0" data-p="3.49"><td><a href="/kac-kalori/sut.html">Süt, yarım yağlı</a></td><td class="num"><strong>44</strong></td><td class="num">3,5 g</td><td class="num opt">1,5 g</td><td class="num opt">3,9 g</td></tr>
+                    <tr data-k="34.0" data-p="3.418"><td><a href="/kac-kalori/sut.html">Süt, yağsız</a></td><td class="num"><strong>34</strong></td><td class="num">3,4 g</td><td class="num opt">0,1 g</td><td class="num opt">4,8 g</td></tr>
+                    <tr data-k="67.0" data-p="3.98"><td><a href="/kac-kalori/yogurt.html">Yoğurt, tam yağlı</a></td><td class="num"><strong>67</strong></td><td class="num">4,0 g</td><td class="num opt">3,5 g</td><td class="num opt">4,1 g</td></tr>
+                    <tr data-k="48.0" data-p="5.27"><td><a href="/kac-kalori/yogurt.html">Yoğurt, yağsız</a></td><td class="num"><strong>48</strong></td><td class="num">5,3 g</td><td class="num opt">0,1 g</td><td class="num opt">5,8 g</td></tr>
+                    <tr data-k="39.0" data-p="2.29"><td><a href="/kac-kalori/ayran.html">Ayran</a></td><td class="num"><strong>39</strong></td><td class="num">2,3 g</td><td class="num opt">2,0 g</td><td class="num opt">2,7 g</td></tr>
+                    <tr data-k="259.0" data-p="16.361"><td><a href="/kac-kalori/beyaz-peynir.html">Beyaz peynir</a></td><td class="num"><strong>259</strong></td><td class="num">16,4 g</td><td class="num opt">21,0 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="379.0" data-p="22.47"><td><a href="/kac-kalori/beyaz-peynir.html">Yarı sert sarı peynir (gouda)</a></td><td class="num"><strong>379</strong></td><td class="num">22,5 g</td><td class="num opt">31,6 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="259.0" data-p="17.12"><td><a href="/kac-kalori/beyaz-peynir.html">Mozzarella</a></td><td class="num"><strong>259</strong></td><td class="num">17,1 g</td><td class="num opt">21,0 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="391.0" data-p="35.6"><td><a href="/kac-kalori/beyaz-peynir.html">Parmesan</a></td><td class="num"><strong>391</strong></td><td class="num">35,6 g</td><td class="num opt">27,4 g</td><td class="num opt">0,1 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Kuruyemiş</th></tr>
+                    <tr data-k="721.0" data-p="16.07"><td><a href="/kac-kalori/ceviz.html">Ceviz</a></td><td class="num"><strong>721</strong></td><td class="num">16,1 g</td><td class="num opt">70,6 g</td><td class="num opt">3,0 g</td></tr>
+                    <tr data-k="667.0" data-p="16.25"><td><a href="/kac-kalori/findik.html">Fındık</a></td><td class="num"><strong>667</strong></td><td class="num">16,3 g</td><td class="num opt">63,3 g</td><td class="num opt">4,2 g</td></tr>
+                    <tr data-k="544.0" data-p="22.333"><td><a href="/kac-kalori/badem.html">Badem</a></td><td class="num"><strong>544</strong></td><td class="num">22,3 g</td><td class="num opt">46,6 g</td><td class="num opt">3,9 g</td></tr>
+                    <tr data-k="599.0" data-p="20.802"><td>Antep fıstığı</td><td class="num"><strong>599</strong></td><td class="num">20,8 g</td><td class="num opt">51,6 g</td><td class="num opt">7,6 g</td></tr>
+                    <tr data-k="620.0" data-p="29.0"><td>Yer fıstığı, kavrulmuş</td><td class="num"><strong>620</strong></td><td class="num">29,0 g</td><td class="num opt">49,7 g</td><td class="num opt">9,9 g</td></tr>
+                    <tr data-k="618.0" data-p="21.01"><td>Kaju</td><td class="num"><strong>618</strong></td><td class="num">21,0 g</td><td class="num opt">47,1 g</td><td class="num opt">26,0 g</td></tr>
+                    <tr data-k="564.0" data-p="26.11"><td>Ay çekirdeği (iç)</td><td class="num"><strong>564</strong></td><td class="num">26,1 g</td><td class="num opt">47,6 g</td><td class="num opt">4,8 g</td></tr>
+                    <tr data-k="588.0" data-p="35.49"><td>Kabak çekirdeği (iç)</td><td class="num"><strong>588</strong></td><td class="num">35,5 g</td><td class="num opt">46,3 g</td><td class="num opt">2,8 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Yağ, sos, sürmelik</th></tr>
+                    <tr data-k="899.0" data-p="0"><td><a href="/kac-kalori/zeytinyagi.html">Zeytinyağı</a></td><td class="num"><strong>899</strong></td><td class="num">0,0 g</td><td class="num opt">99,9 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="747.0" data-p="1.188"><td>Tereyağı</td><td class="num"><strong>747</strong></td><td class="num">1,2 g</td><td class="num opt">82,2 g</td><td class="num opt">0,6 g</td></tr>
+                    <tr data-k="140.0" data-p="0.84"><td><a href="/kac-kalori/zeytin.html">Zeytin, siyah</a></td><td class="num"><strong>140</strong></td><td class="num">0,8 g</td><td class="num opt">14,8 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="132.0" data-p="1.21"><td><a href="/kac-kalori/zeytin.html">Zeytin, yeşil</a></td><td class="num"><strong>132</strong></td><td class="num">1,2 g</td><td class="num opt">13,6 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="595.0" data-p="18.0"><td>Tahin</td><td class="num"><strong>595</strong></td><td class="num">18,0 g</td><td class="num opt">56,0 g</td><td class="num opt">0,7 g</td></tr>
+                    <tr data-k="305.0" data-p="0.4"><td><a href="/kac-kalori/bal.html">Bal</a></td><td class="num"><strong>305</strong></td><td class="num">0,4 g</td><td class="num opt">0,0 g</td><td class="num opt">74,1 g</td></tr>
+                    <tr data-k="234.0" data-p="0.4"><td><a href="/kac-kalori/bal.html">Reçel</a></td><td class="num"><strong>234</strong></td><td class="num">0,4 g</td><td class="num opt">0,2 g</td><td class="num opt">56,3 g</td></tr>
+                    <tr data-k="400.0" data-p="0"><td>Toz şeker</td><td class="num"><strong>400</strong></td><td class="num">0,0 g</td><td class="num opt">0,0 g</td><td class="num opt">100,0 g</td></tr>
+                    <tr data-k="530.0" data-p="6.9"><td><a href="/kac-kalori/findik.html">Kakaolu fındık kreması</a></td><td class="num"><strong>530</strong></td><td class="num">6,9 g</td><td class="num opt">30,6 g</td><td class="num opt">54,8 g</td></tr>
+                    <tr data-k="98.0" data-p="1.4"><td>Ketçap</td><td class="num"><strong>98</strong></td><td class="num">1,4 g</td><td class="num opt">0,1 g</td><td class="num opt">21,2 g</td></tr>
+                </tbody>
+                <tbody data-group>
+                    <tr class="grp"><th scope="colgroup" colspan="5">Fast food, tatlı, içecek</th></tr>
+                    <tr data-k="238.0" data-p="7.77"><td><a href="/kac-kalori/pizza.html">Pizza, margarita</a></td><td class="num"><strong>238</strong></td><td class="num">7,8 g</td><td class="num opt">13,6 g</td><td class="num opt">20,0 g</td></tr>
+                    <tr data-k="190.0" data-p="10.01"><td><a href="/kac-kalori/hamburger.html">Hamburger</a></td><td class="num"><strong>190</strong></td><td class="num">10,0 g</td><td class="num opt">7,3 g</td><td class="num opt">19,7 g</td></tr>
+                    <tr data-k="202.0" data-p="10.6"><td><a href="/kac-kalori/hamburger.html">Çizburger</a></td><td class="num"><strong>202</strong></td><td class="num">10,6 g</td><td class="num opt">9,1 g</td><td class="num opt">18,1 g</td></tr>
+                    <tr data-k="526.0" data-p="5.5"><td><a href="/kac-kalori/patates.html">Patates cipsi</a></td><td class="num"><strong>526</strong></td><td class="num">5,5 g</td><td class="num opt">34,3 g</td><td class="num opt">45,9 g</td></tr>
+                    <tr data-k="561.0" data-p="8.16"><td><a href="/kac-kalori/baklava.html">Baklava</a></td><td class="num"><strong>561</strong></td><td class="num">8,2 g</td><td class="num opt">38,0 g</td><td class="num opt">44,8 g</td></tr>
+                    <tr data-k="140.0" data-p="4.89"><td><a href="/kac-kalori/baklava.html">Sütlaç</a></td><td class="num"><strong>140</strong></td><td class="num">4,9 g</td><td class="num opt">3,2 g</td><td class="num opt">22,4 g</td></tr>
+                    <tr data-k="194.0" data-p="2.38"><td>Vanilyalı dondurma</td><td class="num"><strong>194</strong></td><td class="num">2,4 g</td><td class="num opt">10,2 g</td><td class="num opt">22,6 g</td></tr>
+                    <tr data-k="532.0" data-p="6.83"><td>Sütlü çikolata</td><td class="num"><strong>532</strong></td><td class="num">6,8 g</td><td class="num opt">31,3 g</td><td class="num opt">54,0 g</td></tr>
+                    <tr data-k="534.0" data-p="6.62"><td>Bitter çikolata</td><td class="num"><strong>534</strong></td><td class="num">6,6 g</td><td class="num opt">32,3 g</td><td class="num opt">49,6 g</td></tr>
+                    <tr data-k="41.0" data-p="0"><td>Kola</td><td class="num"><strong>41</strong></td><td class="num">0,0 g</td><td class="num opt">0,0 g</td><td class="num opt">10,3 g</td></tr>
+                    <tr data-k="41.0" data-p="0.75"><td>Portakal suyu</td><td class="num"><strong>41</strong></td><td class="num">0,8 g</td><td class="num opt">—</td><td class="num opt">8,5 g</td></tr>
+                    <tr data-k="44.0" data-p="0.097"><td>Elma suyu</td><td class="num"><strong>44</strong></td><td class="num">0,1 g</td><td class="num opt">—</td><td class="num opt">10,6 g</td></tr>
+                    <tr data-k="25.0" data-p="0"><td>Şekerli buzlu çay</td><td class="num"><strong>25</strong></td><td class="num">0,0 g</td><td class="num opt">—</td><td class="num opt">6,2 g</td></tr>
+                    <tr data-k="50.0" data-p="2.9"><td>Latte macchiato, tam yağlı sütle</td><td class="num"><strong>50</strong></td><td class="num">2,9 g</td><td class="num opt">2,8 g</td><td class="num opt">3,2 g</td></tr>
+                    <tr data-k="1.0" data-p="0.12"><td>Filtre kahve, sade</td><td class="num"><strong>1</strong></td><td class="num">0,1 g</td><td class="num opt">0,0 g</td><td class="num opt">0,0 g</td></tr>
+                    <tr data-k="0.0" data-p="0"><td>Siyah çay, şekersiz</td><td class="num"><strong>0</strong></td><td class="num">—</td><td class="num opt">0,0 g</td><td class="num opt">0,0 g</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2>Porsiyon hesabı olan yiyecekler</h2>
+        <p>Bu sayfalarda adet, dilim, kaşık ve kase hesabı hazır. Kendi gramını yazıp sonucu da görebilirsin.</p>
+        <div class="cards">
+            <a class="card" href="/kac-kalori/yumurta.html">
+                <h3 style="font-size:var(--fs-md)">Yumurta kaç kalori?</h3>
+                <p>1 orta boy yumurta (kabuksuz, 50 g): 72 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/beyaz-peynir.html">
+                <h3 style="font-size:var(--fs-md)">Beyaz peynir kaç kalori?</h3>
+                <p>1 kibrit kutusu (30 g): 78 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/zeytin.html">
+                <h3 style="font-size:var(--fs-md)">Zeytin kaç kalori?</h3>
+                <p>5 zeytin (20 g): 28 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/ekmek.html">
+                <h3 style="font-size:var(--fs-md)">Ekmek kaç kalori?</h3>
+                <p>1 ince dilim (25 g): 68 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/bal.html">
+                <h3 style="font-size:var(--fs-md)">Bal kaç kalori?</h3>
+                <p>1 tatlı kaşığı (10 g): 31 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/yulaf.html">
+                <h3 style="font-size:var(--fs-md)">Yulaf kaç kalori?</h3>
+                <p>4 tepeleme yemek kaşığı (40 g): 139 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/sut.html">
+                <h3 style="font-size:var(--fs-md)">Süt kaç kalori?</h3>
+                <p>1 su bardağı (200 ml, 206 g): 128 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/yogurt.html">
+                <h3 style="font-size:var(--fs-md)">Yoğurt kaç kalori?</h3>
+                <p>1 kase (200 g): 134 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/ayran.html">
+                <h3 style="font-size:var(--fs-md)">Ayran kaç kalori?</h3>
+                <p>1 su bardağı (200 ml, 200 g): 78 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/pirinc-pilavi.html">
+                <h3 style="font-size:var(--fs-md)">Pilav kaç kalori?</h3>
+                <p>1 porsiyon (150 g): 228 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/bulgur-pilavi.html">
+                <h3 style="font-size:var(--fs-md)">Bulgur pilavı kaç kalori?</h3>
+                <p>1 porsiyon (150 g): 257 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/makarna.html">
+                <h3 style="font-size:var(--fs-md)">Makarna kaç kalori?</h3>
+                <p>1 tabak (200 g): 292 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/tavuk-gogsu.html">
+                <h3 style="font-size:var(--fs-md)">Tavuk göğsü kaç kalori?</h3>
+                <p>1 küçük parça (100 g): 140 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/doner.html">
+                <h3 style="font-size:var(--fs-md)">Döner kaç kalori?</h3>
+                <p>Orta boy, ekmek arası (250 g): 498 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/mercimek-corbasi.html">
+                <h3 style="font-size:var(--fs-md)">Mercimek çorbası kaç kalori?</h3>
+                <p>1 kase (250 g): 228 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/kuru-fasulye.html">
+                <h3 style="font-size:var(--fs-md)">Kuru fasulye kaç kalori?</h3>
+                <p>1 tabak (200 g): 166 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/patates.html">
+                <h3 style="font-size:var(--fs-md)">Patates kaç kalori?</h3>
+                <p>1 orta boy patates (150 g): 114 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/pizza.html">
+                <h3 style="font-size:var(--fs-md)">Pizza kaç kalori?</h3>
+                <p>1 orta dilim (100 g): 238 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/hamburger.html">
+                <h3 style="font-size:var(--fs-md)">Hamburger kaç kalori?</h3>
+                <p>Küçük klasik hamburger (110 g): 209 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/muz.html">
+                <h3 style="font-size:var(--fs-md)">Muz kaç kalori?</h3>
+                <p>1 orta boy muz (soyulmuş, 120 g): 95 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/elma.html">
+                <h3 style="font-size:var(--fs-md)">Elma kaç kalori?</h3>
+                <p>1 orta boy elma (180 g): 104 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/karpuz.html">
+                <h3 style="font-size:var(--fs-md)">Karpuz kaç kalori?</h3>
+                <p>1 dilim (kabuksuz, 250 g): 88 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/uzum.html">
+                <h3 style="font-size:var(--fs-md)">Üzüm kaç kalori?</h3>
+                <p>1 kase (150 g): 108 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/hurma.html">
+                <h3 style="font-size:var(--fs-md)">Hurma kaç kalori?</h3>
+                <p>1 büyük Medjool hurma (24 g): 66 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/avokado.html">
+                <h3 style="font-size:var(--fs-md)">Avokado kaç kalori?</h3>
+                <p>Yarım avokado (70 g): 92 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/ceviz.html">
+                <h3 style="font-size:var(--fs-md)">Ceviz kaç kalori?</h3>
+                <p>1 tam ceviz içi (5 g): 36 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/findik.html">
+                <h3 style="font-size:var(--fs-md)">Fındık kaç kalori?</h3>
+                <p>10 adet (10 g): 67 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/badem.html">
+                <h3 style="font-size:var(--fs-md)">Badem kaç kalori?</h3>
+                <p>10 adet (12 g): 65 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/baklava.html">
+                <h3 style="font-size:var(--fs-md)">Baklava kaç kalori?</h3>
+                <p>1 dilim (45 g): 252 kcal</p>
+            </a>
+            <a class="card" href="/kac-kalori/zeytinyagi.html">
+                <h3 style="font-size:var(--fs-md)">Zeytinyağı kaç kalori?</h3>
+                <p>1 yemek kaşığı (13,5 g): 121 kcal</p>
+            </a>
+        </div>
+    </section>
+
+    <section>
+        <h2>Kaloriyi doğru saymanın üç kuralı</h2>
+        <ul>
+            <li><strong>Çiğ ile pişmişi karıştırma.</strong> Pirinç, makarna ve yulaf pişince su çeker, et ve tavuk su kaybeder. Hangisini tarttıysan onun değerini kullan.</li>
+            <li><strong>Yağı ayrı say.</strong> 1 yemek kaşığı (13,5 g) zeytinyağı 121 kcal; bir tabak salatanın kendisinden fazla.</li>
+            <li><strong>Yenen kısmı tart.</strong> Değerler kabuksuz, çekirdeksiz ağırlık içindir.</li>
+        </ul>
+    </section>
+
+    <section class="cta-band" style="border-radius:var(--r-lg);padding-block:var(--sp-12)" data-cta="food">
+        <div class="container">
+            <h2 style="font-size:var(--fs-2xl)">Tabloya bakmadan da say</h2>
+            <p>Tabağının fotoğrafını çek, yaz ya da sesli söyle: Suu kalorisini tahmin edip gününe eklesin. Her gün ücretsiz yapay zekâ öğün analizi hakkın var.</p>
+            <div class="btn-row btn-row--center" style="margin-block-start:var(--sp-6)">
+                <a href="/app?src=food-hub" class="btn btn--secondary btn--lg">Suu'yu ücretsiz indir</a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Sık sorulan sorular</h2>
+        <div class="faq">
+            <details class="faq__item" open>
+                <summary>Kalori cetveli nasıl kullanılır?</summary>
+                <div><p>Yiyeceği bul, 100 gram değerini yediğin gramla çarp ve 100&#39;e böl. Örneğin 150 gram pirinç pilavı: 152 × 150 ÷ 100 = 228 kcal.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>En düşük kalorili yiyecekler hangileri?</summary>
+                <div><p>Bu tabloda sebzeler: 100 gramda marul 18, salatalık 16, domates 22, kabak 22 kcal. Meyvede en düşükler greyfurt ve karpuz: ikisi de 35 kcal.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>En yüksek kalorili yiyecekler hangileri?</summary>
+                <div><p>Yağlar ve kuruyemişler. 100 gramda zeytinyağı 899, tereyağı 747, ceviz 721, fındık 667 kcal. Bu yüzden onları kaşık ve adetle ölçmek önemli.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>Neden başka sitelerde farklı sayılar var?</summary>
+                <div><p>Çeşit, olgunluk, tarif ve ölçüm yöntemi değişir. Örneğin 100 gram muz Alman tablosunda 79 kcal, Amerikan USDA tablosunda 89 kcal. Birkaç kalorilik farklar günlük takibi bozmaz; önemli olan aynı kaynağı kullanmaya devam etmek.</p></div>
+            </details>
+            <details class="faq__item">
+                <summary>Günde kaç kalori almalıyım?</summary>
+                <div><p>Yaşına, boyuna, kilona, cinsiyetine ve hareketine bağlı. Kalori açığı hesaplayıcımız birkaç saniyede sana özel bir tahmin verir. Hastalığın varsa ya da hamileysen doktoruna veya bir diyetisyene danış.</p></div>
+            </details>
+        </div>
+    </section>
+
+    <section>
+        <h2>İlgili araçlar</h2>
+        <div class="cards">
+            <a class="card" href="/kalori-acigi-hesaplayici.html"><h3 style="font-size:var(--fs-md)">Kalori açığı hesaplayıcı</h3><p>Günlük kalori ihtiyacını ve hedefini bul.</p></a>
+            <a class="card" href="/protein-hesaplayici.html"><h3 style="font-size:var(--fs-md)">Protein hesaplayıcı</h3><p>Günde kaç gram protein alman gerektiğini gör.</p></a>
+            <a class="card" href="/vki-hesaplama.html"><h3 style="font-size:var(--fs-md)">VKİ hesaplama</h3><p>Boyuna göre sağlıklı kilo aralığını öğren.</p></a>
+        </div>
+    </section>
+
+    <section>
+        <h2>Bu sayılar nereden geliyor?</h2>
+        <p>Değerler Almanya'nın resmî gıda veri tabanından alındı: <a href="https://blsdb.de/" rel="noopener" target="_blank">Bundeslebensmittelschlüssel (BLS) 4.0, Max Rubner-Institut, 2025</a>, <a href="https://creativecommons.org/licenses/by/4.0/deed.tr" rel="license noopener" target="_blank">CC BY 4.0</a>. Türkçe adlandırma, porsiyon hesabı ve yuvarlama bize ait. "USDA" ile işaretli değerler ABD Tarım Bakanlığı'nın <a href="https://fdc.nal.usda.gov/" rel="noopener" target="_blank">besin veri tabanından</a> (SR28); karbonhidrattan lif düşüldü.</p>
+        <p>Çeşit, marka ve tarif sonucu değiştirir. Ambalajlı üründe etiketteki değeri esas al.</p>
+        <p class="small text-subtle">Suu tıbbi teşhis veya tedavi amacıyla geliştirilmemiştir. Sağlıkla ilgili kararlar için bir sağlık profesyoneline danışın.</p>
+    </section>
+</div>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer__bottom" style="border:0">
+            <p class="small mb-0">© 2026 Suu · Furkan Mert Fındıklı</p>
+            <p class="small mb-0"><a href="/">suuapp.com</a> · <a href="/gizlilik-politikasi.html">Gizlilik</a></p>
+        </div>
+    </div>
+</footer>
+
+<div class="sticky-cta" data-cta="sticky">
+    <a href="/app?src=sticky" class="btn btn--secondary">App Store</a>
+    <a href="/app?src=sticky" class="btn btn--primary">Google Play</a>
+</div>
+
+<script>
+(function () {
+    var table = document.getElementById('cetvel'), ara = document.getElementById('ara'), sir = document.getElementById('sirala'), sonuc = document.getElementById('sonuc');
+    var bodies = [].slice.call(table.querySelectorAll('tbody[data-group]'));
+    var rows = [];
+    function norm(s) {
+        return s.toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/ş/g, 's').replace(/ç/g, 'c').replace(/ğ/g, 'g').replace(/ö/g, 'o').replace(/ü/g, 'u').replace(/[âá]/g, 'a').replace(/î/g, 'i');
+    }
+    bodies.forEach(function (b) {
+        [].slice.call(b.querySelectorAll('tr[data-k]')).forEach(function (tr) {
+            rows.push({ tr: tr, body: b, k: +tr.getAttribute('data-k'), p: +tr.getAttribute('data-p'), t: norm(tr.cells[0].textContent) });
+        });
+    });
+    var flat = document.createElement('tbody'); flat.hidden = true; table.appendChild(flat);
+    function draw() {
+        var q = norm(ara.value.trim()), m = sir.value, n = 0;
+        var order = rows.slice();
+        if (m) order.sort(function (a, b) { return m === 'kcal-asc' ? a.k - b.k : m === 'kcal-desc' ? b.k - a.k : b.p - a.p; });
+        order.forEach(function (r) {
+            var show = !q || r.t.split(/[^a-z0-9]+/).some(function (w) { return w.indexOf(q) === 0; }) || r.t.indexOf(q) === 0 || (q.indexOf(' ') > 0 && r.t.indexOf(q) >= 0);
+            r.tr.hidden = !show; if (show) n++;
+            (m ? flat : r.body).appendChild(r.tr);
+        });
+        flat.hidden = !m;
+        bodies.forEach(function (b) { b.hidden = !!m || !b.querySelector('tr[data-k]:not([hidden])'); });
+        sonuc.textContent = n ? n + ' yiyecek' : 'Aramanla eşleşen yiyecek yok. Başka bir adla dene.';
+    }
+    ara.addEventListener('input', draw); sir.addEventListener('change', draw);
+})();
+</script>
+<script src="/assets/js/suu-badge.js?v=2" defer></script>
+</body>
+</html>

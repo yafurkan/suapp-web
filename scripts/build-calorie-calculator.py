@@ -120,7 +120,8 @@ L["tr"] = dict(
              ("Blog", "/blog/makro-hesaplama.html", "Makro hesaplama: protein, karbonhidrat, yağ"),
              ("Rehber", "/blog/neden-kilo-veremiyorum.html", "Neden kilo veremiyorum? 7 neden"),
              ("Araç", "/su-hesaplayici.html", "Günlük su ihtiyacı hesaplayıcı"),
-             ("Araç", "/protein-hesaplayici.html", "Günlük protein ihtiyacı hesaplayıcı")],
+             ("Araç", "/protein-hesaplayici.html", "Günlük protein ihtiyacı hesaplayıcı"),
+             ("Tablo", "/kalori-cetveli.html", "Kalori cetveli: hangi yiyecek kaç kalori?")],
     disclaimer="Bu araç genel bilgi verir, tıbbi tavsiye değildir. Kişisel ihtiyacın için bir sağlık uzmanına danış.",
     footer_home="Ana Sayfa", footer_priv="Gizlilik", dev="Geliştiren", city="İstanbul, Türkiye",
 )
