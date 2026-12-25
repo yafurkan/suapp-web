@@ -303,8 +303,56 @@
 
     // Paylaşılan bölüm bağlantısı (#en-7): kimlikler JS'le verildiği için
     // tarayıcının kendi kaydırması onları bulamaz — burada yapılır.
-    if (window.location.hash.length > 3) {
+    function goToHash() {
+        if (window.location.hash.length <= 3) return;
         var target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
         if (target && target.offsetParent) target.scrollIntoView();
+    }
+    goToHash();
+    var touched = false;
+    ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach(function (name) {
+        window.addEventListener(name, function () { touched = true; }, { passive: true, once: true });
+    });
+
+    // Yönetim panelinden yayınlanan güncel metin. Sayfadaki gömülü metin yedektir:
+    // dosya yoksa, bozuksa ya da ağ yoksa olduğu gibi kalır. HTML'i sunucu süzer
+    // (izinli etiketler: h2 h3 p ul ol li strong a, highlight/contact-box kutuları).
+    var DOC = /kullanim-sartlari/.test(window.location.pathname) ? 'terms' : 'privacy';
+    var SOURCE = 'https://firebasestorage.googleapis.com/v0/b/sutakip-fcm-app-furkan-da7fe.firebasestorage.app/o/app_assets%2Flegal%2F' + DOC + '.json?alt=media';
+
+    function apply(data) {
+        if (!data || data.v !== 1 || !data.blocks || !data.updated) return;
+        var ready = Array.prototype.every.call(docs, function (doc) {
+            var lang = doc.getAttribute('data-lang');
+            return Array.isArray(data.blocks[lang]) && data.blocks[lang].length && data.updated[lang];
+        });
+        if (!ready) return;              // yarım metin gösterme: ya on dil ya hiçbiri
+
+        var seen = {};
+        Array.prototype.forEach.call(docs, function (doc) {
+            var lang = doc.getAttribute('data-lang');
+            doc.innerHTML = data.blocks[lang].join('\n');
+            doc.setAttribute('data-updated', data.updated[lang]);
+            Array.prototype.forEach.call(doc.querySelectorAll('a[href]'), function (a) {
+                var href = a.getAttribute('href');
+                if (lang !== 'tr' && /^[\w-]+\.html$/.test(href)) a.setAttribute('href', href + '?lang=' + lang);
+            });
+            decorate(doc);
+        });
+        // Alt bilgide her dilin ikinci satırı güncelleme tarihidir
+        Array.prototype.forEach.call(footerTexts, function (p) {
+            var lang = p.getAttribute('data-lang');
+            if (seen[lang] && data.updated[lang]) p.textContent = data.updated[lang];
+            seen[lang] = true;
+        });
+        setLanguage(document.documentElement.lang, false);
+        if (!touched) goToHash();        // okur kaydırmaya başladıysa yerinden oynatma
+    }
+
+    if (window.fetch) {
+        window.fetch(SOURCE, { cache: 'no-cache' })
+            .then(function (r) { return r.ok ? r.json() : null; })
+            .then(apply)
+            .catch(function () {});
     }
 })();
