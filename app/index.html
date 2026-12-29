@@ -5,101 +5,92 @@
   <title>Suu</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex" />
+  <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+  <link rel="icon" href="/favicon.ico" sizes="any" />
   <style>
-    :root {
-      color-scheme: light dark;
-    }
+    :root{--ink:#12203A;--sky-a:#8CC9FF;--sky-b:#D9EFFF;--sky-c:#F3FAFF;--hill-a:#B9E6C9;--hill-b:#98D9AE;--grass-a:#6CC98A;--grass-b:#4FB574;--trk:.28;--cloud:#fff;--cloud-o:.92;--star:0;--orb:radial-gradient(circle at 36% 32%,#FFF6C9,#FFD54F 62%,#FFC12E);--halo:0 0 0 14px rgba(255,236,160,.32),0 0 0 32px rgba(255,236,160,.18);--glass:rgba(255,255,255,.78);--head:'Nunito','Noto Sans Arabic',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color-scheme:light}
+    :root[data-theme="dark"]{--ink:#F2F6FF;--sky-a:#121B4A;--sky-b:#2B3380;--sky-c:#4A4E9E;--hill-a:#23396B;--hill-b:#1E3A5E;--grass-a:#1F5B52;--grass-b:#184A48;--trk:.24;--cloud:#5B62B4;--cloud-o:.42;--star:.75;--orb:radial-gradient(circle at 34% 34%,#FFFDF0,#F1E7C4 70%);--halo:0 0 0 14px rgba(255,250,220,.1),0 0 0 32px rgba(255,250,220,.05);--glass:rgba(23,34,63,.82);color-scheme:dark}
+    @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--ink:#F2F6FF;--sky-a:#121B4A;--sky-b:#2B3380;--sky-c:#4A4E9E;--hill-a:#23396B;--hill-b:#1E3A5E;--grass-a:#1F5B52;--grass-b:#184A48;--trk:.24;--cloud:#5B62B4;--cloud-o:.42;--star:.75;--orb:radial-gradient(circle at 34% 34%,#FFFDF0,#F1E7C4 70%);--halo:0 0 0 14px rgba(255,250,220,.1),0 0 0 32px rgba(255,250,220,.05);--glass:rgba(23,34,63,.82);color-scheme:dark}}
+    *{box-sizing:border-box}
+    body{margin:0;min-height:100vh;min-height:100svh;font-family:var(--head);color:var(--ink);background:linear-gradient(var(--sky-a),var(--sky-b) 52%,var(--sky-c) 82%) fixed}
+    :focus-visible{outline:3px solid #2F7BF6;outline-offset:3px}
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-family: "Helvetica Neue", Arial, sans-serif;
-      background: radial-gradient(circle at 20% 20%, #e0f2fe, #dbeafe 35%, #0f172a 100%);
-      color: #0f172a;
-    }
+    /* Telefon: mağazaya geçerken bir an görünen sade ekran */
+    #redirect{max-width:22rem;margin:0 auto;padding:22vh 1.25rem 2rem;text-align:center;font-weight:700;line-height:1.5}
+    #redirect p{margin:0 0 .6rem}#t1{font-size:1.25rem;font-weight:900}
+    .links{display:grid;gap:.7rem;margin-top:1.2rem}
+    .links a{padding:.9rem;border-radius:18px;background:var(--glass);color:inherit;text-decoration:none;font-weight:800}
+    #desktop{display:none}
+    .is-desktop #redirect{display:none}
 
-    main {
-      text-align: center;
-      background: rgba(255, 255, 255, 0.82);
-      border-radius: 16px;
-      padding: 28px 24px;
-      box-shadow: 0 15px 45px rgba(15, 23, 42, 0.25);
-      max-width: 360px;
-      width: 92%;
-      backdrop-filter: blur(6px);
-    }
+    /* Bilgisayar: QR tabelası, iki dost, üç halka */
+    .is-desktop #desktop{position:relative;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;overflow:hidden;text-align:center;isolation:isolate}
+    .top{position:relative;z-index:7;display:flex;justify-content:space-between;align-items:center;padding:16px clamp(14px,2.4vw,32px) 0}
+    .pill{display:inline-flex;align-items:center;gap:.55rem;min-height:46px;padding:0 1.15rem 0 .55rem;border-radius:99px;background:var(--glass);color:var(--ink);font-weight:800;text-decoration:none}
+    [dir=rtl] .pill{padding:0 .55rem 0 1.15rem}
+    .pill img{width:32px;height:32px;border-radius:50%}
+    .snd{display:grid;place-items:center;width:46px;height:46px;padding:0;border:0;border-radius:50%;background:var(--glass);color:var(--ink);cursor:pointer;position:relative}
+    .snd[aria-pressed=false]{opacity:.62}.snd[aria-pressed=false]::after{content:"";position:absolute;width:26px;height:3px;border-radius:3px;background:currentColor;transform:rotate(-42deg)}
+    .words{position:relative;z-index:6;padding:clamp(2px,1.4vh,20px) 1.25rem 0}
+    h1{margin:0 auto;max-width:30ch;font-size:clamp(1.9rem,min(4.6vw,7vh),4rem);font-weight:900;line-height:1.06;letter-spacing:-.025em;text-wrap:balance}
+    [dir=rtl] h1{letter-spacing:0;line-height:1.3}
+    .words p{margin:.6rem auto 0;max-width:38rem;font-size:clamp(1rem,.92rem + .4vw,1.2rem);font-weight:700;line-height:1.45;text-wrap:balance}
 
-    p {
-      margin: 0 0 10px;
-      line-height: 1.6;
-      font-size: 16px;
-    }
+    .sky__stars{position:absolute;inset:0 0 40% 0;opacity:var(--star);background-image:radial-gradient(circle at 38.0% 21.2%,#fff 1px,transparent 1.6px),radial-gradient(circle at 25.8% 96.9%,#fff 1px,transparent 1.6px),radial-gradient(circle at 4.9% 48.8%,#fff 1px,transparent 1.6px),radial-gradient(circle at 20.5% 81.1%,#fff 1.5px,transparent 2.1px),radial-gradient(circle at 74.9% 68.9%,#fff 1px,transparent 1.6px),radial-gradient(circle at 88.6% 38.6%,#fff 1.9px,transparent 2.5px),radial-gradient(circle at 11.3% 79.5%,#fff 1px,transparent 1.6px),radial-gradient(circle at 38.2% 65.1%,#fff 1.5px,transparent 2.1px),radial-gradient(circle at 10.3% 87.9%,#fff 1.2px,transparent 1.8px),radial-gradient(circle at 57.8% 16.4%,#FFE9A8 1.9px,transparent 2.5px),radial-gradient(circle at 5.6% 69.0%,#fff 1px,transparent 1.6px),radial-gradient(circle at 57.6% 71.5%,#FFE9A8 1px,transparent 1.6px),radial-gradient(circle at 36.2% 85.5%,#fff 1.5px,transparent 2.1px),radial-gradient(circle at 59.7% 53.0%,#fff 1px,transparent 1.6px),radial-gradient(circle at 93.2% 82.3%,#fff 1.2px,transparent 1.8px),radial-gradient(circle at 31.6% 36.4%,#fff 1.9px,transparent 2.5px),radial-gradient(circle at 8.9% 87.9%,#fff 1.2px,transparent 1.8px),radial-gradient(circle at 54.3% 35.4%,#FFE9A8 1.9px,transparent 2.5px),radial-gradient(circle at 23.1% 6.2%,#fff 1px,transparent 1.6px),radial-gradient(circle at 82.1% 86.8%,#fff 1.2px,transparent 1.8px),radial-gradient(circle at 13.2% 90.7%,#fff 1px,transparent 1.6px),radial-gradient(circle at 75.6% 31.2%,#fff 1px,transparent 1.6px),radial-gradient(circle at 38.5% 81.6%,#FFE9A8 1px,transparent 1.6px),radial-gradient(circle at 24.2% 41.5%,#fff 1.9px,transparent 2.5px),radial-gradient(circle at 9.7% 9.6%,#fff 1.5px,transparent 2.1px),radial-gradient(circle at 65.7% 74.8%,#fff 1px,transparent 1.6px);background-size:920px 520px}
+    .sky__orb{position:absolute;top:9%;inset-inline-end:8%;width:clamp(52px,7vw,104px);aspect-ratio:1;border-radius:50%;background:var(--orb);box-shadow:var(--halo)}
+    .cloud{position:absolute;width:var(--w,190px);height:calc(var(--w,190px)*.27);border-radius:99px;background:var(--cloud);opacity:var(--cloud-o);animation:drift var(--d,60s) linear infinite alternate}
+    .cloud::before,.cloud::after{content:"";position:absolute;border-radius:50%;background:inherit}
+    .cloud::before{width:46%;aspect-ratio:1;left:17%;bottom:18%}.cloud::after{width:34%;aspect-ratio:1;right:17%;bottom:24%}
+    .cloud--1{top:22%;left:4%}.cloud--2{--w:130px;--d:44s;top:40%;right:7%}.cloud--3{--w:96px;--d:52s;top:47%;left:13%;opacity:.7}
+    @keyframes drift{from{transform:translateX(-24px)}to{transform:translateX(60px)}}
 
-    .links {
-      margin-top: 12px;
-      display: grid;
-      gap: 10px;
-    }
+    .scene{--q:clamp(184px,min(32vh,32vw - 40px),350px);--c:calc(var(--q) + 40px);--leg:30px;--try:122px;--pet:calc(var(--c)*.92);position:relative;flex:1 0 auto;min-height:calc(var(--c)*1.16 + var(--leg) + var(--try));margin-top:clamp(6px,1.6vh,22px)}
+    .scene>svg{position:absolute;display:block}
+    .hills{inset-inline:0;bottom:calc(var(--try) - 40px);width:100%;height:clamp(120px,20vw,270px)}
+    .hills .h1{fill:var(--hill-a)}.hills .h2{fill:var(--hill-b)}
+    .rings{left:50%;bottom:calc(var(--try) - 14px);width:calc(var(--c)*2.44);transform:translateX(-50%);overflow:visible}
+    .trk{opacity:var(--trk)}.r1{stroke:#2F7BF6}.r2{stroke:#1DB45F}.r3{stroke:#F2446E}
+    .val{stroke-dasharray:0 200;opacity:0;transition:stroke-dasharray .9s cubic-bezier(.45,.1,.3,1),opacity .2s}
+    .val[style*="--p"]{stroke-dasharray:var(--p) 200;opacity:1}
+    .grass{inset-inline:0;bottom:0;width:100%;height:calc(var(--try) + 14px)}.grass path{fill:var(--grass-a)}.grass .g2{fill:var(--grass-b)}
 
-    a {
-      color: #0ea5e9;
-      text-decoration: none;
-      font-weight: 600;
-    }
+    /* Tabela: kod her temada beyaz zeminde kalır, üstüne hiçbir şey binmez. */
+    .sign{position:absolute;left:50%;bottom:calc(var(--try) + var(--leg));width:var(--c);height:var(--c);transform:translateX(-50%);z-index:5;animation:drop .8s cubic-bezier(.3,1.4,.5,1) both}
+    @keyframes drop{from{transform:translate(-50%,-40px) scale(.9);opacity:0}}
+    .sign::before,.sign::after{content:"";position:absolute;top:92%;width:18px;height:calc(8% + var(--leg) + 14px);border-radius:0 0 8px 8px;background:linear-gradient(90deg,#C98B4E,#A66A33)}
+    .sign::before{left:20%}.sign::after{right:20%}
+    .sign__card{position:relative;z-index:1;display:grid;place-items:center;width:100%;height:100%;border-radius:36px;background:#fff;box-shadow:0 8px 0 #D5DFEE,0 30px 44px -18px rgba(12,28,66,.45)}
+    .qr{display:block;width:var(--q);height:var(--q);border-radius:14px;background:#fff}
+    .corners{position:absolute;inset:9px;width:calc(100% - 18px);height:calc(100% - 18px);overflow:visible;animation:aim 2.2s ease-in-out infinite}
+    @keyframes aim{50%{transform:scale(1.035)}}
 
-    a:hover {
-      text-decoration: underline;
-    }
+    #pets{position:absolute;left:0;top:-80px;width:100%;height:calc(100% + 80px);z-index:4;pointer-events:none}
+    .hug{position:absolute;bottom:calc(var(--try) - 34px);width:var(--pet);height:var(--pet);padding:0;border:0;border-radius:40px;background:none;cursor:pointer;z-index:5;-webkit-tap-highlight-color:transparent}
+    #hug-cat{right:calc(50% + var(--c)*.6)}#hug-dog{left:calc(50% + var(--c)*.6)}
+    .say{--at:translateX(-50%);position:absolute;left:calc(50% - var(--c)*1.06);bottom:calc(var(--try) + var(--pet)*.86);z-index:6;margin:0;padding:.7rem 1.1rem;border-radius:22px;background:#fff;color:#12203A;font:800 clamp(1rem,.9rem + .35vw,1.2rem)/1.25 var(--head);box-shadow:0 8px 24px -8px rgba(20,50,110,.35);width:max-content;max-width:min(250px,var(--c));text-wrap:balance;transform:var(--at)}
+    .say[data-by=dog]{left:calc(50% + var(--c)*1.06)}
+    .say::after{content:"";position:absolute;bottom:-8px;left:50%;width:20px;height:20px;margin-left:-10px;background:inherit;transform:rotate(45deg);border-radius:4px;z-index:-1}
+    .say[hidden]{display:none}.say.pop{animation:pop .45s cubic-bezier(.2,1.5,.4,1)}
+    @keyframes pop{0%{transform:var(--at) scale(.72);opacity:.2}100%{transform:var(--at) scale(1);opacity:1}}
 
-    /* Masaüstü: telefona QR ile geçiş */
-    #desktop { display: none; }
-    body.is-desktop #redirect { display: none; }
-    body.is-desktop #desktop { display: block; }
-    body.is-desktop main { max-width: 420px; padding: 32px 28px; }
+    .stores{position:absolute;inset-inline:0;bottom:30px;z-index:6;display:flex;justify-content:center;gap:16px;direction:ltr}
+    .lip{display:inline-flex;align-items:center;justify-content:center;gap:.6rem;min-height:56px;min-width:178px;padding:.6rem 1.4rem;border-radius:20px;background:linear-gradient(#2B3B60,#16233F);box-shadow:0 5px 0 #0A1224,0 14px 22px -10px rgba(6,20,40,.6),inset 0 1.5px 0 rgba(255,255,255,.22);color:#fff;font-weight:900;font-size:1.1rem;text-decoration:none;transition:transform .12s,box-shadow .12s,filter .2s}
+    .lip:hover{filter:brightness(1.18)}.lip:active{transform:translateY(4px);box-shadow:0 1px 0 #0A1224,inset 0 1.5px 0 rgba(255,255,255,.2)}
+    .lip svg{flex:none}
 
-    #desktop h1 {
-      margin: 0 0 8px;
-      font-size: 24px;
-      line-height: 1.3;
+    /* Dar pencere: dostlar tabelanın altına iner, kodun önüne geçmez. */
+    @media (max-width:780px){
+      .scene{--q:clamp(168px,min(27vh,52vw),300px);--leg:126px;--try:112px;--pet:min(150px,38vw)}
+      .rings{width:min(calc(var(--c)*2.44),130vw)}
+      .hug{bottom:calc(var(--try) - 20px)}#hug-cat{right:calc(50% + 14px)}#hug-dog{left:calc(50% + 14px)}
+      .say,.say[data-by=dog]{left:50%;bottom:calc(var(--try) + var(--leg) + var(--c) + 12px);max-width:min(300px,86vw)}
+      .scene{min-height:calc(var(--c) + var(--leg) + var(--try) + 78px)}
+      .lip{min-width:0;padding-inline:1.1rem;font-size:1rem}.stores{gap:12px}
+      .sign::before{left:calc(50% - 9px)}.sign::after{display:none}
+      .cloud--3{display:none}.cloud--1{top:19%;left:-60px}.sky__orb{top:25%;inset-inline-end:5%}
     }
-
-    .qr {
-      display: block;
-      width: 220px;
-      height: 220px;
-      margin: 18px auto 14px;
-      border-radius: 12px;
-      background: #fff;
-      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.12);
-    }
-
-    .stores {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin: 14px 0 16px;
-    }
-
-    .stores a {
-      display: block;
-      padding: 11px 8px;
-      border-radius: 10px;
-      background: #0f172a;
-      color: #fff;
-      font-size: 14px;
-    }
-
-    .stores a:hover {
-      text-decoration: none;
-      background: #1e293b;
-    }
-
-    .back {
-      font-size: 14px;
-    }
+    @media (max-height:660px){.scene{--try:100px;margin-top:0}.stores{bottom:18px}.top{padding-top:10px}}
+    @media (prefers-reduced-motion:reduce){.cloud,.sign,.corners,.say.pop{animation:none}.val{transition:none}}
   </style>
     <script src="/assets/js/analytics.js" defer></script>
     <script src="/assets/js/special-days.js" defer></script>
@@ -118,14 +109,33 @@
     </div>
 
     <div id="desktop">
-      <h1 id="d-title">Get Suu on your phone</h1>
-      <p id="d-text">Scan this code with your phone's camera — it opens Suu in the App Store or Google Play.</p>
-      <img class="qr" src="/assets/qr-app.svg" width="220" height="220" alt="QR code: suuapp.com/app" />
-      <div class="stores">
-        <a id="d-ios" href="https://apps.apple.com/app/id6757619920">App Store</a>
-        <a id="d-android" href="https://play.google.com/store/apps/details?id=com.sutakip.suutakippro">Google Play</a>
+      <i class="sky__stars" aria-hidden="true"></i><i class="sky__orb" aria-hidden="true"></i>
+      <i class="cloud cloud--1" aria-hidden="true"></i><i class="cloud cloud--2" aria-hidden="true"></i><i class="cloud cloud--3" aria-hidden="true"></i>
+      <header class="top">
+        <a id="d-back" class="pill" href="/hosgeldiniz-en.html"><img src="/assets/brand/suu-badge-128.png" width="32" height="32" alt="" /><span id="d-back-text">Back to the homepage</span></a>
+        <button type="button" class="snd" id="d-sound" aria-pressed="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500l5 4v-13l-5 4z" fill="currentColor"/><path d="M16 9a4.200 4.200 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/></svg></button>
+      </header>
+      <div class="words">
+        <h1 id="d-title">Get Suu on your phone</h1>
+        <p id="d-text">Scan this code with your phone's camera — it opens Suu in the App Store or Google Play.</p>
       </div>
-      <a id="d-back" class="back" href="/hosgeldiniz-en.html">Back to the homepage</a>
+      <div class="scene" id="scene">
+        <svg class="hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="h1" d="M0 150C180 40 380 40 560 130s360 90 540 10 260-70 340-30v190H0z"/><path class="h2" d="M0 210c200-90 420-70 640-10s500 60 800-50v150H0z"/></svg>
+        <svg class="rings" viewBox="0 0 1000 520" aria-hidden="true"><g fill="none" stroke-width="62" stroke-linecap="round"><path class="trk r1" d="M45 485a455 455 0 0 1 910 0"/><path class="trk r2" d="M121 485a379 379 0 0 1 758 0"/><path class="trk r3" d="M197 485a303 303 0 0 1 606 0"/><path class="val r1" pathLength="100" d="M45 485a455 455 0 0 1 910 0"/><path class="val r2" pathLength="100" d="M121 485a379 379 0 0 1 758 0"/><path class="val r3" pathLength="100" d="M197 485a303 303 0 0 1 606 0"/></g></svg>
+        <svg class="grass" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C240 8 480 0 720 0s480 8 720 46v214H0z"/><path class="g2" d="M0 120c260-40 480-50 720-50s460 10 720 50v140H0z"/></svg>
+        <div class="sign"><div class="sign__card">
+          <svg class="corners" viewBox="0 0 100 100" fill="none" stroke="#2F7BF6" stroke-width="2.400" stroke-linecap="round" aria-hidden="true"><path d="M1 17V10a9 9 0 0 1 9-9h7M83 1h7a9 9 0 0 1 9 9v7M99 83v7a9 9 0 0 1-9 9h-7M17 99h-7a9 9 0 0 1-9-9v-7"/></svg>
+          <img class="qr" src="/assets/qr-app.svg" width="264" height="264" alt="QR code: suuapp.com/app" />
+        </div></div>
+        <canvas id="pets" aria-hidden="true"></canvas>
+        <button type="button" class="hug" id="hug-cat"></button>
+        <button type="button" class="hug" id="hug-dog"></button>
+        <p class="say" id="say" aria-hidden="true" hidden></p>
+        <div class="stores">
+          <a id="d-ios" class="lip" href="https://apps.apple.com/app/id6757619920"><svg width="24" height="24" viewBox="0 -1 24 24" fill="currentColor" aria-hidden="true"><path d="M17.56 12.300c-.03-3.060 2.500-4.530 2.610-4.600-1.420-2.080-3.630-2.370-4.420-2.400-1.880-.19-3.670 1.110-4.630 1.110-.95 0-2.420-1.080-3.980-1.050-2.050.03-3.940 1.190-4.990 3.030-2.130 3.690-.54 9.150 1.530 12.140 1.010 1.460 2.210 3.100 3.790 3.040 1.520-.06 2.090-.98 3.930-.98 1.830 0 2.360.98 3.970.95 1.640-.03 2.680-1.490 3.680-2.960 1.160-1.700 1.640-3.350 1.670-3.430-.04-.02-3.200-1.230-3.230-4.870M14.500 3.700c.84-1.020 1.400-2.430 1.250-3.840-1.210.05-2.670.81-3.530 1.820-.77.9-1.450 2.340-1.270 3.720 1.350.1 2.720-.69 3.550-1.700"/></svg>App Store</a>
+          <a id="d-android" class="lip" href="https://play.google.com/store/apps/details?id=com.sutakip.suutakippro"><svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path fill="#00A0FF" d="M3.600 1.800 13.800 12 3.600 22.200c-.4-.2-.6-.6-.6-1.100V2.900c0-.5.2-.9.6-1.100z"/><path fill="#34A853" d="M3.600 1.800c.4-.2.8-.2 1.200 0l12.100 7L13.800 12z"/><path fill="#EA4335" d="M3.600 22.200 13.800 12l3.100 3.200-12.100 7c-.4.200-.8.200-1.200 0z"/><path fill="#FBBC04" d="m16.900 8.800 3.500 2c.9.500.9 1.900 0 2.400l-3.500 2-3.100-3.200z"/></svg>Google Play</a>
+        </div>
+      </div>
     </div>
   </main>
 
@@ -170,11 +180,24 @@
              "Встанови Suu на телефон", "Відскануй код камерою телефона — Suu відкриється в App Store або Google Play.",
              "На головну"],
         fr: ["On t'emmène vers Suu…", "Si rien ne se passe, utilise l'un des liens ci-dessous.",
-             "Installe Suu sur ton téléphone", "Scanne ce code avec l'appareil photo de ton téléphone : Suu s'ouvre dans l'App Store ou sur Google Play.",
+             "Installe Suu sur ton téléphone", "Scanne ce code avec l'appareil photo de ton téléphone : Suu s'ouvre dans l'App Store ou sur Google Play.",
              "Retour à l'accueil"],
         es: ["Te llevamos a Suu…", "Si no pasa nada, usa uno de los enlaces de abajo.",
              "Descarga Suu en tu móvil", "Escanea este código con la cámara del móvil: Suu se abre en la App Store o en Google Play.",
              "Volver al inicio"]
+      };
+
+      // Sahnedeki dostların sözleri (adlar ana sayfayla aynı: content/home/<dil>.json → play)
+      var PETS = {
+        tr: {"say": ["Selam! Telefonunun kamerasını aç.", "Şimdi kamerayı bu kareye tut!", "Uygulamada görüşürüz!"], "love": "Mırr… Bunu çok sevdim!", "hug": "Hayvanı sev", "cat": "Pati", "dog": "Badem", "sound": "Ses"},
+        en: {"say": ["Hi! Open your phone's camera.", "Now point it at this square!", "See you in the app!"], "love": "Aww… I loved that!", "hug": "Stroke the pet", "cat": "Mittens", "dog": "Peanut", "sound": "Sound"},
+        ar: {"say": ["أهلًا! افتح كاميرا هاتفك.", "والآن وجّهها نحو هذا المربع!", "نراك في التطبيق!"], "love": "آه… أحببت ذلك كثيرًا!", "hug": "داعب الحيوان", "cat": "مشمش", "dog": "لوز", "sound": "الصوت"},
+        ru: {"say": ["Привет! Открой камеру телефона.", "Теперь наведи её на этот квадрат!", "Увидимся в приложении!"], "love": "Ммм… Мне очень понравилось!", "hug": "Погладить питомца", "cat": "Мурка", "dog": "Шарик", "sound": "Звук"},
+        de: {"say": ["Hallo! Öffne deine Handykamera.", "Jetzt halte sie auf dieses Quadrat!", "Bis gleich in der App!"], "love": "Hach… Das hat mir gefallen!", "hug": "Tier streicheln", "cat": "Mieze", "dog": "Bello", "sound": "Ton"},
+        it: {"say": ["Ciao! Apri la fotocamera del telefono.", "Ora inquadra questo quadrato!", "Ci vediamo nell'app!"], "love": "Che bello… Mi è piaciuto tanto!", "hug": "Accarezza l’animale", "cat": "Micio", "dog": "Fido", "sound": "Suono"},
+        uk: {"say": ["Привіт! Відкрий камеру телефона.", "Тепер наведи її на цей квадрат!", "Побачимось у застосунку!"], "love": "Мрр… Мені дуже сподобалося!", "hug": "Погладити улюбленця", "cat": "Мурка", "dog": "Шарик", "sound": "Звук"},
+        fr: {"say": ["Salut ! Ouvre l'appareil photo de ton téléphone.", "Maintenant, vise ce carré !", "À tout de suite dans l'appli !"], "love": "Oh… J'ai adoré ça !", "hug": "Caresser l'animal", "cat": "Minou", "dog": "Cacahuète", "sound": "Son"},
+        es: {"say": ["¡Hola! Abre la cámara de tu móvil.", "¡Ahora apunta a este cuadrado!", "¡Nos vemos en la app!"], "love": "Ay… ¡Me encantó!", "hug": "Acariciar a la mascota", "cat": "Michi", "dog": "Cacahuete", "sound": "Sonido"}
       };
 
       var params = new URLSearchParams(location.search);
@@ -233,12 +256,28 @@
       } else {
         document.getElementById("d-title").textContent = T[lang][2];
         document.getElementById("d-text").textContent = T[lang][3];
-        document.getElementById("d-back").textContent = T[lang][4];
+        document.getElementById("d-back-text").textContent = T[lang][4];
         document.getElementById("d-back").href = webUrl;
         document.getElementById("d-ios").href = appStoreUrl;
         document.getElementById("d-android").href = playStoreUrl;
         document.title = "Suu — " + T[lang][2];
+        document.getElementById("d-sound").setAttribute("aria-label", PETS[lang].sound);
+        ["cat", "dog"].forEach(function (k) {
+          document.getElementById("hug-" + k).setAttribute("aria-label", PETS[lang].hug + ": " + PETS[lang][k]);
+        });
         document.body.className = "is-desktop";
+        // Yazı tipi ve canlandırma yalnız burada istenir; telefonlar beklemeden mağazaya geçer.
+        window.SUU_APP = PETS[lang];
+        var font = document.createElement("link");
+        font.rel = "stylesheet";
+        font.href = "https://fonts.googleapis.com/css2?family=Nunito:wght@700..900" + (lang === "ar" ? "&family=Noto+Sans+Arabic:wght@700..800" : "") + "&display=swap";
+        document.head.appendChild(font);
+        ["suu-pet.js?v=1", "suu-pals.js?v=1", "suu-app.js?v=1"].forEach(function (f) {
+          var js = document.createElement("script");
+          js.src = "/assets/js/" + f;
+          js.async = false;
+          document.head.appendChild(js);
+        });
       }
     })();
   </script>

@@ -28,7 +28,9 @@
       "view": "Görüntüle",
       "close": "Kapat",
       "lastUpdated": "Son güncelleme",
-      "transparencyNote": "Dekontlar herkese açık; tutar yerine hedefe ilerleme paylaşılır."
+      "transparencyNote": "Dekontlar herkese açık; tutar yerine hedefe ilerleme paylaşılır.",
+      "petSay": "Damla damla bir kuyuya!",
+      "pull": "Kovayı çek"
     },
     "en": {
       "fabLabel": "Donation Tracker",
@@ -43,7 +45,9 @@
       "view": "View",
       "close": "Close",
       "lastUpdated": "Last updated",
-      "transparencyNote": "Receipts are public; we share progress toward the goal, not amounts."
+      "transparencyNote": "Receipts are public; we share progress toward the goal, not amounts.",
+      "petSay": "Drop by drop, a well!",
+      "pull": "Pull up the bucket"
     },
     "ru": {
       "fabLabel": "Трекер пожертвований",
@@ -58,7 +62,9 @@
       "view": "Открыть",
       "close": "Закрыть",
       "lastUpdated": "Обновлено",
-      "transparencyNote": "Квитанции открыты; мы показываем прогресс к цели, а не суммы."
+      "transparencyNote": "Квитанции открыты; мы показываем прогресс к цели, а не суммы.",
+      "petSay": "По капле к колодцу!",
+      "pull": "Поднять ведро"
     },
     "ar": {
       "fabLabel": "تتبع التبرعات",
@@ -73,7 +79,9 @@
       "view": "عرض",
       "close": "إغلاق",
       "lastUpdated": "آخر تحديث",
-      "transparencyNote": "الإيصالات متاحة للجميع؛ نعرض نسبة التقدّم نحو الهدف بدل المبالغ."
+      "transparencyNote": "الإيصالات متاحة للجميع؛ نعرض نسبة التقدّم نحو الهدف بدل المبالغ.",
+      "petSay": "قطرة بعد قطرة نصل إلى بئر!",
+      "pull": "ارفع الدلو"
     },
     "de": {
       "fabLabel": "Spenden-Tracker",
@@ -88,7 +96,9 @@
       "view": "Ansehen",
       "close": "Schließen",
       "lastUpdated": "Zuletzt aktualisiert",
-      "transparencyNote": "Belege sind öffentlich; wir zeigen den Fortschritt zum Ziel statt Beträge."
+      "transparencyNote": "Belege sind öffentlich; wir zeigen den Fortschritt zum Ziel statt Beträge.",
+      "petSay": "Tropfen für Tropfen!",
+      "pull": "Eimer hochziehen"
     },
     "it": {
       "fabLabel": "Tracker donazioni",
@@ -103,7 +113,9 @@
       "view": "Vedi",
       "close": "Chiudi",
       "lastUpdated": "Ultimo aggiornamento",
-      "transparencyNote": "Le ricevute sono pubbliche; mostriamo l'avanzamento verso l'obiettivo, non gli importi."
+      "transparencyNote": "Le ricevute sono pubbliche; mostriamo l'avanzamento verso l'obiettivo, non gli importi.",
+      "petSay": "Goccia dopo goccia, un pozzo!",
+      "pull": "Tira su il secchio"
     },
     "hi": {
       "fabLabel": "दान ट्रैकर",
@@ -118,7 +130,60 @@
       "view": "देखें",
       "close": "बंद करें",
       "lastUpdated": "अंतिम अपडेट",
-      "transparencyNote": "रसीदें सार्वजनिक हैं; हम राशि के बजाय लक्ष्य की प्रगति दिखाते हैं।"
+      "transparencyNote": "रसीदें सार्वजनिक हैं; हम राशि के बजाय लक्ष्य की प्रगति दिखाते हैं।",
+      "petSay": "बूँद-बूँद से एक कुआँ!",
+      "pull": "बाल्टी खींचें"
+    },
+    "uk": {
+      "fabLabel": "Трекер пожертв",
+      "title": "Пожертва на криницю",
+      "subtitle": "2% доходу від Premium ідуть на криниці з чистою водою в Африці.",
+      "progressLabel": "Прогрес до мети",
+      "goalNote": "100% = одна криниця в Африці",
+      "shareLabel": "внесок у мету",
+      "receiptsBtn": "Квитанції",
+      "receiptsTitle": "Квитанції",
+      "noReceipts": "Квитанцій ще немає. Перша пожертва з’явиться тут.",
+      "view": "Відкрити",
+      "close": "Закрити",
+      "lastUpdated": "Оновлено",
+      "transparencyNote": "Квитанції відкриті; ми показуємо прогрес до мети, а не суми.",
+      "petSay": "По краплі до криниці!",
+      "pull": "Підняти відро"
+    },
+    "fr": {
+      "fabLabel": "Suivi des dons",
+      "title": "Don pour un puits d'eau",
+      "subtitle": "2 % des revenus Premium financent des puits d'eau potable en Afrique.",
+      "progressLabel": "Progression vers l'objectif",
+      "goalNote": "100 % = un puits d'eau en Afrique",
+      "shareLabel": "part de l'objectif",
+      "receiptsBtn": "Reçus de dons",
+      "receiptsTitle": "Reçus",
+      "noReceipts": "Pas encore de reçu. Le premier don apparaîtra ici.",
+      "view": "Voir",
+      "close": "Fermer",
+      "lastUpdated": "Dernière mise à jour",
+      "transparencyNote": "Les reçus sont publics ; nous montrons la progression vers l'objectif, pas les montants.",
+      "petSay": "Goutte à goutte, un puits !",
+      "pull": "Remonter le seau"
+    },
+    "es": {
+      "fabLabel": "Seguimiento de donaciones",
+      "title": "Donación para un pozo",
+      "subtitle": "El 2 % de los ingresos de Premium se destina a pozos de agua potable en África.",
+      "progressLabel": "Progreso hacia el objetivo",
+      "goalNote": "100 % = un pozo de agua en África",
+      "shareLabel": "parte del objetivo",
+      "receiptsBtn": "Recibos de donaciones",
+      "receiptsTitle": "Recibos",
+      "noReceipts": "Todavía no hay recibos. La primera donación aparecerá aquí.",
+      "view": "Ver",
+      "close": "Cerrar",
+      "lastUpdated": "Última actualización",
+      "transparencyNote": "Los recibos son públicos; mostramos el progreso hacia el objetivo, no los importes.",
+      "petSay": "¡Gota a gota, un pozo!",
+      "pull": "Subir el cubo"
     }
   }
 }

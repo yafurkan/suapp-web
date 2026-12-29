@@ -1,5 +1,5 @@
 /* Suu — Donation Tracker Widget
- * Floating glassmorphism FAB + panel with a liquid-glass progress capsule.
+ * Floating FAB + panel in the home page's style: sky, hills, a well, two pets.
  * Vanilla CSS, no libraries. Auto-flips to left in RTL (Arabic) pages.
  */
 
@@ -11,8 +11,15 @@
   --suu-dw-glass-border: rgba(255, 255, 255, 0.6);
   --suu-dw-shadow: 0 8px 32px rgba(46, 111, 184, 0.18);
   --suu-dw-shadow-lg: 0 16px 48px rgba(46, 111, 184, 0.25);
-  --suu-dw-text: #1a3a5c;
-  --suu-dw-text-muted: #5a7a9a;
+  --suu-dw-text: #12203A;
+  --suu-dw-text-muted: #4C5B75;
+  --suu-dw-page: #fff;
+  --suu-dw-sky-a: #8CC9FF;
+  --suu-dw-sky-b: #E6F5FF;
+  --suu-dw-hill: #B9E6C9;
+  --suu-dw-grass: #6CC98A;
+  --suu-dw-cloud: #fff;
+  --suu-dw-track: rgba(47, 123, 246, 0.24);
 }
 
 /* === FAB (Floating Action Button) ============================= */
@@ -64,6 +71,15 @@
   height: 32px;
   filter: drop-shadow(0 2px 4px rgba(46, 111, 184, 0.3));
 }
+/* The pet replaces the drop once it is drawn */
+.suu-dw-fab-pet { display: none; width: 46px; height: 46px; border-radius: 50%; background: linear-gradient(#9AD0FF, #DDF1FF); }
+.suu-dw-has-pet .suu-dw-fab-drop { display: none; }
+.suu-dw-has-pet .suu-dw-fab-pet { display: block; }
+#suu-donation-fab.suu-dw-has-pet { padding: 0 6px; }
+#suu-donation-fab.suu-dw-has-pet .suu-dw-fab-text { padding-inline-end: 0; }
+#suu-donation-fab.suu-dw-has-pet.suu-dw-fab-wide .suu-dw-fab-text,
+#suu-donation-fab.suu-dw-has-pet:hover .suu-dw-fab-text,
+#suu-donation-fab.suu-dw-has-pet:focus-visible .suu-dw-fab-text { margin-right: 12px; }
 /* Heart badge — charity, stated without a currency symbol */
 .suu-dw-fab-badge {
   position: absolute;
@@ -131,11 +147,11 @@ html[lang="ar"] .suu-dw-fab-text {
   right: 24px;
   width: 340px;
   max-width: calc(100vw - 32px);
-  background: var(--suu-dw-glass-bg);
-  backdrop-filter: blur(24px) saturate(180%);
-  -webkit-backdrop-filter: blur(24px) saturate(180%);
-  border: 1.5px solid var(--suu-dw-glass-border);
-  border-radius: 24px;
+  /* Taller than a short window? It scrolls inside instead of leaving the screen. */
+  max-height: calc(100vh - 116px);
+  background: var(--suu-dw-page);
+  border: 0;
+  border-radius: 30px;
   box-shadow: var(--suu-dw-shadow-lg);
   z-index: 9997;
   opacity: 0;
@@ -143,8 +159,8 @@ html[lang="ar"] .suu-dw-fab-text {
   transform-origin: bottom right;
   pointer-events: none;
   transition: opacity 0.25s ease, transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
-  overflow: hidden;
-  font-family: inherit;
+  overflow: hidden auto;
+  font-family: Nunito, var(--font-sans, system-ui), "Noto Sans Arabic", "Noto Sans Devanagari", sans-serif;
   color: var(--suu-dw-text);
 }
 #suu-donation-panel.suu-dw-open {
@@ -160,7 +176,8 @@ html[lang="ar"] #suu-donation-panel {
 }
 
 .suu-dw-header {
-  padding: 18px 20px 12px;
+  background: var(--suu-dw-sky-a);
+  padding: 18px 18px 8px 20px;
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
@@ -168,23 +185,24 @@ html[lang="ar"] #suu-donation-panel {
 }
 .suu-dw-header-text { flex: 1; min-width: 0; }
 .suu-dw-title {
-  font-size: 16px;
-  font-weight: 700;
-  margin: 0 0 4px;
+  font-size: 19px;
+  font-weight: 900;
+  margin: 0 0 3px;
   color: var(--suu-dw-text);
   line-height: 1.3;
 }
 .suu-dw-subtitle {
-  font-size: 12px;
-  color: var(--suu-dw-text-muted);
-  line-height: 1.45;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--suu-dw-text);
+  line-height: 1.4;
   margin: 0;
 }
 .suu-dw-close {
-  background: rgba(0, 0, 0, 0.05);
+  background: rgba(255, 255, 255, 0.75);
   border: none;
-  width: 28px;
-  height: 28px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
   cursor: pointer;
   color: var(--suu-dw-text);
@@ -198,141 +216,84 @@ html[lang="ar"] #suu-donation-panel {
   padding: 0;
   font-family: inherit;
 }
-.suu-dw-close:hover { background: rgba(0, 0, 0, 0.1); }
+.suu-dw-close:hover { background: #fff; }
 
-/* === Liquid-glass progress ===================================== */
-/* Replaced the wooden bucket (2026-09-18): a frosted capsule whose liquid
-   slides in on open, with a flowing highlight and a specular sweep. */
-.suu-dw-progress-wrap {
-  padding: 6px 20px 18px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-.suu-dw-percent {
-  font-size: 40px;
-  font-weight: 800;
-  color: var(--suu-dw-text);
-  letter-spacing: -1.6px;
-  line-height: 1.05;
-  font-variant-numeric: tabular-nums;
-  font-feature-settings: "tnum";
-  margin-bottom: 12px;
-}
-.suu-dw-capsule {
+/* === The well scene ============================================ */
+.suu-dw-scene {
   position: relative;
-  width: 100%;
-  /* Slim on purpose: a tall capsule turns a small fill into a floating blob
-     instead of the start of a bar. */
-  height: 16px;
-  border-radius: 999px;
+  height: 186px;
+  margin-top: -1px;
   overflow: hidden;
   isolation: isolate;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.6) 0%, rgba(223, 238, 255, 0.4) 100%);
-  border: 1px solid rgba(255, 255, 255, 0.75);
-  box-shadow:
-    inset 0 1px 1px rgba(255, 255, 255, 0.95),
-    inset 0 -2px 4px rgba(46, 111, 184, 0.10),
-    0 6px 18px rgba(46, 111, 184, 0.14);
-  backdrop-filter: blur(12px) saturate(170%);
-  -webkit-backdrop-filter: blur(12px) saturate(170%);
+  background: linear-gradient(var(--suu-dw-sky-a), var(--suu-dw-sky-b) 78%);
 }
-.suu-dw-liquid {
+#suu-donation-panel .suu-dw-scene > svg,
+.suu-dw-stage { position: absolute; display: block; max-width: none; }
+.suu-dw-hills { inset-inline: 0; bottom: 22px; width: 100%; height: 88px; fill: var(--suu-dw-hill); }
+.suu-dw-grass { inset-inline: 0; bottom: 0; width: 100%; height: 38px; fill: var(--suu-dw-grass); }
+.suu-dw-arc { left: 50%; bottom: 24px; height: 144px; width: 269px; transform: translateX(-50%); overflow: visible; fill: none; stroke-width: 17; opacity: 0.55; }
+.suu-dw-stage { inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.suu-dw-sun { position: absolute; top: 10px; right: 22px; width: 30px; height: 30px; border-radius: 50%; background: radial-gradient(circle at 36% 32%, #FFF6C9, #FFD54F 62%, #FFC12E); box-shadow: 0 0 0 6px rgba(255, 236, 160, 0.35); }
+.suu-dw-cloud { position: absolute; top: 30px; left: -8px; width: 58px; height: 16px; border-radius: 99px; background: var(--suu-dw-cloud); opacity: 0.9; animation: suu-dw-drift 14s ease-in-out infinite alternate; }
+.suu-dw-cloud::before { content: ""; position: absolute; left: 14px; bottom: 5px; width: 25px; height: 25px; border-radius: 50%; background: inherit; }
+.suu-dw-cloud-2 { top: 58px; left: auto; right: -4px; scale: 0.75; animation-duration: 18s; }
+@keyframes suu-dw-drift { to { transform: translateX(16px); } }
+.suu-dw-tap { position: absolute; bottom: 14px; left: 50%; width: 92px; height: 108px; margin-left: -46px; padding: 0; border: 0; border-radius: 26px; background: none; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.suu-dw-tap[data-tap="cat"] { transform: translateX(calc(-1 * min(33cqw, 115px))); }
+.suu-dw-tap[data-tap="dog"] { transform: translateX(min(33cqw, 115px)); }
+.suu-dw-scene { container-type: inline-size; }
+.suu-dw-tap:focus-visible { outline: 3px solid #2F7BF6; outline-offset: -3px; }
+.suu-dw-say {
   position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  width: 0;
-  /* Visual floor: below ~5% the capsule would look untouched. The exact
-     figure is always spelled out in the number above, so this only keeps
-     the bar legible — it never stands in for the value. */
-  min-width: 22px;
-  border-radius: 999px;
-  background: linear-gradient(115deg,
-    var(--suu-dw-blue-light) 0%,
-    var(--suu-dw-blue) 55%,
-    var(--suu-dw-blue-dark) 100%);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.45),
-    0 1px 8px rgba(46, 111, 184, 0.35);
-  transition: width 1.4s cubic-bezier(0.22, 1, 0.36, 1);
-  overflow: hidden;
+  left: 50%;
+  top: 4px;
+  margin: 0;
+  padding: 6px 13px;
+  width: max-content;
+  max-width: 230px;
+  transform: translateX(-50%);
+  border-radius: 16px;
+  background: #fff;
+  color: #12203A;
+  font-size: 13.5px;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
+  box-shadow: 0 6px 18px -6px rgba(20, 50, 110, 0.35);
 }
-#suu-donation-panel[dir="rtl"] .suu-dw-liquid {
-  left: auto;
-  right: 0;
-}
-/* Slow highlight drifting through the liquid — reads as flow, not as loading */
-.suu-dw-liquid-flow {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  left: 0;
-  width: 55%;
-  background: linear-gradient(100deg,
-    rgba(255, 255, 255, 0) 0%,
-    rgba(255, 255, 255, 0.38) 50%,
-    rgba(255, 255, 255, 0) 100%);
-  animation: suu-dw-flow 3.8s ease-in-out infinite;
-}
-/* Soft glow riding the leading edge, like the meniscus of a real liquid */
-.suu-dw-meniscus {
-  position: absolute;
-  top: 0;
-  bottom: 0;
-  right: 0;
-  width: 8px;
-  background: linear-gradient(90deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.7) 100%);
-  animation: suu-dw-breathe 2.8s ease-in-out infinite;
-}
-#suu-donation-panel[dir="rtl"] .suu-dw-meniscus {
-  right: auto;
-  left: 0;
-  transform: scaleX(-1);
-}
-/* Specular sweep across the whole capsule */
-.suu-dw-sheen {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  background: linear-gradient(105deg,
-    rgba(255, 255, 255, 0) 38%,
-    rgba(255, 255, 255, 0.5) 50%,
-    rgba(255, 255, 255, 0) 62%);
-  transform: translateX(-110%);
-  animation: suu-dw-sheen 5.6s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-}
+.suu-dw-say[hidden] { display: none; }
+.suu-dw-say.suu-dw-pop { animation: suu-dw-pop 0.45s cubic-bezier(0.2, 1.5, 0.4, 1); }
+@keyframes suu-dw-pop { from { transform: translateX(-50%) scale(0.7); opacity: 0.2; } }
 
-@keyframes suu-dw-flow {
-  0%   { transform: translateX(-70%); }
-  100% { transform: translateX(200%); }
-}
-@keyframes suu-dw-breathe {
-  0%, 100% { opacity: 0.55; }
-  50%      { opacity: 1; }
-}
-@keyframes suu-dw-sheen {
-  0%        { transform: translateX(-110%); }
-  55%, 100% { transform: translateX(110%); }
-}
-/* Percent-only progress: label on top, what 100% means underneath.
+/* Percent-only progress: the number beside what 100% means.
    No money figures anywhere in this widget (2026-09-18). */
 .suu-dw-progress-row {
   display: flex;
-  flex-direction: column;
   align-items: center;
-  gap: 1px;
-  font-size: 11px;
-  line-height: 1.35;
+  justify-content: center;
+  gap: 14px;
+  padding: 14px 20px 10px;
   color: var(--suu-dw-text-muted);
-  margin-top: 12px;
-  text-align: center;
+  font-size: 13px;
+  line-height: 1.35;
+}
+.suu-dw-percent {
+  font-size: 42px;
+  font-weight: 900;
+  color: #1D63E8;
+  letter-spacing: -1.5px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
 }
 .suu-dw-progress-row strong {
+  display: block;
   color: var(--suu-dw-text);
-  font-weight: 700;
-  font-size: 13px;
+  font-weight: 800;
+  font-size: 15px;
 }
+
+.suu-dw-bar { height: 18px; margin: 0 20px 16px; border-radius: 99px; background: var(--suu-dw-track); overflow: hidden; }
+.suu-dw-bar i { display: block; width: 0; min-width: 18px; height: 100%; border-radius: 99px; background: linear-gradient(#6DB0FF, #2F7BF6); box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.45); transition: width 1.4s cubic-bezier(0.22, 1, 0.36, 1); }
 
 /* === Actions =================================================== */
 .suu-dw-actions {
@@ -343,31 +304,28 @@ html[lang="ar"] #suu-donation-panel {
 }
 .suu-dw-btn {
   width: 100%;
-  background: var(--suu-dw-blue);
+  min-height: 46px;
+  background: linear-gradient(#4B8BFF, #2563EB);
+  box-shadow: 0 4px 0 #1A46AE, inset 0 1.5px 0 rgba(255, 255, 255, 0.4);
   color: white;
   border: none;
-  border-radius: 12px;
-  padding: 11px 14px;
-  font-size: 13px;
-  font-weight: 600;
+  border-radius: 17px;
+  padding: 10px 14px;
+  font-size: 15px;
+  font-weight: 900;
   cursor: pointer;
-  transition: background 0.15s, transform 0.1s;
+  transition: filter 0.15s, transform 0.1s, box-shadow 0.1s;
   font-family: inherit;
   display: flex;
   align-items: center;
   justify-content: center;
   gap: 6px;
 }
-.suu-dw-btn:hover { background: var(--suu-dw-blue-dark); }
-.suu-dw-btn:active { transform: scale(0.98); }
-.suu-dw-btn.suu-dw-btn-secondary {
-  background: rgba(74, 144, 217, 0.1);
-  color: var(--suu-dw-blue-dark);
-}
-.suu-dw-btn.suu-dw-btn-secondary:hover { background: rgba(74, 144, 217, 0.2); }
+.suu-dw-btn:hover { filter: brightness(1.06); }
+.suu-dw-btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #1A46AE; }
 
 .suu-dw-footer {
-  font-size: 10.5px;
+  font-size: 11.5px;
   color: var(--suu-dw-text-muted);
   text-align: center;
   padding: 0 20px 14px;
@@ -378,7 +336,7 @@ html[lang="ar"] #suu-donation-panel {
 /* === Receipts view ============================================= */
 .suu-dw-receipts {
   display: none;
-  padding: 8px 20px 18px;
+  padding: 14px 20px 18px;
   max-height: 320px;
   overflow-y: auto;
 }
@@ -481,6 +439,13 @@ html[lang="ar"] .suu-dw-receipt-share {
  * Play butonları, ~72px yüksek, bottom:0, z-index:9999) görünüyor.
  * FAB'i bu barın üstüne çıkarmak için bottom değerini artırıyoruz.
  */
+@media (max-height: 640px) {
+  .suu-dw-scene { height: 150px; }
+  .suu-dw-arc { height: 112px; width: 209px; }
+  .suu-dw-tap { height: 88px; width: 76px; margin-left: -38px; }
+  .suu-dw-tap[data-tap="cat"] { transform: translateX(-93px); }
+  .suu-dw-tap[data-tap="dog"] { transform: translateX(93px); }
+}
 @media (max-width: 768px) {
   #suu-donation-fab {
     bottom: calc(88px + env(safe-area-inset-bottom, 0px));
@@ -495,12 +460,13 @@ html[lang="ar"] .suu-dw-receipt-share {
   html[dir="rtl"] #suu-donation-fab,
   html[lang="ar"] #suu-donation-fab {
     right: auto;
-    left: 14px;
+    left: 14px !important; /* suu.css 24px yazıyor; dar ekranda panel sağdan taşmasın */
   }
   #suu-donation-fab .suu-dw-fab-drop {
     width: 24px;
     height: 28px;
   }
+  .suu-dw-fab-pet { width: 42px; height: 42px; }
   .suu-dw-fab-badge {
     width: 17px;
     height: 17px;
@@ -518,10 +484,12 @@ html[lang="ar"] .suu-dw-receipt-share {
     bottom: calc(156px + env(safe-area-inset-bottom, 0px));
     right: 12px;
     width: calc(100vw - 24px);
+    max-width: 420px;
+    max-height: calc(100vh - 168px - env(safe-area-inset-bottom, 0px));
   }
   html[dir="rtl"] #suu-donation-panel,
   html[lang="ar"] #suu-donation-panel {
-    left: 12px;
+    left: 12px !important;
     right: auto;
   }
 }
@@ -530,97 +498,35 @@ html[lang="ar"] .suu-dw-receipt-share {
 @media (prefers-reduced-motion: reduce) {
   #suu-donation-fab { animation: none; }
   .suu-dw-fab-text { transition: none; }
-  .suu-dw-liquid { transition: none; }
-  .suu-dw-liquid-flow,
-  .suu-dw-meniscus,
-  .suu-dw-sheen { animation: none; }
-  .suu-dw-sheen { opacity: 0; }
+  .suu-dw-bar i { transition: none; }
+  .suu-dw-cloud,
+  .suu-dw-say.suu-dw-pop { animation: none; }
 }
 
 /* === Dark mode ================================================ */
 /* Sistem koyuysa ve sayfada açık tema seçilmemişse (assets/js/theme.js),
-   ya da koyu tema elle seçilmişse. :where() özgüllüğü değiştirmez —
-   kurallar eskisi gibi sıradan seçicilerle yarışır. */
+   ya da koyu tema elle seçilmişse. İki blok aynıdır. */
 @media (prefers-color-scheme: dark) {
-  :where(:root:not([data-theme="light"])) #suu-donation-panel {
-    background: rgba(26, 38, 56, 0.92);
-    color: #e8f2ff;
-    border-color: rgba(255, 255, 255, 0.1);
-  }
-  :where(:root:not([data-theme="light"])) #suu-donation-fab {
-    background: linear-gradient(135deg, #2a3a52 0%, #1a2638 100%);
-  }
-  :where(:root:not([data-theme="light"])) .suu-dw-fab-text { color: #e8f2ff; }
-  :where(:root:not([data-theme="light"])) .suu-dw-fab-badge { background: #0f1926; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45); }
-  :where(:root:not([data-theme="light"])) .suu-dw-title { color: #e8f2ff; }
-  :where(:root:not([data-theme="light"])) .suu-dw-subtitle,
-  :where(:root:not([data-theme="light"])) .suu-dw-progress-row,
-  :where(:root:not([data-theme="light"])) .suu-dw-receipt-date { color: #9ab4d4; }
-  :where(:root:not([data-theme="light"])) .suu-dw-progress-row strong,
-  :where(:root:not([data-theme="light"])) .suu-dw-receipts-title,
-  :where(:root:not([data-theme="light"])) .suu-dw-receipt-charity { color: #e8f2ff; }
-  :where(:root:not([data-theme="light"])) .suu-dw-receipt-share { color: var(--suu-dw-blue-light); }
-  :where(:root:not([data-theme="light"])) .suu-dw-percent { color: #f2f8ff; }
-  :where(:root:not([data-theme="light"])) .suu-dw-capsule {
-    background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(111, 179, 255, 0.10) 100%);
-    border-color: rgba(255, 255, 255, 0.16);
-    box-shadow:
-      inset 0 1px 0 rgba(255, 255, 255, 0.22),
-      inset 0 -2px 6px rgba(0, 0, 0, 0.25),
-      0 6px 20px rgba(0, 0, 0, 0.35);
-  }
-  :where(:root:not([data-theme="light"])) .suu-dw-sheen {
-    background: linear-gradient(105deg,
-      rgba(255, 255, 255, 0) 38%,
-      rgba(255, 255, 255, 0.22) 50%,
-      rgba(255, 255, 255, 0) 62%);
-  }
-  :where(:root:not([data-theme="light"])) .suu-dw-close { background: rgba(255, 255, 255, 0.08); color: #e8f2ff; }
-  :where(:root:not([data-theme="light"])) .suu-dw-close:hover { background: rgba(255, 255, 255, 0.15); }
-  :where(:root:not([data-theme="light"])) .suu-dw-receipt-item { background: rgba(111, 179, 255, 0.1); }
-  :where(:root:not([data-theme="light"])) .suu-dw-btn.suu-dw-btn-secondary {
-    background: rgba(111, 179, 255, 0.15);
-    color: var(--suu-dw-blue-light);
-  }
+  :root:not([data-theme="light"]) { --suu-dw-text: #F2F6FF; --suu-dw-text-muted: #A9B8D3; --suu-dw-page: #17223F; --suu-dw-glass-border: rgba(255, 255, 255, 0.1); --suu-dw-blue-dark: #9CCBFF;
+    --suu-dw-sky-a: #1B2559; --suu-dw-sky-b: #434A9C; --suu-dw-hill: #23396B; --suu-dw-grass: #1F5B52; --suu-dw-cloud: #5B62B4; --suu-dw-track: rgba(140, 180, 255, 0.24); }
+  :root:not([data-theme="light"]) #suu-donation-fab { background: linear-gradient(135deg, #2a3a52 0%, #1a2638 100%); }
+  :root:not([data-theme="light"]) .suu-dw-fab-pet { background: linear-gradient(#2B3380, #4A4E9E); }
+  :root:not([data-theme="light"]) .suu-dw-fab-badge { background: #0f1926; }
+  :root:not([data-theme="light"]) .suu-dw-percent { color: #8CC0FF; }
+  :root:not([data-theme="light"]) .suu-dw-sun { background: radial-gradient(circle at 34% 34%, #FFFDF0, #F1E7C4 70%); box-shadow: 0 0 0 6px rgba(255, 250, 220, 0.12); }
+  :root:not([data-theme="light"]) .suu-dw-close { background: rgba(255, 255, 255, 0.14); }
+  :root:not([data-theme="light"]) .suu-dw-close:hover { background: rgba(255, 255, 255, 0.24); }
+  :root:not([data-theme="light"]) .suu-dw-receipt-item { background: rgba(111, 179, 255, 0.1); }
+  :root:not([data-theme="light"]) .suu-dw-receipt-link { background: #2563EB; }
 }
-
-:where(:root[data-theme="dark"]) #suu-donation-panel {
-  background: rgba(26, 38, 56, 0.92);
-  color: #e8f2ff;
-  border-color: rgba(255, 255, 255, 0.1);
-}
-:where(:root[data-theme="dark"]) #suu-donation-fab {
-  background: linear-gradient(135deg, #2a3a52 0%, #1a2638 100%);
-}
-:where(:root[data-theme="dark"]) .suu-dw-fab-text { color: #e8f2ff; }
-:where(:root[data-theme="dark"]) .suu-dw-fab-badge { background: #0f1926; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45); }
-:where(:root[data-theme="dark"]) .suu-dw-title { color: #e8f2ff; }
-:where(:root[data-theme="dark"]) .suu-dw-subtitle,
-:where(:root[data-theme="dark"]) .suu-dw-progress-row,
-:where(:root[data-theme="dark"]) .suu-dw-receipt-date { color: #9ab4d4; }
-:where(:root[data-theme="dark"]) .suu-dw-progress-row strong,
-:where(:root[data-theme="dark"]) .suu-dw-receipts-title,
-:where(:root[data-theme="dark"]) .suu-dw-receipt-charity { color: #e8f2ff; }
-:where(:root[data-theme="dark"]) .suu-dw-receipt-share { color: var(--suu-dw-blue-light); }
-:where(:root[data-theme="dark"]) .suu-dw-percent { color: #f2f8ff; }
-:where(:root[data-theme="dark"]) .suu-dw-capsule {
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(111, 179, 255, 0.10) 100%);
-  border-color: rgba(255, 255, 255, 0.16);
-  box-shadow:
-    inset 0 1px 0 rgba(255, 255, 255, 0.22),
-    inset 0 -2px 6px rgba(0, 0, 0, 0.25),
-    0 6px 20px rgba(0, 0, 0, 0.35);
-}
-:where(:root[data-theme="dark"]) .suu-dw-sheen {
-  background: linear-gradient(105deg,
-    rgba(255, 255, 255, 0) 38%,
-    rgba(255, 255, 255, 0.22) 50%,
-    rgba(255, 255, 255, 0) 62%);
-}
-:where(:root[data-theme="dark"]) .suu-dw-close { background: rgba(255, 255, 255, 0.08); color: #e8f2ff; }
-:where(:root[data-theme="dark"]) .suu-dw-close:hover { background: rgba(255, 255, 255, 0.15); }
-:where(:root[data-theme="dark"]) .suu-dw-receipt-item { background: rgba(111, 179, 255, 0.1); }
-:where(:root[data-theme="dark"]) .suu-dw-btn.suu-dw-btn-secondary {
-  background: rgba(111, 179, 255, 0.15);
-  color: var(--suu-dw-blue-light);
-}
+:root[data-theme="dark"] { --suu-dw-text: #F2F6FF; --suu-dw-text-muted: #A9B8D3; --suu-dw-page: #17223F; --suu-dw-glass-border: rgba(255, 255, 255, 0.1); --suu-dw-blue-dark: #9CCBFF;
+    --suu-dw-sky-a: #1B2559; --suu-dw-sky-b: #434A9C; --suu-dw-hill: #23396B; --suu-dw-grass: #1F5B52; --suu-dw-cloud: #5B62B4; --suu-dw-track: rgba(140, 180, 255, 0.24); }
+:root[data-theme="dark"] #suu-donation-fab { background: linear-gradient(135deg, #2a3a52 0%, #1a2638 100%); }
+:root[data-theme="dark"] .suu-dw-fab-pet { background: linear-gradient(#2B3380, #4A4E9E); }
+:root[data-theme="dark"] .suu-dw-fab-badge { background: #0f1926; }
+:root[data-theme="dark"] .suu-dw-percent { color: #8CC0FF; }
+:root[data-theme="dark"] .suu-dw-sun { background: radial-gradient(circle at 34% 34%, #FFFDF0, #F1E7C4 70%); box-shadow: 0 0 0 6px rgba(255, 250, 220, 0.12); }
+:root[data-theme="dark"] .suu-dw-close { background: rgba(255, 255, 255, 0.14); }
+:root[data-theme="dark"] .suu-dw-close:hover { background: rgba(255, 255, 255, 0.24); }
+:root[data-theme="dark"] .suu-dw-receipt-item { background: rgba(111, 179, 255, 0.1); }
+:root[data-theme="dark"] .suu-dw-receipt-link { background: #2563EB; }
