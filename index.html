@@ -2,14 +2,11 @@
 <html lang="tr">
 <head>
     <meta charset="UTF-8">
-    <!-- Hero intro (assets/js/suu-intro.js): başlık, animasyon oynayana kadar gizli kalır — flash önlenir.
-         Animasyon katmanı sabit #fff çiziyor; açık temada etiket/sayaç/yollar görünsün diye metin rengine bağlanır. -->
-    <style>.suu-pending #hero-title{opacity:0}.hero__copy{position:relative}.hero__copy>div[aria-hidden="true"]{color:var(--text)!important}.hero__copy>div[aria-hidden="true"]>svg>path[stroke-opacity=".16"]{stroke:currentColor}</style>
-    <script>
-      try{ if(!sessionStorage.getItem('suu-hero-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('suu-pending'); }catch(e){}
-    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+
+    <!-- Açılış: oturumda bir kez oynar (assets/js/suu-hello.js); hareketi azalt açıksa hiç görünmez. -->
+    <script>try{if(!sessionStorage.getItem('suu-hello')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash){document.documentElement.classList.add('hello');sessionStorage.setItem('suu-hello','1')}}catch(e){}</script>
 
     <!-- ÜRETİLMİŞ DOSYA — elle düzenlemeyin.
          Kaynak: content/home/tr.json + content/home/_template.html.j2
@@ -61,6 +58,8 @@
     <meta property="og:locale:alternate" content="it_IT">
     <meta property="og:locale:alternate" content="hi_IN">
     <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="es_ES">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
@@ -84,7 +83,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/donation-widget.css?v=6">
     <link rel="stylesheet" href="/assets/css/suu.css?v=6">
-    <link rel="stylesheet" href="/assets/css/suu-scroll.css?v=6">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/suu-home.css?v=3">
+    <link rel="preload" as="image" href="/assets/home/shots/tr-home.webp" fetchpriority="high">
 
     <!-- Yapılandırılmış veri — kaynak: content/suu-facts.json -->
     <script type="application/ld+json">
@@ -95,9 +96,6 @@
       "@type": "Organization",
       "@id": "https://suuapp.com/#organization",
       "name": "Suu",
-      "alternateName": ["Suu App", "Suu Takip", "suuapp.com"],
-      "description": "Suu; su takibi, fotoğraftan kalori sayımı ve GPS'li egzersiz takibini yapay zekâyla tek uygulamada birleştiren bağımsız bir mobil uygulama geliştiricisidir.",
-      "disambiguatingDescription": "Suu, iOS ve Android için bir mobil sağlık uygulamasıdır; adı Türkçedeki \"su\" kelimesinden gelir. Bir üniversite veya eğitim kurumu değildir ve Southern Utah University (SUU) ile hiçbir bağı yoktur.",
       "url": "https://suuapp.com",
       "logo": {
         "@type": "ImageObject",
@@ -179,7 +177,6 @@
       ],
       "@id": "https://suuapp.com/#suuapp-ios",
       "name": "Suu – Su Takibi, Kalori Sayacı ve Egzersiz Takibi",
-      "disambiguatingDescription": "Su, kalori ve egzersiz takibi yapan bir mobil sağlık uygulaması. Southern Utah University'nin SUU adlı öğrenci uygulamasından farklı, bağımsız bir uygulamadır.",
       "alternateName": "Suu",
       "operatingSystem": "iOS 15.0+",
       "applicationCategory": "HealthApplication",
@@ -193,7 +190,9 @@
         "de",
         "it",
         "ru",
-        "hi"
+        "hi",
+        "fr",
+        "es"
       ],
       "author": {
         "@id": "https://suuapp.com/#furkan"
@@ -273,7 +272,7 @@
         {
           "@type": "PropertyValue",
           "name": "languages",
-          "value": "7"
+          "value": "9"
         },
         {
           "@type": "PropertyValue",
@@ -294,7 +293,6 @@
       ],
       "@id": "https://suuapp.com/#suuapp-android",
       "name": "Suu — Calorie, Water \u0026 Fitness",
-      "disambiguatingDescription": "Su, kalori ve egzersiz takibi yapan bir mobil sağlık uygulaması. Southern Utah University'nin SUU adlı öğrenci uygulamasından farklı, bağımsız bir uygulamadır.",
       "alternateName": [
         "Suu – Kalori, Su ve Fitness",
         "Suu"
@@ -311,7 +309,9 @@
         "de",
         "it",
         "ru",
-        "hi"
+        "hi",
+        "fr",
+        "es"
       ],
       "author": {
         "@id": "https://suuapp.com/#furkan"
@@ -375,7 +375,7 @@
         {
           "@type": "PropertyValue",
           "name": "languages",
-          "value": "7"
+          "value": "9"
         },
         {
           "@type": "PropertyValue",
@@ -401,7 +401,7 @@
         }
       ],
       "inLanguage": "tr",
-      "dateModified": "2026-10-03",
+      "dateModified": "2026-12-18",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://suuapp.com/assets/og-image.png"
@@ -500,13 +500,18 @@
 
     <script src="/assets/js/analytics.js" defer></script>
     <script src="/assets/js/special-days.js" defer></script>
-    <script src="/assets/js/screenshots.js?v=8" defer></script>
     <script src="/assets/js/water-calc.js" defer></script>
     <script src="/lang-switcher.js?v=3" defer></script>
     <script src="/assets/js/theme.js?v=1" defer></script>
     <script src="/donation-widget.js?v=6" defer></script>
 </head>
-<body>
+<body class="home">
+
+<div id="hello">
+    <i class="hello__drop" aria-hidden="true"></i>
+    <canvas aria-hidden="true"></canvas>
+    <button type="button" class="hello__skip">Atla</button>
+</div>
 
 <a class="skip-link" href="#main">İçeriğe geç</a>
 
@@ -518,6 +523,18 @@
     <symbol id="i-chat" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c-5.5 0-10 3.6-10 8 0 2.5 1.4 4.7 3.6 6.2L4.4 21l4.5-2.2c1 .2 2 .4 3.1.4 5.5 0 10-3.6 10-8s-4.5-8.7-10-8.7z"/></symbol>
     <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M17.56 12.3c-.03-3.06 2.5-4.53 2.61-4.6-1.42-2.08-3.63-2.37-4.42-2.4-1.88-.19-3.67 1.11-4.63 1.11-.95 0-2.42-1.08-3.98-1.05-2.05.03-3.94 1.19-4.99 3.03-2.13 3.69-.54 9.15 1.53 12.14 1.01 1.46 2.21 3.1 3.79 3.04 1.52-.06 2.09-.98 3.93-.98 1.83 0 2.36.98 3.97.95 1.64-.03 2.68-1.49 3.68-2.96 1.16-1.7 1.64-3.35 1.67-3.43-.04-.02-3.2-1.23-3.23-4.87M14.5 3.7c.84-1.02 1.4-2.43 1.25-3.84-1.21.05-2.67.81-3.53 1.82-.77.9-1.45 2.34-1.27 3.72 1.35.1 2.72-.69 3.55-1.7"/></symbol>
     <symbol id="i-gplay" viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#34A853" d="M3.6 1.8c.4-.2.8-.2 1.2 0l12.1 7L13.8 12z"/><path fill="#EA4335" d="M3.6 22.2 13.8 12l3.1 3.2-12.1 7c-.4.2-.8.2-1.2 0z"/><path fill="#FBBC04" d="m16.9 8.8 3.5 2c.9.5.9 1.9 0 2.4l-3.5 2-3.1-3.2z"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6" cy="10.5" rx="2" ry="2.7"/><ellipse cx="9.8" cy="6.2" rx="2.1" ry="2.9"/><ellipse cx="14.2" cy="6.2" rx="2.1" ry="2.9"/><ellipse cx="18" cy="10.5" rx="2" ry="2.7"/><path d="M12 11c-2.6 0-5.4 3.2-5.4 5.9 0 1.8 1.3 2.8 2.9 2.8 1 0 1.6-.4 2.5-.4s1.500.4 2.500.4c1.600 0 2.900-1 2.900-2.800C17.400 14.200 14.600 11 12 11z"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v1.500h3.500V8a4.500 4.500 0 0 1-4 4.470A5.500 5.500 0 0 1 13.300 15v2.500H16a1 1 0 0 1 1 1V21H7v-2.500a1 1 0 0 1 1-1h2.700V15a5.500 5.500 0 0 1-3.200-2.530A4.500 4.500 0 0 1 3.500 8V4.500H7zm0 3.500H5.500V8c0 1 .6 1.900 1.500 2.300zm10 0v3.800c.9-.4 1.500-1.300 1.500-2.300V6.500z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a2.500 2.500 0 0 1 2.500 2.500v15A2.500 2.500 0 0 1 17 22H7a2.500 2.500 0 0 1-2.500-2.500v-15A2.500 2.500 0 0 1 7 2zm5 4.200L8 10.300l1.400 1.400 1.600-1.600v5.400h2v-5.400l1.600 1.600 1.400-1.400z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.500S3 15.300 3 9.100A4.900 4.900 0 0 1 12 6.300a4.900 4.900 0 0 1 9 2.800c0 6.200-9 11.400-9 11.400z"/></symbol>
+    <symbol id="i-meal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M7.500 3v18M4.500 3v4.500a3 3 0 0 0 6 0V3M17 21v-7.500M17 13.500c-2 0-2.800-1.500-2.800-4.800S15.300 3 17 3z"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V6.500a3.500 3.500 0 0 1 6.700-1.400M8.500 8.500a4 4 0 0 1 7-3.200z"/><path d="M12.500 12v.01M16 10v.01M19 13v.01M15.500 15v.01M12.500 18v.01M18.500 18v.01" stroke-width="2.800"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.500 6c4 2.500 4 9.500 0 12M18.500 6c-4 2.500-4 9.500 0 12"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M8.500 3.500 3 6.500l2 5 2.500-1V20.500h9V10.500l2.500 1 2-5-5.500-3a3.600 3.600 0 0 1-7 0z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+    <symbol id="i-again" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.500-5.800M4 4v4.500h4.500"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h3.500l5 4v-13l-5 4z" fill="currentColor"/><path class="snd-on" d="M16 9a4.200 4.200 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/><path class="snd-off" d="m16.500 9.500 5 5m0-5-5 5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
 </svg>
 
@@ -529,14 +546,14 @@
         </a>
         <ul class="nav__links" id="navLinks">
             <li><a href="#pillars">Özellikler</a></li>
-            <li><a href="#ekranlar">Ekranlar</a></li>
-            <li><a href="#karsilastirma">Karşılaştırma</a></li>
+            <li><a href="#pet">Evcil hayvan</a></li>
+            <li><a href="#oyunlar">Oyunlar</a></li>
             <li><a href="#fiyat">Fiyatlandırma</a></li>
             <li><a href="blog.html">Blog</a></li>
             <li><a href="#sss">SSS</a></li>
         </ul>
         <div class="nav__actions">
-            <a href="/app?src=nav" class="btn btn--primary" data-cta="nav" style="min-height:40px;padding:var(--sp-2) var(--sp-5);font-size:var(--fs-sm)">Ücretsiz İndir</a>
+            <a href="/app?src=nav" class="btn btn--primary" data-cta="nav">Ücretsiz İndir</a>
         </div>
         <button class="nav__toggle" id="navToggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
             <svg width="24" height="24" aria-hidden="true"><use href="#i-menu"></use></svg>
@@ -544,20 +561,19 @@
     </div>
 </nav>
 
-<main id="main">
-
-<!-- HERO -->
-<section class="hero" data-cta="hero">
-    <div class="container hero__grid">
-        <div class="hero__copy">
-            <h1 class="hero__title" id="hero-title">Egzersiz, Kalori ve Su — <span class="accent" data-text="Birbirine Bağlı Tek Fitness Sistemi">Birbirine Bağlı Tek Fitness Sistemi</span></h1>
-            <p class="hero__lead">Suu antrenmanını, öğünlerini ve suyunu tek yerde birleştirir: GPS&#39;le kaydettiğin her antrenman su hedefini yükseltir, fotoğrafını çektiğin her öğün kalorisini ve sindirim için gereken suyu ekler. 50&#39;ye yakın aktivite, 91 içecek, tek uygulama.</p>
-            
+<main id="main"><!-- GİRİŞ: üç halka, telefon, Pati ve Badem -->
+<section class="hero sky" data-cta="hero" id="giris">
+    <i class="sky__stars" aria-hidden="true"></i><i class="sky__orb" aria-hidden="true"></i>
+    <i class="cloud cloud--1" aria-hidden="true"></i><i class="cloud cloud--2" aria-hidden="true"></i><i class="cloud cloud--3" aria-hidden="true"></i>
+    <div class="container hero__top">
+        <h1 class="hero__title" id="hero-title">Su iç, iyi beslen, hareket et. <span class="accent">Dostun da seninle büyüsün.</span></h1>
+        <p class="hero__lead">Su, kalori ve egzersiz takibi tek uygulamada. Suyunu ekle, öğününün fotoğrafını çek, koşunu kaydet; sen hedeflerini tutturdukça Pati ile Badem de büyüsün.</p>
+        
 <div class="btn-row">
     <a href="/app?src=hero" class="btn-store" aria-label="App Store&#39;dan indir">
         <span class="btn-store__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-apple"></use></svg></span>
         <span class="btn-store__label">
-            <span class="btn-store__small">İndir —</span>
+            <span class="btn-store__small">Ücretsiz indir</span>
             <span class="btn-store__big">App Store</span>
         </span>
     </a>
@@ -571,44 +587,95 @@
             </svg>
         </span>
         <span class="btn-store__label">
-            <span class="btn-store__small">İndir —</span>
+            <span class="btn-store__small">Ücretsiz indir</span>
             <span class="btn-store__big">Google Play</span>
         </span>
     </a>
 </div>
-            <p class="small text-subtle" style="margin-block-start:var(--sp-4)">Ücretsiz indir · Premium <strong>7 gün ücretsiz</strong> denenebilir</p>
-            <div class="trust-row">
-                <span class="trust-row__item">Google Play ve App Store’da yayında</span>
-                <span class="trust-row__item">Apple Health &amp; Health Connect</span>
-                <span class="trust-row__item">9 dil</span>
-                <span class="trust-row__item">2024&#39;ten beri yayında</span>
+        <p class="hero__note">Ücretsiz indir · Premium <strong>7 gün ücretsiz</strong> denenebilir</p>
+    </div>
+    <div class="scene" id="scene">
+        <svg class="scene__hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="h1" d="M0 150C180 40 380 40 560 130s360 90 540 10 260-70 340-30v190H0z"/><path class="h2" d="M0 210c200-90 420-70 640-10s500 60 800-50v150H0z"/></svg>
+        <svg class="scene__rings" viewBox="0 0 1000 520" aria-hidden="true">
+            <g fill="none" stroke-width="62" stroke-linecap="round">
+                <path class="trk r1" d="M45 485a455 455 0 0 1 910 0"/><path class="trk r2" d="M121 485a379 379 0 0 1 758 0"/><path class="trk r3" d="M197 485a303 303 0 0 1 606 0"/>
+                <path class="val r1" data-ring="water" pathLength="100" d="M45 485a455 455 0 0 1 910 0"/><path class="val r2" data-ring="meal" pathLength="100" d="M121 485a379 379 0 0 1 758 0"/><path class="val r3" data-ring="move" pathLength="100" d="M197 485a303 303 0 0 1 606 0"/>
+            </g>
+        </svg>
+        <div class="scene__phone">
+            <span class="ph ph--light"><img src="/assets/home/shots/tr-home.webp" width="640" height="1216" fetchpriority="high" alt="Suu ana ekranı: günlük su, kalori ve egzersiz özeti"></span>
+            <span class="ph ph--dark" aria-hidden="true"><img src="/assets/home/shots/tr-dark.webp" width="640" height="1216" loading="lazy" alt=""></span>
+        </div>
+        <svg class="scene__grass" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C240 8 480 0 720 0s480 8 720 46v214H0z"/><path class="g2" d="M0 120c260-40 480-50 720-50s460 10 720 50v140H0z"/></svg>
+        <canvas class="scene__pets" id="scenePets" aria-hidden="true"></canvas>
+        <button type="button" class="scene__pet scene__pet--cat" data-hug="cat" aria-label="Hayvanı sev: Pati"></button>
+        <button type="button" class="scene__pet scene__pet--dog" data-hug="dog" aria-label="Hayvanı sev: Badem"></button>
+        <p class="say scene__say" id="sceneSay" aria-live="polite">Selam! Bir bardak su içelim mi?</p>
+        <div class="scene__try" id="sceneTry">
+            <p class="scene__hint">Üç dokunuşta dene</p>
+            <div class="trio" role="group" aria-label="Üç dokunuşta dene">
+                <button type="button" class="puck puck--mavi" data-do="water" aria-pressed="false"><svg width="30" height="30" aria-hidden="true"><use href="#i-water"></use></svg><span>Su iç</span><i class="puck__ok" aria-hidden="true"><svg width="16" height="16"><use href="#i-check"></use></svg></i></button>
+                <button type="button" class="puck puck--yesil" data-do="meal" aria-pressed="false"><svg width="30" height="30" aria-hidden="true"><use href="#i-meal"></use></svg><span>Besin ekle</span><i class="puck__ok" aria-hidden="true"><svg width="16" height="16"><use href="#i-check"></use></svg></i></button>
+                <button type="button" class="puck puck--pembe" data-do="move" aria-pressed="false"><svg width="30" height="30" aria-hidden="true"><use href="#i-run"></use></svg><span>Egzersiz ekle</span><i class="puck__ok" aria-hidden="true"><svg width="16" height="16"><use href="#i-check"></use></svg></i></button>
+            </div>
+            <div class="scene__tools"><button type="button" class="pill" id="sceneAgain" hidden><svg width="18" height="18" aria-hidden="true"><use href="#i-again"></use></svg>Baştan</button><button type="button" class="snd" data-sound aria-pressed="true" aria-label="Ses" title="Ses"><svg width="22" height="22" aria-hidden="true"><use href="#i-sound"></use></svg></button></div>
+        </div>
+    </div>
+</section>
+
+<!-- EVCİL HAYVAN -->
+<section class="band" id="pet">
+    <div class="container">
+        <header class="lead-in"><h2>Ona iyi bak, sana eşlik etsin</h2><p>Hemen dene: besle, yıka, sev, oyna, giydir. Uygulamada da aynen böyle.</p></header>
+        <div class="care" id="care" data-act="">
+            <div class="care__room">
+                <i class="room__window" aria-hidden="true"></i><i class="room__shelf" aria-hidden="true"></i><i class="room__floor" aria-hidden="true"></i><i class="room__rug" aria-hidden="true"></i>
+                <canvas id="careStage" role="img" aria-label="Pati / Badem"></canvas>
+                <p class="say care__say" id="careSay" aria-live="polite">Selam! Bir bardak su içelim mi?</p>
+                <button type="button" class="care__hug" id="careHug" aria-label="Hayvanı sev"></button>
+                <span class="care__name" id="careName">Pati</span>
+                <div class="care__snd"><button type="button" class="snd" data-sound aria-pressed="true" aria-label="Ses" title="Ses"><svg width="22" height="22" aria-hidden="true"><use href="#i-sound"></use></svg></button></div>
+            </div>
+            <div class="care__side">
+                <div class="who" role="group" aria-label="Dostunu seç">
+                    <button type="button" class="who__one" data-species="cat" aria-pressed="true"><canvas data-face="cat" aria-hidden="true"></canvas><span><b>Pati</b><small>Sevecen ve sessiz</small></span></button>
+                    <button type="button" class="who__one" data-species="dog" aria-pressed="false"><canvas data-face="dog" aria-hidden="true"></canvas><span><b>Badem</b><small>Enerjik ve sadık</small></span></button>
+                </div>
+                <div class="meters">
+                    <div class="meter meter--food"><span>Tokluk</span><b id="foodVal">35</b><i role="progressbar" aria-label="Tokluk" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35" id="foodBar"><u></u></i></div>
+                    <div class="meter meter--clean"><span>Temizlik</span><b id="cleanVal">30</b><i role="progressbar" aria-label="Temizlik" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" id="cleanBar"><u></u></i></div>
+                </div>
+                <div class="acts">
+                    <button type="button" class="act lip lip--seftali" data-care="feed"><svg width="28" height="28" aria-hidden="true"><use href="#i-meal"></use></svg><span>Besle</span></button>
+                    <button type="button" class="act lip lip--mavi" data-care="wash"><svg width="28" height="28" aria-hidden="true"><use href="#i-bath"></use></svg><span>Yıka</span></button>
+                    <button type="button" class="act lip lip--pembe" data-care="love"><svg width="28" height="28" aria-hidden="true"><use href="#i-heart"></use></svg><span>Sev</span></button>
+                    <button type="button" class="act lip lip--yesil" data-care="play"><svg width="28" height="28" aria-hidden="true"><use href="#i-ball"></use></svg><span>Oyna</span></button>
+                    <button type="button" class="act lip lip--mor" data-care="dress" aria-expanded="true" aria-controls="tray"><svg width="28" height="28" aria-hidden="true"><use href="#i-shirt"></use></svg><span>Giydir</span></button>
+                </div>
+                <div class="tray" id="tray">
+                    <div class="tray__tabs" role="tablist" aria-label="Gardırop">
+                        <button type="button" role="tab" id="tab-hat" aria-controls="trayItems" data-slot="hat" aria-selected="true">Şapka</button>
+                        <button type="button" role="tab" id="tab-glasses" aria-controls="trayItems" data-slot="glasses" aria-selected="false" tabindex="-1">Gözlük</button>
+                        <button type="button" role="tab" id="tab-collar" aria-controls="trayItems" data-slot="collar" aria-selected="false" tabindex="-1">Aksesuar</button>
+                        <button type="button" role="tab" id="tab-top" aria-controls="trayItems" data-slot="top" aria-selected="false" tabindex="-1">Kıyafet</button>
+                        <button type="button" role="tab" id="tab-color" aria-controls="trayItems" data-slot="color" aria-selected="false" tabindex="-1">Renk</button>
+                    </div>
+                    <div class="tray__items" id="trayItems" role="tabpanel" aria-labelledby="tab-hat"></div>
+                </div>
+                <p class="care__note">Renk değiştirmek ve bazı özel parçalar uygulamada Premium’a dahildir.</p>
             </div>
         </div>
-        <div class="hero__media">
-            <div class="devsw" data-device data-face="ios">
-                <div class="devsw__stage">
-                    <div class="devsw__face">
-                        <div class="phone phone--lg">
-                            <img src="/assets/screenshots/ios/tr/ana-ekran.webp"
-                                 data-screen="ana-ekran" data-platform="ios"
-                                 width="585" height="1266" fetchpriority="high"
-                                 alt="iOS — Suu ana ekranı: günlük su, kalori ve egzersiz özeti">
-                            <div class="phone__tour" data-tour aria-hidden="true"></div>
-                        </div>
-                    </div>
-                    <div class="devsw__face devsw__face--back"><div class="phone phone--lg phone--punch">
-                            <img src="/assets/screenshots/android/tr/ana-ekran.webp"
-                                 data-screen="ana-ekran" data-platform="android"
-                                 width="720" height="1640" fetchpriority="low" decoding="async"
-                                 alt="Android — Suu ana ekranı: günlük su, kalori ve egzersiz özeti">
-                        </div>
-                    </div>
-                </div>
-                <div class="devsw__tabs" role="group" aria-label="Platform seçimi">
-                    <button type="button" class="devsw__tab is-on" data-platform="ios" aria-pressed="true">
-                        <svg width="15" height="15" aria-hidden="true"><use href="#i-apple"></use></svg>iOS
-                    </button>
-                    <button type="button" class="devsw__tab" data-platform="android" aria-pressed="false">Android</button>
+
+        <div class="grow">
+            <div class="grow__text"><h3>Yavru başlar, bilge olur</h3><p>Hedeflerini tutturdukça büyür. Çubuğu kaydır, değişimini izle.</p></div>
+            <canvas class="grow__stage" id="growStage" role="img" aria-label="Yavru başlar, bilge olur"></canvas>
+            <div class="grow__ctrl">
+                <input type="range" id="growRange" min="0" max="3" step="0.01" value="1" aria-label="Yavru başlar, bilge olur" aria-valuetext="Genç">
+                <div class="grow__marks">
+                    <button type="button" data-stage="0" aria-pressed="false"><b>Yavru</b><small>Yeni doğdu</small></button>
+                    <button type="button" data-stage="1" aria-pressed="true"><b>Genç</b><small>Büyüyor</small></button>
+                    <button type="button" data-stage="2" aria-pressed="false"><b>Yetişkin</b><small>Sağlıklı</small></button>
+                    <button type="button" data-stage="3" aria-pressed="false"><b>Bilge</b><small>Uzun yolculuk</small></button>
                 </div>
             </div>
         </div>
@@ -616,107 +683,140 @@
 </section>
 
 <!-- ÜÇ SÜTUN -->
-<section class="section section--subtle" id="pillars">
+<section class="band band--soft" id="pillars">
     <div class="container">
-        <div class="section-head">
-            <h2>Üç ayrı uygulama değil, birbirini besleyen tek sistem</h2>
-            <p>Çoğu uygulama su, kalori ve egzersizi ayrı sekmelerde tutar. Suu&#39;da bunlar birbirini günceller.</p>
-        </div>
-    </div>
-
-        <div class="suu-features">
-        <div class="suu-scroller">
-            <div class="suu-sticky">
-                <div class="suu-row">
-                    <div class="suu-steps">
-                        <article class="suu-step is-active" style="--c:var(--pillar-water);--ib:var(--pillar-water-soft)">
-                            <div class="suu-bar"></div>
-                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-water"></use></svg></span><h3>Su Takibi</h3></div>
-                            <div class="suu-body"><p><strong>91 içecek</strong> — kahve, çay, soda, meyve suyu, süt, enerji içecekleri. Her birinin sıvı dengene gerçek katkısı hesaplanır.</p><a href="#su-hedefi">Akıllı su hedefi nasıl çalışıyor <span class="arrow" aria-hidden="true">→</span></a></div>
-                        </article>
-                        <article class="suu-step" style="--c:var(--pillar-calories);--ib:var(--pillar-calories-soft)">
-                            <div class="suu-bar"></div>
-                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-flame"></use></svg></span><h3>Kalori ve Beslenme</h3></div>
-                            <div class="suu-body"><p>Yemeğin <strong>fotoğrafını çek</strong> — Suu AI kalori, protein, karbonhidrat ve yağı çıkarsın, makrolarını otomatik oluştursun.</p></div>
-                        </article>
-                        <article class="suu-step" style="--c:var(--pillar-exercise);--ib:var(--pillar-exercise-soft)">
-                            <div class="suu-bar"></div>
-                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-run"></use></svg></span><h3>Egzersiz Takibi</h3></div>
-                            <div class="suu-body"><p><strong>GPS ile canlı kayıt</strong> — koşu, yürüyüş, bisiklet. Rotan haritada çizilir, her egzersiz su hedefini otomatik yükseltir.</p></div>
-                        </article>
-                        <div class="suu-dots" aria-hidden="true"><i class="is-active" style="--c:var(--pillar-water)"></i><i style="--c:var(--pillar-calories)"></i><i style="--c:var(--pillar-exercise)"></i></div>
-                    </div>
-                    <div class="suu-phone-wrap">
-                        <div class="suu-glow"></div>
-                        <div class="suu-chip" data-step="0" data-j="0" data-x="-38%" data-y="30%" style="--c:var(--pillar-water)" aria-hidden="true"><b></b>+200 ml su</div>
-                        <div class="suu-chip" data-step="0" data-j="1" data-x="62%" data-y="62%" style="--c:var(--pillar-water)" aria-hidden="true"><b></b>Günlük hedef 2.800 ml</div>
-                        <div class="suu-chip" data-step="1" data-j="0" data-x="-40%" data-y="14%" style="--c:var(--pillar-calories)" aria-hidden="true"><b></b>📸 Tek fotoğraf</div>
-                        <div class="suu-chip" data-step="1" data-j="1" data-x="62%" data-y="40%" style="--c:var(--pillar-calories)" aria-hidden="true"><b></b>709 kcal · makrolar hazır</div>
-                        <div class="suu-chip" data-step="2" data-j="0" data-x="-34%" data-y="40%" style="--c:var(--pillar-exercise)" aria-hidden="true"><b></b>5,2 km koşu</div>
-                        <div class="suu-chip" data-step="2" data-j="1" data-x="60%" data-y="70%" style="--c:var(--pillar-exercise)" aria-hidden="true"><b></b>Su hedefi +350 ml</div>
-                        <div class="suu-phone">
-                            <div class="suu-screen">
-                                <img class="suu-shot is-active" src="/assets/scroll/tr/suu-su.webp" width="800" height="1734" alt="Suu ana ekranı: günlük su hedefi 2.800 ml, beslenme ve egzersiz halkaları" data-scroll="0" decoding="async">
-                                <img class="suu-shot" src="/assets/scroll/tr/suu-kalori.webp" width="800" height="1734" alt="Suu kalori ve makro özeti: kalori, karbonhidrat, protein ve yağ hedefleri" data-scroll="14" loading="lazy" decoding="async">
-                                <img class="suu-shot" src="/assets/scroll/tr/suu-egzersiz.webp" width="800" height="1734" alt="Suu egzersiz ekranı: GPS haritası üzerinde yürüyüş kaydı başlatma" data-scroll="0" loading="lazy" decoding="async">
-                                <div class="suu-cam" aria-hidden="true">
-                                    <img class="suu-cam-img" src="/assets/scroll/suu-kamera-menu.webp" width="800" height="1640" alt="" loading="lazy" decoding="async">
-                                    <div class="suu-cam-top"></div>
-                                    <div class="suu-cam-bar"><div class="suu-cam-btn">✕</div><div class="suu-cam-pill"><i></i>Suu AI · Kalori tarayıcı</div><div class="suu-cam-btn">⚡</div></div>
-                                    <div class="suu-frame"><span></span><span></span><span></span><span></span><div class="suu-scan"></div></div>
-                                    <div class="suu-tag" data-tag="1" style="left:92px;top:190px">🍕 Pepperoni pizza <em>%97</em></div>
-                                    <div class="suu-tag" data-tag="2" style="left:62px">🥤 Kola · 330 ml <em>%94</em></div>
-                                    <div class="suu-shutter"><div></div></div>
-                                    <div class="suu-sheet">
-                                        <div class="suu-sheet-h"><span>Tespit edilen öğün</span><strong>709 kcal</strong></div>
-                                        <div class="suu-rows"><div><span>🍕 Pepperoni pizza · 2 dilim</span><b>570</b></div><div><span>🥤 Kola · 330 ml</span><b>139</b></div></div>
-                                        <div class="suu-macro"><div style="flex:24;background:#fb7185"></div><div style="flex:86;background:#fbbf24"></div><div style="flex:26;background:#a78bfa"></div></div>
-                                        <div class="suu-macro-l"><span>Protein 24 g</span><span>Karb 86 g</span><span>Yağ 26 g</span></div>
-                                        <div class="suu-add">Öğüne ekle</div>
-                                    </div>
-                                </div>
-                                <div class="suu-island"></div>
-                            </div>
-                        </div>
+        <header class="lead-in"><h2>Üç ayrı uygulama değil, birbirini besleyen tek sistem</h2><p>Çoğu uygulama su, kalori ve egzersizi ayrı sekmelerde tutar. Suu&#39;da bunlar birbirini günceller.</p></header>
+        <div class="bento">
+            <article class="tile tile--mavi" id="waterTile">
+                <div class="tile__text"><h3>Su Takibi</h3><p><strong>91 içecek</strong> — kahve, çay, soda, meyve suyu, süt, enerji içecekleri. Her birinin sıvı dengene gerçek katkısı hesaplanır.</p><a class="more" href="#su-hedefi">Akıllı su hedefi nasıl çalışıyor</a></div>
+                <div class="tank" aria-hidden="true"><div class="tank__water" id="tankWater"><svg viewBox="0 0 800 40" preserveAspectRatio="none"><path d="M0 20c50-20 100-20 200 0s150 20 200 0 100-20 200 0 150 20 200 0v20H0z"/></svg></div><canvas id="tankPet"></canvas></div>
+                <div class="tank__bar"><p class="tank__num"><b id="tankNow">1.680</b> <span>/ <span id="tankGoal">2.650</span> ml</span></p><button type="button" class="lip lip--mavi" id="tankAdd">+200 ml su</button></div>
+            </article>
+            <article class="tile tile--yesil" id="scan" data-step="0">
+                <div class="tile__text"><h3>Kalori ve Beslenme</h3><p>Yemeğin <strong>fotoğrafını çek</strong> — Suu AI kalori, protein, karbonhidrat ve yağı çıkarsın, makrolarını otomatik oluştursun.</p></div>
+                <div class="scan">
+                    <div class="scan__photo"><img src="/assets/home/plate.webp" width="534" height="635" alt="Izgara et, Patates püresi, Brokolini" loading="lazy" decoding="async"><i class="scan__line" aria-hidden="true"></i></div>
+                    <div class="scan__card">
+                        <p class="scan__state"><span class="is-busy">Tabağını inceliyoruz</span><span class="is-done">Hazır!</span></p>
+                        <ol class="scan__list"><li>Izgara et</li><li>Patates püresi</li><li>Brokolini</li></ol>
+                        <p class="scan__kcal"><b id="scanKcal">695</b> kcal</p>
+                        <dl class="scan__macro"><div style="--c:#F8AE12;--v:.32"><dt>Karb</dt><dd>32 g</dd></div><div style="--c:#F43F75;--v:.58"><dt>Protein</dt><dd>58 g</dd></div><div style="--c:#6D4BF0;--v:.37"><dt>Yağ</dt><dd>37 g</dd></div></dl>
+                        <button type="button" class="lip lip--yesil" id="scanAgain">Tekrar tara</button>
                     </div>
                 </div>
-            </div>
+            </article>
+            <article class="tile tile--gece" id="runTile">
+                <div class="tile__text"><h3>Egzersiz Takibi</h3><p><strong>GPS ile canlı kayıt</strong> — koşu, yürüyüş, bisiklet. Rotan haritada çizilir, her egzersiz su hedefini otomatik yükseltir.</p>
+                    <ul class="chips"><li>5,2 km koşu</li><li>Su hedefi +350 ml</li></ul></div>
+                <canvas class="run__track" id="runTrack" aria-hidden="true"></canvas>
+                <div class="run__phone"><span class="ph"><img src="/assets/home/shots/tr-work.webp" width="640" height="1391" alt="Suu egzersiz ekranı: GPS haritası üzerinde yürüyüş kaydı başlatma" loading="lazy" decoding="async"></span></div>
+            </article>
         </div>
-        </div>
+        <div class="answer-box"><p><strong>Kısa cevap:</strong> Suu, su takibi, fotoğraftan kalori analizi ve GPS&#39;li egzersiz takibini tek uygulamada birleştiren bir sağlık uygulamasıdır. Farkı, bu üçünün birbirine bağlı çalışması: GPS ile kaydedip haritada gördüğün koşu günlük su hedefini yükseltir, yediğin öğünün protein ve sodyum içeriği sindirim için gereken ek suyu belirler, içtiğin kahvenin gerçek hidrasyon katkısı hesaba katılır. iOS ve Android&#39;de ücretsiz, 9 dilde kullanılabilir.</p></div>
+    </div>
+</section>
+
+<!-- OYUNLAR -->
+<section class="band" id="oyunlar">
     <div class="container">
-        <div class="answer-box" style="margin-block-start:var(--sp-10)">
-            <p><strong>Kısa cevap:</strong> Suu, su takibi, fotoğraftan kalori analizi ve GPS&#39;li egzersiz takibini tek uygulamada birleştiren bir sağlık uygulamasıdır. Farkı, bu üçünün birbirine bağlı çalışması: GPS ile kaydedip haritada gördüğün koşu günlük su hedefini yükseltir, yediğin öğünün protein ve sodyum içeriği sindirim için gereken ek suyu belirler, içtiğin kahvenin gerçek hidrasyon katkısı hesaba katılır. iOS ve Android&#39;de ücretsiz, 9 dilde kullanılabilir.</p>
+        <header class="lead-in lead-in--row"><div><h2>Altı oyun, hepsi burada oynanıyor</h2><p>Uygulamadaki oyunların aynısı. Orada oynadıkça damla kazanır, damlalarla dostunu giydirirsin.</p></div><button type="button" class="snd" data-sound aria-pressed="true" aria-label="Ses" title="Ses"><svg width="22" height="22" aria-hidden="true"><use href="#i-sound"></use></svg></button></header>
+        <div class="games">
+            <article class="game game--mavi">
+                <canvas class="game__cover" data-cover="merge" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Damla Birleştir</h3><p>Aynı damlaları birleştir, dev damlaya ulaş</p></div>
+                <button type="button" class="lip lip--mavi" data-game="merge" aria-label="Oyna: Damla Birleştir">Oyna</button>
+            </article>
+            <article class="game game--yesil">
+                <canvas class="game__cover" data-cover="run" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Damla Koşusu</h3><p>Kapılardan geç, su topunu büyüt</p></div>
+                <button type="button" class="lip lip--yesil" data-game="run" aria-label="Oyna: Damla Koşusu">Oyna</button>
+            </article>
+            <article class="game game--mor">
+                <canvas class="game__cover" data-cover="jump" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Bulut Zıplama</h3><p>Buluttan buluta zıpla, uzaya kadar çık</p></div>
+                <button type="button" class="lip lip--mor" data-game="jump" aria-label="Oyna: Bulut Zıplama">Oyna</button>
+            </article>
+            <article class="game game--turk">
+                <canvas class="game__cover" data-cover="catch" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Damla Yakala</h3><p>Düşen su damlalarını yakala</p></div>
+                <button type="button" class="lip lip--pembe" data-game="catch" aria-label="Oyna: Damla Yakala">Oyna</button>
+            </article>
+            <article class="game game--pembe">
+                <canvas class="game__cover" data-cover="math" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Hızlı Matematik</h3><p>Doğru cevapla, damla kazan</p></div>
+                <button type="button" class="lip lip--seftali" data-game="math" aria-label="Oyna: Hızlı Matematik">Oyna</button>
+            </article>
+            <article class="game game--sari">
+                <canvas class="game__cover" data-cover="memory" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Hafıza</h3><p>Kartları eşleştir</p></div>
+                <button type="button" class="lip lip--sari" data-game="memory" aria-label="Oyna: Hafıza">Oyna</button>
+            </article>
         </div>
     </div>
 </section>
 
 <!-- SUU AI -->
-<section class="section section--subtle" id="suu-ai">
-    <div class="container">
-        <div class="section-head">
-            <span class="eyebrow">Suu AI</span>
-            <h2>Uygulamayı konuşarak yönet</h2>
-            <p>Menülerde gezinmek yerine ne istediğini söyle.</p>
+<section class="band band--soft" id="suu-ai">
+    <div class="container ai">
+        <div class="ai__side"><h2>Uygulamayı konuşarak yönet</h2><p class="ai__sub">Menülerde gezinmek yerine ne istediğini söyle.</p><canvas class="ai__pet" id="aiPet" aria-hidden="true"></canvas></div>
+        <div class="chat">
+            <h3 class="chat__me">“2 bardak su ekle”</h3>
+            <p class="chat__suu">Su ve içecek kaydı, öğün oluşturma, egzersiz ekleme — hepsi sohbet üzerinden.</p>
+            <h3 class="chat__me">“Bugünkü beslenmemi analiz et”</h3>
+            <p class="chat__suu">Günün makro dengesini yorumlar, eksik kalan noktaları söyler.</p>
+            <h3 class="chat__me">“Su hedefimi güncelle”</h3>
+            <p class="chat__suu">Hedefler ve akıllı hatırlatıcılar da sohbetten düzenlenir.</p>
         </div>
-        <div class="cards">
-            <article class="card">
-                <div class="card__icon" style="color:var(--pillar-water)"><svg width="30" height="30" aria-hidden="true"><use href="#i-chat"></use></svg></div>
-                <h3>“2 bardak su ekle”</h3>
-                <p>Su ve içecek kaydı, öğün oluşturma, egzersiz ekleme — hepsi sohbet üzerinden.</p>
+    </div>
+</section>
+
+<!-- EKRANLAR -->
+<section class="band" id="ekranlar">
+    <div class="container">
+        <header class="lead-in lead-in--row"><div><h2>Uygulamanın bugünkü hâli</h2><p>Gerçek ekranlar, süslemesiz.</p></div><div class="arrows"><button type="button" class="snd" data-scroll="-1" aria-controls="strip" aria-label="Önceki"><svg width="22" height="22" aria-hidden="true"><use href="#i-left"></use></svg></button><button type="button" class="snd is-next" data-scroll="1" aria-controls="strip" aria-label="Sonraki"><svg width="22" height="22" aria-hidden="true"><use href="#i-left"></use></svg></button></div></header>
+    </div>
+    <div class="strip" id="strip" tabindex="0">
+        <figure class="shot shot--mavi"><figcaption>Ana ekran</figcaption><span class="ph"><img src="/assets/home/shots/tr-home.webp" width="640" height="1216" alt="Suu: Ana ekran" loading="lazy" decoding="async"></span></figure>
+        <figure class="shot shot--sari"><figcaption>Evcil Hayvanım</figcaption><span class="ph"><img src="/assets/home/shots/tr-pet.webp" width="640" height="1391" alt="Suu: Evcil Hayvanım" loading="lazy" decoding="async"></span></figure>
+        <figure class="shot shot--yesil"><figcaption>Egzersiz</figcaption><span class="ph"><img src="/assets/home/shots/tr-work.webp" width="640" height="1391" alt="Suu: Egzersiz" loading="lazy" decoding="async"></span></figure>
+        <figure class="shot shot--mor"><figcaption>Koyu</figcaption><span class="ph"><img src="/assets/home/shots/tr-dark.webp" width="640" height="1216" alt="Suu: Koyu" loading="lazy" decoding="async"></span></figure>
+    </div>
+</section>
+
+<!-- OYUNLAŞTIRMA -->
+<section class="band band--soft" id="sosyal">
+    <div class="container">
+        <header class="lead-in"><h2>Alışkanlık kurmak yalnız yapılınca zor</h2></header>
+        <div class="quad">
+            <article class="mini mini--seftali">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-paw"></use></svg>
+                <h3>Sanal evcil hayvan</h3>
+                <p>Kedi ya da köpek seç. Su, öğün ve hareket hedeflerini tutturdukça yavrudan bilgeye büyür; her gece üç yeni görev gelir.</p>
             </article>
-            <article class="card">
-                <div class="card__icon" style="color:var(--pillar-water)">🧠</div>
-                <h3>“Bugünkü beslenmemi analiz et”</h3>
-                <p>Günün makro dengesini yorumlar, eksik kalan noktaları söyler.</p>
+            <article class="mini mini--sari">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-cup"></use></svg>
+                <h3>Arkadaş ligleri</h3>
+                <p>Haftalık, 4 kişiye kadar. iOS ve Android arasında çapraz platform çalışır.</p>
             </article>
-            <article class="card">
-                <div class="card__icon" style="color:var(--pillar-water)">⚙️</div>
-                <h3>“Su hedefimi güncelle”</h3>
-                <p>Hedefler ve akıllı hatırlatıcılar da sohbetten düzenlenir.</p>
+            <article class="mini mini--mor">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-share"></use></svg>
+                <h3>Hikâye paylaşımı</h3>
+                <p>Su tüketimini, yürüyüşünü, koşunu ve başarılarını modern hikâye şablonlarıyla paylaş.</p>
+            </article>
+            <article class="mini mini--mavi">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-heart"></use></svg>
+                <h3>%2 bağış programı</h3>
+                <p>Premium gelirinin %2'si Afrika'da temiz su kuyularına aktarılır. <a href="blog/afrika-su-kuyusu-bagis-programi.html">Şeffaf rapor →</a></p>
             </article>
         </div>
     </div>
 </section>
+
+<script>window.SUU_T = {"colors": {"black": "Siyah", "brown": "Kahve", "default": "Varsay\u0131lan", "golden": "Alt\u0131n", "gray": "Gri", "white": "Beyaz"}, "games": {"again": "Tekrar oyna", "best": "En iyi", "card": "Kapal\u0131 kart", "catch": {"desc": "D\u00fc\u015fen su damlalar\u0131n\u0131 yakala", "how": "Dostunu sa\u011fa sola g\u00f6t\u00fcr. Alt\u0131n damla \u00e7ok puan, s\u00fcngerden ka\u00e7!", "title": "Damla Yakala"}, "cheer": "Harika oynad\u0131n!", "close": "Kapat", "jump": {"desc": "Buluttan buluta z\u0131pla, uzaya kadar \u00e7\u0131k", "how": "Dostun kendi z\u0131plar. Parma\u011f\u0131n\u0131 kayd\u0131r\u0131p onu bulutlara y\u00f6nlendir.", "title": "Bulut Z\u0131plama"}, "level": "B\u00f6l\u00fcm {level}", "math": {"desc": "Do\u011fru cevapla, damla kazan", "how": "Do\u011fru cevab\u0131n balonuna dokun. \u00dcst \u00fcste bilirsen puan katlan\u0131r.", "title": "H\u0131zl\u0131 Matematik"}, "memory": {"desc": "Kartlar\u0131 e\u015fle\u015ftir", "how": "E\u015f kartlar\u0131 bul. G\u00f6rd\u00fc\u011f\u00fcn kart\u0131 unutursan bir kalp gider.", "title": "Haf\u0131za"}, "merge": {"desc": "Ayn\u0131 damlalar\u0131 birle\u015ftir, dev damlaya ula\u015f", "how": "Parma\u011f\u0131n\u0131 kayd\u0131r, b\u0131rak\u0131nca damla d\u00fc\u015fer. Kavanoz ta\u015fmas\u0131n!", "title": "Damla Birle\u015ftir"}, "over": "Oyun bitti!", "paused": "Mola", "play": "Oyna", "record": "Yeni rekor! \ud83c\udfc6", "resume": "Devam et", "retry": "Az kald\u0131, bir daha deneyelim!", "run": {"desc": "Kap\u0131lardan ge\u00e7, su topunu b\u00fcy\u00fct", "how": "Sa\u011fa sola kayd\u0131r. Do\u011fru kap\u0131y\u0131 se\u00e7, b\u00f6l\u00fcm sonundaki barda\u011f\u0131 doldur.", "title": "Damla Ko\u015fusu"}, "score": "Skor", "start": "Ba\u015fla", "time": "S\u00fcre", "today": "G\u00fcn\u00fcn oyunu"}, "items": {"collar_bell": "\u00c7\u0131ng\u0131rakl\u0131 Tasma", "collar_bow": "Fiyonk", "collar_cape": "Kahraman Pelerini", "collar_medal": "Alt\u0131n Madalya", "collar_scarf": "Atk\u0131", "collar_wings": "Peri Kanad\u0131", "glasses_heart": "Kalp G\u00f6zl\u00fck", "glasses_star": "Y\u0131ld\u0131z G\u00f6zl\u00fck", "glasses_sun": "G\u00fcne\u015f G\u00f6zl\u00fc\u011f\u00fc", "hat_bunny": "Tav\u015fan Kula\u011f\u0131", "hat_chef": "A\u015f\u00e7\u0131 \u015eapkas\u0131", "hat_cowboy": "Kovboy \u015eapkas\u0131", "hat_crown": "Alt\u0131n Ta\u00e7", "hat_flower": "\u00c7i\u00e7ek", "hat_frog": "Kurba\u011fa \u015eapka", "hat_headphones": "Kulakl\u0131k", "hat_party": "Parti \u015eapkas\u0131", "hat_pirate": "Korsan \u015eapkas\u0131", "hat_santa": "Noel Baba \u015eapkas\u0131", "hat_strawberry": "\u00c7ilek \u015eapka", "hat_viking": "Viking Mi\u011fferi", "hat_wizard": "Sihirbaz \u015eapkas\u0131", "top_dino": "Dinozor Kost\u00fcm\u00fc", "top_hoodie": "Kap\u00fc\u015fonlu", "top_rainbow": "G\u00f6kku\u015fa\u011f\u0131 Kazak", "top_space": "Astronot K\u0131yafeti", "top_tutu": "Bale Elbisesi"}, "names": {"cat": "Pati", "dog": "Badem"}, "remove": "\u00c7\u0131kar", "say": {"collar": "I\u015f\u0131l \u0131\u015f\u0131l oldum!", "done": "Ba\u015fard\u0131k! Bak, b\u00fcy\u00fcd\u00fcm!", "dress": "Bug\u00fcn ne giysem?", "glasses": "Haval\u0131 m\u0131y\u0131m?", "hat": "\u015eapkam nas\u0131l durdu?", "hello": "Selam! Bir bardak su i\u00e7elim mi?", "love": "M\u0131rr\u2026 Bunu \u00e7ok sevdim!", "meal": "Mmm, \u00e7ok lezzetliydi!", "move": "Ko\u015fal\u0131m, ko\u015fal\u0131m!", "off": "Oh, hafifledim!", "play": "Bir daha at!", "top": "\u00dcst\u00fcme oldu mu?", "wash": "Oh, s\u0131cac\u0131k su!", "water": "Oh, serinledim!"}, "stages": ["Yavru", "Gen\u00e7", "Yeti\u015fkin", "Bilge"]};</script>
+<script src="/assets/js/suu-pet.js?v=1" defer></script>
+<script src="/assets/js/suu-hello.js?v=1" defer></script>
+<script src="/assets/js/suu-games.js?v=2" defer></script>
+<script src="/assets/js/suu-home.js?v=2" defer></script>
 
 <!-- SU HEDEFİ + HESAPLAYICI -->
 <section class="section section--subtle" id="su-hedefi">
@@ -797,110 +897,6 @@
     </div>
 </section>
 
-<!-- EKRAN GÖRÜNTÜLERİ -->
-<section class="section" id="ekranlar">
-    <div class="container">
-        <div class="section-head">
-            <h2>Uygulamayı keşfet</h2>
-            <p>iOS ve Android arayüzleri farklı — ikisini de görebilirsin.</p>
-        </div>
-        <div class="shots" data-shots>
-            <div style="display:flex;justify-content:center">
-                <div class="shots__tabs" role="tablist" aria-label="Platform seçimi">
-                    <button class="shots__tab" role="tab" id="tab-ios" aria-controls="shots-ios" aria-selected="true" data-platform="ios">
-                        <svg width="16" height="16" aria-hidden="true"><use href="#i-apple"></use></svg> iOS
-                    </button>
-                    <button class="shots__tab" role="tab" id="tab-android" aria-controls="shots-android" aria-selected="false" data-platform="android">Android</button>
-                </div>
-            </div>
-            <div class="shots__panel" id="shots-ios" role="tabpanel" aria-labelledby="tab-ios">
-                <div class="shots__strip">
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/ana-ekran.webp" data-screen="ana-ekran" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Ana ekran"></div>
-                        <figcaption>Ana ekran</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/kalori-foto-analiz.webp" data-screen="kalori-foto-analiz" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Fotoğrafla kalori"></div>
-                        <figcaption>Fotoğrafla kalori</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/makro-detay.webp" data-screen="makro-detay" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Makro dökümü"></div>
-                        <figcaption>Makro dökümü</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/suu-ai-sohbet.webp" data-screen="suu-ai-sohbet" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Suu AI"></div>
-                        <figcaption>Suu AI</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/kosu-detay.webp" data-screen="kosu-detay" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Koşu detayı"></div>
-                        <figcaption>Koşu detayı</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/istatistik.webp" data-screen="istatistik" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — İstatistikler"></div>
-                        <figcaption>İstatistikler</figcaption>
-                    </figure>
-                </div>
-            </div>
-            <div class="shots__panel" id="shots-android" role="tabpanel" aria-labelledby="tab-android" hidden>
-                <div class="shots__strip">
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/ana-ekran.webp" data-screen="ana-ekran" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Ana ekran"></div>
-                        <figcaption>Ana ekran</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/kalori-foto-analiz.webp" data-screen="kalori-foto-analiz" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Fotoğrafla kalori"></div>
-                        <figcaption>Fotoğrafla kalori</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/makro-detay.webp" data-screen="makro-detay" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Makro dökümü"></div>
-                        <figcaption>Makro dökümü</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/suu-ai-sohbet.webp" data-screen="suu-ai-sohbet" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Suu AI"></div>
-                        <figcaption>Suu AI</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/kosu-detay.webp" data-screen="kosu-detay" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Koşu detayı"></div>
-                        <figcaption>Koşu detayı</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/istatistik.webp" data-screen="istatistik" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — İstatistikler"></div>
-                        <figcaption>İstatistikler</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- OYUNLAŞTIRMA -->
-<section class="section section--subtle" id="sosyal">
-    <div class="container">
-        <div class="section-head"><h2>Alışkanlık kurmak yalnız yapılınca zor</h2></div>
-        <div class="cards">
-            <article class="card">
-                <div class="card__icon">🐾</div>
-                <h3>Sanal evcil hayvan</h3>
-                <p>Günlük hedeflerini tamamladıkça büyür, ödüller kazandırır.</p>
-            </article>
-            <article class="card">
-                <div class="card__icon">🏆</div>
-                <h3>Arkadaş ligleri</h3>
-                <p>Haftalık, 4 kişiye kadar. iOS ve Android arasında çapraz platform çalışır.</p>
-            </article>
-            <article class="card">
-                <div class="card__icon">📱</div>
-                <h3>Hikâye paylaşımı</h3>
-                <p>Su tüketimini, yürüyüşünü, koşunu ve başarılarını modern hikâye şablonlarıyla paylaş.</p>
-            </article>
-            <article class="card">
-                <div class="card__icon">💙</div>
-                <h3>%2 bağış programı</h3>
-                <p>Premium gelirinin %2'si Afrika'da temiz su kuyularına aktarılır. <a href="blog/afrika-su-kuyusu-bagis-programi.html">Şeffaf rapor →</a></p>
-            </article>
-        </div>
-    </div>
-</section>
 
 <!-- PLATFORM MATRİSİ -->
 <section class="section" id="platform">
@@ -910,7 +906,7 @@
             <p>Hangi özelliğin nerede çalıştığını olduğu gibi gösteriyoruz.</p>
         </div>
         <div class="table-scroll">
-            <table class="table">
+            <table class="table table--fit">
                 <caption class="sr-only">Suu özelliklerinin iOS ve Android desteği</caption>
                 <thead><tr><th scope="col">Özellik</th><th scope="col">iOS</th><th scope="col">Android</th></tr></thead>
                 <tbody>
@@ -1086,15 +1082,16 @@
 
 <!-- KAPANIŞ CTA -->
 <section class="cta-band" data-cta="kapanis">
+    <canvas class="cta-band__pets" data-duo aria-hidden="true"></canvas>
     <div class="container">
         <h2>Su, kalori ve egzersiz — bugün tek uygulamada</h2>
-        <p class="lead" style="max-width:34rem;margin-inline:auto">Ücretsiz indir, Premium&#39;u 7 gün ücretsiz dene.</p>
-        <div style="margin-block-start:var(--sp-8)">
+        <p class="lead">Ücretsiz indir, Premium&#39;u 7 gün ücretsiz dene.</p>
+        <div class="cta-band__buttons">
 <div class="btn-row btn-row--center">
     <a href="/app?src=kapanis" class="btn-store" aria-label="App Store&#39;dan indir">
         <span class="btn-store__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-apple"></use></svg></span>
         <span class="btn-store__label">
-            <span class="btn-store__small">İndir —</span>
+            <span class="btn-store__small">Ücretsiz indir</span>
             <span class="btn-store__big">App Store</span>
         </span>
     </a>
@@ -1108,7 +1105,7 @@
             </svg>
         </span>
         <span class="btn-store__label">
-            <span class="btn-store__small">İndir —</span>
+            <span class="btn-store__small">Ücretsiz indir</span>
             <span class="btn-store__big">Google Play</span>
         </span>
     </a>
@@ -1171,6 +1168,8 @@
             <a href="/hosgeldiniz-it.html" hreflang="it" lang="it">Italiano</a>
             <a href="/hosgeldiniz-hi.html" hreflang="hi" lang="hi">हिन्दी</a>
             <a href="/hosgeldiniz-uk.html" hreflang="uk" lang="uk">Українська</a>
+            <a href="/hosgeldiniz-fr.html" hreflang="fr" lang="fr">Français</a>
+            <a href="/hosgeldiniz-es.html" hreflang="es" lang="es">Español</a>
         </nav>
         <div class="footer__bottom">
             <p class="small mb-0">© 2026 Suu · Furkan Mert Fındıklı</p>
@@ -1205,16 +1204,6 @@
 })();
 </script>
 
-<script src="/assets/js/suu-phone-tour.js?v=6" defer></script>
-<script src="/assets/js/suu-scroll.js?v=5" defer></script>
 <script src="/assets/js/suu-badge.js?v=2" defer></script>
-<script src="/assets/js/suu-intro.js?v=3"></script>
-<script>
-  (function(){
-    var h = document.getElementById('hero-title');
-    if (window.SuuIntro) SuuIntro.play(h, { logo: '/assets/brand/suu-badge-128.png' });
-    document.documentElement.classList.remove('suu-pending');
-  })();
-</script>
 </body>
 </html>

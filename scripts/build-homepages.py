@@ -26,7 +26,7 @@ import json
 import sys
 from pathlib import Path
 
-from _langs import home_files, lang_names
+from _langs import home_files, lang_names, published as published_langs
 
 try:
     from jinja2 import Environment, FileSystemLoader, StrictUndefined
@@ -70,6 +70,26 @@ def shot(platform: str, lang: str, slug: str) -> str:
         if (base / code / f"{slug}.webp").exists():
             return f"/assets/screenshots/{platform}/{code}/{slug}.webp"
     return "/assets/screenshots/_placeholder.svg"
+
+
+HOME_SHOTS = ROOT / "assets" / "home" / "shots"
+
+
+def home_shot(name: str, lang: str) -> str:
+    """Ana sayfadaki güncel uygulama ekranı; o dilde yoksa İngilizcesi.
+
+    "drink" (içecek seçici) yalnız çekildiği dillerde gösterilir, başka dilin
+    ekranı araya karışmasın diye yedeği yoktur: boş dize döner.
+    """
+    for code in (lang,) if name == "drink" else (lang, "en"):
+        if (HOME_SHOTS / f"{code}-{name}.webp").exists():
+            return f"/assets/home/shots/{code}-{name}.webp"
+    return ""
+
+
+def home_shot_h(name: str) -> int:
+    """640 px genişlikteki ekran görüntüsünün yüksekliği (scripts dışı üretim)."""
+    return {"home": 1216, "dark": 1216}.get(name, 1391)
 
 
 def page_url(lang: str) -> str:
@@ -238,8 +258,12 @@ def available_langs() -> list[str]:
     return [code for code in TARGETS if (HOME / f"{code}.json").exists()]
 
 
-def hreflang_cluster() -> list[dict]:
-    return [{"code": code, "href": page_url(code)} for code in available_langs()]
+def hreflang_cluster(lang: str | None = None) -> list[dict]:
+    """Park edilmiş dil (languages.json → published: false) kümeye girmez; yalnız
+    kendi sayfasında kendine işaret eder. inject-hreflang.py ile aynı sonuç."""
+    live = set(published_langs())
+    return [{"code": code, "href": page_url(code)} for code in available_langs()
+            if code in live or code == lang]
 
 
 def footer_langs() -> list[dict]:
@@ -262,6 +286,8 @@ def main() -> int:
         autoescape=True,
     )
     env.globals["shot"] = shot
+    env.globals["home_shot"] = home_shot
+    env.globals["home_shot_h"] = home_shot_h
     template = env.get_template("_template.html.j2")
 
     built, skipped, changed = [], [], []
@@ -283,7 +309,7 @@ def main() -> int:
             locale=locale,
             url=page_url(lang),
             og_locale_alternates=[TARGETS[c][1] for c in available_langs() if c != lang],
-            hreflang=hreflang_cluster(),
+            hreflang=hreflang_cluster(lang),
             xdefault_href=next((h["href"] for h in hreflang_cluster()
                                 if h["code"] == XDEFAULT_LANG), f"{BASE}/"),
             footer_langs=footer_langs(),

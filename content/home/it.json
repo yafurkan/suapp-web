@@ -25,12 +25,12 @@
         "label": "Funzioni"
       },
       {
-        "href": "#ekranlar",
-        "label": "Schermate"
+        "href": "#pet",
+        "label": "Animale"
       },
       {
-        "href": "#karsilastirma",
-        "label": "Confronto"
+        "href": "#oyunlar",
+        "label": "Giochi"
       },
       {
         "href": "#fiyat",
@@ -47,9 +47,9 @@
     ]
   },
   "hero": {
-    "title_lead": "Allenamento, calorie e acqua —",
-    "title_accent": "un unico sistema fitness connesso",
-    "lead": "Suu riunisce allenamenti, pasti e acqua in un unico posto: ogni allenamento registrato con GPS alza il tuo obiettivo d'acqua e ogni pasto fotografato aggiunge le sue calorie e l'acqua necessaria alla digestione. Circa 50 attività, 91 bevande, un'unica app.",
+    "title_lead": "Bevi, mangia bene, muoviti.",
+    "title_accent": "Il tuo amico cresce con te.",
+    "lead": "Acqua, calorie e allenamento in un'unica app. Aggiungi l'acqua, fotografa il pasto, registra la corsa: Micio e Fido crescono quando raggiungi i tuoi obiettivi.",
     "store_small": "Scarica su",
     "aria_app_store": "Scarica su App Store",
     "aria_google_play": "Disponibile su Google Play",
@@ -232,7 +232,7 @@
       {
         "emoji": "🐾",
         "title": "Animale virtuale",
-        "body": "Cresce man mano che completi gli obiettivi giornalieri e ti fa guadagnare premi."
+        "body": "Scegli un gatto o un cane. Cresce da cucciolo ad anziano man mano che raggiungi gli obiettivi di acqua, pasti e movimento, con tre nuove missioni ogni notte."
       },
       {
         "emoji": "🏆",
@@ -812,5 +812,194 @@
       "Animale virtuale e leghe con amici",
       "Supporto accessibilità TalkBack"
     ]
+  },
+  "play": {
+    "try_it": "Provalo in tre tocchi",
+    "again": "Ricomincia",
+    "pet_head": "Prenditene cura, ti farà compagnia",
+    "pet_sub": "Provalo qui: nutrilo, lavalo, coccolalo, gioca, vestilo. Nell’app è proprio così.",
+    "pick": "Scegli il tuo amico",
+    "premium_note": "Nell’app, il cambio colore e alcuni accessori speciali fanno parte di Premium.",
+    "grow_head": "Da cucciolo a saggio",
+    "grow_sub": "Cresce quando raggiungi i tuoi obiettivi. Scorri e guardalo cambiare.",
+    "arcade_head": "Sei giochi, tutti da giocare qui",
+    "arcade_sub": "Gli stessi giochi dell’app. Lì giocando guadagni gocce e con quelle vesti il tuo amico.",
+    "meal_steak": "Bistecca alla griglia",
+    "meal_mash": "Purè di patate",
+    "meal_greens": "Broccolini",
+    "carb": "Carbo",
+    "scan_again": "Scansiona di nuovo",
+    "shots_head": "L’app com’è oggi",
+    "shots_sub": "Schermate vere, senza fotomontaggi.",
+    "shot_home": "Schermata principale",
+    "nav_pet": "Animale",
+    "prev": "Precedente",
+    "next": "Successivo",
+    "all_same": "Accarezza l’animale",
+    "names": {
+      "cat": "Micio",
+      "dog": "Fido"
+    },
+    "desc": {
+      "cat": "Calmo e affettuoso",
+      "dog": "Energico e leale"
+    },
+    "pet_eyebrow": "Il mio animale",
+    "games_eyebrow": "Giochi",
+    "skip": "Salta",
+    "sound": "Suono",
+    "act": {
+      "water": "Bevi acqua",
+      "meal": "Aggiungi cibo",
+      "move": "Aggiungi allenamento"
+    },
+    "rings": {
+      "water": "Acqua",
+      "meal": "Nutrizione",
+      "move": "Esercizio"
+    },
+    "care": {
+      "feed": "Nutri",
+      "wash": "Lava",
+      "love": "Coccola",
+      "play": "Gioca",
+      "dress": "Vesti"
+    },
+    "say": {
+      "love": "Che bello… Mi è piaciuto tanto!",
+      "wash": "Ah, che bella acqua calda!",
+      "dress": "Cosa mi metto oggi?",
+      "hat": "Com’è il mio cappello?",
+      "glasses": "Ho stile, vero?",
+      "collar": "Sono uno splendore!",
+      "top": "Mi sta bene?",
+      "off": "Ah, che leggerezza!",
+      "hello": "Ciao! Beviamo un bicchiere d'acqua?",
+      "water": "Ah, che fresca!",
+      "meal": "Mmm, che buono!",
+      "move": "Corriamo, corriamo!",
+      "done": "Ce l’abbiamo fatta! Guarda, sono cresciuto!",
+      "play": "Lanciala ancora!"
+    },
+    "stat": {
+      "food": "Sazietà",
+      "clean": "Pulizia"
+    },
+    "stages": [
+      "Cucciolo",
+      "Giovane",
+      "Adulto",
+      "Anziano"
+    ],
+    "stage_hints": [
+      "Appena nato",
+      "In crescita",
+      "In salute",
+      "Lungo viaggio"
+    ],
+    "color": "Colore",
+    "colors": {
+      "default": "Predefinito",
+      "gray": "Grigio",
+      "black": "Nero",
+      "white": "Bianco",
+      "golden": "Dorato",
+      "brown": "Marrone"
+    },
+    "wardrobe": "Guardaroba",
+    "remove": "Rimuovi",
+    "slots": {
+      "hat": "Cappello",
+      "glasses": "Occhiali",
+      "collar": "Accessori",
+      "top": "Vestiti"
+    },
+    "items": {
+      "hat_party": "Cappello da festa",
+      "hat_flower": "Fiore",
+      "hat_crown": "Corona dorata",
+      "hat_wizard": "Cappello da mago",
+      "hat_bunny": "Orecchie da coniglio",
+      "hat_chef": "Cappello da chef",
+      "hat_pirate": "Cappello da pirata",
+      "hat_cowboy": "Cappello da cowboy",
+      "hat_headphones": "Cuffie",
+      "hat_strawberry": "Cappello fragola",
+      "hat_frog": "Cappello ranocchio",
+      "hat_viking": "Elmo vichingo",
+      "glasses_heart": "Occhiali a cuore",
+      "glasses_star": "Occhiali a stella",
+      "glasses_sun": "Occhiali da sole",
+      "collar_bow": "Papillon",
+      "collar_bell": "Collare con campanello",
+      "collar_medal": "Medaglia d’oro",
+      "collar_scarf": "Sciarpa",
+      "collar_cape": "Mantello da eroe",
+      "collar_wings": "Ali di fata",
+      "top_rainbow": "Maglione arcobaleno",
+      "top_tutu": "Tutù",
+      "top_dino": "Costume da dinosauro",
+      "top_hoodie": "Felpa",
+      "top_space": "Tuta spaziale",
+      "hat_santa": "Cappello di Natale"
+    },
+    "games": {
+      "merge": {
+        "title": "Unisci le gocce",
+        "desc": "Unisci gocce uguali fino alla goccia gigante",
+        "how": "Scorri il dito e rilascia per far cadere la goccia. Il barattolo non deve traboccare!"
+      },
+      "run": {
+        "title": "Corsa della goccia",
+        "desc": "Attraversa i cancelli e fai crescere la palla d'acqua",
+        "how": "Scorri a destra e a sinistra. Scegli il cancello giusto e riempi il bicchiere alla fine."
+      },
+      "jump": {
+        "title": "Salta nuvole",
+        "desc": "Salta di nuvola in nuvola fino allo spazio",
+        "how": "Il tuo amico salta da solo. Scorri il dito per guidarlo sulle nuvole."
+      },
+      "catch": {
+        "title": "Prendi le gocce",
+        "desc": "Prendi le gocce d'acqua che cadono",
+        "how": "Sposta il tuo amico a destra e a sinistra. Le gocce d'oro valgono di più, evita la spugna!"
+      },
+      "math": {
+        "title": "Calcolo rapido",
+        "desc": "Rispondi bene, guadagna gocce",
+        "how": "Tocca la bolla con la risposta giusta. Le serie moltiplicano i punti."
+      },
+      "memory": {
+        "title": "Memoria",
+        "desc": "Abbina le carte",
+        "how": "Trova le coppie. Se dimentichi una carta già vista perdi un cuore."
+      },
+      "start": "Inizia",
+      "score": "Punteggio",
+      "best": "Migliore",
+      "time": "Tempo",
+      "over": "Gioco finito!",
+      "again": "Gioca ancora",
+      "close": "Chiudi",
+      "record": "Nuovo record! 🏆",
+      "resume": "Continua",
+      "paused": "Pausa",
+      "cheer": "Hai giocato benissimo!",
+      "retry": "Ci siamo quasi, riproviamo!",
+      "play": "Gioca",
+      "level": "Livello {level}",
+      "card": "Carta coperta",
+      "today": "Gioco del giorno"
+    },
+    "scan": {
+      "busy": "Analizziamo il tuo piatto",
+      "done": "Fatto!",
+      "protein": "Proteine",
+      "fat": "Grassi"
+    },
+    "shot_drink": "Aggiungi bevanda",
+    "shot_pet": "Il mio animale",
+    "shot_work": "Esercizio",
+    "shot_dark": "Scuro"
   }
 }

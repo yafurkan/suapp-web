@@ -1368,7 +1368,7 @@
     }
   },
   "pet_system": {
-    "_comment": "2026-12-01 newsuu kodundan doğrulandı (lib/l10n/intl_en.arb, ios/Runner/Pet/*, ios/Runner/XP/*). Pet onboarding v2 2026-10-23/11-03 arası iOS+Android yayında. XP/Seviye sistemi 2026-10-17'de 'Sezon 1' olarak eklendi; xp_config/public.enabled uzaktan bayrakla açılıyor — sahibi 2026-12-01'de 'evcil hayvan sistemiyle hedefe yakınlaştıran sistem var' diyerek canlı olduğunu söyledi. Pet büyümesi seri veya seviyeye bağlı olabildiği için yazılarda 'hedefleri tutturdukça büyür' denir, kesin gün/seviye eşiği yazılmaz. Mini oyun SAYISI 3 — 2026-05 blogundaki '4 oyun (baloncuk/toplama/çıkarma/hafıza)' eskidi.",
+    "_comment": "2026-12-01 newsuu kodundan doğrulandı (lib/l10n/intl_en.arb, ios/Runner/Pet/*, ios/Runner/XP/*). Pet onboarding v2 2026-10-23/11-03 arası iOS+Android yayında. XP/Seviye sistemi 2026-10-17'de 'Sezon 1' olarak eklendi; xp_config/public.enabled uzaktan bayrakla açılıyor — sahibi 2026-12-01'de 'evcil hayvan sistemiyle hedefe yakınlaştıran sistem var' diyerek canlı olduğunu söyledi. Pet büyümesi seri veya seviyeye bağlı olabildiği için yazılarda 'hedefleri tutturdukça büyür' denir, kesin gün/seviye eşiği yazılmaz. Mini oyun SAYISI 6 — 2026-12-29'da newsuu/lib içindeki oyun ekranlarından doğrulandı (Damla Birleştir, Damla Koşusu, Bulut Zıplama eklendi; öncesi 3'tü). 2026-05 blogundaki '4 oyun (baloncuk/toplama/çıkarma/hafıza)' eskidi.",
     "species": [
       "cat",
       "dog"
@@ -1382,11 +1382,16 @@
     "care_actions_en": [
       "feed",
       "wash",
-      "pet"
+      "pet",
+      "play",
+      "dress up"
     ],
     "mini_games_en": [
-      "Quick Math",
+      "Drop Merge",
+      "Drop Run",
+      "Cloud Hop",
       "Catch the Drops",
+      "Quick Math",
       "Memory"
     ],
     "currency_en": "droplets (daily cap on droplets from games)",

@@ -25,12 +25,12 @@
         "label": "Funktionen"
       },
       {
-        "href": "#ekranlar",
-        "label": "Screens"
+        "href": "#pet",
+        "label": "Haustier"
       },
       {
-        "href": "#karsilastirma",
-        "label": "Vergleich"
+        "href": "#oyunlar",
+        "label": "Spiele"
       },
       {
         "href": "#fiyat",
@@ -47,9 +47,9 @@
     ]
   },
   "hero": {
-    "title_lead": "Training, Kalorien und Wasser —",
-    "title_accent": "ein vernetztes Fitness-System",
-    "lead": "Suu bringt Training, Mahlzeiten und Wasser an einem Ort zusammen: Jedes mit GPS aufgezeichnete Training erhöht dein Wasserziel, jede fotografierte Mahlzeit ergänzt ihre Kalorien und das Wasser, das die Verdauung braucht. Rund 50 Aktivitäten, 91 Getränke, eine App.",
+    "title_lead": "Trink genug, iss gut, beweg dich.",
+    "title_accent": "Dein Freund wächst mit dir.",
+    "lead": "Wasser, Kalorien und Training in einer App. Trag dein Wasser ein, fotografiere deine Mahlzeit, zeichne deinen Lauf auf, und Mieze und Bello wachsen, wenn du deine Ziele erreichst.",
     "store_small": "Laden im",
     "aria_app_store": "Im App Store laden",
     "aria_google_play": "Bei Google Play laden",
@@ -232,7 +232,7 @@
       {
         "emoji": "🐾",
         "title": "Virtuelles Haustier",
-        "body": "Es wächst, wenn du deine Tagesziele erreichst, und bringt Belohnungen."
+        "body": "Wähle eine Katze oder einen Hund. Dein Tier wächst mit deinen Wasser-, Essens- und Bewegungszielen vom Baby bis ins hohe Alter, und jede Nacht kommen drei neue Missionen."
       },
       {
         "emoji": "🏆",
@@ -812,5 +812,194 @@
       "Virtuelles Haustier und Freundes-Ligen",
       "TalkBack-Barrierefreiheit"
     ]
+  },
+  "play": {
+    "try_it": "Probier es mit drei Tipps",
+    "again": "Von vorn",
+    "pet_head": "Kümmere dich um einen, der dich begleitet",
+    "pet_sub": "Probier es gleich hier: füttern, waschen, kuscheln, spielen, anziehen. Genau so ist es in der App.",
+    "pick": "Wähle deinen Freund",
+    "premium_note": "In der App gehören Farbwechsel und einige besondere Teile zu Premium.",
+    "grow_head": "Vom Baby zum Weisen",
+    "grow_sub": "Es wächst, wenn du deine Ziele erreichst. Schieb den Regler und sieh zu.",
+    "arcade_head": "Sechs Spiele, alle hier spielbar",
+    "arcade_sub": "Genau dieselben Spiele wie in der App. Dort sammelst du beim Spielen Tropfen und kaufst damit Outfits.",
+    "meal_steak": "Gegrilltes Steak",
+    "meal_mash": "Kartoffelpüree",
+    "meal_greens": "Broccolini",
+    "carb": "KH",
+    "scan_again": "Noch mal scannen",
+    "shots_head": "So sieht die App heute aus",
+    "shots_sub": "Echte Bildschirme, keine Montagen.",
+    "shot_home": "Startbildschirm",
+    "nav_pet": "Haustier",
+    "prev": "Zurück",
+    "next": "Weiter",
+    "all_same": "Tier streicheln",
+    "names": {
+      "cat": "Mieze",
+      "dog": "Bello"
+    },
+    "desc": {
+      "cat": "Ruhig und anhänglich",
+      "dog": "Energiegeladen und treu"
+    },
+    "pet_eyebrow": "Mein Haustier",
+    "games_eyebrow": "Spiele",
+    "skip": "Überspringen",
+    "sound": "Ton",
+    "act": {
+      "water": "Trink Wasser",
+      "meal": "Essen hinzufügen",
+      "move": "Training hinzufügen"
+    },
+    "rings": {
+      "water": "Wasser",
+      "meal": "Ernährung",
+      "move": "Übung"
+    },
+    "care": {
+      "feed": "Füttern",
+      "wash": "Waschen",
+      "love": "Kuscheln",
+      "play": "Spielen",
+      "dress": "Anziehen"
+    },
+    "say": {
+      "love": "Hach… Das hat mir gefallen!",
+      "wash": "Ah, schön warmes Wasser!",
+      "dress": "Was ziehe ich heute an?",
+      "hat": "Wie ist mein Hut?",
+      "glasses": "Sehe ich cool aus?",
+      "collar": "Ich strahle richtig!",
+      "top": "Steht mir das?",
+      "off": "Ah, federleicht!",
+      "hello": "Hallo! Trinken wir ein Glas Wasser?",
+      "water": "Ah, wie erfrischend!",
+      "meal": "Mmh, das war lecker!",
+      "move": "Los, wir laufen!",
+      "done": "Geschafft! Schau, ich bin gewachsen!",
+      "play": "Noch mal werfen!"
+    },
+    "stat": {
+      "food": "Sättigung",
+      "clean": "Sauberkeit"
+    },
+    "stages": [
+      "Baby",
+      "Jung",
+      "Erwachsen",
+      "Senior"
+    ],
+    "stage_hints": [
+      "Gerade geboren",
+      "Wächst heran",
+      "Gesund",
+      "Lange Reise"
+    ],
+    "color": "Farbe",
+    "colors": {
+      "default": "Standard",
+      "gray": "Grau",
+      "black": "Schwarz",
+      "white": "Weiß",
+      "golden": "Golden",
+      "brown": "Braun"
+    },
+    "wardrobe": "Kleiderschrank",
+    "remove": "Entfernen",
+    "slots": {
+      "hat": "Hut",
+      "glasses": "Brille",
+      "collar": "Extras",
+      "top": "Kleidung"
+    },
+    "items": {
+      "hat_party": "Partyhut",
+      "hat_flower": "Blume",
+      "hat_crown": "Goldene Krone",
+      "hat_wizard": "Zaubererhut",
+      "hat_bunny": "Hasenohren",
+      "hat_chef": "Kochmütze",
+      "hat_pirate": "Piratenhut",
+      "hat_cowboy": "Cowboyhut",
+      "hat_headphones": "Kopfhörer",
+      "hat_strawberry": "Erdbeermütze",
+      "hat_frog": "Froschmütze",
+      "hat_viking": "Wikingerhelm",
+      "glasses_heart": "Herzbrille",
+      "glasses_star": "Sternbrille",
+      "glasses_sun": "Sonnenbrille",
+      "collar_bow": "Fliege",
+      "collar_bell": "Glöckchen-Halsband",
+      "collar_medal": "Goldmedaille",
+      "collar_scarf": "Schal",
+      "collar_cape": "Heldenumhang",
+      "collar_wings": "Feenflügel",
+      "top_rainbow": "Regenbogenpulli",
+      "top_tutu": "Ballettkleid",
+      "top_dino": "Dino-Kostüm",
+      "top_hoodie": "Hoodie",
+      "top_space": "Raumanzug",
+      "hat_santa": "Weihnachtsmütze"
+    },
+    "games": {
+      "merge": {
+        "title": "Tropfen-Fusion",
+        "desc": "Verschmilz gleiche Tropfen zum Riesentropfen",
+        "how": "Finger bewegen und loslassen, dann fällt der Tropfen. Das Glas darf nicht überlaufen!"
+      },
+      "run": {
+        "title": "Tropfenlauf",
+        "desc": "Rolle durch Tore und lass die Wasserkugel wachsen",
+        "how": "Wische nach links und rechts. Wähle das richtige Tor und fülle am Ende das Glas."
+      },
+      "jump": {
+        "title": "Wolkenhüpfer",
+        "desc": "Hüpfe von Wolke zu Wolke bis ins All",
+        "how": "Dein Tier hüpft von allein. Lenke es mit dem Finger auf die Wolken."
+      },
+      "catch": {
+        "title": "Tropfen fangen",
+        "desc": "Fang fallende Wassertropfen",
+        "how": "Bewege dein Tier nach links und rechts. Goldtropfen zählen mehr, weiche dem Schwamm aus!"
+      },
+      "math": {
+        "title": "Kopfrechnen",
+        "desc": "Richtig antworten, Tropfen verdienen",
+        "how": "Tippe auf die Blase mit der richtigen Antwort. Serien vervielfachen die Punkte."
+      },
+      "memory": {
+        "title": "Memory",
+        "desc": "Finde die passenden Karten",
+        "how": "Finde die Paare. Wer eine gesehene Karte vergisst, verliert ein Herz."
+      },
+      "start": "Start",
+      "score": "Punkte",
+      "best": "Bestwert",
+      "time": "Zeit",
+      "over": "Spiel vorbei!",
+      "again": "Nochmal spielen",
+      "close": "Schließen",
+      "record": "Neuer Rekord! 🏆",
+      "resume": "Weiterspielen",
+      "paused": "Pause",
+      "cheer": "Klasse gespielt!",
+      "retry": "Knapp! Noch ein Versuch!",
+      "play": "Spielen",
+      "level": "Level {level}",
+      "card": "Verdeckte Karte",
+      "today": "Spiel des Tages"
+    },
+    "scan": {
+      "busy": "Wir prüfen deinen Teller",
+      "done": "Fertig!",
+      "protein": "Protein",
+      "fat": "Fett"
+    },
+    "shot_drink": "Getränk hinzufügen",
+    "shot_pet": "Mein Haustier",
+    "shot_work": "Übung",
+    "shot_dark": "Dunkel"
   }
 }

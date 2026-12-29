@@ -2,14 +2,11 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <!-- Hero intro (assets/js/suu-intro.js): başlık, animasyon oynayana kadar gizli kalır — flash önlenir.
-         Animasyon katmanı sabit #fff çiziyor; açık temada etiket/sayaç/yollar görünsün diye metin rengine bağlanır. -->
-    <style>.suu-pending #hero-title{opacity:0}.hero__copy{position:relative}.hero__copy>div[aria-hidden="true"]{color:var(--text)!important}.hero__copy>div[aria-hidden="true"]>svg>path[stroke-opacity=".16"]{stroke:currentColor}</style>
-    <script>
-      try{ if(!sessionStorage.getItem('suu-hero-intro') && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('suu-pending'); }catch(e){}
-    </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <script>(function(){try{var t=localStorage.getItem('suu-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
+
+    <!-- Açılış: oturumda bir kez oynar (assets/js/suu-hello.js); hareketi azalt açıksa hiç görünmez. -->
+    <script>try{if(!sessionStorage.getItem('suu-hello')&&!matchMedia('(prefers-reduced-motion: reduce)').matches&&!location.hash){document.documentElement.classList.add('hello');sessionStorage.setItem('suu-hello','1')}}catch(e){}</script>
 
     <!-- ÜRETİLMİŞ DOSYA — elle düzenlemeyin.
          Kaynak: content/home/it.json + content/home/_template.html.j2
@@ -61,6 +58,8 @@
     <meta property="og:locale:alternate" content="de_DE">
     <meta property="og:locale:alternate" content="hi_IN">
     <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="es_ES">
 
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
@@ -84,7 +83,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/donation-widget.css?v=6">
     <link rel="stylesheet" href="/assets/css/suu.css?v=6">
-    <link rel="stylesheet" href="/assets/css/suu-scroll.css?v=6">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/suu-home.css?v=3">
+    <link rel="preload" as="image" href="/assets/home/shots/it-home.webp" fetchpriority="high">
 
     <!-- Yapılandırılmış veri — kaynak: content/suu-facts.json -->
     <script type="application/ld+json">
@@ -95,9 +96,6 @@
       "@type": "Organization",
       "@id": "https://suuapp.com/#organization",
       "name": "Suu",
-      "alternateName": ["Suu App", "Suu Takip", "suuapp.com"],
-      "description": "Suu è uno sviluppatore indipendente di app mobili. La sua app unisce monitoraggio dell'acqua, conteggio delle calorie da foto e tracciamento GPS degli allenamenti con l'AI in un'unica app.",
-      "disambiguatingDescription": "Suu è un'app mobile per la salute su iOS e Android; il nome significa \"acqua\" in turco. Non è un'università né un istituto scolastico e non ha alcun legame con la Southern Utah University (SUU).",
       "url": "https://suuapp.com",
       "logo": {
         "@type": "ImageObject",
@@ -179,7 +177,6 @@
       ],
       "@id": "https://suuapp.com/#suuapp-ios",
       "name": "Suu – Tracker acqua, contacalorie e monitoraggio esercizi",
-      "disambiguatingDescription": "Un'app mobile per monitorare acqua, calorie ed esercizio fisico. È un'app indipendente, diversa dall'app per studenti SUU pubblicata dalla Southern Utah University.",
       "alternateName": "Suu",
       "operatingSystem": "iOS 15.0+",
       "applicationCategory": "HealthApplication",
@@ -193,7 +190,9 @@
         "de",
         "it",
         "ru",
-        "hi"
+        "hi",
+        "fr",
+        "es"
       ],
       "author": {
         "@id": "https://suuapp.com/#furkan"
@@ -273,7 +272,7 @@
         {
           "@type": "PropertyValue",
           "name": "languages",
-          "value": "7"
+          "value": "9"
         },
         {
           "@type": "PropertyValue",
@@ -294,7 +293,6 @@
       ],
       "@id": "https://suuapp.com/#suuapp-android",
       "name": "Suu — Calorie, Water \u0026 Fitness",
-      "disambiguatingDescription": "Un'app mobile per monitorare acqua, calorie ed esercizio fisico. È un'app indipendente, diversa dall'app per studenti SUU pubblicata dalla Southern Utah University.",
       "alternateName": [
         "Suu – Kalori, Su ve Fitness",
         "Suu"
@@ -311,7 +309,9 @@
         "de",
         "it",
         "ru",
-        "hi"
+        "hi",
+        "fr",
+        "es"
       ],
       "author": {
         "@id": "https://suuapp.com/#furkan"
@@ -375,7 +375,7 @@
         {
           "@type": "PropertyValue",
           "name": "languages",
-          "value": "7"
+          "value": "9"
         },
         {
           "@type": "PropertyValue",
@@ -401,7 +401,7 @@
         }
       ],
       "inLanguage": "it",
-      "dateModified": "2026-10-03",
+      "dateModified": "2026-12-18",
       "primaryImageOfPage": {
         "@type": "ImageObject",
         "url": "https://suuapp.com/assets/og-image.png"
@@ -500,13 +500,18 @@
 
     <script src="/assets/js/analytics.js" defer></script>
     <script src="/assets/js/special-days.js" defer></script>
-    <script src="/assets/js/screenshots.js?v=8" defer></script>
     <script src="/assets/js/water-calc.js" defer></script>
     <script src="/lang-switcher.js?v=3" defer></script>
     <script src="/assets/js/theme.js?v=1" defer></script>
     <script src="/donation-widget.js?v=6" defer></script>
 </head>
-<body>
+<body class="home">
+
+<div id="hello">
+    <i class="hello__drop" aria-hidden="true"></i>
+    <canvas aria-hidden="true"></canvas>
+    <button type="button" class="hello__skip">Salta</button>
+</div>
 
 <a class="skip-link" href="#main">Vai al contenuto</a>
 
@@ -518,6 +523,18 @@
     <symbol id="i-chat" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5c-5.5 0-10 3.6-10 8 0 2.5 1.4 4.7 3.6 6.2L4.4 21l4.5-2.2c1 .2 2 .4 3.1.4 5.5 0 10-3.6 10-8s-4.5-8.7-10-8.7z"/></symbol>
     <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M17.56 12.3c-.03-3.06 2.5-4.53 2.61-4.6-1.42-2.08-3.63-2.37-4.42-2.4-1.88-.19-3.67 1.11-4.63 1.11-.95 0-2.42-1.08-3.98-1.05-2.05.03-3.94 1.19-4.99 3.03-2.13 3.69-.54 9.15 1.53 12.14 1.01 1.46 2.21 3.1 3.79 3.04 1.52-.06 2.09-.98 3.93-.98 1.83 0 2.36.98 3.97.95 1.64-.03 2.68-1.49 3.68-2.96 1.16-1.7 1.64-3.35 1.67-3.43-.04-.02-3.2-1.23-3.23-4.87M14.5 3.7c.84-1.02 1.4-2.43 1.25-3.84-1.21.05-2.67.81-3.53 1.82-.77.9-1.45 2.34-1.27 3.72 1.35.1 2.72-.69 3.55-1.7"/></symbol>
     <symbol id="i-gplay" viewBox="0 0 24 24"><path fill="#00A0FF" d="M3.6 1.8 13.8 12 3.6 22.2c-.4-.2-.6-.6-.6-1.1V2.9c0-.5.2-.9.6-1.1z"/><path fill="#34A853" d="M3.6 1.8c.4-.2.8-.2 1.2 0l12.1 7L13.8 12z"/><path fill="#EA4335" d="M3.6 22.2 13.8 12l3.1 3.2-12.1 7c-.4.2-.8.2-1.2 0z"/><path fill="#FBBC04" d="m16.9 8.8 3.5 2c.9.5.9 1.9 0 2.4l-3.5 2-3.1-3.2z"/></symbol>
+    <symbol id="i-paw" viewBox="0 0 24 24" fill="currentColor"><ellipse cx="6" cy="10.5" rx="2" ry="2.7"/><ellipse cx="9.8" cy="6.2" rx="2.1" ry="2.9"/><ellipse cx="14.2" cy="6.2" rx="2.1" ry="2.9"/><ellipse cx="18" cy="10.5" rx="2" ry="2.7"/><path d="M12 11c-2.6 0-5.4 3.2-5.4 5.9 0 1.8 1.3 2.8 2.9 2.8 1 0 1.6-.4 2.5-.4s1.500.4 2.500.4c1.600 0 2.900-1 2.900-2.800C17.400 14.200 14.600 11 12 11z"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h10v1.500h3.500V8a4.500 4.500 0 0 1-4 4.470A5.500 5.500 0 0 1 13.300 15v2.500H16a1 1 0 0 1 1 1V21H7v-2.500a1 1 0 0 1 1-1h2.700V15a5.500 5.500 0 0 1-3.200-2.530A4.500 4.500 0 0 1 3.500 8V4.500H7zm0 3.500H5.500V8c0 1 .6 1.900 1.500 2.300zm10 0v3.800c.9-.4 1.500-1.300 1.500-2.300V6.500z"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="currentColor"><path d="M7 2h10a2.500 2.500 0 0 1 2.500 2.500v15A2.500 2.500 0 0 1 17 22H7a2.500 2.500 0 0 1-2.500-2.500v-15A2.500 2.500 0 0 1 7 2zm5 4.200L8 10.300l1.400 1.400 1.600-1.600v5.400h2v-5.400l1.600 1.600 1.400-1.400z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="currentColor"><path d="M12 20.500S3 15.300 3 9.100A4.900 4.900 0 0 1 12 6.300a4.900 4.900 0 0 1 9 2.800c0 6.200-9 11.400-9 11.400z"/></symbol>
+    <symbol id="i-meal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M7.500 3v18M4.500 3v4.500a3 3 0 0 0 6 0V3M17 21v-7.500M17 13.500c-2 0-2.800-1.500-2.800-4.800S15.300 3 17 3z"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V6.500a3.500 3.500 0 0 1 6.700-1.400M8.500 8.500a4 4 0 0 1 7-3.200z"/><path d="M12.500 12v.01M16 10v.01M19 13v.01M15.500 15v.01M12.500 18v.01M18.500 18v.01" stroke-width="2.800"/></symbol>
+    <symbol id="i-ball" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M5.500 6c4 2.500 4 9.500 0 12M18.500 6c-4 2.500-4 9.500 0 12"/></symbol>
+    <symbol id="i-shirt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M8.500 3.500 3 6.500l2 5 2.500-1V20.500h9V10.500l2.500 1 2-5-5.500-3a3.600 3.600 0 0 1-7 0z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.400" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.500 4.500 4.500L19 7.500"/></symbol>
+    <symbol id="i-again" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.500-5.800M4 4v4.500h4.500"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.500v5h3.500l5 4v-13l-5 4z" fill="currentColor"/><path class="snd-on" d="M16 9a4.200 4.200 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/><path class="snd-off" d="m16.500 9.500 5 5m0-5-5 5"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></symbol>
     <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
 </svg>
 
@@ -529,14 +546,14 @@
         </a>
         <ul class="nav__links" id="navLinks">
             <li><a href="#pillars">Funzioni</a></li>
-            <li><a href="#ekranlar">Schermate</a></li>
-            <li><a href="#karsilastirma">Confronto</a></li>
+            <li><a href="#pet">Animale</a></li>
+            <li><a href="#oyunlar">Giochi</a></li>
             <li><a href="#fiyat">Prezzi</a></li>
             <li><a href="blog-en.html">Blog</a></li>
             <li><a href="#sss">FAQ</a></li>
         </ul>
         <div class="nav__actions">
-            <a href="/app?src=nav" class="btn btn--primary" data-cta="nav" style="min-height:40px;padding:var(--sp-2) var(--sp-5);font-size:var(--fs-sm)">Scarica gratis</a>
+            <a href="/app?src=nav" class="btn btn--primary" data-cta="nav">Scarica gratis</a>
         </div>
         <button class="nav__toggle" id="navToggle" aria-label="Apri il menu" aria-expanded="false" aria-controls="navLinks">
             <svg width="24" height="24" aria-hidden="true"><use href="#i-menu"></use></svg>
@@ -544,15 +561,14 @@
     </div>
 </nav>
 
-<main id="main">
-
-<!-- HERO -->
-<section class="hero" data-cta="hero">
-    <div class="container hero__grid">
-        <div class="hero__copy">
-            <h1 class="hero__title" id="hero-title">Allenamento, calorie e acqua — <span class="accent" data-text="un unico sistema fitness connesso">un unico sistema fitness connesso</span></h1>
-            <p class="hero__lead">Suu riunisce allenamenti, pasti e acqua in un unico posto: ogni allenamento registrato con GPS alza il tuo obiettivo d&#39;acqua e ogni pasto fotografato aggiunge le sue calorie e l&#39;acqua necessaria alla digestione. Circa 50 attività, 91 bevande, un&#39;unica app.</p>
-            
+<main id="main"><!-- GİRİŞ: üç halka, telefon, Pati ve Badem -->
+<section class="hero sky" data-cta="hero" id="giris">
+    <i class="sky__stars" aria-hidden="true"></i><i class="sky__orb" aria-hidden="true"></i>
+    <i class="cloud cloud--1" aria-hidden="true"></i><i class="cloud cloud--2" aria-hidden="true"></i><i class="cloud cloud--3" aria-hidden="true"></i>
+    <div class="container hero__top">
+        <h1 class="hero__title" id="hero-title">Bevi, mangia bene, muoviti. <span class="accent">Il tuo amico cresce con te.</span></h1>
+        <p class="hero__lead">Acqua, calorie e allenamento in un&#39;unica app. Aggiungi l&#39;acqua, fotografa il pasto, registra la corsa: Micio e Fido crescono quando raggiungi i tuoi obiettivi.</p>
+        
 <div class="btn-row">
     <a href="/app?src=hero" class="btn-store" aria-label="Scarica su App Store">
         <span class="btn-store__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-apple"></use></svg></span>
@@ -576,39 +592,90 @@
         </span>
     </a>
 </div>
-            <p class="small text-subtle" style="margin-block-start:var(--sp-4)">Download gratuito · Premium <strong>7 giorni gratis</strong></p>
-            <div class="trust-row">
-                <span class="trust-row__item">Disponibile su Google Play e App Store</span>
-                <span class="trust-row__item">Apple Health e Health Connect</span>
-                <span class="trust-row__item">9 lingue</span>
-                <span class="trust-row__item">Sugli store dal 2024</span>
+        <p class="hero__note">Download gratuito · Premium <strong>7 giorni gratis</strong></p>
+    </div>
+    <div class="scene" id="scene">
+        <svg class="scene__hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="h1" d="M0 150C180 40 380 40 560 130s360 90 540 10 260-70 340-30v190H0z"/><path class="h2" d="M0 210c200-90 420-70 640-10s500 60 800-50v150H0z"/></svg>
+        <svg class="scene__rings" viewBox="0 0 1000 520" aria-hidden="true">
+            <g fill="none" stroke-width="62" stroke-linecap="round">
+                <path class="trk r1" d="M45 485a455 455 0 0 1 910 0"/><path class="trk r2" d="M121 485a379 379 0 0 1 758 0"/><path class="trk r3" d="M197 485a303 303 0 0 1 606 0"/>
+                <path class="val r1" data-ring="water" pathLength="100" d="M45 485a455 455 0 0 1 910 0"/><path class="val r2" data-ring="meal" pathLength="100" d="M121 485a379 379 0 0 1 758 0"/><path class="val r3" data-ring="move" pathLength="100" d="M197 485a303 303 0 0 1 606 0"/>
+            </g>
+        </svg>
+        <div class="scene__phone">
+            <span class="ph ph--light"><img src="/assets/home/shots/it-home.webp" width="640" height="1216" fetchpriority="high" alt="Schermata principale di Suu: riepilogo giornaliero di acqua, calorie ed esercizio"></span>
+            <span class="ph ph--dark" aria-hidden="true"><img src="/assets/home/shots/it-dark.webp" width="640" height="1216" loading="lazy" alt=""></span>
+        </div>
+        <svg class="scene__grass" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C240 8 480 0 720 0s480 8 720 46v214H0z"/><path class="g2" d="M0 120c260-40 480-50 720-50s460 10 720 50v140H0z"/></svg>
+        <canvas class="scene__pets" id="scenePets" aria-hidden="true"></canvas>
+        <button type="button" class="scene__pet scene__pet--cat" data-hug="cat" aria-label="Accarezza l’animale: Micio"></button>
+        <button type="button" class="scene__pet scene__pet--dog" data-hug="dog" aria-label="Accarezza l’animale: Fido"></button>
+        <p class="say scene__say" id="sceneSay" aria-live="polite">Ciao! Beviamo un bicchiere d&#39;acqua?</p>
+        <div class="scene__try" id="sceneTry">
+            <p class="scene__hint">Provalo in tre tocchi</p>
+            <div class="trio" role="group" aria-label="Provalo in tre tocchi">
+                <button type="button" class="puck puck--mavi" data-do="water" aria-pressed="false"><svg width="30" height="30" aria-hidden="true"><use href="#i-water"></use></svg><span>Bevi acqua</span><i class="puck__ok" aria-hidden="true"><svg width="16" height="16"><use href="#i-check"></use></svg></i></button>
+                <button type="button" class="puck puck--yesil" data-do="meal" aria-pressed="false"><svg width="30" height="30" aria-hidden="true"><use href="#i-meal"></use></svg><span>Aggiungi cibo</span><i class="puck__ok" aria-hidden="true"><svg width="16" height="16"><use href="#i-check"></use></svg></i></button>
+                <button type="button" class="puck puck--pembe" data-do="move" aria-pressed="false"><svg width="30" height="30" aria-hidden="true"><use href="#i-run"></use></svg><span>Aggiungi allenamento</span><i class="puck__ok" aria-hidden="true"><svg width="16" height="16"><use href="#i-check"></use></svg></i></button>
+            </div>
+            <div class="scene__tools"><button type="button" class="pill" id="sceneAgain" hidden><svg width="18" height="18" aria-hidden="true"><use href="#i-again"></use></svg>Ricomincia</button><button type="button" class="snd" data-sound aria-pressed="true" aria-label="Suono" title="Suono"><svg width="22" height="22" aria-hidden="true"><use href="#i-sound"></use></svg></button></div>
+        </div>
+    </div>
+</section>
+
+<!-- EVCİL HAYVAN -->
+<section class="band" id="pet">
+    <div class="container">
+        <header class="lead-in"><h2>Prenditene cura, ti farà compagnia</h2><p>Provalo qui: nutrilo, lavalo, coccolalo, gioca, vestilo. Nell’app è proprio così.</p></header>
+        <div class="care" id="care" data-act="">
+            <div class="care__room">
+                <i class="room__window" aria-hidden="true"></i><i class="room__shelf" aria-hidden="true"></i><i class="room__floor" aria-hidden="true"></i><i class="room__rug" aria-hidden="true"></i>
+                <canvas id="careStage" role="img" aria-label="Micio / Fido"></canvas>
+                <p class="say care__say" id="careSay" aria-live="polite">Ciao! Beviamo un bicchiere d&#39;acqua?</p>
+                <button type="button" class="care__hug" id="careHug" aria-label="Accarezza l’animale"></button>
+                <span class="care__name" id="careName">Micio</span>
+                <div class="care__snd"><button type="button" class="snd" data-sound aria-pressed="true" aria-label="Suono" title="Suono"><svg width="22" height="22" aria-hidden="true"><use href="#i-sound"></use></svg></button></div>
+            </div>
+            <div class="care__side">
+                <div class="who" role="group" aria-label="Scegli il tuo amico">
+                    <button type="button" class="who__one" data-species="cat" aria-pressed="true"><canvas data-face="cat" aria-hidden="true"></canvas><span><b>Micio</b><small>Calmo e affettuoso</small></span></button>
+                    <button type="button" class="who__one" data-species="dog" aria-pressed="false"><canvas data-face="dog" aria-hidden="true"></canvas><span><b>Fido</b><small>Energico e leale</small></span></button>
+                </div>
+                <div class="meters">
+                    <div class="meter meter--food"><span>Sazietà</span><b id="foodVal">35</b><i role="progressbar" aria-label="Sazietà" aria-valuemin="0" aria-valuemax="100" aria-valuenow="35" id="foodBar"><u></u></i></div>
+                    <div class="meter meter--clean"><span>Pulizia</span><b id="cleanVal">30</b><i role="progressbar" aria-label="Pulizia" aria-valuemin="0" aria-valuemax="100" aria-valuenow="30" id="cleanBar"><u></u></i></div>
+                </div>
+                <div class="acts">
+                    <button type="button" class="act lip lip--seftali" data-care="feed"><svg width="28" height="28" aria-hidden="true"><use href="#i-meal"></use></svg><span>Nutri</span></button>
+                    <button type="button" class="act lip lip--mavi" data-care="wash"><svg width="28" height="28" aria-hidden="true"><use href="#i-bath"></use></svg><span>Lava</span></button>
+                    <button type="button" class="act lip lip--pembe" data-care="love"><svg width="28" height="28" aria-hidden="true"><use href="#i-heart"></use></svg><span>Coccola</span></button>
+                    <button type="button" class="act lip lip--yesil" data-care="play"><svg width="28" height="28" aria-hidden="true"><use href="#i-ball"></use></svg><span>Gioca</span></button>
+                    <button type="button" class="act lip lip--mor" data-care="dress" aria-expanded="true" aria-controls="tray"><svg width="28" height="28" aria-hidden="true"><use href="#i-shirt"></use></svg><span>Vesti</span></button>
+                </div>
+                <div class="tray" id="tray">
+                    <div class="tray__tabs" role="tablist" aria-label="Guardaroba">
+                        <button type="button" role="tab" id="tab-hat" aria-controls="trayItems" data-slot="hat" aria-selected="true">Cappello</button>
+                        <button type="button" role="tab" id="tab-glasses" aria-controls="trayItems" data-slot="glasses" aria-selected="false" tabindex="-1">Occhiali</button>
+                        <button type="button" role="tab" id="tab-collar" aria-controls="trayItems" data-slot="collar" aria-selected="false" tabindex="-1">Accessori</button>
+                        <button type="button" role="tab" id="tab-top" aria-controls="trayItems" data-slot="top" aria-selected="false" tabindex="-1">Vestiti</button>
+                        <button type="button" role="tab" id="tab-color" aria-controls="trayItems" data-slot="color" aria-selected="false" tabindex="-1">Colore</button>
+                    </div>
+                    <div class="tray__items" id="trayItems" role="tabpanel" aria-labelledby="tab-hat"></div>
+                </div>
+                <p class="care__note">Nell’app, il cambio colore e alcuni accessori speciali fanno parte di Premium.</p>
             </div>
         </div>
-        <div class="hero__media">
-            <div class="devsw" data-device data-face="ios">
-                <div class="devsw__stage">
-                    <div class="devsw__face">
-                        <div class="phone phone--lg">
-                            <img src="/assets/screenshots/ios/tr/ana-ekran.webp"
-                                 data-screen="ana-ekran" data-platform="ios"
-                                 width="585" height="1266" fetchpriority="high"
-                                 alt="iOS — Schermata principale di Suu: riepilogo giornaliero di acqua, calorie ed esercizio">
-                            <div class="phone__tour" data-tour aria-hidden="true"></div>
-                        </div>
-                    </div>
-                    <div class="devsw__face devsw__face--back"><div class="phone phone--lg phone--punch">
-                            <img src="/assets/screenshots/android/tr/ana-ekran.webp"
-                                 data-screen="ana-ekran" data-platform="android"
-                                 width="720" height="1640" fetchpriority="low" decoding="async"
-                                 alt="Android — Schermata principale di Suu: riepilogo giornaliero di acqua, calorie ed esercizio">
-                        </div>
-                    </div>
-                </div>
-                <div class="devsw__tabs" role="group" aria-label="Selezione piattaforma">
-                    <button type="button" class="devsw__tab is-on" data-platform="ios" aria-pressed="true">
-                        <svg width="15" height="15" aria-hidden="true"><use href="#i-apple"></use></svg>iOS
-                    </button>
-                    <button type="button" class="devsw__tab" data-platform="android" aria-pressed="false">Android</button>
+
+        <div class="grow">
+            <div class="grow__text"><h3>Da cucciolo a saggio</h3><p>Cresce quando raggiungi i tuoi obiettivi. Scorri e guardalo cambiare.</p></div>
+            <canvas class="grow__stage" id="growStage" role="img" aria-label="Da cucciolo a saggio"></canvas>
+            <div class="grow__ctrl">
+                <input type="range" id="growRange" min="0" max="3" step="0.01" value="1" aria-label="Da cucciolo a saggio" aria-valuetext="Giovane">
+                <div class="grow__marks">
+                    <button type="button" data-stage="0" aria-pressed="false"><b>Cucciolo</b><small>Appena nato</small></button>
+                    <button type="button" data-stage="1" aria-pressed="true"><b>Giovane</b><small>In crescita</small></button>
+                    <button type="button" data-stage="2" aria-pressed="false"><b>Adulto</b><small>In salute</small></button>
+                    <button type="button" data-stage="3" aria-pressed="false"><b>Anziano</b><small>Lungo viaggio</small></button>
                 </div>
             </div>
         </div>
@@ -616,107 +683,140 @@
 </section>
 
 <!-- ÜÇ SÜTUN -->
-<section class="section section--subtle" id="pillars">
+<section class="band band--soft" id="pillars">
     <div class="container">
-        <div class="section-head">
-            <h2>Non tre app separate, ma un sistema unico in cui tutto si tiene</h2>
-            <p>La maggior parte delle app tiene acqua, calorie ed esercizio in schede separate. In Suu si aggiornano a vicenda.</p>
-        </div>
-    </div>
-
-        <div class="suu-features">
-        <div class="suu-scroller">
-            <div class="suu-sticky">
-                <div class="suu-row">
-                    <div class="suu-steps">
-                        <article class="suu-step is-active" style="--c:var(--pillar-water);--ib:var(--pillar-water-soft)">
-                            <div class="suu-bar"></div>
-                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-water"></use></svg></span><h3>Monitoraggio acqua</h3></div>
-                            <div class="suu-body"><p><strong>91 bevande</strong> — caffè, tè, bibite, succhi, latte, energy drink. Il contributo reale di ciascuna al tuo bilancio idrico viene calcolato.</p><a href="#su-hedefi">Come funziona l&#39;obiettivo intelligente <span class="arrow" aria-hidden="true">→</span></a></div>
-                        </article>
-                        <article class="suu-step" style="--c:var(--pillar-calories);--ib:var(--pillar-calories-soft)">
-                            <div class="suu-bar"></div>
-                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-flame"></use></svg></span><h3>Calorie e nutrizione</h3></div>
-                            <div class="suu-body"><p><strong>Fotografa il pasto</strong> — Suu AI estrae calorie, proteine, carboidrati e grassi e costruisce le tue macro automaticamente.</p></div>
-                        </article>
-                        <article class="suu-step" style="--c:var(--pillar-exercise);--ib:var(--pillar-exercise-soft)">
-                            <div class="suu-bar"></div>
-                            <div class="suu-step-head"><span class="suu-icon"><svg width="24" height="24" aria-hidden="true"><use href="#i-run"></use></svg></span><h3>Tracciamento esercizio</h3></div>
-                            <div class="suu-body"><p><strong>Registrazione GPS in tempo reale</strong> — corsa, camminata, ciclismo. Il percorso viene disegnato sulla mappa e ogni allenamento alza automaticamente il tuo obiettivo idrico.</p></div>
-                        </article>
-                        <div class="suu-dots" aria-hidden="true"><i class="is-active" style="--c:var(--pillar-water)"></i><i style="--c:var(--pillar-calories)"></i><i style="--c:var(--pillar-exercise)"></i></div>
-                    </div>
-                    <div class="suu-phone-wrap">
-                        <div class="suu-glow"></div>
-                        <div class="suu-chip" data-step="0" data-j="0" data-x="-38%" data-y="30%" style="--c:var(--pillar-water)" aria-hidden="true"><b></b>+200 ml d&#39;acqua</div>
-                        <div class="suu-chip" data-step="0" data-j="1" data-x="62%" data-y="62%" style="--c:var(--pillar-water)" aria-hidden="true"><b></b>Obiettivo giornaliero 2.800 ml</div>
-                        <div class="suu-chip" data-step="1" data-j="0" data-x="-40%" data-y="14%" style="--c:var(--pillar-calories)" aria-hidden="true"><b></b>📸 Una foto</div>
-                        <div class="suu-chip" data-step="1" data-j="1" data-x="62%" data-y="40%" style="--c:var(--pillar-calories)" aria-hidden="true"><b></b>709 kcal · macro pronte</div>
-                        <div class="suu-chip" data-step="2" data-j="0" data-x="-34%" data-y="40%" style="--c:var(--pillar-exercise)" aria-hidden="true"><b></b>Corsa di 5,2 km</div>
-                        <div class="suu-chip" data-step="2" data-j="1" data-x="60%" data-y="70%" style="--c:var(--pillar-exercise)" aria-hidden="true"><b></b>Obiettivo acqua +350 ml</div>
-                        <div class="suu-phone">
-                            <div class="suu-screen">
-                                <img class="suu-shot is-active" src="/assets/scroll/en/suu-su.webp" width="800" height="1734" alt="Schermata principale di Suu: obiettivo giornaliero di 2.800 ml con anelli nutrizione ed esercizio" data-scroll="0" decoding="async">
-                                <img class="suu-shot" src="/assets/scroll/en/suu-kalori.webp" width="800" height="1734" alt="Riepilogo calorie e macro di Suu: obiettivi di calorie, carboidrati, proteine e grassi" data-scroll="14" loading="lazy" decoding="async">
-                                <img class="suu-shot" src="/assets/scroll/en/suu-egzersiz.webp" width="800" height="1734" alt="Schermata esercizio di Suu: avvio di una camminata con GPS sulla mappa" data-scroll="0" loading="lazy" decoding="async">
-                                <div class="suu-cam" aria-hidden="true">
-                                    <img class="suu-cam-img" src="/assets/scroll/suu-kamera-menu.webp" width="800" height="1640" alt="" loading="lazy" decoding="async">
-                                    <div class="suu-cam-top"></div>
-                                    <div class="suu-cam-bar"><div class="suu-cam-btn">✕</div><div class="suu-cam-pill"><i></i>Suu AI · Scanner calorie</div><div class="suu-cam-btn">⚡</div></div>
-                                    <div class="suu-frame"><span></span><span></span><span></span><span></span><div class="suu-scan"></div></div>
-                                    <div class="suu-tag" data-tag="1" style="left:92px;top:190px">🍕 Pizza al salame <em>%97</em></div>
-                                    <div class="suu-tag" data-tag="2" style="left:62px">🥤 Cola · 330 ml <em>%94</em></div>
-                                    <div class="suu-shutter"><div></div></div>
-                                    <div class="suu-sheet">
-                                        <div class="suu-sheet-h"><span>Pasto rilevato</span><strong>709 kcal</strong></div>
-                                        <div class="suu-rows"><div><span>🍕 Pizza al salame · 2 fette</span><b>570</b></div><div><span>🥤 Cola · 330 ml</span><b>139</b></div></div>
-                                        <div class="suu-macro"><div style="flex:24;background:#fb7185"></div><div style="flex:86;background:#fbbf24"></div><div style="flex:26;background:#a78bfa"></div></div>
-                                        <div class="suu-macro-l"><span>Proteine 24 g</span><span>Carb 86 g</span><span>Grassi 26 g</span></div>
-                                        <div class="suu-add">Aggiungi al pasto</div>
-                                    </div>
-                                </div>
-                                <div class="suu-island"></div>
-                            </div>
-                        </div>
+        <header class="lead-in"><h2>Non tre app separate, ma un sistema unico in cui tutto si tiene</h2><p>La maggior parte delle app tiene acqua, calorie ed esercizio in schede separate. In Suu si aggiornano a vicenda.</p></header>
+        <div class="bento">
+            <article class="tile tile--mavi" id="waterTile">
+                <div class="tile__text"><h3>Monitoraggio acqua</h3><p><strong>91 bevande</strong> — caffè, tè, bibite, succhi, latte, energy drink. Il contributo reale di ciascuna al tuo bilancio idrico viene calcolato.</p><a class="more" href="#su-hedefi">Come funziona l&#39;obiettivo intelligente</a></div>
+                <div class="tank" aria-hidden="true"><div class="tank__water" id="tankWater"><svg viewBox="0 0 800 40" preserveAspectRatio="none"><path d="M0 20c50-20 100-20 200 0s150 20 200 0 100-20 200 0 150 20 200 0v20H0z"/></svg></div><canvas id="tankPet"></canvas></div>
+                <div class="tank__bar"><p class="tank__num"><b id="tankNow">1.680</b> <span>/ <span id="tankGoal">2.650</span> ml</span></p><button type="button" class="lip lip--mavi" id="tankAdd">+200 ml d&#39;acqua</button></div>
+            </article>
+            <article class="tile tile--yesil" id="scan" data-step="0">
+                <div class="tile__text"><h3>Calorie e nutrizione</h3><p><strong>Fotografa il pasto</strong> — Suu AI estrae calorie, proteine, carboidrati e grassi e costruisce le tue macro automaticamente.</p></div>
+                <div class="scan">
+                    <div class="scan__photo"><img src="/assets/home/plate.webp" width="534" height="635" alt="Bistecca alla griglia, Purè di patate, Broccolini" loading="lazy" decoding="async"><i class="scan__line" aria-hidden="true"></i></div>
+                    <div class="scan__card">
+                        <p class="scan__state"><span class="is-busy">Analizziamo il tuo piatto</span><span class="is-done">Fatto!</span></p>
+                        <ol class="scan__list"><li>Bistecca alla griglia</li><li>Purè di patate</li><li>Broccolini</li></ol>
+                        <p class="scan__kcal"><b id="scanKcal">695</b> kcal</p>
+                        <dl class="scan__macro"><div style="--c:#F8AE12;--v:.32"><dt>Carbo</dt><dd>32 g</dd></div><div style="--c:#F43F75;--v:.58"><dt>Proteine</dt><dd>58 g</dd></div><div style="--c:#6D4BF0;--v:.37"><dt>Grassi</dt><dd>37 g</dd></div></dl>
+                        <button type="button" class="lip lip--yesil" id="scanAgain">Scansiona di nuovo</button>
                     </div>
                 </div>
-            </div>
+            </article>
+            <article class="tile tile--gece" id="runTile">
+                <div class="tile__text"><h3>Tracciamento esercizio</h3><p><strong>Registrazione GPS in tempo reale</strong> — corsa, camminata, ciclismo. Il percorso viene disegnato sulla mappa e ogni allenamento alza automaticamente il tuo obiettivo idrico.</p>
+                    <ul class="chips"><li>Corsa di 5,2 km</li><li>Obiettivo acqua +350 ml</li></ul></div>
+                <canvas class="run__track" id="runTrack" aria-hidden="true"></canvas>
+                <div class="run__phone"><span class="ph"><img src="/assets/home/shots/it-work.webp" width="640" height="1391" alt="Schermata esercizio di Suu: avvio di una camminata con GPS sulla mappa" loading="lazy" decoding="async"></span></div>
+            </article>
         </div>
-        </div>
+        <div class="answer-box"><p><strong>Risposta breve:</strong> Suu è un&#39;app per la salute che unisce monitoraggio dell&#39;acqua, analisi delle calorie dalla foto e tracciamento GPS degli allenamenti in tempo reale in un&#39;unica app. La differenza è che i tre elementi sono collegati: la corsa che registri con il GPS e vedi sulla mappa alza il tuo obiettivo giornaliero di acqua, il contenuto di proteine e sodio del pasto determina l&#39;acqua aggiuntiva per la digestione e il contributo reale del caffè all&#39;idratazione viene calcolato. Gratis su iOS e Android, disponibile in 9 lingue.</p></div>
+    </div>
+</section>
+
+<!-- OYUNLAR -->
+<section class="band" id="oyunlar">
     <div class="container">
-        <div class="answer-box" style="margin-block-start:var(--sp-10)">
-            <p><strong>Risposta breve:</strong> Suu è un&#39;app per la salute che unisce monitoraggio dell&#39;acqua, analisi delle calorie dalla foto e tracciamento GPS degli allenamenti in tempo reale in un&#39;unica app. La differenza è che i tre elementi sono collegati: la corsa che registri con il GPS e vedi sulla mappa alza il tuo obiettivo giornaliero di acqua, il contenuto di proteine e sodio del pasto determina l&#39;acqua aggiuntiva per la digestione e il contributo reale del caffè all&#39;idratazione viene calcolato. Gratis su iOS e Android, disponibile in 9 lingue.</p>
+        <header class="lead-in lead-in--row"><div><h2>Sei giochi, tutti da giocare qui</h2><p>Gli stessi giochi dell’app. Lì giocando guadagni gocce e con quelle vesti il tuo amico.</p></div><button type="button" class="snd" data-sound aria-pressed="true" aria-label="Suono" title="Suono"><svg width="22" height="22" aria-hidden="true"><use href="#i-sound"></use></svg></button></header>
+        <div class="games">
+            <article class="game game--mavi">
+                <canvas class="game__cover" data-cover="merge" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Unisci le gocce</h3><p>Unisci gocce uguali fino alla goccia gigante</p></div>
+                <button type="button" class="lip lip--mavi" data-game="merge" aria-label="Gioca: Unisci le gocce">Gioca</button>
+            </article>
+            <article class="game game--yesil">
+                <canvas class="game__cover" data-cover="run" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Corsa della goccia</h3><p>Attraversa i cancelli e fai crescere la palla d&#39;acqua</p></div>
+                <button type="button" class="lip lip--yesil" data-game="run" aria-label="Gioca: Corsa della goccia">Gioca</button>
+            </article>
+            <article class="game game--mor">
+                <canvas class="game__cover" data-cover="jump" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Salta nuvole</h3><p>Salta di nuvola in nuvola fino allo spazio</p></div>
+                <button type="button" class="lip lip--mor" data-game="jump" aria-label="Gioca: Salta nuvole">Gioca</button>
+            </article>
+            <article class="game game--turk">
+                <canvas class="game__cover" data-cover="catch" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Prendi le gocce</h3><p>Prendi le gocce d&#39;acqua che cadono</p></div>
+                <button type="button" class="lip lip--pembe" data-game="catch" aria-label="Gioca: Prendi le gocce">Gioca</button>
+            </article>
+            <article class="game game--pembe">
+                <canvas class="game__cover" data-cover="math" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Calcolo rapido</h3><p>Rispondi bene, guadagna gocce</p></div>
+                <button type="button" class="lip lip--seftali" data-game="math" aria-label="Gioca: Calcolo rapido">Gioca</button>
+            </article>
+            <article class="game game--sari">
+                <canvas class="game__cover" data-cover="memory" aria-hidden="true"></canvas>
+                <div class="game__text"><h3>Memoria</h3><p>Abbina le carte</p></div>
+                <button type="button" class="lip lip--sari" data-game="memory" aria-label="Gioca: Memoria">Gioca</button>
+            </article>
         </div>
     </div>
 </section>
 
 <!-- SUU AI -->
-<section class="section section--subtle" id="suu-ai">
-    <div class="container">
-        <div class="section-head">
-            <span class="eyebrow">Suu AI</span>
-            <h2>Gestisci l&#39;app parlando</h2>
-            <p>Invece di navigare tra i menu, di&#39; semplicemente cosa ti serve.</p>
+<section class="band band--soft" id="suu-ai">
+    <div class="container ai">
+        <div class="ai__side"><h2>Gestisci l&#39;app parlando</h2><p class="ai__sub">Invece di navigare tra i menu, di&#39; semplicemente cosa ti serve.</p><canvas class="ai__pet" id="aiPet" aria-hidden="true"></canvas></div>
+        <div class="chat">
+            <h3 class="chat__me">«Aggiungi due bicchieri d&#39;acqua»</h3>
+            <p class="chat__suu">Registrare acqua e bevande, creare pasti, aggiungere allenamenti — tutto via chat.</p>
+            <h3 class="chat__me">«Analizza la mia alimentazione di oggi»</h3>
+            <p class="chat__suu">Interpreta l&#39;equilibrio delle macro della giornata e indica cosa manca.</p>
+            <h3 class="chat__me">«Aggiorna il mio obiettivo d&#39;acqua»</h3>
+            <p class="chat__suu">Anche obiettivi e promemoria intelligenti si regolano dalla chat.</p>
         </div>
-        <div class="cards">
-            <article class="card">
-                <div class="card__icon" style="color:var(--pillar-water)"><svg width="30" height="30" aria-hidden="true"><use href="#i-chat"></use></svg></div>
-                <h3>«Aggiungi due bicchieri d&#39;acqua»</h3>
-                <p>Registrare acqua e bevande, creare pasti, aggiungere allenamenti — tutto via chat.</p>
+    </div>
+</section>
+
+<!-- EKRANLAR -->
+<section class="band" id="ekranlar">
+    <div class="container">
+        <header class="lead-in lead-in--row"><div><h2>L’app com’è oggi</h2><p>Schermate vere, senza fotomontaggi.</p></div><div class="arrows"><button type="button" class="snd" data-scroll="-1" aria-controls="strip" aria-label="Precedente"><svg width="22" height="22" aria-hidden="true"><use href="#i-left"></use></svg></button><button type="button" class="snd is-next" data-scroll="1" aria-controls="strip" aria-label="Successivo"><svg width="22" height="22" aria-hidden="true"><use href="#i-left"></use></svg></button></div></header>
+    </div>
+    <div class="strip" id="strip" tabindex="0">
+        <figure class="shot shot--mavi"><figcaption>Schermata principale</figcaption><span class="ph"><img src="/assets/home/shots/it-home.webp" width="640" height="1216" alt="Suu: Schermata principale" loading="lazy" decoding="async"></span></figure>
+        <figure class="shot shot--sari"><figcaption>Il mio animale</figcaption><span class="ph"><img src="/assets/home/shots/it-pet.webp" width="640" height="1391" alt="Suu: Il mio animale" loading="lazy" decoding="async"></span></figure>
+        <figure class="shot shot--yesil"><figcaption>Esercizio</figcaption><span class="ph"><img src="/assets/home/shots/it-work.webp" width="640" height="1391" alt="Suu: Esercizio" loading="lazy" decoding="async"></span></figure>
+        <figure class="shot shot--mor"><figcaption>Scuro</figcaption><span class="ph"><img src="/assets/home/shots/it-dark.webp" width="640" height="1216" alt="Suu: Scuro" loading="lazy" decoding="async"></span></figure>
+    </div>
+</section>
+
+<!-- OYUNLAŞTIRMA -->
+<section class="band band--soft" id="sosyal">
+    <div class="container">
+        <header class="lead-in"><h2>Costruire un&#39;abitudine da soli è difficile</h2></header>
+        <div class="quad">
+            <article class="mini mini--seftali">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-paw"></use></svg>
+                <h3>Animale virtuale</h3>
+                <p>Scegli un gatto o un cane. Cresce da cucciolo ad anziano man mano che raggiungi gli obiettivi di acqua, pasti e movimento, con tre nuove missioni ogni notte.</p>
             </article>
-            <article class="card">
-                <div class="card__icon" style="color:var(--pillar-water)">🧠</div>
-                <h3>«Analizza la mia alimentazione di oggi»</h3>
-                <p>Interpreta l&#39;equilibrio delle macro della giornata e indica cosa manca.</p>
+            <article class="mini mini--sari">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-cup"></use></svg>
+                <h3>Leghe con amici</h3>
+                <p>Settimanali, fino a 4 persone. Funzionano tra iOS e Android.</p>
             </article>
-            <article class="card">
-                <div class="card__icon" style="color:var(--pillar-water)">⚙️</div>
-                <h3>«Aggiorna il mio obiettivo d&#39;acqua»</h3>
-                <p>Anche obiettivi e promemoria intelligenti si regolano dalla chat.</p>
+            <article class="mini mini--mor">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-share"></use></svg>
+                <h3>Condivisione storie</h3>
+                <p>Condividi il consumo d'acqua, camminate, corse e traguardi con modelli di storia moderni.</p>
+            </article>
+            <article class="mini mini--mavi">
+                <svg width="34" height="34" aria-hidden="true"><use href="#i-heart"></use></svg>
+                <h3>Programma di donazione 2%</h3>
+                <p>Il 2% dei ricavi Premium va a pozzi d'acqua potabile in Africa. <a href="blog/en/africa-water-well-donation-program.html">Report trasparente →</a></p>
             </article>
         </div>
     </div>
 </section>
+
+<script>window.SUU_T = {"colors": {"black": "Nero", "brown": "Marrone", "default": "Predefinito", "golden": "Dorato", "gray": "Grigio", "white": "Bianco"}, "games": {"again": "Gioca ancora", "best": "Migliore", "card": "Carta coperta", "catch": {"desc": "Prendi le gocce d\u0027acqua che cadono", "how": "Sposta il tuo amico a destra e a sinistra. Le gocce d\u0027oro valgono di pi\u00f9, evita la spugna!", "title": "Prendi le gocce"}, "cheer": "Hai giocato benissimo!", "close": "Chiudi", "jump": {"desc": "Salta di nuvola in nuvola fino allo spazio", "how": "Il tuo amico salta da solo. Scorri il dito per guidarlo sulle nuvole.", "title": "Salta nuvole"}, "level": "Livello {level}", "math": {"desc": "Rispondi bene, guadagna gocce", "how": "Tocca la bolla con la risposta giusta. Le serie moltiplicano i punti.", "title": "Calcolo rapido"}, "memory": {"desc": "Abbina le carte", "how": "Trova le coppie. Se dimentichi una carta gi\u00e0 vista perdi un cuore.", "title": "Memoria"}, "merge": {"desc": "Unisci gocce uguali fino alla goccia gigante", "how": "Scorri il dito e rilascia per far cadere la goccia. Il barattolo non deve traboccare!", "title": "Unisci le gocce"}, "over": "Gioco finito!", "paused": "Pausa", "play": "Gioca", "record": "Nuovo record! \ud83c\udfc6", "resume": "Continua", "retry": "Ci siamo quasi, riproviamo!", "run": {"desc": "Attraversa i cancelli e fai crescere la palla d\u0027acqua", "how": "Scorri a destra e a sinistra. Scegli il cancello giusto e riempi il bicchiere alla fine.", "title": "Corsa della goccia"}, "score": "Punteggio", "start": "Inizia", "time": "Tempo", "today": "Gioco del giorno"}, "items": {"collar_bell": "Collare con campanello", "collar_bow": "Papillon", "collar_cape": "Mantello da eroe", "collar_medal": "Medaglia d\u2019oro", "collar_scarf": "Sciarpa", "collar_wings": "Ali di fata", "glasses_heart": "Occhiali a cuore", "glasses_star": "Occhiali a stella", "glasses_sun": "Occhiali da sole", "hat_bunny": "Orecchie da coniglio", "hat_chef": "Cappello da chef", "hat_cowboy": "Cappello da cowboy", "hat_crown": "Corona dorata", "hat_flower": "Fiore", "hat_frog": "Cappello ranocchio", "hat_headphones": "Cuffie", "hat_party": "Cappello da festa", "hat_pirate": "Cappello da pirata", "hat_santa": "Cappello di Natale", "hat_strawberry": "Cappello fragola", "hat_viking": "Elmo vichingo", "hat_wizard": "Cappello da mago", "top_dino": "Costume da dinosauro", "top_hoodie": "Felpa", "top_rainbow": "Maglione arcobaleno", "top_space": "Tuta spaziale", "top_tutu": "Tut\u00f9"}, "names": {"cat": "Micio", "dog": "Fido"}, "remove": "Rimuovi", "say": {"collar": "Sono uno splendore!", "done": "Ce l\u2019abbiamo fatta! Guarda, sono cresciuto!", "dress": "Cosa mi metto oggi?", "glasses": "Ho stile, vero?", "hat": "Com\u2019\u00e8 il mio cappello?", "hello": "Ciao! Beviamo un bicchiere d\u0027acqua?", "love": "Che bello\u2026 Mi \u00e8 piaciuto tanto!", "meal": "Mmm, che buono!", "move": "Corriamo, corriamo!", "off": "Ah, che leggerezza!", "play": "Lanciala ancora!", "top": "Mi sta bene?", "wash": "Ah, che bella acqua calda!", "water": "Ah, che fresca!"}, "stages": ["Cucciolo", "Giovane", "Adulto", "Anziano"]};</script>
+<script src="/assets/js/suu-pet.js?v=1" defer></script>
+<script src="/assets/js/suu-hello.js?v=1" defer></script>
+<script src="/assets/js/suu-games.js?v=2" defer></script>
+<script src="/assets/js/suu-home.js?v=2" defer></script>
 
 <!-- SU HEDEFİ + HESAPLAYICI -->
 <section class="section section--subtle" id="su-hedefi">
@@ -797,110 +897,6 @@
     </div>
 </section>
 
-<!-- EKRAN GÖRÜNTÜLERİ -->
-<section class="section" id="ekranlar">
-    <div class="container">
-        <div class="section-head">
-            <h2>Esplora l&#39;app</h2>
-            <p>Le interfacce iOS e Android sono diverse — puoi vederle entrambe.</p>
-        </div>
-        <div class="shots" data-shots>
-            <div style="display:flex;justify-content:center">
-                <div class="shots__tabs" role="tablist" aria-label="Selezione piattaforma">
-                    <button class="shots__tab" role="tab" id="tab-ios" aria-controls="shots-ios" aria-selected="true" data-platform="ios">
-                        <svg width="16" height="16" aria-hidden="true"><use href="#i-apple"></use></svg> iOS
-                    </button>
-                    <button class="shots__tab" role="tab" id="tab-android" aria-controls="shots-android" aria-selected="false" data-platform="android">Android</button>
-                </div>
-            </div>
-            <div class="shots__panel" id="shots-ios" role="tabpanel" aria-labelledby="tab-ios">
-                <div class="shots__strip">
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/ana-ekran.webp" data-screen="ana-ekran" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Schermata principale"></div>
-                        <figcaption>Schermata principale</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/kalori-foto-analiz.webp" data-screen="kalori-foto-analiz" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Calorie dalla foto"></div>
-                        <figcaption>Calorie dalla foto</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/makro-detay.webp" data-screen="makro-detay" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Dettaglio macro"></div>
-                        <figcaption>Dettaglio macro</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/suu-ai-sohbet.webp" data-screen="suu-ai-sohbet" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Suu AI"></div>
-                        <figcaption>Suu AI</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/kosu-detay.webp" data-screen="kosu-detay" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Dettaglio corsa"></div>
-                        <figcaption>Dettaglio corsa</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/ios/tr/istatistik.webp" data-screen="istatistik" data-platform="ios" loading="lazy" width="585" height="1266" alt="iOS — Statistiche"></div>
-                        <figcaption>Statistiche</figcaption>
-                    </figure>
-                </div>
-            </div>
-            <div class="shots__panel" id="shots-android" role="tabpanel" aria-labelledby="tab-android" hidden>
-                <div class="shots__strip">
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/ana-ekran.webp" data-screen="ana-ekran" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Schermata principale"></div>
-                        <figcaption>Schermata principale</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/kalori-foto-analiz.webp" data-screen="kalori-foto-analiz" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Calorie dalla foto"></div>
-                        <figcaption>Calorie dalla foto</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/makro-detay.webp" data-screen="makro-detay" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Dettaglio macro"></div>
-                        <figcaption>Dettaglio macro</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/suu-ai-sohbet.webp" data-screen="suu-ai-sohbet" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Suu AI"></div>
-                        <figcaption>Suu AI</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/kosu-detay.webp" data-screen="kosu-detay" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Dettaglio corsa"></div>
-                        <figcaption>Dettaglio corsa</figcaption>
-                    </figure>
-                    <figure class="shots__item">
-                        <div class="phone"><img src="/assets/screenshots/android/tr/istatistik.webp" data-screen="istatistik" data-platform="android" loading="lazy" width="585" height="1266" alt="Android — Statistiche"></div>
-                        <figcaption>Statistiche</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- OYUNLAŞTIRMA -->
-<section class="section section--subtle" id="sosyal">
-    <div class="container">
-        <div class="section-head"><h2>Costruire un&#39;abitudine da soli è difficile</h2></div>
-        <div class="cards">
-            <article class="card">
-                <div class="card__icon">🐾</div>
-                <h3>Animale virtuale</h3>
-                <p>Cresce man mano che completi gli obiettivi giornalieri e ti fa guadagnare premi.</p>
-            </article>
-            <article class="card">
-                <div class="card__icon">🏆</div>
-                <h3>Leghe con amici</h3>
-                <p>Settimanali, fino a 4 persone. Funzionano tra iOS e Android.</p>
-            </article>
-            <article class="card">
-                <div class="card__icon">📱</div>
-                <h3>Condivisione storie</h3>
-                <p>Condividi il consumo d'acqua, camminate, corse e traguardi con modelli di storia moderni.</p>
-            </article>
-            <article class="card">
-                <div class="card__icon">💙</div>
-                <h3>Programma di donazione 2%</h3>
-                <p>Il 2% dei ricavi Premium va a pozzi d'acqua potabile in Africa. <a href="blog/en/africa-water-well-donation-program.html">Report trasparente →</a></p>
-            </article>
-        </div>
-    </div>
-</section>
 
 <!-- PLATFORM MATRİSİ -->
 <section class="section" id="platform">
@@ -910,7 +906,7 @@
             <p>Mostriamo esattamente quale funzione va dove.</p>
         </div>
         <div class="table-scroll">
-            <table class="table">
+            <table class="table table--fit">
                 <caption class="sr-only">Supporto iOS e Android delle funzioni Suu</caption>
                 <thead><tr><th scope="col">Funzione</th><th scope="col">iOS</th><th scope="col">Android</th></tr></thead>
                 <tbody>
@@ -1086,10 +1082,11 @@
 
 <!-- KAPANIŞ CTA -->
 <section class="cta-band" data-cta="kapanis">
+    <canvas class="cta-band__pets" data-duo aria-hidden="true"></canvas>
     <div class="container">
         <h2>Acqua, calorie ed esercizio — da oggi in un&#39;unica app</h2>
-        <p class="lead" style="max-width:34rem;margin-inline:auto">Scarica gratis, prova Premium 7 giorni gratis.</p>
-        <div style="margin-block-start:var(--sp-8)">
+        <p class="lead">Scarica gratis, prova Premium 7 giorni gratis.</p>
+        <div class="cta-band__buttons">
 <div class="btn-row btn-row--center">
     <a href="/app?src=kapanis" class="btn-store" aria-label="Scarica su App Store">
         <span class="btn-store__icon"><svg width="22" height="22" aria-hidden="true"><use href="#i-apple"></use></svg></span>
@@ -1167,6 +1164,8 @@
             <a href="/hosgeldiniz-it.html" hreflang="it" lang="it" aria-current="page">Italiano</a>
             <a href="/hosgeldiniz-hi.html" hreflang="hi" lang="hi">हिन्दी</a>
             <a href="/hosgeldiniz-uk.html" hreflang="uk" lang="uk">Українська</a>
+            <a href="/hosgeldiniz-fr.html" hreflang="fr" lang="fr">Français</a>
+            <a href="/hosgeldiniz-es.html" hreflang="es" lang="es">Español</a>
         </nav>
         <div class="footer__bottom">
             <p class="small mb-0">© 2026 Suu · Furkan Mert Fındıklı</p>
@@ -1201,16 +1200,6 @@
 })();
 </script>
 
-<script src="/assets/js/suu-phone-tour.js?v=6" defer></script>
-<script src="/assets/js/suu-scroll.js?v=5" defer></script>
 <script src="/assets/js/suu-badge.js?v=2" defer></script>
-<script src="/assets/js/suu-intro.js?v=3"></script>
-<script>
-  (function(){
-    var h = document.getElementById('hero-title');
-    if (window.SuuIntro) SuuIntro.play(h, { lang: 'en', logo: '/assets/brand/suu-badge-128.png' });
-    document.documentElement.classList.remove('suu-pending');
-  })();
-</script>
 </body>
 </html>

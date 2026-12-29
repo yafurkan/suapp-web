@@ -24,12 +24,12 @@
         "label": "Özellikler"
       },
       {
-        "href": "#ekranlar",
-        "label": "Ekranlar"
+        "href": "#pet",
+        "label": "Evcil hayvan"
       },
       {
-        "href": "#karsilastirma",
-        "label": "Karşılaştırma"
+        "href": "#oyunlar",
+        "label": "Oyunlar"
       },
       {
         "href": "#fiyat",
@@ -46,10 +46,10 @@
     ]
   },
   "hero": {
-    "title_lead": "Egzersiz, Kalori ve Su —",
-    "title_accent": "Birbirine Bağlı Tek Fitness Sistemi",
-    "lead": "Suu antrenmanını, öğünlerini ve suyunu tek yerde birleştirir: GPS'le kaydettiğin her antrenman su hedefini yükseltir, fotoğrafını çektiğin her öğün kalorisini ve sindirim için gereken suyu ekler. 50'ye yakın aktivite, 91 içecek, tek uygulama.",
-    "store_small": "İndir —",
+    "title_lead": "Su iç, iyi beslen, hareket et.",
+    "title_accent": "Dostun da seninle büyüsün.",
+    "lead": "Su, kalori ve egzersiz takibi tek uygulamada. Suyunu ekle, öğününün fotoğrafını çek, koşunu kaydet; sen hedeflerini tutturdukça Pati ile Badem de büyüsün.",
+    "store_small": "Ücretsiz indir",
     "aria_app_store": "App Store'dan indir",
     "aria_google_play": "Google Play'den indir",
     "trial_note": "Ücretsiz indir · Premium <strong>7 gün ücretsiz</strong> denenebilir",
@@ -231,7 +231,7 @@
       {
         "emoji": "🐾",
         "title": "Sanal evcil hayvan",
-        "body": "Günlük hedeflerini tamamladıkça büyür, ödüller kazandırır."
+        "body": "Kedi ya da köpek seç. Su, öğün ve hareket hedeflerini tutturdukça yavrudan bilgeye büyür; her gece üç yeni görev gelir."
       },
       {
         "emoji": "🏆",
@@ -827,5 +827,194 @@
       "Sanal evcil hayvan ve arkadaş ligleri",
       "TalkBack erişilebilirlik desteği"
     ]
+  },
+  "play": {
+    "try_it": "Üç dokunuşta dene",
+    "again": "Baştan",
+    "pet_head": "Ona iyi bak, sana eşlik etsin",
+    "pet_sub": "Hemen dene: besle, yıka, sev, oyna, giydir. Uygulamada da aynen böyle.",
+    "pick": "Dostunu seç",
+    "premium_note": "Renk değiştirmek ve bazı özel parçalar uygulamada Premium’a dahildir.",
+    "grow_head": "Yavru başlar, bilge olur",
+    "grow_sub": "Hedeflerini tutturdukça büyür. Çubuğu kaydır, değişimini izle.",
+    "arcade_head": "Altı oyun, hepsi burada oynanıyor",
+    "arcade_sub": "Uygulamadaki oyunların aynısı. Orada oynadıkça damla kazanır, damlalarla dostunu giydirirsin.",
+    "meal_steak": "Izgara et",
+    "meal_mash": "Patates püresi",
+    "meal_greens": "Brokolini",
+    "carb": "Karb",
+    "scan_again": "Tekrar tara",
+    "shots_head": "Uygulamanın bugünkü hâli",
+    "shots_sub": "Gerçek ekranlar, süslemesiz.",
+    "shot_home": "Ana ekran",
+    "nav_pet": "Evcil hayvan",
+    "prev": "Önceki",
+    "next": "Sonraki",
+    "all_same": "Hayvanı sev",
+    "names": {
+      "cat": "Pati",
+      "dog": "Badem"
+    },
+    "desc": {
+      "cat": "Sevecen ve sessiz",
+      "dog": "Enerjik ve sadık"
+    },
+    "pet_eyebrow": "Evcil Hayvanım",
+    "games_eyebrow": "Oyunlar",
+    "skip": "Atla",
+    "sound": "Ses",
+    "act": {
+      "water": "Su iç",
+      "meal": "Besin ekle",
+      "move": "Egzersiz ekle"
+    },
+    "rings": {
+      "water": "Su",
+      "meal": "Beslenme",
+      "move": "Egzersiz"
+    },
+    "care": {
+      "feed": "Besle",
+      "wash": "Yıka",
+      "love": "Sev",
+      "play": "Oyna",
+      "dress": "Giydir"
+    },
+    "say": {
+      "love": "Mırr… Bunu çok sevdim!",
+      "wash": "Oh, sıcacık su!",
+      "dress": "Bugün ne giysem?",
+      "hat": "Şapkam nasıl durdu?",
+      "glasses": "Havalı mıyım?",
+      "collar": "Işıl ışıl oldum!",
+      "top": "Üstüme oldu mu?",
+      "off": "Oh, hafifledim!",
+      "hello": "Selam! Bir bardak su içelim mi?",
+      "water": "Oh, serinledim!",
+      "meal": "Mmm, çok lezzetliydi!",
+      "move": "Koşalım, koşalım!",
+      "done": "Başardık! Bak, büyüdüm!",
+      "play": "Bir daha at!"
+    },
+    "stat": {
+      "food": "Tokluk",
+      "clean": "Temizlik"
+    },
+    "stages": [
+      "Yavru",
+      "Genç",
+      "Yetişkin",
+      "Bilge"
+    ],
+    "stage_hints": [
+      "Yeni doğdu",
+      "Büyüyor",
+      "Sağlıklı",
+      "Uzun yolculuk"
+    ],
+    "color": "Renk",
+    "colors": {
+      "default": "Varsayılan",
+      "gray": "Gri",
+      "black": "Siyah",
+      "white": "Beyaz",
+      "golden": "Altın",
+      "brown": "Kahve"
+    },
+    "wardrobe": "Gardırop",
+    "remove": "Çıkar",
+    "slots": {
+      "hat": "Şapka",
+      "glasses": "Gözlük",
+      "collar": "Aksesuar",
+      "top": "Kıyafet"
+    },
+    "items": {
+      "hat_party": "Parti Şapkası",
+      "hat_flower": "Çiçek",
+      "hat_crown": "Altın Taç",
+      "hat_wizard": "Sihirbaz Şapkası",
+      "hat_bunny": "Tavşan Kulağı",
+      "hat_chef": "Aşçı Şapkası",
+      "hat_pirate": "Korsan Şapkası",
+      "hat_cowboy": "Kovboy Şapkası",
+      "hat_headphones": "Kulaklık",
+      "hat_strawberry": "Çilek Şapka",
+      "hat_frog": "Kurbağa Şapka",
+      "hat_viking": "Viking Miğferi",
+      "glasses_heart": "Kalp Gözlük",
+      "glasses_star": "Yıldız Gözlük",
+      "glasses_sun": "Güneş Gözlüğü",
+      "collar_bow": "Fiyonk",
+      "collar_bell": "Çıngıraklı Tasma",
+      "collar_medal": "Altın Madalya",
+      "collar_scarf": "Atkı",
+      "collar_cape": "Kahraman Pelerini",
+      "collar_wings": "Peri Kanadı",
+      "top_rainbow": "Gökkuşağı Kazak",
+      "top_tutu": "Bale Elbisesi",
+      "top_dino": "Dinozor Kostümü",
+      "top_hoodie": "Kapüşonlu",
+      "top_space": "Astronot Kıyafeti",
+      "hat_santa": "Noel Baba Şapkası"
+    },
+    "games": {
+      "merge": {
+        "title": "Damla Birleştir",
+        "desc": "Aynı damlaları birleştir, dev damlaya ulaş",
+        "how": "Parmağını kaydır, bırakınca damla düşer. Kavanoz taşmasın!"
+      },
+      "run": {
+        "title": "Damla Koşusu",
+        "desc": "Kapılardan geç, su topunu büyüt",
+        "how": "Sağa sola kaydır. Doğru kapıyı seç, bölüm sonundaki bardağı doldur."
+      },
+      "jump": {
+        "title": "Bulut Zıplama",
+        "desc": "Buluttan buluta zıpla, uzaya kadar çık",
+        "how": "Dostun kendi zıplar. Parmağını kaydırıp onu bulutlara yönlendir."
+      },
+      "catch": {
+        "title": "Damla Yakala",
+        "desc": "Düşen su damlalarını yakala",
+        "how": "Dostunu sağa sola götür. Altın damla çok puan, süngerden kaç!"
+      },
+      "math": {
+        "title": "Hızlı Matematik",
+        "desc": "Doğru cevapla, damla kazan",
+        "how": "Doğru cevabın balonuna dokun. Üst üste bilirsen puan katlanır."
+      },
+      "memory": {
+        "title": "Hafıza",
+        "desc": "Kartları eşleştir",
+        "how": "Eş kartları bul. Gördüğün kartı unutursan bir kalp gider."
+      },
+      "start": "Başla",
+      "score": "Skor",
+      "best": "En iyi",
+      "time": "Süre",
+      "over": "Oyun bitti!",
+      "again": "Tekrar oyna",
+      "close": "Kapat",
+      "record": "Yeni rekor! 🏆",
+      "resume": "Devam et",
+      "paused": "Mola",
+      "cheer": "Harika oynadın!",
+      "retry": "Az kaldı, bir daha deneyelim!",
+      "play": "Oyna",
+      "level": "Bölüm {level}",
+      "card": "Kapalı kart",
+      "today": "Günün oyunu"
+    },
+    "scan": {
+      "busy": "Tabağını inceliyoruz",
+      "done": "Hazır!",
+      "protein": "Protein",
+      "fat": "Yağ"
+    },
+    "shot_drink": "İçecek ekle",
+    "shot_pet": "Evcil Hayvanım",
+    "shot_work": "Egzersiz",
+    "shot_dark": "Koyu"
   }
 }
