@@ -13,13 +13,14 @@
   "ui": {
     "themeDark": "Zum dunklen Modus wechseln",
     "themeLight": "Zum hellen Modus wechseln",
-    "petTap": "Streicheln"
+    "petTap": "Streicheln",
+    "sound": "Ton"
   },
   "hero": {
     "badge": "Limitiert · 1 Monat gratis",
     "titleTop": "Ein Geschenkcode nur für dich",
-    "titleMain": "In 3 Schritten Premium",
-    "subtitle": "Wasser, Ernährung und Training in einer App. Ein Monat Suu Premium geht auf uns — E-Mail eingeben, Code sofort auf dem Bildschirm.",
+    "titleMain": "1 Monat Suu Premium",
+    "subtitle": "Wähle dein Handy und gib deine E-Mail ein. Deine Freunde öffnen die Box und dein Code erscheint sofort.",
     "pills": [
       "Wassertracking",
       "Kalorien per Foto",
@@ -50,7 +51,8 @@
     "submit": "Meinen Code anzeigen",
     "sending": "Code wird reserviert…",
     "privacy": "Deine E-Mail wird nur zum Senden des Codes verwendet. Deine IP wird nie im Klartext gespeichert — nur ein Hash, ausschließlich gegen Missbrauch.",
-    "privacyLink": "Datenschutz"
+    "privacyLink": "Datenschutz",
+    "renew": "Der erste Monat ist gratis. Danach verlängert sich das Abo automatisch zum regulären Preis; wenn du das nicht möchtest, kündige es vor Monatsende in den Einstellungen des App Store oder von Google Play."
   },
   "result": {
     "title": "Dein Code ist da 🎉",
@@ -85,8 +87,8 @@
       "brown": "Braun"
     },
     "names": {
-      "cat": "Mia",
-      "dog": "Bruno"
+      "cat": "Mieze",
+      "dog": "Bello"
     },
     "nameHint": "Umbenennen",
     "perks": [
@@ -108,7 +110,8 @@
     "bad_origin": "Anfrage konnte nicht verifiziert werden. Bitte neu laden.",
     "server_error": "Etwas ist schiefgelaufen. Bitte gleich noch einmal versuchen.",
     "network": "Server nicht erreichbar. Verbindung prüfen und erneut versuchen.",
-    "consent_required": "Gib deine E-Mail-Adresse ein, um fortzufahren."
+    "consent_required": "Gib deine E-Mail-Adresse ein, um fortzufahren.",
+    "daily_full": "Die Geschenkcodes für heute sind vergeben. Schau morgen wieder vorbei, dann gibt es neue."
   },
   "faq": [
     {
@@ -132,5 +135,15 @@
       "a": "Ja. App-Store-Codes fürs iPhone, Google-Play-Codes für Android — wähle einfach dein Handy im Formular."
     }
   ],
-  "footerNote": "Codes sind einmalig einlösbar und nur solange der Vorrat reicht."
+  "footerNote": "Codes sind einmalig einlösbar und nur solange der Vorrat reicht.",
+  "say": {
+    "start": "Dein Code steckt in der Box! Wähl zuerst dein Handy.",
+    "email": "Super! Jetzt noch deine E-Mail.",
+    "ready": "Alles bereit! Drück den Knopf, wir öffnen die Box.",
+    "sending": "Dein Code kommt gleich heraus …",
+    "done": "Hier ist dein Code! Viel Spaß damit.",
+    "error": "Da hakt etwas. Lies den Hinweis, dann klappt es.",
+    "again": "Wir haben dir den Code noch einmal gemailt!",
+    "love": "Hach… Das hat mir gefallen!"
+  }
 }

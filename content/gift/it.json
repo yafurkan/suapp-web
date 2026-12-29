@@ -13,13 +13,14 @@
   "ui": {
     "themeDark": "Passa al tema scuro",
     "themeLight": "Passa al tema chiaro",
-    "petTap": "Coccola il tuo pet"
+    "petTap": "Coccola il tuo pet",
+    "sound": "Suono"
   },
   "hero": {
     "badge": "Quantità limitata · 1 mese gratis",
     "titleTop": "Un codice regalo solo per te",
-    "titleMain": "Premium in 3 passi",
-    "subtitle": "Acqua, nutrizione ed esercizio in un'unica app. Un mese di Suu Premium lo offriamo noi — inserisci l'email e il codice appare subito.",
+    "titleMain": "1 mese di Suu Premium",
+    "subtitle": "Scegli il telefono e scrivi la tua e-mail. I tuoi amici aprono la scatola e il codice appare subito.",
     "pills": [
       "Monitoraggio acqua",
       "Calorie da una foto",
@@ -50,7 +51,8 @@
     "submit": "Dammi il codice",
     "sending": "Sto riservando il codice…",
     "privacy": "La tua email serve solo a inviare il codice. Il tuo IP non viene mai salvato in chiaro — solo un hash, unicamente contro gli abusi.",
-    "privacyLink": "Privacy"
+    "privacyLink": "Privacy",
+    "renew": "Il primo mese è gratis. Poi si rinnova automaticamente al prezzo normale; se non vuoi, annulla dalle impostazioni di App Store o Google Play prima della fine del mese."
   },
   "result": {
     "title": "Il codice è pronto 🎉",
@@ -85,8 +87,8 @@
       "brown": "Marrone"
     },
     "names": {
-      "cat": "Briciola",
-      "dog": "Biscotto"
+      "cat": "Micio",
+      "dog": "Fido"
     },
     "nameHint": "Cambia nome",
     "perks": [
@@ -108,7 +110,8 @@
     "bad_origin": "Richiesta non verificabile. Aggiorna la pagina.",
     "server_error": "Qualcosa è andato storto. Riprova tra poco.",
     "network": "Server irraggiungibile. Controlla la connessione e riprova.",
-    "consent_required": "Inserisci il tuo indirizzo email per continuare."
+    "consent_required": "Inserisci il tuo indirizzo email per continuare.",
+    "daily_full": "I codici regalo di oggi sono finiti. Torna domani, ce ne saranno di nuovi."
   },
   "faq": [
     {
@@ -132,5 +135,15 @@
       "a": "Sì. Codici App Store per iPhone, codici Google Play per Android — basta scegliere il telefono nel modulo."
     }
   ],
-  "footerNote": "I codici sono monouso e fino a esaurimento scorte."
+  "footerNote": "I codici sono monouso e fino a esaurimento scorte.",
+  "say": {
+    "start": "Il tuo codice è nel pacco! Prima scegli il telefono.",
+    "email": "Ottimo! Ora scrivi la tua email.",
+    "ready": "Tutto pronto! Premi il pulsante e apriamolo.",
+    "sending": "Il tuo codice sta uscendo…",
+    "done": "Ecco il tuo codice! Buon divertimento.",
+    "error": "Qualcosa si è inceppato. Leggi la nota e risolviamo.",
+    "again": "Ti abbiamo rimandato il codice via email!",
+    "love": "Che bello… Mi è piaciuto tanto!"
+  }
 }

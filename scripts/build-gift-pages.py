@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Suu — Hediye kod sayfası üreticisi (7 dil, tek şablon)
+Suu — Hediye kod sayfası üreticisi (10 dil, tek şablon)
 
 Girdi:
     content/gift/_template.html.j2   ortak şablon (animasyon + form + sonuç)
@@ -14,7 +14,8 @@ Girdi:
     tr → hediye-kod.html      en → gift-code.html
     ar → gift-code-ar.html    ru → gift-code-ru.html
     de → gift-code-de.html    it → gift-code-it.html
-    hi → gift-code-hi.html
+    uk → gift-code-uk.html    fr → gift-code-fr.html
+    es → gift-code-es.html    hi → gift-code-hi.html
     sponsorluklar → <slug>/index.html   (örn. dahacommunity/index.html)
 
 Sponsorluk sayfaları AYNI şablonu kullanır, ayrı bir kopyasını değil: formda
@@ -58,13 +59,15 @@ TARGETS: dict[str, tuple[str, str, str, str]] = {
     "ru": ("gift-code-ru.html",  "ru_RU", "ltr", "Русский"),
     "de": ("gift-code-de.html",  "de_DE", "ltr", "Deutsch"),
     "it": ("gift-code-it.html",  "it_IT", "ltr", "Italiano"),
+    "uk": ("gift-code-uk.html",  "uk_UA", "ltr", "Українська"),
+    "fr": ("gift-code-fr.html",  "fr_FR", "ltr", "Français"),
+    "es": ("gift-code-es.html",  "es_ES", "ltr", "Español"),
     "hi": ("gift-code-hi.html",  "hi_IN", "ltr", "हिन्दी"),
 }
 
 
-# 2026-12-14'ten beri tek görünüm: uygulamanın dili (açık/koyu tema token'ları,
-# hediye kutusu, kutudan çıkan pet). Eski "sinema" derisi ve telefon maketi
-# kalktı; sponsor dosyalarındaki "theme" alanı artık görünümü değiştirmiyor.
+# Tek görünüm vardır: assets/css/suu-gift.css + assets/js/suu-gift.js (kutu, dostlar, form).
+# Sponsor dosyalarındaki "theme" alanı görünümü değiştirmez.
 DEFAULT_THEME = {"from": "#01A5F7", "mid": "#0B6FD0", "to": "#111418"}
 
 
@@ -82,6 +85,11 @@ def deep_merge(base: dict, over: dict) -> dict:
 def esc(raw: str) -> str:
     """</script> kaçışı — gömülü JSON bloğu HTML'i kapatmasın."""
     return raw.replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+
+
+def nb(text: str) -> str:
+    """"e-posta" gibi sözcükler satır sonunda tireden bölünmesin."""
+    return re.sub(r"(?<=\w)-(?=\w)", "-\u2060", text)
 
 
 def main() -> int:
@@ -103,11 +111,12 @@ def main() -> int:
 
     env = Environment(loader=FileSystemLoader(str(GIFT)), undefined=StrictUndefined,
                       trim_blocks=False, lstrip_blocks=False)
+    env.filters["nb"] = nb
     template = env.get_template("_template.html.j2")
 
     def render(*, lang, c, out_path, page_url, alternates, lang_links, partner, theme):
         runtime = {"stock": c["stock"], "form": c["form"], "result": c["result"], "errors": c["errors"],
-                   "ui": c["ui"], "pet": c["pet"]}
+                   "ui": c["ui"], "pet": c["pet"], "say": c["say"]}
         html = template.render(
             lang=lang,
             dir=TARGETS[lang][2],

@@ -13,13 +13,14 @@
   "ui": {
     "themeDark": "Koyu temaya geç",
     "themeLight": "Açık temaya geç",
-    "petTap": "Petini sev"
+    "petTap": "Petini sev",
+    "sound": "Ses"
   },
   "hero": {
     "badge": "Sınırlı sayıda · 1 ay ücretsiz",
     "titleTop": "Sana özel hediye kod",
-    "titleMain": "3 adımda Premium ol",
-    "subtitle": "Su, beslenme ve egzersiz tek uygulamada. 1 ay Suu Premium bizden — e-postanı yaz, kodun anında ekranda.",
+    "titleMain": "1 ay Suu Premium",
+    "subtitle": "Telefonunu seç, e-postanı yaz. Dostların kutuyu açsın, kodun anında ekranda.",
     "pills": [
       "Su takibi",
       "Fotoğraftan kalori",
@@ -50,7 +51,8 @@
     "submit": "Hediye kodumu ver",
     "sending": "Kodun ayrılıyor…",
     "privacy": "E-postan yalnızca kodu göndermek için kullanılır. IP adresin düz metin olarak saklanmaz, yalnızca kötüye kullanımı engellemek için şifrelenmiş özeti tutulur.",
-    "privacyLink": "Gizlilik Politikası"
+    "privacyLink": "Gizlilik Politikası",
+    "renew": "İlk ay ücretsiz. Sonra normal fiyattan otomatik yenilenir; istemezsen ay bitmeden App Store ya da Google Play ayarlarından iptal et."
   },
   "result": {
     "title": "Kodun hazır 🎉",
@@ -85,8 +87,8 @@
       "brown": "Kahve"
     },
     "names": {
-      "cat": "Tarçın",
-      "dog": "Karamel"
+      "cat": "Pati",
+      "dog": "Badem"
     },
     "nameHint": "Adını değiştir",
     "perks": [
@@ -108,7 +110,8 @@
     "bad_origin": "İstek doğrulanamadı. Sayfayı yenile.",
     "server_error": "Bir şeyler ters gitti. Birazdan tekrar dene.",
     "network": "Bağlantı kurulamadı. İnternetini kontrol edip tekrar dene.",
-    "consent_required": "Devam etmek için e-posta adresini yaz."
+    "consent_required": "Devam etmek için e-posta adresini yaz.",
+    "daily_full": "Bugünün hediye kodları bitti. Yarın yine gel, yeni kodlar seni bekliyor."
   },
   "faq": [
     {
@@ -132,5 +135,15 @@
       "a": "Evet. iPhone için App Store kodu, Android için Google Play kodu veriyoruz — formda telefonunu seçmen yeterli."
     }
   ],
-  "footerNote": "Kodlar tek kullanımlıktır ve stoklarla sınırlıdır."
+  "footerNote": "Kodlar tek kullanımlıktır ve stoklarla sınırlıdır.",
+  "say": {
+    "start": "Kutunun içinde kodun var! Önce telefonunu seç.",
+    "email": "Süper! Şimdi e-postanı yaz.",
+    "ready": "Hazırız! Düğmeye bas, kutuyu açalım.",
+    "sending": "Kodun kutudan çıkıyor…",
+    "done": "İşte kodun! Güle güle kullan.",
+    "error": "Bir şey takıldı. Notu oku, birlikte çözelim.",
+    "again": "Kodunu e-postana yeniden yolladık!",
+    "love": "Mırr… Bunu çok sevdim!"
+  }
 }

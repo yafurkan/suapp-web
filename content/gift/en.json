@@ -13,13 +13,14 @@
   "ui": {
     "themeDark": "Switch to dark mode",
     "themeLight": "Switch to light mode",
-    "petTap": "Pet your pet"
+    "petTap": "Pet your pet",
+    "sound": "Sound"
   },
   "hero": {
     "badge": "Limited batch · 1 month free",
     "titleTop": "A gift code just for you",
-    "titleMain": "Premium in 3 steps",
-    "subtitle": "Water, nutrition and exercise in one app. One month of Suu Premium is on us — enter your email and the code is on screen instantly.",
+    "titleMain": "1 month of Suu Premium",
+    "subtitle": "Pick your phone and enter your email. Your pals open the box and your code pops up right here.",
     "pills": [
       "Water tracking",
       "Calories from a photo",
@@ -50,7 +51,8 @@
     "submit": "Give me my code",
     "sending": "Reserving your code…",
     "privacy": "Your email is used only to send the code. Your IP is never stored in plain text — only a hashed digest, purely to prevent abuse.",
-    "privacyLink": "Privacy Policy"
+    "privacyLink": "Privacy Policy",
+    "renew": "The first month is free. After that it renews automatically at the regular price; if you don't want that, cancel in your App Store or Google Play settings before the month ends."
   },
   "result": {
     "title": "Your code is ready 🎉",
@@ -85,8 +87,8 @@
       "brown": "Brown"
     },
     "names": {
-      "cat": "Ginger",
-      "dog": "Biscuit"
+      "cat": "Mittens",
+      "dog": "Peanut"
     },
     "nameHint": "Rename it",
     "perks": [
@@ -108,7 +110,8 @@
     "bad_origin": "Request could not be verified. Please refresh.",
     "server_error": "Something went wrong. Please try again shortly.",
     "network": "Couldn't reach the server. Check your connection and retry.",
-    "consent_required": "Enter your email address to continue."
+    "consent_required": "Enter your email address to continue.",
+    "daily_full": "Today's gift codes are gone. Come back tomorrow for new ones."
   },
   "faq": [
     {
@@ -132,5 +135,15 @@
       "a": "Yes. App Store codes for iPhone, Google Play codes for Android — just pick your phone in the form."
     }
   ],
-  "footerNote": "Codes are single-use and limited to available stock."
+  "footerNote": "Codes are single-use and limited to available stock.",
+  "say": {
+    "start": "Your code is inside the box! Pick your phone first.",
+    "email": "Great! Now type your email.",
+    "ready": "All set! Press the button and let's open it.",
+    "sending": "Your code is on its way out…",
+    "done": "Here's your code! Enjoy it.",
+    "error": "Something got stuck. Read the note and we'll sort it out.",
+    "again": "We've sent your code to your inbox again!",
+    "love": "Aww… I loved that!"
+  }
 }

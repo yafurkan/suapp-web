@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "title": "Code cadeau : 1 mois de Suu Premium offert",
+    "desc": "Récupère ton code cadeau et profite d'un mois de Suu Premium gratuitement. Eau, calories en photo et sport dans une seule app. iPhone et Android.",
+    "ogTitle": "1 mois de Suu Premium : ton code cadeau",
+    "ogDesc": "Saisis ton e-mail, ton code s'affiche aussitôt. Eau, nutrition et sport dans une seule app."
+  },
+  "splash": {
+    "tagline": "Eau · Nutrition · Sport",
+    "skip": "Passer",
+    "gift": "Tu as un cadeau !"
+  },
+  "ui": {
+    "themeDark": "Passer au thème sombre",
+    "themeLight": "Passer au thème clair",
+    "petTap": "Caresser l'animal",
+    "sound": "Son"
+  },
+  "hero": {
+    "badge": "Quantité limitée · 1 mois offert",
+    "titleTop": "Un code cadeau rien que pour toi",
+    "titleMain": "1 mois de Suu Premium",
+    "subtitle": "Choisis ton téléphone et saisis ton e-mail. Tes amis ouvrent la boîte et ton code s'affiche aussitôt.",
+    "pills": [
+      "Suivi de l'eau",
+      "Calories en photo",
+      "Sport et pas"
+    ],
+    "cta": "Obtenir mon code",
+    "scroll": "Faire défiler"
+  },
+  "stock": {
+    "out": "épuisé",
+    "ios": "iPhone",
+    "android": "Android"
+  },
+  "flow": {
+    "phone": "Téléphone",
+    "email": "E-mail",
+    "code": "Code"
+  },
+  "form": {
+    "heading": "Ton code en deux étapes",
+    "platformQ": "1. Quel téléphone utilises-tu ?",
+    "changePlat": "Modifier mon choix",
+    "emailQ": "2. Ton adresse e-mail",
+    "emailPh": "toi@exemple.com",
+    "emailHint": "Le code s'affiche à l'écran et une copie part à cette adresse.",
+    "consent": "Je souhaite recevoir les nouveautés et les offres de Suu.",
+    "consentHint": "Facultatif : tu reçois ton code dans tous les cas. Désinscription à tout moment.",
+    "submit": "Donne-moi mon code",
+    "sending": "On prépare ton code…",
+    "privacy": "Ton e-mail sert uniquement à t'envoyer le code. Ton adresse IP n'est jamais conservée en clair ; seule une empreinte chiffrée est gardée pour éviter les abus.",
+    "privacyLink": "Politique de confidentialité",
+    "renew": "Le premier mois est gratuit. Ensuite, l'abonnement se renouvelle automatiquement au prix normal ; si tu ne le souhaites pas, annule-le dans les réglages de l'App Store ou de Google Play avant la fin du mois."
+  },
+  "result": {
+    "title": "Ton code est prêt 🎉",
+    "sub": "Un mois de Suu Premium est à toi.",
+    "badge": "Premium · 1 mois",
+    "copy": "Copier le code",
+    "copied": "Copié",
+    "redeemIos": "Utiliser sur l'App Store",
+    "redeemAndroid": "Utiliser sur Google Play",
+    "mailOk": "On t'a aussi envoyé une copie par e-mail.",
+    "mailFail": "L'e-mail n'est pas parti. Copie le code maintenant et ne ferme pas cet écran.",
+    "steps": [
+      "Touche le bouton depuis ton téléphone (ou copie le code).",
+      "La boutique s'ouvre avec le code déjà rempli ; confirme avec ton compte.",
+      "Ouvre Suu : Premium est actif."
+    ],
+    "download": "Installe d'abord l'app"
+  },
+  "pet": {
+    "kicker": "Ton animal passe aussi à Premium",
+    "title": "Ton animal va adorer ce cadeau",
+    "text": "Dans Suu, tu élèves un chat ou un chien qui grandit quand tu atteins tes objectifs d'eau, de repas et de mouvement. Avec Premium, tu peux le renommer, choisir sa couleur et lui offrir des accessoires spéciaux comme la couronne.",
+    "cat": "Chat",
+    "dog": "Chien",
+    "colorLabel": "Couleur",
+    "colors": {
+      "classic": "Classique",
+      "gray": "Gris",
+      "black": "Noir",
+      "white": "Blanc",
+      "golden": "Doré",
+      "brown": "Marron"
+    },
+    "names": {
+      "cat": "Minou",
+      "dog": "Cacahuète"
+    },
+    "nameHint": "Change son nom",
+    "perks": [
+      "Change son nom",
+      "Choisis sa couleur",
+      "Accessoires spéciaux comme la couronne"
+    ]
+  },
+  "errors": {
+    "already_claimed_email": "Cette adresse a déjà reçu un code. Si tu ne le retrouves pas, on vient de te le renvoyer.",
+    "already_claimed_email_resent": "Cette adresse avait déjà un code : on vient de le renvoyer dans ta boîte mail.",
+    "already_claimed_ip": "Un code a déjà été demandé depuis cette connexion. Un seul code par personne.",
+    "exhausted": "Il n'y a plus de codes pour ce téléphone. On annoncera la prochaine série.",
+    "invalid_email": "Cette adresse e-mail ne semble pas valide.",
+    "disposable_email": "Les adresses e-mail temporaires ne sont pas acceptées. Utilise ta vraie adresse.",
+    "captcha_failed": "La vérification a échoué. Recharge la page et réessaie.",
+    "rate_limited": "Trop de tentatives. Réessaie dans une heure.",
+    "platform_required": "Choisis d'abord ton téléphone.",
+    "bad_origin": "La demande n'a pas pu être vérifiée. Recharge la page.",
+    "server_error": "Un problème est survenu. Réessaie dans un instant.",
+    "network": "Connexion impossible. Vérifie ton réseau et réessaie.",
+    "consent_required": "Saisis ton adresse e-mail pour continuer.",
+    "daily_full": "Les codes cadeaux du jour sont épuisés. Reviens demain, il y en aura de nouveaux."
+  },
+  "faq": [
+    {
+      "q": "Combien de temps dure le code ?",
+      "a": "Tout Suu Premium pendant un mois. À la fin du mois, l'abonnement se renouvelle automatiquement au prix normal. Si tu ne veux pas être débité, annule-le dans les réglages de l'App Store (ou de Google Play) avant la fin ; tu gardes quand même les jours restants."
+    },
+    {
+      "q": "Que contient Premium ?",
+      "a": "Analyses IA illimitées, reconnaissance des repas et calories en photo, statistiques avancées des macros, rappels adaptatifs et une app sans publicité."
+    },
+    {
+      "q": "Pourquoi un seul code ?",
+      "a": "La quantité est limitée. Pour en faire profiter le plus de monde possible, on donne un code par personne : la même adresse e-mail et la même connexion ne peuvent pas en demander deux."
+    },
+    {
+      "q": "Je n'ai pas reçu le code, que faire ?",
+      "a": "Regarde d'abord dans les spams. Renvoie ensuite le formulaire avec la même adresse et on te le renverra."
+    },
+    {
+      "q": "Ça marche aussi sur Android ?",
+      "a": "Oui. Codes App Store pour iPhone, codes Google Play pour Android : choisis simplement ton téléphone dans le formulaire."
+    }
+  ],
+  "footerNote": "Les codes sont à usage unique et dans la limite des stocks.",
+  "say": {
+    "start": "Ton code est dans la boîte ! Choisis d'abord ton téléphone.",
+    "email": "Super ! Maintenant, écris ton e-mail.",
+    "ready": "Tout est prêt ! Appuie sur le bouton, on l'ouvre.",
+    "sending": "Ton code sort de la boîte…",
+    "done": "Voilà ton code ! Profites-en bien.",
+    "error": "Quelque chose coince. Lis le message et on règle ça.",
+    "again": "On t'a renvoyé ton code par e-mail !",
+    "love": "Oh… J'ai adoré ça !"
+  }
+}

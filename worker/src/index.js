@@ -25,6 +25,8 @@
  * TEK kod düşer. İkisini birden alıp 2 ay yapmak mümkün değil.
  */
 
+import { bump, countHit, dayFull, publicEvent, readEvent } from "./event.js";
+
 const ALLOWED_ORIGINS = new Set([
   "https://suuapp.com",
   "https://www.suuapp.com",
@@ -33,7 +35,9 @@ const ALLOWED_ORIGINS = new Set([
 const PLATFORMS = new Set(["ios", "android"]);
 // Sponsorluk sayfası kimliği: yalnızca küçük harf, rakam ve tire.
 const PARTNER_RE = /^[a-z0-9][a-z0-9-]{0,38}[a-z0-9]$/;
-const LANGS = new Set(["tr", "en", "ru", "ar"]);
+// E-posta şablonu olan diller. Listede olmayan dil (de, it, hi) İngilizce e-posta
+// alır ve kayda "en" olarak düşer.
+const LANGS = new Set(["tr", "en", "ru", "ar", "fr", "es", "uk"]);
 
 // Kayıt olmadan kod üreten yaygın geçici posta servisleri.
 const DISPOSABLE_DOMAINS = new Set([
@@ -271,6 +275,45 @@ const MAIL_COPY = {
     note: "الرمز للاستخدام مرة واحدة ويعمل في {store} فقط. إن واجهت مشكلة، رُدّ على هذه الرسالة.",
     footer: "وصلتك هذه الرسالة لأنك طلبت رمز هدية على suuapp.com.",
   },
+  fr: {
+    subject: "Ton code cadeau Suu Premium 🎁",
+    heading: "Ton code cadeau est prêt",
+    intro: "Un mois de Suu Premium est à toi. Il suffit de l'utiliser sur {store} :",
+    cta: "Utiliser sur {store}",
+    steps: [
+      "Appuie sur le bouton ci-dessous depuis ton téléphone (ou copie le code).",
+      "{store} s'ouvre avec le code déjà saisi ; confirme avec ton compte.",
+      "Ouvre Suu — Premium est activé.",
+    ],
+    note: "Le code est à usage unique et ne fonctionne que sur {store}. En cas de souci, réponds simplement à cet e-mail.",
+    footer: "Tu reçois cet e-mail parce que tu as demandé un code cadeau sur suuapp.com.",
+  },
+  es: {
+    subject: "Tu código regalo de Suu Premium 🎁",
+    heading: "Tu código regalo está listo",
+    intro: "Un mes de Suu Premium es tuyo. Solo tienes que canjearlo en {store}:",
+    cta: "Canjear en {store}",
+    steps: [
+      "Toca el botón de abajo desde tu teléfono (o copia el código).",
+      "{store} se abre con el código ya puesto; confirma con tu cuenta.",
+      "Abre Suu: Premium está activo.",
+    ],
+    note: "El código es de un solo uso y solo funciona en {store}. Si algo falla, responde a este correo.",
+    footer: "Recibes este correo porque pediste un código regalo en suuapp.com.",
+  },
+  uk: {
+    subject: "Твій подарунковий код Suu Premium 🎁",
+    heading: "Подарунковий код готовий",
+    intro: "Місяць Suu Premium — твій. Активуй код у {store}:",
+    cta: "Активувати в {store}",
+    steps: [
+      "Натисни кнопку нижче на телефоні (або скопіюй код).",
+      "Відкриється {store} із уже введеним кодом; підтверди своїм акаунтом.",
+      "Відкрий Suu — Premium активовано.",
+    ],
+    note: "Код одноразовий і працює лише в {store}. Якщо щось піде не так, просто дай відповідь на цей лист.",
+    footer: "Цей лист надіслано, бо на suuapp.com було запитано подарунковий код.",
+  },
 };
 
 function mailHtml(code, platform, lang, env, partnerName) {
@@ -327,7 +370,7 @@ async function sendCodeEmail(to, code, platform, lang, env, partnerName) {
       },
       body: JSON.stringify({
         from: env.MAIL_FROM || "Suu <info@suuapp.com>",
-        // Metin 4 dilde "bu e-postayı yanıtla" diyor; yanıt tek şirket
+        // Metin her dilde "bu e-postayı yanıtla" diyor; yanıt tek şirket
         // kutusuna (info@suuapp.com, MX: ImprovMX) gitmeli.
         reply_to: env.MAIL_REPLY_TO || "info@suuapp.com",
         to: [to],
@@ -447,6 +490,11 @@ async function handleClaim(request, db, origin, env) {
     .bind(ipHash).first();
   if (ipPrior) return json({ ok: false, error: "already_claimed_ip" }, 409, origin, env);
 
+  // Panelden konan günlük sınır (yalnız etkinlik sürerken, genel sayfada).
+  if (!partner && await dayFull(db, await readEvent(db), Date.now())) {
+    return json({ ok: false, error: "daily_full" }, 429, origin, env);
+  }
+
   // Kod bitmişse boşuna talep yazmayalım — erken çıkış.
   const free = await db.prepare(
     "SELECT COUNT(*) AS n FROM codes WHERE platform = ? AND status = 'free'",
@@ -489,6 +537,11 @@ async function handleClaim(request, db, origin, env) {
   }
 
   await db.prepare("UPDATE claims SET code_id = ? WHERE id = ?").bind(taken.id, claimId).run();
+
+  // Ana sayfadaki hediye kutusundan gelenlerin sayısı; sayılamazsa kod yine verilir.
+  if (!partner && body.from === "box") {
+    try { await bump(db, "taken", Date.now()); } catch (err) { console.error("event count failed", err?.message); }
+  }
 
   const emailSent = await sendCodeEmail(parsed.email, taken.code, platform, lang, env, partnerName);
   if (emailSent) {
@@ -662,9 +715,33 @@ export default {
       }
     }
 
+    if (url.pathname === "/event" && request.method === "GET") {
+      try {
+        const res = json(await publicEvent(db, Date.now()), 200, origin, env);
+        res.headers.set("Cache-Control", "public, max-age=60");
+        return res;
+      } catch (err) {
+        console.error("event failed", err);
+        return json({ ok: false, on: false }, 200, origin, env);
+      }
+    }
+
+    const allowLocal = env.ALLOW_LOCALHOST === "1" &&
+      /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
+
+    if (url.pathname === "/event/hit" && request.method === "POST") {
+      if (!ALLOWED_ORIGINS.has(origin) && !allowLocal) {
+        return json({ ok: false, error: "bad_origin" }, 403, origin, env);
+      }
+      try {
+        return json({ ok: await countHit(request, db, Date.now()) }, 200, origin, env);
+      } catch (err) {
+        console.error("event hit failed", err);
+        return json({ ok: false, error: "server_error" }, 500, origin, env);
+      }
+    }
+
     if (url.pathname === "/claim" && request.method === "POST") {
-      const allowLocal = env.ALLOW_LOCALHOST === "1" &&
-        /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
       if (!ALLOWED_ORIGINS.has(origin) && !allowLocal) {
         return json({ ok: false, error: "bad_origin" }, 403, origin, env);
       }
