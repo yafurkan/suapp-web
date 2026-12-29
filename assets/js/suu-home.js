@@ -71,6 +71,7 @@
       list: l,
       add: function (o) { if (l.length < 220 && !calmQ.matches) l.push(o); },
       confetti: function (x, y, n, pw) { for (var i = 0; i < n; i++) { var a = -Math.PI * (.12 + .76 * Math.random()), v = pw * (.45 + .75 * Math.random()); this.add({ k: 'c', x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: pw * 1.5, life: 2.4, t: 0, r: 5 + Math.random() * 5, hue: HUE[i % 6], spin: Math.random() * 9 }); } },
+      spark: function (x, y, a, v, hue) { this.add({ k: 'c', x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: v * 1.1, life: 1.5, t: 0, r: 7 + Math.random() * 6, hue: hue, spin: Math.random() * 9 }); },
       hearts: function (x, y, n, s) { for (var i = 0; i < n; i++) this.add({ k: 'h', x: x + (Math.random() - .5) * s, y: y + (Math.random() - .3) * s * .4, vx: (Math.random() - .5) * 26, vy: -48 - Math.random() * 46, g: 0, life: 1.5, t: -i * .09, r: 9 + Math.random() * 11 }); },
       splash: function (x, y, n, s) { for (var i = 0; i < n; i++) { var a = -Math.PI * (.1 + .8 * Math.random()), v = s * (1 + Math.random()); this.add({ k: 'd', x: x, y: y, vx: Math.cos(a) * v, vy: Math.sin(a) * v, g: s * 4.4, life: .9, t: 0, r: 3 + Math.random() * 5 }); } },
       bubble: function (x, y, r) { this.add({ k: 'b', x: x, y: y, vx: (Math.random() - .5) * 16, vy: -14 - Math.random() * 22, g: 0, life: 1.1 + Math.random() * .5, t: 0, r: r }); },
@@ -131,7 +132,16 @@
   (function () {
     var cv = $('#scenePets'), scene = $('#scene'); if (!cv) return;
     var say = $('#sceneSay'), again = $('#sceneAgain'), dust = Dust(), done = {}, fly = [], act = { cat: ['wave', 0], dog: ['idle', 0] }, until = { cat: 2.6, dog: 0 }, grown = 1, target = 1, geo = null, first = true;
-    var RING = { water: 74, meal: 66, move: 82 };
+    var ORDER = ['water', 'meal', 'move'], TONE = { water: ['#2F7BF6', '#8CC4FF', '#fff'], meal: ['#1DB45F', '#8DECB4', '#fff'], move: ['#F2446E', '#FFA3B8', '#fff'] }, turn = 0;
+    function ring(id) { return $('[data-ring=' + id + ']'); }
+    function next() { return ORDER.filter(function (k) { return !done[k]; })[0]; }
+    /* Sıradaki düğme büyüyüp nefes alır, diğerleri geri çekilir. */
+    function lead() { var n = next(); $$('[data-do]', scene).forEach(function (b) { b.classList.toggle('is-next', b.dataset.do === n); }); scene.classList.toggle('is-all', !n); }
+    /* Dolan halkanın üstünden kendi renginde parıltı saçılır. */
+    function shine(id) {
+      if (calmQ.matches) return; var el = ring(id), m = el.getScreenCTM(), cb = cv.getBoundingClientRect(), L = el.getTotalLength(), big = geo.size; if (!m) return;
+      for (var i = 0; i <= 26; i++) { var q = el.getPointAtLength(L * i / 26), x = q.x * m.a + m.e - cb.left, y = q.y * m.d + m.f - cb.top; dust.spark(x, y, Math.PI * (1 + i / 26) + (Math.random() - .5) * .5, big * (.7 + Math.random() * .8), TONE[id][i % 3]); }
+    }
     function G() {
       var b = cv.getBoundingClientRect(), s = scene.getBoundingClientRect(), a = $('[data-hug=cat]').getBoundingClientRect(), d = $('[data-hug=dog]').getBoundingClientRect();
       geo = { ox: b.left, oy: b.top, foot: a.bottom - b.top, cat: a.left + a.width / 2 - b.left, dog: d.left + d.width / 2 - b.left, size: a.width };
@@ -157,44 +167,53 @@
     });
     new ResizeObserver(function () { geo = null; }).observe(scene);
     function press(b) {
-      var id = b.dataset.do; if (!geo) G();
-      var r = b.getBoundingClientRect(), cb = cv.getBoundingClientRect(), x = r.left + r.width / 2 - cb.left, y = r.top - cb.top, s = geo.size, fresh = !done[id];
+      var id = b.dataset.do, mine = ++turn; if (!geo) G();
+      var r = b.getBoundingClientRect(), cb = cv.getBoundingClientRect(), x = r.left + r.width / 2 - cb.left, y = r.top - cb.top, s = geo.size, fresh = !done[id], el = ring(id), fed = 0;
+      function later(fn, ms) { setTimeout(function () { if (mine === turn) fn(); }, ms); }
       Fx.play(id === 'water' ? 'game_pop' : id === 'meal' ? 'pet_pop' : 'pet_ball');
-      done[id] = true; b.setAttribute('aria-pressed', 'true');
-      $('[data-ring=' + id + ']').style.setProperty('--p', RING[id]);
-      var all = done.water && done.meal && done.move && fresh, left = 2;
+      done[id] = true; b.setAttribute('aria-pressed', 'true'); lead();
+      if (!fresh) { el.style.transition = 'none'; el.style.setProperty('--p', 0); void el.getBoundingClientRect(); el.style.transition = ''; }
+      el.style.setProperty('--p', 100); el.classList.remove('is-full');
+      target = 1 + ORDER.filter(function (k) { return done[k]; }).length * .25;
+      var last = fresh && !next();
+      if (calmQ.matches) { speak(say, SAY[id], 'cat'); touch(); later(last ? party : ask, 1500); return; }
+      /* Halka dolar dolmaz sevinç: konfeti, parıltı ve iki dost birlikte */
+      setTimeout(function () { if (!done[id]) return; if (!geo) G(); void el.getBoundingClientRect(); el.classList.add('is-full'); shine(id); Fx.play('game_merge' + (3 + ORDER.indexOf(id))); }, 750);
+      later(function () { go('cat', 'cheer', 1.9); go('dog', 'cheer', 1.9); dust.hearts(geo.cat, geo.foot - s * .85, 4, s * .6); dust.hearts(geo.dog, geo.foot - s * .85, 4, s * .6); }, 1150);
+      later(last ? party : ask, last ? 1900 : 2500);
       function land(sp) {
         return function () {
-          if (id === 'water') { dust.splash(geo[sp], geo.foot - s * .5, 12, s * .9); go(sp, 'chew', 1.3); }
-          else if (id === 'meal') { go(sp, 'chew', 1.8); if (sp === 'cat') Fx.play('pet_crunch'); dust.hearts(geo[sp], geo.foot - s * .8, 3, s * .5); }
-          else go(sp, 'run', 2.6);
-          if (--left === 0) after();
+          if (id === 'water') { dust.splash(geo[sp], geo.foot - s * .5, 12, s * .9); if (mine === turn) go(sp, 'chew', 1); }
+          else if (id === 'meal') { if (mine === turn) go(sp, 'chew', 1); if (sp === 'cat') Fx.play('pet_crunch'); }
+          else if (mine === turn) go(sp, 'cheer', 1);
+          if (++fed === 1 && mine === turn) speak(say, SAY[id], id === 'meal' ? 'dog' : 'cat');
         };
       }
-      function after() {
-        speak(say, SAY[id], id === 'meal' ? 'dog' : 'cat');
-        if (all) setTimeout(party, calmQ.matches ? 0 : 1500);
-      }
-      if (calmQ.matches) { left = 0; after(); touch(); return; }
       ['cat', 'dog'].forEach(function (sp, i) { fly.push({ k: id, x: x, y: y, tx: geo[sp], ty: geo.foot - s * .45, t: -i * .12, s: s * .3, land: land(sp) }); });
       kick();
     }
+    /* Dost sıradaki düğmeyi ister */
+    function ask() {
+      var n = next(); if (!n) return; var sp = n === 'meal' ? 'dog' : 'cat';
+      speak(say, SAY['next_' + n], sp); go(sp, 'wave', 2.2); touch();
+    }
     function party() {
       if (!done.water || !done.meal || !done.move) return;
-      Object.keys(RING).forEach(function (k) { $('[data-ring=' + k + ']').style.setProperty('--p', 100); });
+      if (!geo) G();
       target = 2; go('cat', 'cheer', 4.5); go('dog', 'cheer', 4.5); Fx.play('game_win');
       dust.confetti(cv.clientWidth * .5, geo.foot - geo.size * 1.2, 90, 520); dust.confetti(geo.cat, geo.foot - geo.size * .6, 30, 400); dust.confetti(geo.dog, geo.foot - geo.size * .6, 30, 400);
       speak(say, SAY.done, 'cat'); again.hidden = false; touch();
     }
     $$('[data-do]', scene).forEach(function (b) { b.addEventListener('click', function () { press(b); }); });
     again.addEventListener('click', function () {
-      done = {}; target = 1; again.hidden = true; Fx.play('pet_pop');
-      $$('[data-do]', scene).forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); $$('.val', scene).forEach(function (p) { p.style.removeProperty('--p'); });
+      done = {}; turn++; target = 1; again.hidden = true; lead(); Fx.play('pet_pop');
+      $$('[data-do]', scene).forEach(function (b) { b.setAttribute('aria-pressed', 'false'); }); $$('.val', scene).forEach(function (p) { p.style.removeProperty('--p'); p.classList.remove('is-full'); });
       speak(say, SAY.hello, 'cat'); go('cat', 'wave', 2); touch(); $('[data-do=water]', scene).focus({ preventScroll: true });
     });
     $$('[data-hug]', scene).forEach(function (b) {
-      b.addEventListener('click', function () { var sp = b.dataset.hug; if (!geo) G(); Fx.play(sp === 'cat' ? 'pet_purr' : 'pet_bark'); dust.hearts(geo[sp], geo.foot - geo.size * .85, 7, geo.size * .7); go(sp, 'cheer', 1.7); speak(say, SAY.love, sp); touch(); });
+      b.addEventListener('click', function () { var sp = b.dataset.hug; if (!geo) G(); Fx.play(sp === 'cat' ? 'pet_purr' : 'pet_bark'); dust.hearts(geo[sp], geo.foot - geo.size * .85, 7, geo.size * .7); go(sp, 'cheer', 1.7); speak(say, SAY.love, sp); touch(); var mine = ++turn; if (next()) setTimeout(function () { if (mine === turn) ask(); }, 2300); });
     });
+    lead();
   })();
 
   /* ───────── 2. Bakım odası ───────── */
@@ -205,10 +224,7 @@
     function bar(id, v) { var p = Math.round(v * 100); $('#' + id + 'Val').textContent = p; var b = $('#' + id + 'Bar'); b.setAttribute('aria-valuenow', p); b.firstElementChild.style.setProperty('--v', v); }
     function begin(id, sec) { cur = { id: id, t: 0, sec: sec, f: {} }; box.dataset.act = id; $$('[data-care]', box).forEach(function (b) { if (b.dataset.care !== 'dress') b.classList.toggle('is-on', b.dataset.care === id); }); touch(); }
     function end() { cur = null; item = null; box.dataset.act = ''; $$('.act', box).forEach(function (b) { if (b.dataset.care !== 'dress') b.classList.remove('is-on'); }); }
-    function fed() { if (cur.fed) return; cur.fed = 1; bar('food', food01 = Math.min(1, food01 + .35)); }
-    function settle() { /* yarıda kesilen bakım da sayılsın: basılan düğmenin sonucu kaybolmaz */
-      if (!cur) return; if (cur.id === 'feed') fed(); else if (cur.id === 'wash') { dirt = 0; bar('clean', clean = 1); } end();
-    }
+    function settle() { if (!cur) return; if (cur.id === 'wash') dirt = 0; end(); }
     function once(k, fn) { if (!cur.f[k]) { cur.f[k] = 1; fn(); } }
     function cheer(sec) { joyT = clock + sec; }
     var v = view(cv, function (c, w, h, t, dt) {
@@ -218,8 +234,8 @@
         cur.t += dt; var q = cur.t / cur.sec;
         if (cur.id === 'feed') {
           if (!item) item = { x: w * .84, y: h * .83, home: [w * .84, h * .83], w: s * .34 };
-          if (!drag && bites === 0 && cur.t > 1.5) { var f = ease((cur.t - 1.5) / .7); item.x = mix(item.sx || item.home[0], mouth[0] + s * .1, f); item.y = mix(item.sy || item.home[1], mouth[1], f) - Math.sin(f * Math.PI) * s * .16; if (f >= .995) chomp(); }
-          if (drag) { cur.t = Math.min(cur.t, 1.4); if (Math.hypot(item.x - mouth[0], item.y - mouth[1]) < s * .2) chomp(); }
+          if (!drag && bites === 0 && cur.t > .7) { var f = ease((cur.t - .7) / .6); item.x = mix(item.sx || item.home[0], mouth[0] + s * .1, f); item.y = mix(item.sy || item.home[1], mouth[1], f) - Math.sin(f * Math.PI) * s * .16; if (f >= .995) chomp(); }
+          if (drag) { cur.t = Math.min(cur.t, .6); if (Math.hypot(item.x - mouth[0], item.y - mouth[1]) < s * .2) chomp(); }
           if (bites > 0) {
             act = 'chew'; item.x = mouth[0] + s * .12; item.y = mouth[1] + s * .02; var n = Math.min(3, 1 + Math.floor((cur.t - cur.eat) / .5));
             if (n > bites) { bites = n; if (n <= 3) Fx.play('pet_crunch'); }
@@ -229,7 +245,7 @@
           act = 'stretch'; o.dirt = dirt * (1 - ease(q * 1.1)); once('s', function () { Fx.play('pet_shower'); speak(say, SAY.wash); });
           if (Math.random() < dt * 34) dust.bubble(x + (Math.random() - .5) * s * .8, foot - s * (.1 + Math.random() * .8), 5 + Math.random() * s * .05);
           if (q > .45) once('b', function () { Fx.play('pet_bubbles'); });
-          if (q >= 1) { dirt = 0; o.dirt = 0; bar('clean', clean = 1); Fx.play('pet_yes'); cheer(1.4); end(); }
+          if (q >= 1) { dirt = 0; o.dirt = 0; Fx.play('pet_yes'); cheer(1.4); end(); }
         } else if (cur.id === 'love') {
           act = 'wave'; o.hearts = 1; once('s', function () { Fx.play(me.species === 'cat' ? 'pet_purr' : 'pet_bark'); speak(say, SAY.love); dust.hearts(x, foot - s * .8, 10, s * .8); });
           if (q > .5) once('m', function () { dust.hearts(x, foot - s * .8, 7, s * .8); }); if (q >= 1) end();
@@ -252,19 +268,21 @@
       c.save(); c.setLineDash([1, 13]); c.lineCap = 'round'; c.lineWidth = 6; c.strokeStyle = 'rgba(255,255,255,.95)'; c.beginPath(); c.moveTo(a.x, a.y); c.quadraticCurveTo((a.x + m[0]) / 2, Math.min(a.y, m[1]) - 60, m[0], m[1]); c.stroke(); c.restore();
       var p = (t / 1.2) % 1; c.strokeStyle = 'rgba(255,190,40,' + (1 - p) + ')'; c.lineWidth = 4; c.beginPath(); c.arc(m[0], m[1], 10 + 18 * p, 0, TAU); c.stroke();
     }
-    function chomp() { drag = false; bites = 1; cur.eat = cur.t; fed(); Fx.play('pet_crunch'); }
+    function chomp() { drag = false; bites = 1; cur.eat = cur.t; Fx.play('pet_crunch'); }
     function at(e) { var r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
     cv.addEventListener('pointerdown', function (e) { if (!cur || cur.id !== 'feed' || bites || !item) return; var p = at(e); if (Math.hypot(p[0] - item.x, p[1] - item.y) > item.w) return; drag = true; try { cv.setPointerCapture(e.pointerId); } catch (x) { } e.preventDefault(); });
     cv.addEventListener('pointermove', function (e) { if (!drag) return; var p = at(e); item.x = p[0]; item.y = p[1]; });
-    function drop() { if (!drag) return; drag = false; item.sx = item.x; item.sy = item.y; cur.t = 1.5; }
+    function drop() { if (!drag) return; drag = false; item.sx = item.x; item.sy = item.y; cur.t = .7; }
     cv.addEventListener('pointerup', drop); cv.addEventListener('pointercancel', drop);
 
     var tray = $('#tray'), items = $('#trayItems'), slot = 'hat', dress = $('[data-care=dress]');
     function still(id) { /* hareket azaltılmışsa sonucu doğrudan göster */
-      if (id === 'feed') { bar('food', food01 = Math.min(1, food01 + .35)); speak(say, SAY.meal); } else if (id === 'wash') { dirt = 0; bar('clean', clean = 1); speak(say, SAY.wash); } else speak(say, SAY[id]);
+      if (id === 'wash') dirt = 0; speak(say, SAY[id === 'feed' ? 'meal' : id]);
       Fx.play({ feed: 'pet_crunch', wash: 'pet_shower', love: 'pet_purr', play: 'pet_ball' }[id]); touch();
     }
     function run(id) {
+      /* tek dokunuş yeter: çubuk hemen dolar, canlandırma ardından oynar */
+      if (id === 'feed') bar('food', food01 = 1); else if (id === 'wash') bar('clean', clean = 1);
       if (calmQ.matches) return still(id);
       if (cur && cur.id === id) return; settle(); bites = 0; drag = false; item = null; joyT = 0;
       begin(id, { feed: 99, wash: 3, love: 2.2, play: 3.2 }[id]);
@@ -318,19 +336,28 @@
   /* ───────── 3. Büyüme ───────── */
   (function () {
     var cv = $('#growStage'), r = $('#growRange'); if (!cv) return;
-    var dust = Dust(), shown = me.stage, step = Math.round(me.stage), joy = 0, marks = $$('[data-stage]');
-    r.value = me.stage;
-    function paint() { r.style.setProperty('--f', me.stage / 3 * 100 + '%'); var n = Math.round(me.stage); r.setAttribute('aria-valuetext', T.stages[n]); marks.forEach(function (m, i) { m.setAttribute('aria-pressed', i === n); }); }
-    function set(v) { me.stage = clamp(v, 0, 3); paint(); var n = Math.round(v); if (n !== step) { if (n > step) { Fx.play('game_merge' + (n + 2)); joy = clock + 1.1; dust.confetti(cv.clientWidth * .5, cv.clientHeight * .6, 26, 330); } else Fx.play('pet_pop'); step = n; } keep(); touch(); }
+    /* Sayfa aşağı indikçe dostlar yavrudan bilgeye kendiliğinden büyür. Çubuğa ya da düğmeye dokunan
+       kişi yönetimi alır; bölüm ekrandan çıkınca sıra yeniden kaydırmaya geçer. Seçili dostu yalnızca elle seçim değiştirir. */
+    var dust = Dust(), auto = !calmQ.matches, goal = auto ? 0 : me.stage, shown = goal, step = Math.round(goal), top = step, joy = 0, marks = $$('[data-stage]');
+    function paint(v) { r.value = v; r.style.setProperty('--f', v / 3 * 100 + '%'); var n = Math.round(v); r.setAttribute('aria-valuetext', T.stages[n]); marks.forEach(function (m, i) { m.setAttribute('aria-pressed', i === n); }); }
+    function party() { joy = clock + 1.1; dust.confetti(cv.clientWidth * .5, cv.clientHeight * .6, 26, 330); }
+    function set(v) { auto = false; me.stage = goal = clamp(v, 0, 3); paint(goal); var n = Math.round(goal); if (n !== step) { if (n > step) { Fx.play('game_merge' + (n + 2)); party(); } else Fx.play('pet_pop'); step = n; } keep(); touch(); }
+    function follow() {
+      if (calmQ.matches) return; var q = cv.getBoundingClientRect(), H = innerHeight;
+      if (q.bottom < 0 || q.top > H) { if (q.top > H) top = 0; auto = true; }
+      if (auto) goal = clamp((H * .8 - (q.top + q.height / 2)) / (H * .48), 0, 1) * 3;
+    }
     r.addEventListener('input', function () { set(+r.value); });
-    marks.forEach(function (m) { m.addEventListener('click', function () { r.value = m.dataset.stage; set(+m.dataset.stage); }); });
+    marks.forEach(function (m) { m.addEventListener('click', function () { set(+m.dataset.stage); }); });
+    addEventListener('scroll', follow, { passive: true }); addEventListener('resize', follow); follow();
     view(cv, function (c, w, h, t, dt) {
-      shown = calmQ.matches ? me.stage : shown + (me.stage - shown) * Math.min(1, dt * 7);
+      shown = calmQ.matches ? goal : shown + (goal - shown) * Math.min(1, dt * (auto ? 5 : 7));
+      if (auto && !calmQ.matches) { if (Math.abs(shown - +r.value) > .004) paint(shown); step = Math.round(shown); if (step > top) { top = step; party(); } }
       var base = Math.min(h * .98, w * .56), foot = h * .96;
       [['cat', .3], ['dog', .7]].forEach(function (o, i) { var on = o[0] === me.species, s = base * mix(.62, .98, shown / 3) * (on ? 1 : .94); Pet.draw(c, mine({ x: w * o[1] - s / 2, y: foot - s * .97, size: s, species: o[0], stage: shown, t: t + i, act: clock < joy ? 'cheer' : 'idle', joy: clock < joy ? 1 : 0 })); });
       dust.draw(c, dt);
     });
-    paint();
+    paint(goal);
   })();
 
   /* ───────── 4. Üç sütun ───────── */
