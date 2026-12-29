@@ -195,28 +195,25 @@ class AnnouncementBanner {
 
 // Auto-initialize when DOM is ready
 document.addEventListener('DOMContentLoaded', function() {
-    // Only initialize if not in admin page
-    if (!window.location.pathname.includes('admin.html')) {
-        // Sadece bir kez hoş geldiniz duyurusu ekle
-        initWelcomeAnnouncement();
-        
-        window.suuAnnouncements = new AnnouncementBanner();
-        
-        // Global function for testing
-        window.refreshAnnouncements = function() {
-            if (window.suuAnnouncements) {
-                window.suuAnnouncements.refresh();
-            }
-        };
-        
-        // Clear the hidden flag for testing
-        window.clearAnnouncementHidden = function() {
-            sessionStorage.removeItem('suu_banner_hidden_session');
-            if (window.suuAnnouncements) {
-                window.suuAnnouncements.refresh();
-            }
-        };
-    }
+    // Sadece bir kez hoş geldiniz duyurusu ekle
+    initWelcomeAnnouncement();
+    
+    window.suuAnnouncements = new AnnouncementBanner();
+    
+    // Global function for testing
+    window.refreshAnnouncements = function() {
+        if (window.suuAnnouncements) {
+            window.suuAnnouncements.refresh();
+        }
+    };
+    
+    // Clear the hidden flag for testing
+    window.clearAnnouncementHidden = function() {
+        sessionStorage.removeItem('suu_banner_hidden_session');
+        if (window.suuAnnouncements) {
+            window.suuAnnouncements.refresh();
+        }
+    };
 });
 
 // Hoş geldiniz duyurusu sadece bir kez ekle

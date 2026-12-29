@@ -1,84 +1,3 @@
-// Admin panel access - logo click counter
-let logoClickCount = 0;
-let logoClickTimer = null;
-
-// Function to handle logo clicks for admin access
-function handleLogoClick() {
-    logoClickCount++;
-    
-    // Reset counter after 3 seconds of inactivity
-    clearTimeout(logoClickTimer);
-    logoClickTimer = setTimeout(() => {
-        logoClickCount = 0;
-    }, 3000);
-    
-    // Show subtle feedback for clicks
-    if (logoClickCount >= 5 && logoClickCount < 10) {
-        const logo = document.querySelector('.nav-logo');
-        if (logo) {
-            logo.style.transform = 'scale(1.1)';
-            setTimeout(() => logo.style.transform = '', 200);
-        }
-    }
-    
-    // Open admin panel after 10 clicks
-    if (logoClickCount >= 10) {
-        logoClickCount = 0;
-        showAdminAccessNotification();
-    }
-}
-
-// Function to show admin access notification
-function showAdminAccessNotification() {
-    const notification = document.createElement('div');
-    notification.innerHTML = `
-        <div style="
-            position: fixed;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            background: rgba(0, 0, 0, 0.9);
-            color: white;
-            padding: 30px;
-            border-radius: 20px;
-            text-align: center;
-            z-index: 10000;
-            backdrop-filter: blur(10px);
-            box-shadow: 0 20px 60px rgba(0,0,0,0.5);
-        ">
-            <div style="font-size: 40px; margin-bottom: 15px;">🔐</div>
-            <h3 style="margin-bottom: 15px;">Admin Paneline Erişim</h3>
-            <p style="margin-bottom: 20px; opacity: 0.8;">Admin paneline yönlendiriliyorsunuz...</p>
-            <div style="display: flex; gap: 10px; justify-content: center;">
-                <button onclick="window.open('admin.html', '_blank'); this.parentElement.parentElement.parentElement.remove();" style="
-                    background: #667eea;
-                    color: white;
-                    border: none;
-                    padding: 10px 20px;
-                    border-radius: 8px;
-                    cursor: pointer;
-                ">Admin Panel</button>
-                <button onclick="this.parentElement.parentElement.parentElement.remove();" style="
-                    background: #dc3545;
-                    color: white;
-                    border: none;
-                    padding: 10px 20px;
-                    border-radius: 8px;
-                    cursor: pointer;
-                ">İptal</button>
-            </div>
-        </div>
-    `;
-    document.body.appendChild(notification);
-    
-    // Auto remove after 10 seconds
-    setTimeout(() => {
-        if (notification.parentNode) {
-            notification.remove();
-        }
-    }, 10000);
-}
-
 // Function to load news from localStorage and update the site
 function loadNewsFromStorage() {
     const newsList = JSON.parse(localStorage.getItem('suu_news') || '[]');
@@ -2014,16 +1933,8 @@ function showFacebookFeedback() {
 
 console.log('Su Takip website loaded successfully! 💧');
 
-// Initialize admin system and news loading
+// Initialize news loading
 document.addEventListener('DOMContentLoaded', function() {
-    // Add logo click event for admin access
-    const navLogo = document.querySelector('.nav-logo');
-    if (navLogo) {
-        navLogo.addEventListener('click', handleLogoClick);
-        navLogo.style.cursor = 'pointer';
-        navLogo.title = 'Admin erişimi için 10 kere tıklayın';
-    }
-
     // Load news from localStorage on page load
     setTimeout(() => {
         loadNewsFromStorage();
