@@ -27,7 +27,7 @@ Her ikisi için de aynı slug'lar kullanılır — dosya adı değişmez, sadece
 | `bisiklet-detay` | Bisiklet: hız, irtifa, mesafe | ★ Zorunlu |
 | `su-ekleme` | Su/içecek ekleme | ★ Zorunlu |
 | `sesli-giris` | Sesli öğün girişi | Önerilen |
-| `icecek-secimi` | 91 içecek listesi | Önerilen |
+| `icecek-secimi` | 158 içecek listesi | Önerilen |
 | `istatistik` | Günlük/haftalık/aylık grafikler | Önerilen |
 | `hikaye-paylasim` | Hikâye şablonu paylaşımı | Önerilen |
 | `evcil-hayvan` | Sanal evcil hayvan | Önerilen |

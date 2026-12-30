@@ -45,7 +45,7 @@
             "others": [{"text":"Sınırlı","cls":"no"},{"text":"Sınırlı","cls":"no"},{"text":"Sınırlı","cls":"no"},{"text":"Sınırlı","cls":"no"}] },
           { "label": "Besin veritabanı genişliği", "suu": "İyi", "suu_class": "",
             "others": [{"text":"Orta","cls":"no"},{"text":"✓ En geniş","cls":"yes"},{"text":"✓ Geniş","cls":"yes"},{"text":"Geniş","cls":"yes"}] },
-          { "label": "Hidrasyon takibi (içecek bazlı)", "suu": "✓ 91 içecek", "suu_class": "yes",
+          { "label": "Hidrasyon takibi (içecek bazlı)", "suu": "✓ 158 içecek", "suu_class": "yes",
             "others": [{"text":"✗","cls":"no"},{"text":"Basit sayaç","cls":"no"},{"text":"Basit sayaç","cls":"no"},{"text":"Basit sayaç","cls":"no"}] },
           { "label": "Uygulama içi egzersiz takibi", "suu": "✓ ~50 aktivite", "suu_class": "yes",
             "others": [{"text":"✗","cls":"no"},{"text":"✓","cls":"yes"},{"text":"✓","cls":"yes"},{"text":"✓","cls":"yes"}] },
@@ -96,7 +96,7 @@
           "head": "Ücretsiz plan sınırları",
           "body": [
             "Fotoğraflı analiz her uygulamada maliyetli bir işlem olduğu için genelde ücretli planda. Suu'da ücretsiz planda her gün AI öğün analizi hakkın var; fotoğrafla analiz de buna dahil ve yazı, ses gibi aynı günlük haktan düşer. Sınırsız kullanım Premium'a dahil ve yıllık Premium 7 gün ücretsiz denenebiliyor.",
-            "Temel su ve hidrasyon takibi, egzersiz takibi ve Apple Health / Google Health Connect senkronu ise ücretsiz planda kalıcı olarak açık. 91 içeceğin tam listesi Premium'dadır; ücretsiz planda su ve maden suyu doğrudan, diğer içecekler Suu AI'ya söylenerek kaydedilir."
+            "Temel su ve hidrasyon takibi, egzersiz takibi ve Apple Health / Google Health Connect senkronu ise ücretsiz planda kalıcı olarak açık. 158 içeceğin tam listesi Premium'dadır; ücretsiz planda su ve maden suyu doğrudan, diğer içecekler Suu AI'ya söylenerek kaydedilir."
           ]
         }
       ],
@@ -106,7 +106,7 @@
         "body": [
           "<strong>Sadece kalori sayacaksan:</strong> MyFitnessPal (en geniş veritabanı) veya Cal AI (en sade fotoğraf akışı).",
           "<strong>Tarif ve plan istiyorsan:</strong> Yazio.",
-          "<strong>Fotoğrafla kalorinin yanında hidrasyon ve egzersizi de tek uygulamada istiyorsan:</strong> Suu. Karşılaştırdığımız beş uygulama içinde öğünden sindirim suyunu, egzersizden ek sıvı ihtiyacını hesaplayıp günlük hedefi güncelleyen tek uygulama bu — ve 91 içecekle gerçek hidrasyon takibi yapan tek seçenek.",
+          "<strong>Fotoğrafla kalorinin yanında hidrasyon ve egzersizi de tek uygulamada istiyorsan:</strong> Suu. Karşılaştırdığımız beş uygulama içinde öğünden sindirim suyunu, egzersizden ek sıvı ihtiyacını hesaplayıp günlük hedefi güncelleyen tek uygulama bu — ve 158 içecekle gerçek hidrasyon takibi yapan tek seçenek.",
           "Üç ayrı uygulama taşımak istemiyorsan seçim netleşiyor."
         ]
       },
@@ -121,7 +121,7 @@
         { "q": "Fotoğraftan kalori hesaplama ne kadar doğru?",
           "a": "Hiçbir uygulama fotoğraftan gramaj hassasiyetinde sonuç veremez; model yemeği tanır ve porsiyonu tahmin eder. Pratikte belirleyici olan tek öğünün hatası değil, kayıt tutmayı sürdürebilmektir. Porsiyonu bir kez elle düzeltmek doğruluğu belirgin biçimde artırır." },
         { "q": "Fotoğrafla kalori hesaplayan ücretsiz uygulama var mı?",
-          "a": "Fotoğraflı analiz maliyetli olduğu için çoğu uygulamada ücretli plandadır. Suu'nun ücretsiz planında her gün AI öğün analizi hakkı vardır; fotoğrafla analiz de buna dahildir ve günlük haktan düşer. Premium'da günlük sınır kalkar; yıllık Premium 7 gün ücretsiz denenebilir. Temel su takibi ve egzersiz takibi kalıcı olarak ücretsizdir. 91 içeceğin tam listesi Premium'dadır; ücretsiz planda su ve maden suyu doğrudan, diğer içecekler Suu AI'ya söylenerek kaydedilir." },
+          "a": "Fotoğraflı analiz maliyetli olduğu için çoğu uygulamada ücretli plandadır. Suu'nun ücretsiz planında her gün AI öğün analizi hakkı vardır; fotoğrafla analiz de buna dahildir ve günlük haktan düşer. Premium'da günlük sınır kalkar; yıllık Premium 7 gün ücretsiz denenebilir. Temel su takibi ve egzersiz takibi kalıcı olarak ücretsizdir. 158 içeceğin tam listesi Premium'dadır; ücretsiz planda su ve maden suyu doğrudan, diğer içecekler Suu AI'ya söylenerek kaydedilir." },
         { "q": "Cal AI yerine ne kullanabilirim?",
           "a": "Cal AI yalnızca kalori odaklıdır. Aynı fotoğraflı analizi isteyip yanında hidrasyon ve egzersiz takibi de istiyorsan Suu doğrudan alternatiftir; sadece daha geniş bir besin veritabanı arıyorsan MyFitnessPal daha uygundur." },
         { "q": "Fotoğraflarım saklanıyor mu?",
@@ -187,7 +187,7 @@
             "others": [{"text":"Limited","cls":"no"},{"text":"Limited","cls":"no"},{"text":"Limited","cls":"no"},{"text":"Limited","cls":"no"}] },
           { "label": "Food database breadth", "suu": "Good", "suu_class": "",
             "others": [{"text":"Medium","cls":"no"},{"text":"✓ Largest","cls":"yes"},{"text":"✓ Large","cls":"yes"},{"text":"Large","cls":"yes"}] },
-          { "label": "Hydration tracking (per beverage)", "suu": "✓ 91 beverages", "suu_class": "yes",
+          { "label": "Hydration tracking (per beverage)", "suu": "✓ 158 beverages", "suu_class": "yes",
             "others": [{"text":"✗","cls":"no"},{"text":"Simple counter","cls":"no"},{"text":"Simple counter","cls":"no"},{"text":"Simple counter","cls":"no"}] },
           { "label": "In-app exercise tracking", "suu": "✓ ~50 activities", "suu_class": "yes",
             "others": [{"text":"✗","cls":"no"},{"text":"✓","cls":"yes"},{"text":"✓","cls":"yes"},{"text":"✓","cls":"yes"}] },
@@ -238,7 +238,7 @@
           "head": "Free plan limits",
           "body": [
             "Photo analysis is a costly operation in every app, so it usually sits behind a paywall. On Suu's free plan you get AI meal analyses every day, photo analysis included — photo, text and voice all count toward the same daily allowance. Unlimited use is part of Premium, and yearly Premium can be tried free for 7 days.",
-            "Core water and hydration tracking, exercise tracking and Apple Health / Google Health Connect sync stay free permanently. The full 91-drink list is part of Premium; on the free plan, water and sparkling water are logged directly and other drinks by telling Suu AI."
+            "Core water and hydration tracking, exercise tracking and Apple Health / Google Health Connect sync stay free permanently. The full 158-drink list is part of Premium; on the free plan, water and sparkling water are logged directly and other drinks by telling Suu AI."
           ]
         }
       ],
@@ -248,7 +248,7 @@
         "body": [
           "<strong>If you only count calories:</strong> MyFitnessPal (largest database) or Cal AI (cleanest photo flow).",
           "<strong>If you want recipes and plans:</strong> Yazio.",
-          "<strong>If you want photo calories plus hydration and exercise in one app:</strong> Suu. Of the five apps compared it is the only one that turns your meal into a digestion-water figure and your workout into extra fluid need, then updates the daily goal — and the only one doing real per-beverage hydration tracking across 91 drinks.",
+          "<strong>If you want photo calories plus hydration and exercise in one app:</strong> Suu. Of the five apps compared it is the only one that turns your meal into a digestion-water figure and your workout into extra fluid need, then updates the daily goal — and the only one doing real per-beverage hydration tracking across 158 drinks.",
           "If you would rather not carry three separate apps, the choice narrows quickly."
         ]
       },
@@ -263,7 +263,7 @@
         { "q": "How accurate is calorie counting from a photo?",
           "a": "No app can produce gram-level accuracy from a photograph; the model recognises the food and estimates the portion. What matters in practice is not the error on a single meal but whether you keep logging. Correcting the suggested portion once noticeably improves accuracy." },
         { "q": "Is there a free app that counts calories from a photo?",
-          "a": "Photo analysis is costly to run, so most apps place it on a paid tier. Suu's free plan includes AI meal analyses every day, photo analysis included, all counting toward a daily allowance. Premium removes the daily limit, and yearly Premium can be tried free for 7 days. Core water tracking and exercise tracking are permanently free. The full 91-drink list is part of Premium; on the free plan, water and sparkling water are logged directly and other drinks by telling Suu AI." },
+          "a": "Photo analysis is costly to run, so most apps place it on a paid tier. Suu's free plan includes AI meal analyses every day, photo analysis included, all counting toward a daily allowance. Premium removes the daily limit, and yearly Premium can be tried free for 7 days. Core water tracking and exercise tracking are permanently free. The full 158-drink list is part of Premium; on the free plan, water and sparkling water are logged directly and other drinks by telling Suu AI." },
         { "q": "What can I use instead of Cal AI?",
           "a": "Cal AI is calorie-only. If you want the same photo analysis alongside hydration and exercise tracking, Suu is the direct alternative; if you simply need a broader food database, MyFitnessPal is the better fit." },
         { "q": "Are my photos stored?",

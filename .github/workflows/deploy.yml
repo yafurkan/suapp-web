@@ -5,6 +5,7 @@ on:
     branches: [ main ]
   pull_request:
     branches: [ main ]
+  workflow_dispatch:        # drink-count.yml: paneldeki içecek sayısı değişince
 
 permissions:
   contents: read
@@ -15,7 +16,7 @@ jobs:
   deploy:
     # github-pages ortamı yalnızca main'den yayına izin veriyor; PR'da bu iş
     # her seferinde ortam korumasına takılıp kırmızı oluyordu. PR'da atlanır.
-    if: github.event_name == 'push'
+    if: github.event_name != 'pull_request'
     # Kilit yalnızca yayın işinde: iş akışı düzeyinde olsaydı IndexNow işinin
     # 60 sn beklemesi sıradaki yayını da bekletirdi.
     concurrency:
@@ -45,6 +46,11 @@ jobs:
         with:
           python-version: "3.12"
 
+      # Sitedeki içecek sayısı yönetim panelinden gelir. Panele ulaşılamazsa
+      # kayıtlı sayı kalır, yayın durmaz. Ayrıntı: scripts/sync-drink-count.py
+      - name: İçecek sayısı
+        run: python scripts/sync-drink-count.py --apply
+
       # İçeriği ANLAMLI ölçüde değişen blog yazılarının güncelleme tarihi
       # (JSON-LD, article:modified_time, görünür "Güncelleme" satırı, sitemap,
       # blog indeksi) metni değiştiren commit'in tarihine çekilir. İçerik
@@ -59,21 +65,21 @@ jobs:
       # ile yapılan push yeni bir yayın tetiklemez — döngü yok. Push başarısız
       # olsa da yayın bu tarihlerle çıkar; tarih "bugün"den değil commit'ten
       # hesaplandığı için bir sonraki yayın aynı sonucu bulur, kayma olmaz.
-      - name: Tarihleri depoya yaz
+      - name: Sayıyı ve tarihleri depoya yaz
         continue-on-error: true
         run: |
-          if git diff --quiet; then echo "Tarihi değişen yazı yok."; exit 0; fi
+          if git diff --quiet; then echo "Değişen sayı ya da tarih yok."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -u
-          git commit -q -m "chore(tazelik): içeriği değişen yazıların güncelleme tarihi" \
-                        -m "scripts/stamp-freshness.py — yayın akışı, $GITHUB_SHA"
+          git commit -q -m "chore(yayın): içecek sayısı ve yazıların güncelleme tarihi" \
+                        -m "scripts/sync-drink-count.py, scripts/stamp-freshness.py — yayın akışı, $GITHUB_SHA"
           for i in 1 2 3; do
             if git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; then exit 0; fi
             git rebase --abort 2>/dev/null || true
             sleep $((i * 5))
           done
-          echo "::warning::Tarihler depoya yazılamadı; yayın bu tarihlerle çıktı, bir sonraki yayında yeniden hesaplanır."
+          echo "::warning::Sayı ve tarihler depoya yazılamadı; yayın bu hâliyle çıktı, bir sonraki yayında yeniden hesaplanır."
 
       # Build girdileri siteye YAYINLANMAZ. GitHub Pages repo kökünü olduğu gibi
       # sunuyor; bu klasörler kalırsa worker/SETUP.md, content/gift/config.json

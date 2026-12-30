@@ -1,0 +1,46 @@
+name: İçecek sayısı (panel → site)
+
+# Yönetim panelinde içecek eklenip çıkarılınca sitedeki sayı kendiliğinden güncellensin.
+# Yarım saatte bir yalnızca bakar; sayı değiştiyse yayın akışını başlatır. Sayfaları
+# düzelten, depoya yazan ve yayınlayan deploy.yml'dir (scripts/sync-drink-count.py).
+# Panele ulaşılamazsa ya da sayı beklenmedik ölçüde değiştiyse iş kırmızı olur, site
+# eski sayıyla kalır.
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write        # yayın akışını başlatmak için
+
+concurrency:
+  group: drink-count
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: |
+            scripts
+            content/suu-facts.json
+          sparse-checkout-cone-mode: false
+
+      - name: Paneldeki sayı sitedekinden farklı mı
+        id: count
+        run: |
+          changed=$(python3 scripts/sync-drink-count.py --changed)
+          echo "Değişti mi: $changed"
+          echo "changed=$changed" >> "$GITHUB_OUTPUT"
+
+      - name: Yayını başlat
+        if: steps.count.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml -R "$GITHUB_REPOSITORY" --ref main

@@ -89,7 +89,7 @@ SKIP_CLASSES = {"meta", "related", "related-grid", "related-card", "cards", "bre
                 "sticky-download-bar", "share", "lang-switcher"}
 # Metin çıkarma kuralı değişince artır: kayıttaki özetler önceki hâllerden
 # yeniden hesaplanır, tarihlere dokunulmaz.
-RULES = 2
+RULES = 3
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link",
         "meta", "source", "track", "wbr"}
 
@@ -134,11 +134,22 @@ class _Text(HTMLParser):
             self.words.extend(data.split())
 
 
+def _load(name: str):
+    spec = importlib.util.spec_from_file_location(name.replace("-", "_"), ROOT / "scripts" / f"{name}.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+# İçecek sayısı panelden gelir ve sık değişir; tek başına "yazı güncellendi" demek değildir
+drink_neutral = _load("sync-drink-count").neutral
+
+
 def words_of(html: str) -> list[str]:
     p = _Text()
     p.feed(html)
     p.close()
-    return p.words
+    return drink_neutral(" ".join(p.words)).split()
 
 
 def text_hash(words: list[str]) -> str:

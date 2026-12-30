@@ -23,7 +23,7 @@ Suu artık sadece bir su takip uygulaması değil — **su takibi, kalori sayım
 
 ### 1. Su Takibi
 - Kişiselleştirilmiş günlük su hedefi (yaş, kilo, aktivite, hava sıcaklığı bazlı)
-- **91 içecek** + içeceğe özel hidrasyon katsayısı; Starbucks ve kahve zinciri menüleri entegre
+- **158 içecek** + içeceğe özel hidrasyon katsayısı; Starbucks ve kahve zinciri menüleri entegre
 - Yenen besinlerin protein/sodyum değerine göre **sindirim suyu** hesabı
 - Egzersize göre otomatik ek sıvı ihtiyacı; gün boyunca dinamik güncelleme
 - **Suu Endeksi** (0–100 hidrasyon skoru), **Ana Beyin** (adaptif hedef)
@@ -289,13 +289,23 @@ rastgele trafiğin sınırlı havuzu tüketmesini istemiyoruz. Koruma
 zaman damgasıyla birlikte saklanır (KVKK/İYS ispatı). Panelin "Duyuru listesi
 (CSV)" çıktısında **yalnızca** izin verenler bulunur.
 
+## İçecek Sayısı (yönetim panelinden, otomatik)
+
+Sitedeki içecek sayısı elle yazılmaz: panelde kaç içecek varsa o görünür.
+`drink-count.yml` yarım saatte bir panele bakar, sayı değiştiyse `deploy.yml`'i
+başlatır; o da `scripts/sync-drink-count.py --apply` ile 10 dildeki bütün sayfaları
+düzeltir, depoya yazar ve yayınlar. Rusça, Ukraynaca ve Arapçada sözcük de sayıya
+göre çekilir. Yeni metinde o günkü sayıyı "158 içecek" biçiminde yazmak yeterli.
+Uygulamanın kendi (yerleşik) listesi değişirse `content/suu-facts.json` →
+`numbers.beverages_built_in` güncellenir.
+
 ## Blog Tazelik Tarihleri (otomatik)
 
 Yapay zekâ aramaları ve Google güncel içeriği öne çıkarır ve tarihi yazının
 JSON-LD `dateModified`'ından, `article:modified_time`'dan, görünür "Güncelleme"
 satırından ve sitemap `lastmod`'undan okur. Bu tarihler artık **elle tutulmaz**:
 her push'ta yayın akışı (`deploy.yml`) `scripts/stamp-freshness.py --apply`
-çalıştırır ve sonucu depoya geri yazar (`chore(tazelik): …` commit'i).
+çalıştırır ve sonucu depoya geri yazar (`chore(yayın): …` commit'i).
 
 **Kural: içerik değişmeden tarih ilerlemez.**
 
