@@ -154,6 +154,7 @@ LABELED = [
     (r'(?:İçecek (?:çeşidi|sayısı)|Number of drinks|Количество напитков|عدد المشروبات)</td>\s*<td><span class="check">', r'</span>'),
     (r'(?:<td class="col-suu yes">|"text": ")', r', (?:each with|je mit|cada una|ognuna|chacune|кожен із)'),
     (r'drinks — ', r' in total'),
+    (r'المشروبات الـ', r'(?!\d)'),
 ]
 
 
@@ -221,6 +222,7 @@ def self_test() -> None:
         (uk, 103, "із 103 напоїв|Усі 103 напої|по 103 напоях|з 103 напоями"),
         ("91 مشروبًا و91 مشروبًا", 105, "105 مشروبات و105 مشروبات"),
         ("91 içeceğin, 91-drink, 91 Getränken, 91 पेयों", 158, "158 içeceğin, 158-drink, 158 Getränken, 158 पेयों"),
+        ("كل المشروبات الـ91 مع", 158, "كل المشروبات الـ158 مع"),
         ("91 kcal, %91 su, <strong>91</strong>, 0,91 içecek, 191 drinks", 158, None),
     ]:
         got = rewrite(src, {91}, new)

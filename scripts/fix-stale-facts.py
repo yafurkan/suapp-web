@@ -45,7 +45,7 @@ RULES: dict[str, list[tuple[str, str]]] = {
         (r"100\s*\+\s*Drinks?", "91 Drinks"),
         (r"100\s*\+\s*beverages?", "91 beverages"),
         (r"100\s*\+\s*drinks?", "91 drinks"),
-        (r"(?:over|more than)\s+100\s+beverage categories", "91 beverage categories"),
+        (r"(?:over|more than)\s+100\s+beverage categories", "91 beverages"),
         (r"(?:over|more than)\s+100\s+beverages?", "91 beverages"),
         (r"(?:over|more than)\s+100\s+drinks?", "91 drinks"),
         # Arabic — "أكثر من 100 مشروب" / "100+ مشروب" → "91 مشروبًا"
