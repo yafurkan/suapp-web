@@ -1,0 +1,131 @@
+{
+ "_comment": "Hediye, ana sayfa ve genel paylaşım resimleri. Metni değiştir, sonra: python3 scripts/generate-og.py --site. og-image.png yazısız kalır; dili olmayan sayfalar ve resmi çizilemeyen yazılar onu kullanır.",
+ "images": {
+  "assets/og/gift-tr.jpg": {
+   "kind": "gift",
+   "lang": "tr",
+   "kick": "Hoş geldin!",
+   "title": "1 ay Premium hediye"
+  },
+  "assets/og/gift-en.jpg": {
+   "kind": "gift",
+   "lang": "en",
+   "kick": "Welcome!",
+   "title": "A free month of Premium"
+  },
+  "assets/og/gift-de.jpg": {
+   "kind": "gift",
+   "lang": "de",
+   "kick": "Willkommen!",
+   "title": "1 Monat Premium geschenkt"
+  },
+  "assets/og/gift-fr.jpg": {
+   "kind": "gift",
+   "lang": "fr",
+   "kick": "Bienvenue !",
+   "title": "1 mois de Premium offert"
+  },
+  "assets/og/gift-es.jpg": {
+   "kind": "gift",
+   "lang": "es",
+   "kick": "¡Te damos la bienvenida!",
+   "title": "1 mes de Premium gratis"
+  },
+  "assets/og/gift-it.jpg": {
+   "kind": "gift",
+   "lang": "it",
+   "kick": "Ti diamo il benvenuto!",
+   "title": "1 mese di Premium in regalo"
+  },
+  "assets/og/gift-ru.jpg": {
+   "kind": "gift",
+   "lang": "ru",
+   "kick": "Добро пожаловать!",
+   "title": "Месяц Premium в подарок"
+  },
+  "assets/og/gift-uk.jpg": {
+   "kind": "gift",
+   "lang": "uk",
+   "kick": "Вітаємо!",
+   "title": "Місяць Premium у подарунок"
+  },
+  "assets/og/gift-ar.jpg": {
+   "kind": "gift",
+   "lang": "ar",
+   "kick": "أهلًا بك!",
+   "title": "شهر Premium هدية لك"
+  },
+  "assets/og/gift-hi.jpg": {
+   "kind": "gift",
+   "lang": "hi",
+   "kick": "स्वागत है!",
+   "title": "1 महीना Premium मुफ़्त"
+  },
+  "assets/og/suu-tr.jpg": {
+   "kind": "site",
+   "lang": "tr",
+   "kick": "Suu ile tanış",
+   "title": "Su, öğün, hareket"
+  },
+  "assets/og/suu-en.jpg": {
+   "kind": "site",
+   "lang": "en",
+   "kick": "Meet Suu",
+   "title": "Water, meals, movement"
+  },
+  "assets/og/suu-de.jpg": {
+   "kind": "site",
+   "lang": "de",
+   "kick": "Lern Suu kennen",
+   "title": "Wasser, Essen, Bewegung"
+  },
+  "assets/og/suu-fr.jpg": {
+   "kind": "site",
+   "lang": "fr",
+   "kick": "Découvre Suu",
+   "title": "Eau, repas, mouvement"
+  },
+  "assets/og/suu-es.jpg": {
+   "kind": "site",
+   "lang": "es",
+   "kick": "Conoce Suu",
+   "title": "Agua, comidas, ejercicio"
+  },
+  "assets/og/suu-it.jpg": {
+   "kind": "site",
+   "lang": "it",
+   "kick": "Scopri Suu",
+   "title": "Acqua, pasti, movimento"
+  },
+  "assets/og/suu-ru.jpg": {
+   "kind": "site",
+   "lang": "ru",
+   "kick": "Знакомьтесь: Suu",
+   "title": "Вода, еда, движение"
+  },
+  "assets/og/suu-uk.jpg": {
+   "kind": "site",
+   "lang": "uk",
+   "kick": "Знайомся: Suu",
+   "title": "Вода, їжа, рух"
+  },
+  "assets/og/suu-ar.jpg": {
+   "kind": "site",
+   "lang": "ar",
+   "kick": "تعرّف على Suu",
+   "title": "ماء، وجبات، حركة"
+  },
+  "assets/og/suu-hi.jpg": {
+   "kind": "site",
+   "lang": "hi",
+   "kick": "Suu से मिलिए",
+   "title": "पानी, खाना, एक्सरसाइज़"
+  },
+  "assets/og-image.png": {
+   "kind": "site",
+   "lang": "en",
+   "kick": "",
+   "title": "Suu"
+  }
+ }
+}

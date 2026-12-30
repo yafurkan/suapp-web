@@ -193,7 +193,7 @@ def og_image_url(lang: str, page: dict, kind: str) -> str:
     görsel yoksa genel görsele düşülür."""
     if page.get("og_image"):
         return BASE + page["og_image"]
-    name = (page["slug"] if lang == DEFAULT else f"{lang}-{page['slug']}") + ".png"
+    name = (page["slug"] if lang == DEFAULT else f"{lang}-{page['slug']}") + ".jpg"
     if (OG_DIR / name).exists():
         return f"{BASE}/assets/og/blog/{name}"
     return DEFAULT_OG

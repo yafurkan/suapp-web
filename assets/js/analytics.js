@@ -48,6 +48,20 @@
         return true;
     }
 
+    // ── Adres çubuğunu sadeleştir ───────────────────────────
+    // Instagram, Facebook, TikTok ve X paylaşılan bağlantının sonuna uzun bir takip
+    // kodu ekler. Ölçüm ziyareti kaydettikten sonra yalnız o kodlar silinir; bizim
+    // parametrelerimiz (?kutu, ?src, utm_…) kalır. Prototip üzerinden çağrılır, çünkü
+    // GA4 history.replaceState'i dinler ve sayfayı ikinci kez sayardı.
+    function tidyUrl() {
+        try {
+            var u = new URL(window.location.href), before = u.search;
+            ['fbclid', 'igsh', 'igshid', 'mibextid', 'ttclid', 'twclid'].forEach(function (k) { u.searchParams.delete(k); });
+            if (u.search !== before) History.prototype.replaceState.call(history, history.state, '', u.pathname + u.search + u.hash);
+        } catch (e) { /* eski tarayıcı: adres olduğu gibi kalır */ }
+    }
+    window.addEventListener('load', function () { setTimeout(tidyUrl, 1500); });
+
     // ── Olay gönderimi ──────────────────────────────────────
     function track(name, params) {
         if (typeof window.gtag === 'function') window.gtag('event', name, params);

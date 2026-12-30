@@ -16,15 +16,18 @@
 <meta property="og:description" content="{{ c.meta.ogDesc }}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{{ page_url }}">
-<meta property="og:image" content="https://suuapp.com/assets/og-image.png">
+<meta property="og:image" content="https://suuapp.com/assets/og/gift-{{ lang }}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ c.hero.hello }} {{ c.hero.titleMain }}">
 <meta property="og:site_name" content="Suu">
 <meta property="og:locale" content="{{ locale }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="{{ c.meta.ogTitle }}">
 <meta name="twitter:description" content="{{ c.meta.ogDesc }}">
-<meta name="twitter:image" content="https://suuapp.com/assets/og-image.png">
+<meta name="twitter:image" content="https://suuapp.com/assets/og/gift-{{ lang }}.jpg">
 
-<link rel="canonical" href="{{ page_url }}">
+<link rel="canonical" href="{{ canonical_url }}">
 {% for code, href in alternates %}<link rel="alternate" hreflang="{{ code }}" href="{{ href }}">
 {% endfor %}<link rel="alternate" hreflang="x-default" href="{{ xdefault_url }}">
 
@@ -34,7 +37,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900{% if lang == 'ar' %}&family=Noto+Sans+Arabic:wght@700;800;900{% endif %}&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/suu-gift.css?v=1">
+<link rel="stylesheet" href="/assets/css/suu-gift.css?v=2">
 <script src="/assets/js/analytics.js" defer></script>
 <!-- Şablonda duruyor: inject-special-days.py enjekte ediyordu, her build'de düşüyordu. -->
 <script src="/assets/js/special-days.js" defer></script>
@@ -61,6 +64,7 @@
     <div class="left">
     <div class="words">
       <span class="tag">{{ GIFT }}{{ c.hero.badge }}</span>
+      <p class="hello">{{ c.hero.hello }}</p>
       <h1><small>{{ c.hero.titleTop }}</small>{{ c.hero.titleMain }}</h1>
 {% if partner %}      <p class="greet"><b>{{ c.hero.together }}.</b> {{ c.hero.greeting | nb }}</p>
 {% else %}      <p>{{ c.hero.subtitle | nb }}</p>
@@ -156,7 +160,7 @@
 <script src="/assets/js/suu-pet.js?v=1" defer></script>
 <script src="/assets/js/suu-pals.js?v=1" defer></script>
 <script src="/assets/js/suu-giftbox.js?v=1" defer></script>
-<script src="/assets/js/suu-gift.js?v=1" defer></script>
+<script src="/assets/js/suu-gift.js?v=2" defer></script>
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js?onload=gcTurnstileReady&render=explicit" defer></script>
 </body>
 </html>

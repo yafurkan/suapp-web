@@ -16,6 +16,7 @@ Girdi:
     de → gift-code-de.html    it → gift-code-it.html
     uk → gift-code-uk.html    fr → gift-code-fr.html
     es → gift-code-es.html    hi → gift-code-hi.html
+    tr → hediye.html, en → gift.html (kısa adres: suuapp.com/hediye, suuapp.com/gift)
     sponsorluklar → <slug>/index.html   (örn. dahacommunity/index.html)
 
 Sponsorluk sayfaları AYNI şablonu kullanır, ayrı bir kopyasını değil: formda
@@ -64,6 +65,10 @@ TARGETS: dict[str, tuple[str, str, str, str]] = {
     "es": ("gift-code-es.html",  "es_ES", "ltr", "Español"),
     "hi": ("gift-code-hi.html",  "hi_IN", "ltr", "हिन्दी"),
 }
+
+# Paylaşılacak kısa adresler: suuapp.com/hediye ve suuapp.com/gift. Aynı sayfanın kopyası;
+# yönlendirme değil, çünkü bağlantı önizlemesi yönlendirmeyi izlemez.
+SHORT = {"tr": "hediye", "en": "gift"}
 
 
 # Tek görünüm vardır: assets/css/suu-gift.css + assets/js/suu-gift.js (kutu, dostlar, form).
@@ -114,7 +119,7 @@ def main() -> int:
     env.filters["nb"] = nb
     template = env.get_template("_template.html.j2")
 
-    def render(*, lang, c, out_path, page_url, alternates, lang_links, partner, theme):
+    def render(*, lang, c, out_path, page_url, canonical=None, alternates, lang_links, partner, theme):
         runtime = {"stock": c["stock"], "form": c["form"], "result": c["result"], "errors": c["errors"],
                    "ui": c["ui"], "pet": c["pet"], "say": c["say"]}
         html = template.render(
@@ -125,6 +130,7 @@ def main() -> int:
             partner=partner,
             theme=theme,
             page_url=page_url,
+            canonical_url=canonical or page_url,
             xdefault_url=alternates[0][1] if len(alternates) == 1 else f"{BASE}/{TARGETS[XDEFAULT][0]}",
             alternates=alternates,
             lang_links=lang_links,
@@ -151,16 +157,20 @@ def main() -> int:
         if lang not in TARGETS:
             print(f"⚠  bilinmeyen dil: {lang}")
             continue
-        out_name = TARGETS[lang][0]
+        main_name = TARGETS[lang][0]
         c = json.loads((GIFT / f"{lang}.json").read_text(encoding="utf-8"))
-        html, state, diff = render(
-            lang=lang, c=c, out_path=ROOT / out_name, page_url=f"{BASE}/{out_name}",
-            alternates=[(code, f"{BASE}/{TARGETS[code][0]}") for code in TARGETS],
-            lang_links=[(code, f"/{TARGETS[code][0]}", TARGETS[code][3]) for code in TARGETS],
-            partner=None, theme=DEFAULT_THEME,
-        )
-        changed += diff
-        print(f"{lang:3s} → {out_name:22s} {len(html)//1024:3d} KB  {state}")
+        pages = [(main_name, f"{BASE}/{main_name}")]
+        if lang in SHORT:
+            pages.append((f"{SHORT[lang]}.html", f"{BASE}/{SHORT[lang]}"))
+        for out_name, url in pages:
+            html, state, diff = render(
+                lang=lang, c=c, out_path=ROOT / out_name, page_url=url, canonical=pages[0][1],
+                alternates=[(code, f"{BASE}/{TARGETS[code][0]}") for code in TARGETS],
+                lang_links=[(code, f"/{TARGETS[code][0]}", TARGETS[code][3]) for code in TARGETS],
+                partner=None, theme=DEFAULT_THEME,
+            )
+            changed += diff
+            print(f"{lang:3s} → {out_name:22s} {len(html)//1024:3d} KB  {state}")
 
     # ── sponsorluk sayfaları ──
     for pf in sorted(PARTNERS.glob("*.json")):

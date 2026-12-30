@@ -61,19 +61,33 @@ jobs:
           pip install --quiet --disable-pip-version-check jinja2
           python scripts/stamp-freshness.py --apply
 
+      # Yeni ya da başlığı değişen yazının paylaşım resmi (WhatsApp, Instagram, X)
+      # burada çizilip yazıya bağlanır; blog listesindeki küçük resim de yenilenir.
+      # Çizilemezse yazı genel resme bağlanır, yayın durmaz ve bir sonraki yayında
+      # yeniden denenir. Ayrıntı: scripts/generate-og.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Paylaşım resimleri
+        continue-on-error: true
+        run: |
+          python scripts/generate-og.py || echo "::warning::Bazı paylaşım resimleri çizilemedi; o yazılar genel resimle yayında."
+          python scripts/build-blog-index.py --apply
+
       # Kaynak ile yayın aynı kalsın diye sonuç depoya geri yazılır. GITHUB_TOKEN
       # ile yapılan push yeni bir yayın tetiklemez — döngü yok. Push başarısız
       # olsa da yayın bu tarihlerle çıkar; tarih "bugün"den değil commit'ten
       # hesaplandığı için bir sonraki yayın aynı sonucu bulur, kayma olmaz.
-      - name: Sayıyı ve tarihleri depoya yaz
+      - name: Sayıyı, tarihleri ve resimleri depoya yaz
         continue-on-error: true
         run: |
-          if git diff --quiet; then echo "Değişen sayı ya da tarih yok."; exit 0; fi
+          git add -A assets/og content/share-images.json
+          git add -u
+          if git diff --cached --quiet; then echo "Depoya yazılacak değişiklik yok."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -u
-          git commit -q -m "chore(yayın): içecek sayısı ve yazıların güncelleme tarihi" \
-                        -m "scripts/sync-drink-count.py, scripts/stamp-freshness.py — yayın akışı, $GITHUB_SHA"
+          git commit -q -m "chore(yayın): içecek sayısı, güncelleme tarihleri ve paylaşım resimleri" \
+                        -m "scripts/sync-drink-count.py, stamp-freshness.py, generate-og.py — yayın akışı, $GITHUB_SHA"
           for i in 1 2 3; do
             if git pull --rebase --quiet origin main && git push --quiet origin HEAD:main; then exit 0; fi
             git rebase --abort 2>/dev/null || true

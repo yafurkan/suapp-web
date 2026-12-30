@@ -36,7 +36,7 @@ EXCLUDE_PARTS = ("/404", "/admin.html", "/app/", "/makale.html",
                  "/yandex_", "og-image-template.html",
                  # Hediye kod kampanyası: noindex, bağlantı elle paylaşılıyor.
                  # Aramadan gelen rastgele trafik sınırlı kod havuzunu tüketmesin.
-                 "/hediye-kod", "/gift-code", "/x9f4c2e7b",
+                 "/hediye", "/gift", "/x9f4c2e7b",
                  # Sponsorluk sayfaları (content/partners/*.json → <slug>/)
                  "/dahacommunity", "/nese/")
 

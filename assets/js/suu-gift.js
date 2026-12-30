@@ -131,7 +131,7 @@
   if (!Pals || !Box) return;
   Pals.ready().then(function () {
     var stage = $('stage'), cv = $('gcStage'), bubble = $('gcSay'), hug = { cat: $('hugCat'), dog: $('hugDog') }, dust = Pals.Dust();
-    var act = { cat: calm ? 'idle' : 'run', dog: calm ? 'idle' : 'run' }, until = { cat: 1.2, dog: 1.35 }, clock = 0, geo = null;
+    var act = { cat: calm ? 'idle' : 'run', dog: calm ? 'idle' : 'run' }, until = { cat: 1.2, dog: 1.35 }, hi = {}, clock = 0, geo = null;
     var shaking = false, openAt = -1, tag = null, speaker = 'cat', W = 0, H = 0;
     if (stage.dataset.logo) { tag = new Image(); tag.onload = function () { if (calm) st.paint(); }; tag.src = stage.dataset.logo; }
 
@@ -174,6 +174,7 @@
       ['cat', 'dog'].forEach(function (k, i) {
         var p = g[k], q = p.s, a = act[k], off = 0;
         if (!calm && clock < until[k] && a === 'run' && clock < 1.4) off = (i ? 1 : -1) * Math.pow(1 - Math.min(1, clock / (i ? 1.35 : 1.2)), 2) * (w * .5 + q);
+        else if (!hi[k] && !calm && clock >= until[k]) { hi[k] = 1; go(k, 'wave', 2.6); a = act[k]; }   /* geldi: el sallar */
         else if (a !== 'idle' && !shaking && clock > until[k]) a = act[k] = 'idle';
         if (shaking && !calm) a = 'run';
         Pals.pet(c, { x: p.x + off - q / 2, y: p.foot - q * .97, size: q, species: k, stage: 2, t: t + i * .9, act: a, speed: 1, joy: a === 'cheer' ? 1 : 0, flip: i === 1 });

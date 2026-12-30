@@ -142,7 +142,7 @@ python3 scripts/build-llms.py --apply               # llms.txt ailesi (10 dil ×
 python3 scripts/build-compare.py --apply            # karşılaştırma/kategori cevap sayfaları
 python3 scripts/build-food-pages.py --apply         # kalori cetveli + "kaç kalori" sayfaları (TR)
 python3 scripts/build-feeds.py --apply              # RSS beslemeleri (dil başına, son 40)
-python3 scripts/build-gift-pages.py --apply          # hediye kod sayfaları (7 dil) + panel
+python3 scripts/build-gift-pages.py --apply          # hediye kod sayfaları (10 dil) + kısa adresler /hediye, /gift
 python3 scripts/new-blog-index.py <dil> --apply       # yeni dil için blog indeksi kabuğu (bir kez)
 
 # Enjeksiyon
@@ -155,7 +155,8 @@ python3 scripts/update-sitemap.py --apply           # sitemap (image blokları k
 python3 scripts/build-blog-index.py --apply         # blog indekslerini (blog*.html ×7) kategorili üret + kart küçük resimleri
 python3 scripts/sync-blog-index.py --apply          # eski elle bakılan indekslere eksik kart ekle (üretilmiş indeksi atlar)
 python3 scripts/sync-blog-schema.py --apply         # blog indeksinin Blog.blogPost ŞEMASINI eşitle
-python3 scripts/generate-og.py                      # blog OG görselleri
+python3 scripts/generate-og.py                      # blog paylaşım resimleri (yayında kendiliğinden de çalışır)
+python3 scripts/generate-og.py --site               # hediye + ana sayfa paylaşım resimleri (content/share.json)
 
 # Yayın sonrası (CI bunu her push'ta kendisi yapar — bkz. Deploy)
 python3 scripts/indexnow-submit.py --changed        # Bing + Yandex'e anında bildirim (son commit)
@@ -185,7 +186,11 @@ git push origin main
 # IndexNow bildirimi artık otomatik (deploy.yml → indexnow işi); elle gerekmez.
 ```
 
-**Blog indeksleri üretilir (2026-10-14):** `blog.html`, `blog-en.html` … elle düzenlenmez. Kategoriler, küme→kategori ataması ve 7 dilin arayüz metni `content/blog-index.json`'da, şablon `content/blog-index.html.j2`'de. Yazı başlığı/özeti/tarihi/görseli yazının kendi meta verisinden okunur; sayılar (yazı, kategori, son güncelleme) build anında hesaplanır. Yeni yazı eklerken kümesini `assign` altında bir kategoriye yaz; yazmazsan script slug'dan tahmin edip uyarır. Kart görselleri og:image PNG'sinden `assets/og/blog/thumb/*.webp` (600×315) olarak üretilir — bu yüzden `generate-og.py` ÖNCE çalışmalı.
+**Blog indeksleri üretilir (2026-10-14):** `blog.html`, `blog-en.html` … elle düzenlenmez. Kategoriler, küme→kategori ataması ve 7 dilin arayüz metni `content/blog-index.json`'da, şablon `content/blog-index.html.j2`'de. Yazı başlığı/özeti/tarihi/görseli yazının kendi meta verisinden okunur; sayılar (yazı, kategori, son güncelleme) build anında hesaplanır. Yeni yazı eklerken kümesini `assign` altında bir kategoriye yaz; yazmazsan script slug'dan tahmin edip uyarır. Kart görselleri (`assets/og/blog/thumb/*.webp`, 600×315) paylaşım resmiyle birlikte `generate-og.py` tarafından çizilir — bu yüzden o ÖNCE çalışmalı.
+
+**Paylaşım resimleri kendiliğinden çizilir (2026-12-30):** Bir yazı push edilince `deploy.yml` → "Paylaşım resimleri" adımı başlığını (`<h1>`), dilini ve konusunu okur, kedili köpekli resmini çizer (`assets/og/blog/*.jpg`, 1200×630), yazının `og:image` / `twitter:image` / şema `image` alanlarına bağlar ve depoya geri yazar. Başlık ya da konu değişirse resim yenilenir; neyin çizildiği `content/share-images.json`'da tutulur. Çizim başarısız olursa yazı `assets/og-image.png`'ye bağlanır, yayın durmaz. Sahneler `scripts/share/` altında (`card.html`, `card.js`, `render.mjs`; Chrome ve Node gerekir), kedi/köpek `assets/js/suu-pet.js`'ten gelir. Tasarım değişince `generate-og.py` içindeki `DESIGN`'ı artır. `assets/og/blog/*.png` eski resimlerdir; daha önce paylaşılmış bağlantılar bozulmasın diye durur.
+
+**Adres çubuğu:** `assets/js/analytics.js`, ölçüm sayfayı kaydettikten sonra Facebook/Instagram/TikTok/X'in eklediği uzun kodu (`fbclid`, `igsh`, …) adresten siler; `utm_*`, `src`, `kutu` kalır.
 
 **Sıra önemli:** `inject-hreflang.py`, sayfa üreten her script'ten SONRA çalışmalı — `build-compare.py` ve `build-compare-hub.py` sayfayı baştan yazdığı için enjekte edilmiş hreflang bloğunu düşürür. `sync-blog-schema.py` de `sync-blog-index.py`'den sonra gelir (biri kart, diğeri `Blog.blogPost` şeması).
 

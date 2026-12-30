@@ -15,8 +15,8 @@ Artık her indeks tek kaynaktan üretilir:
                     uyarı basılır
   - arayüz metni  → content/blog-index.json "copy"
   - şablon        → content/blog-index.html.j2
-  - kart görseli  → yazının og:image PNG'sinden 600×315 WebP küçük resim
-                    (assets/og/blog/thumb/), yalnızca eksik/eskiyse üretilir
+  - kart görseli  → assets/og/blog/thumb/ altındaki 600×315 WebP; büyük resimle
+                    birlikte generate-og.py çizer
 
 Sayılar (yazı, kategori, son güncelleme) derleme anında yazılardan hesaplanır.
 Hreflang bloğu yazılmaz; inject-hreflang.py ekler, bu script mevcut bloğu korur.
@@ -48,7 +48,6 @@ THUMB_DIR = ROOT / "assets" / "og" / "blog" / "thumb"
 BASE = "https://suuapp.com"
 MARKER = ("<!-- ÜRETİLMİŞ DOSYA — kaynak: scripts/build-blog-index.py + content/blog-index.json "
           "+ content/blog-index.html.j2. Elle düzenlemeyin. -->")
-THUMB_SIZE = (600, 315)
 WORDS_PER_MIN = 200
 # inject-breadcrumb-schema.py yazılarda aynı adları kullanıyor
 BLOG_CRUMB = {"ar": "المدونة", "ru": "Блог", "uk": "Блог"}
@@ -138,23 +137,12 @@ def fmt_date(iso: str, lang: str, langs: dict) -> str:
     return row["date_fmt"].format(d=d, month=row["months"][mo - 1], y=y)
 
 
-def thumb_of(og_url: str) -> tuple[Path, Path] | None:
-    """og:image → (kaynak PNG, hedef WebP); site dışı/eksik görselde None."""
+def thumb_of(og_url: str) -> str | None:
+    """og:image → kart küçük resmi; site dışı/genel görselde ya da dosya yoksa None."""
     if "/assets/og/blog/" not in og_url:
         return None
-    rel = og_url.split("suuapp.com/", 1)[-1].lstrip("/")
-    src = ROOT / rel
-    if not src.exists():
-        return None
-    return src, THUMB_DIR / (src.stem + ".webp")
-
-
-def make_thumb(src: Path, dst: Path) -> None:
-    from PIL import Image
-    dst.parent.mkdir(parents=True, exist_ok=True)
-    with Image.open(src) as im:
-        im = im.convert("RGB").resize(THUMB_SIZE, Image.LANCZOS)
-        im.save(dst, "WEBP", quality=80, method=6)
+    webp = THUMB_DIR / (Path(og_url).stem + ".webp")
+    return "/" + webp.relative_to(ROOT).as_posix() if webp.exists() else None
 
 
 def category_lookup(cfg: dict, registry: dict, warnings: list[str]):
@@ -191,7 +179,6 @@ def main() -> int:
                       autoescape=True, keep_trailing_newline=True)
     template = env.get_template("blog-index.html.j2")
 
-    thumbs_todo: dict[Path, Path] = {}
     changed = 0
 
     # blog_langs() indeks dosyası olmayan dili döndürmez; burada yazı klasörü
@@ -235,13 +222,7 @@ def main() -> int:
             cd = cats[cat]
 
             og = meta(page, "og:image")
-            th = thumb_of(og)
-            thumb = None
-            if th:
-                src, dst = th
-                if not dst.exists() or dst.stat().st_mtime < src.stat().st_mtime:
-                    thumbs_todo[src] = dst
-                thumb = "/" + dst.relative_to(ROOT).as_posix()
+            thumb = thumb_of(og)
 
             posts.append({
                 "href": f"/{prefix}{f.name}",
@@ -339,12 +320,6 @@ def main() -> int:
             if apply:
                 path.write_text(out, encoding="utf-8")
 
-    if thumbs_todo:
-        print(f"\n  küçük resim: {len(thumbs_todo)} WebP {'üretiliyor' if apply else 'üretilecek'}")
-        if apply:
-            for src, dst in thumbs_todo.items():
-                make_thumb(src, dst)
-
     if warnings:
         print("\nUyarılar:")
         for w in warnings:
@@ -352,7 +327,7 @@ def main() -> int:
 
     mode = "yazıldı" if apply else "ÖNİZLEME (yazılmadı)"
     print(f"\n{changed} indeks değişti — {mode}")
-    if not apply and (changed or thumbs_todo):
+    if not apply and changed:
         print("Uygulamak için: python3 scripts/build-blog-index.py --apply")
     return 0
 

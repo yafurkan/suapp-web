@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Nunito;src:url(fonts/Nunito.ttf);font-weight:200 1000}
+@font-face{font-family:NArab;src:url(fonts/NotoSansArabic.ttf);font-weight:100 900}
+@font-face{font-family:NDeva;src:url(fonts/NotoSansDevanagari.ttf);font-weight:100 900}
+*{box-sizing:border-box;margin:0}
+html,body{width:1200px;height:630px;overflow:hidden}
+body{position:relative;font-family:Nunito,NArab,NDeva,sans-serif;font-weight:900;color:#12203A}
+canvas{position:absolute;inset:0;width:1200px;height:630px}
+#txt{position:absolute;display:flex;flex-direction:column;align-items:flex-start}
+#pill{display:inline-flex;align-items:center;gap:12px;padding:9px 24px 10px 18px;border-radius:99px;color:#fff;font-size:27px;font-weight:800;line-height:1.25;white-space:nowrap}
+#pill i{width:16px;height:16px;border-radius:50%;background:rgba(255,255,255,.92)}
+#title{letter-spacing:-.018em;text-wrap:balance;overflow-wrap:break-word}
+[lang=ar] #title,[lang=hi] #title{letter-spacing:0}
+#brand{position:absolute;bottom:38px;display:flex;align-items:center;gap:14px;font-size:36px;letter-spacing:-.01em;direction:ltr}
+#brand img{width:58px;height:58px;border-radius:50%;box-shadow:0 0 0 4px #fff}
+#brand small{font-size:26px;font-weight:800;opacity:.72;letter-spacing:0}
+
+/* Blog kartı: yazı bir yanda, sahne öbür yanda */
+.blog #txt{top:56px;inset-inline-start:64px;width:640px;height:440px}
+.blog #title{margin-top:24px}
+.blog #brand{left:64px}
+[dir=rtl] .blog #brand{left:auto;right:64px}
+
+/* Hediye ve site kartı: her şey ortada, kare kırpılsa da okunur */
+.mid #txt{top:36px;left:0;width:1200px;align-items:center;text-align:center}
+.mid #title{font-size:88px;line-height:1.04;white-space:nowrap}
+.mid #kick{font-size:47px;line-height:1.15;font-weight:900}
+.mid #pill{display:none}
+.mid #brand{left:44px;bottom:30px;color:#fff;text-shadow:0 2px 8px rgba(10,50,40,.35)}
+.mid #brand small{display:none}
+</style></head>
+<body>
+<canvas id="cv" width="1200" height="630"></canvas>
+<div id="txt"><span id="pill"><i></i><span id="label"></span></span><p id="kick"></p><h1 id="title"></h1></div>
+<div id="brand"><img id="logo" src="../../assets/brand/suu-badge-256.png" alt=""><span>Suu</span><small>suuapp.com</small></div>
+<script src="../../assets/js/suu-pet.js"></script>
+<script src="../../assets/js/suu-wardrobe.js"></script>
+<script src="../../assets/js/suu-giftbox.js"></script>
+<script src="card.js"></script>
+</body></html>
