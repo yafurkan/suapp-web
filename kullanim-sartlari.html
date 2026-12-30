@@ -18,17 +18,20 @@
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/assets/css/suu.css">
-    <link rel="stylesheet" href="/assets/css/legal.css?v=1">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..900&family=Nunito:wght@700..900&family=Noto+Sans+Arabic:wght@400..900&family=Noto+Sans+Devanagari:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/css/suu.css?v=6">
+    <link rel="stylesheet" href="/assets/css/suu-home.css?v=4">
+    <link rel="stylesheet" href="/assets/css/legal.css?v=2">
 
     <script src="/assets/js/analytics.js" defer></script>
     <script src="/assets/js/special-days.js" defer></script>
     <!-- legal.js önce: dili seçer, theme.js düğme etiketini o dilde yazar -->
-    <script src="/assets/js/legal.js?v=4" defer></script>
+    <script src="/assets/js/legal.js?v=5" defer></script>
     <script src="/assets/js/theme.js?v=2" defer></script>
+    <script src="/assets/js/suu-pals.js?v=1" defer></script>
+    <script src="/assets/js/suu-legal.js?v=1" defer></script>
 </head>
-<body>
+<body class="home legal-page" data-page="terms">
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M17.56 12.3c-.03-3.06 2.5-4.53 2.61-4.6-1.42-2.08-3.63-2.37-4.42-2.4-1.88-.19-3.67 1.11-4.63 1.11-.95 0-2.42-1.08-3.98-1.05-2.05.03-3.94 1.19-4.99 3.03-2.13 3.69-.54 9.15 1.53 12.14 1.01 1.46 2.21 3.1 3.79 3.04 1.52-.06 2.09-.98 3.93-.98 1.83 0 2.36.98 3.97.95 1.64-.03 2.68-1.49 3.68-2.96 1.16-1.7 1.64-3.35 1.67-3.43-.04-.02-3.2-1.23-3.23-4.87M14.5 3.7c.84-1.02 1.4-2.43 1.25-3.84-1.21.05-2.67.81-3.53 1.82-.77.9-1.45 2.34-1.27 3.72 1.35.1 2.72-.69 3.55-1.7"/></symbol>
@@ -41,15 +44,15 @@
     <div class="container nav__inner">
         <a href="/" class="nav__logo" data-home><img src="/assets/brand/suu-badge-128.png" alt="Suu" width="128" height="128" style="height:1.6em;width:1.6em;border-radius:50%;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 0 14px rgba(94,170,255,.45);"> Suu</a>
         <div class="nav__actions" style="margin-inline-start:auto">
-            <a href="/app?src=legal-nav" class="btn btn--primary" data-cta="nav" data-ui="cta"
-               style="min-height:40px;padding:var(--sp-2) var(--sp-5);font-size:var(--fs-sm)">Ücretsiz İndir</a>
+            <a href="/app?src=legal-nav" class="btn btn--primary" data-cta="nav" data-ui="cta">Ücretsiz İndir</a>
         </div>
     </div>
 </nav>
 
-<header class="legal-hero">
-    <div class="container">
-        <span class="legal-hero__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2.5H7A2.5 2.5 0 0 0 4.5 5v14A2.5 2.5 0 0 0 7 21.5h10a2.5 2.5 0 0 0 2.5-2.5V8z"/><path d="M14 2.5V8h5.5M8.5 13h7M8.5 17h5"/></svg></span>
+<header class="legal-hero sky">
+    <i class="sky__stars" aria-hidden="true"></i><i class="sky__orb" aria-hidden="true"></i>
+    <i class="cloud cloud--1" aria-hidden="true"></i><i class="cloud cloud--2" aria-hidden="true"></i><i class="cloud cloud--3" aria-hidden="true"></i>
+    <div class="container legal-hero__top">
         <h1 id="docTitle">Kullanım Şartları</h1>
         <p class="legal-updated"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span id="docUpdated">Son Güncelleme: 22 Aralık 2026</span></p>
         <div class="legal-langs" role="group" aria-label="Dil seçimi" data-ui-label="langs">
@@ -64,6 +67,27 @@
                 <button type="button" data-lang="fr" lang="fr" aria-pressed="false">Français</button>
                 <button type="button" data-lang="hi" lang="hi" aria-pressed="false">हिन्दी</button>
         </div>
+    </div>
+    <div class="scene legal-scene" id="legalScene">
+        <svg class="scene__hills" viewBox="0 0 1440 300" preserveAspectRatio="none" aria-hidden="true"><path class="h1" d="M0 150C180 40 380 40 560 130s360 90 540 10 260-70 340-30v190H0z"/><path class="h2" d="M0 210c200-90 420-70 640-10s500 60 800-50v150H0z"/></svg>
+        <svg class="scene__rings" viewBox="0 0 1000 520" aria-hidden="true"><g fill="none" stroke-width="62" stroke-linecap="round">
+            <path class="trk r1" d="M45 485a455 455 0 0 1 910 0"/><path class="trk r2" d="M121 485a379 379 0 0 1 758 0"/><path class="trk r3" d="M197 485a303 303 0 0 1 606 0"/>
+            <path class="fill r1" pathLength="100" d="M45 485a455 455 0 0 1 910 0"/><path class="fill r2" pathLength="100" d="M121 485a379 379 0 0 1 758 0"/><path class="fill r3" pathLength="100" d="M197 485a303 303 0 0 1 606 0"/>
+        </g></svg>
+        <svg class="legal-prop" viewBox="0 0 200 230" aria-hidden="true">
+            <defs><linearGradient id="lgA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#FF8FB0"/><stop offset="1" stop-color="#F2446E"/></linearGradient></defs>
+            <rect x="24" y="14" width="152" height="208" rx="26" fill="#8FA6C8"/><rect x="24" y="6" width="152" height="208" rx="26" fill="#fff"/>
+            <path fill="#DCE8F8" d="M24 32A26 26 0 0 1 50 6h100a26 26 0 0 1 26 26v14H24z"/>
+            <circle cx="48" cy="26" r="6" fill="#F2446E"/><circle cx="66" cy="26" r="6" fill="#F8AE12"/><circle cx="84" cy="26" r="6" fill="#1DB45F"/>
+            <g fill="none" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path stroke="#C9D8EC" d="M84 72h68M84 100h68M84 128h44"/><path stroke="#1DB45F" d="m44 72 7 7 13-14M44 100l7 7 13-14M44 128l7 7 13-14"/></g>
+            <g transform="rotate(-12 134 176)"><circle cx="134" cy="178" r="33" fill="#B92453"/><circle cx="134" cy="174" r="33" fill="url(#lgA)"/><g fill="#fff"><ellipse cx="134" cy="183" rx="12" ry="10"/><ellipse cx="117" cy="172" rx="5" ry="7"/><ellipse cx="127" cy="161" rx="5" ry="7"/><ellipse cx="141" cy="161" rx="5" ry="7"/><ellipse cx="151" cy="172" rx="5" ry="7"/></g></g>
+        </svg>
+        <svg class="scene__grass" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C240 8 480 0 720 0s480 8 720 46v214H0z"/><path class="g2" d="M0 120c260-40 480-50 720-50s460 10 720 50v140H0z"/></svg>
+        <canvas class="legal-pets" aria-hidden="true"></canvas>
+        <button type="button" class="legal-pet legal-pet--cat" data-hug="cat" aria-label="Hayvanı sev: Pati"></button>
+        <button type="button" class="legal-pet legal-pet--dog" data-hug="dog" aria-label="Hayvanı sev: Badem"></button>
+        <p class="say legal-say" id="legalSay" data-by="cat" aria-live="polite">Gel, kuralları birlikte okuyalım!</p>
+        <button type="button" class="snd legal-snd" data-sound aria-pressed="true" aria-label="Ses" title="Ses"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500l5 4v-13l-5 4z" fill="currentColor"/><path d="M16 9a4.200 4.200 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11"/></svg></button>
     </div>
 </header>
 
@@ -2450,6 +2474,23 @@
 </div>
 </main>
 
+<section class="legal-end" id="legalEnd">
+    <div class="container legal-end__in">
+        <p class="legal-end__title" data-pal="end">Sonuna geldik, bravo!</p>
+        <p class="legal-end__ask" data-pal="ask">Aklına takılan bir şey varsa bize yaz.</p>
+        <div class="legal-end__row">
+            <a class="lip" href="mailto:info@suuapp.com" data-pal="mail">Bize yaz</a>
+            <a class="lip lip--yesil" href="/gizlilik-politikasi.html" data-doc="privacy">Gizlilik Politikası</a>
+        </div>
+    </div>
+    <div class="legal-end__scene">
+        <svg class="scene__grass" viewBox="0 0 1440 260" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46C240 8 480 0 720 0s480 8 720 46v214H0z"/><path class="g2" d="M0 120c260-40 480-50 720-50s460 10 720 50v140H0z"/></svg>
+        <canvas class="legal-pets" aria-hidden="true"></canvas>
+        <button type="button" class="legal-pet legal-pet--cat" data-hug="cat" aria-label="Hayvanı sev: Pati"></button>
+        <button type="button" class="legal-pet legal-pet--dog" data-hug="dog" aria-label="Hayvanı sev: Badem"></button>
+    </div>
+</section>
+
 <footer class="footer legal-footer">
     <div class="container">
         <nav class="legal-footer__docs" aria-label="Yasal belgeler" data-ui-label="docs">
@@ -2485,7 +2526,11 @@
     </div>
 </footer>
 
-<button type="button" class="legal-top" id="legalTop" aria-label="Başa dön" title="Başa dön"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<button type="button" class="legal-top" id="legalTop" aria-label="Başa dön" title="Başa dön">
+    <svg class="legal-top__ring" viewBox="0 0 64 64" aria-hidden="true"><circle class="legal-top__trk" cx="32" cy="32" r="28"/><circle class="legal-top__val" cx="32" cy="32" r="28" pathLength="100"/></svg>
+    <canvas aria-hidden="true"></canvas>
+    <span class="legal-top__up" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></span>
+</button>
 
 <div class="sticky-cta" data-cta="sticky">
     <a href="/app?src=sticky" class="btn btn--secondary"><svg class="sticky-cta__logo" width="20" height="20" aria-hidden="true"><use href="#i-apple"></use></svg>App Store</a>

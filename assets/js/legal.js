@@ -101,6 +101,22 @@
             span.textContent = m[1];
             h.insertBefore(span, node);
         });
+        group(doc);
+    }
+
+    // Her bölüm (h2 ve ardından gelenler) kendi kartında dursun. Metin aynı kalır,
+    // yalnız düğümler bir <section> içine taşınır; JS yoksa sayfa düz metin olarak okunur.
+    function group(doc) {
+        var card = null;
+        Array.prototype.slice.call(doc.children).forEach(function (el) {
+            if (el.classList.contains('contact-box') && el.querySelector('h3')) { card = null; return; }
+            if (el.tagName === 'H2') {
+                card = document.createElement('section');
+                card.className = 'legal-card';
+                doc.insertBefore(card, el);
+            }
+            if (card) card.appendChild(el);
+        });
     }
 
     function headingText(h) {
@@ -148,7 +164,7 @@
     function updateSpy() {
         spyQueued = false;
         if (!tocList) return;
-        var line = 96;                  // yapışkan menünün hemen altı
+        var line = 150;                 // yapışkan menü + kartın üst boşluğu
         var current = null;
         for (var i = 0; i < spyHeads.length; i++) {
             if (spyHeads[i].getBoundingClientRect().top - line <= 0) current = spyHeads[i].id;
@@ -220,6 +236,8 @@
             a.textContent = d.name[lang];
             a.href = lang === 'tr' ? d.href : d.href + '?lang=' + lang;
         });
+
+        document.dispatchEvent(new Event('suu:lang'));   // suu-legal.js dostların sözlerini çevirir
 
         if (updateUrl) {
             try {
